@@ -370,7 +370,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/6MvVFJb6iebegaT6FLxEAF"
       },
       {
-        "Artist": "S.O.A.P."
+        "Artist": "S.O.A.P.",
+        "SpotifyURL": "https://open.spotify.com/artist/4tc5xhcuEtiRizloAL4wZI"
       },
       {
         "Artist": "Christina",
@@ -3131,7 +3132,7 @@
     "SongID": 1274864393,
     "Position": 89,
     "Title": "Alle Kender Nogen",
-    "Artist": "Alex Vargas, Annika, Ella Augusta, Guldimund, Knæk Cancer, Lea Romea, Lord Siva, Malte Ebert, MAS, Mekdes, Mille, ozzy, Peter A.G., Sanne Salomonsen, Soleima, Thomas Helmig",
+    "Artist": "Alex Vargas, Annika, Ella Augusta, Guldimund, Lea Romea, Lord Siva, Malte Ebert, MAS, Mekdes, Mille, ozzy, Peter A.G., Sanne Salomonsen, Soleima, Thomas Helmig",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b541680f9fa6f74e261a179f",
     "Album": "Alle Kender Nogen",
     "Duration": "3:34",
@@ -3162,8 +3163,7 @@
     "ArtistLinks": [
       {
         "Artist": "Alex Vargas",
-        "SpotifyURL": "https://open.spotify.com/artist/3kdU3J8t1HUPZqFyScP8SF",
-        "ArtistID": 16366
+        "SpotifyURL": "https://open.spotify.com/artist/3kdU3J8t1HUPZqFyScP8SF"
       },
       {
         "Artist": "Annika",
@@ -3176,9 +3176,6 @@
       {
         "Artist": "Guldimund",
         "SpotifyURL": "https://open.spotify.com/artist/5269oiQ5yjMDcgXoJr6zkw"
-      },
-      {
-        "Artist": "Knæk Cancer"
       },
       {
         "Artist": "Lea Romea",
@@ -3198,8 +3195,7 @@
       },
       {
         "Artist": "Mekdes",
-        "SpotifyURL": "https://open.spotify.com/artist/2wQCkBACRNTFCSLPfUikBx",
-        "ArtistID": 98854
+        "SpotifyURL": "https://open.spotify.com/artist/2wQCkBACRNTFCSLPfUikBx"
       },
       {
         "Artist": "Mille",
@@ -3207,8 +3203,7 @@
       },
       {
         "Artist": "ozzy",
-        "SpotifyURL": "https://open.spotify.com/artist/1RJznM4DOSV69NWbkq3RA9",
-        "ArtistID": 101338
+        "SpotifyURL": "https://open.spotify.com/artist/1RJznM4DOSV69NWbkq3RA9"
       },
       {
         "Artist": "Peter A.G.",
@@ -3225,6 +3220,13 @@
       {
         "Artist": "Thomas Helmig",
         "SpotifyURL": "https://open.spotify.com/artist/2ytaRjGwyS3veZwsmr0SPj"
+      }
+    ],
+    "AdditionalCredits": [
+      {
+        "Name": "Knæk Cancer",
+        "Role": "campaign",
+        "SourceURL": "https://via.ritzau.dk/pressemeddelelse/15191653/du-skal-stotte-for-at-hore-ny-sang-fra-15-af-danmarks-storste-kunstnere?lang=da"
       }
     ]
   },
@@ -6141,7 +6143,7 @@
     "SongID": null,
     "Position": 173,
     "Title": "Det er Risengrød",
-    "Artist": "Nissebanden i Grønland",
+    "Artist": "Nissebanden",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27365d79638ddf05afd208a2ef6",
     "Album": "Nissebanden I Grønland",
     "Duration": "2:04",
@@ -6169,7 +6171,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:71fEEvlSGVKBLzMxAq6L8B"
+    "ProvisionalSongID": "spotify:71fEEvlSGVKBLzMxAq6L8B",
+    "ArtistLinks": [
+      {
+        "Artist": "Nissebanden",
+        "SpotifyURL": "https://open.spotify.com/artist/34aFWlreBqZlIoOfoaTC94"
+      }
+    ]
   },
   {
     "SongID": null,
