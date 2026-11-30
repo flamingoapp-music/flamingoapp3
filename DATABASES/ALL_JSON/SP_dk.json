@@ -1908,7 +1908,19 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "John Lennon",
+        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
+        "ArtistID": 2314
+      },
+      {
+        "Artist": "Yoko Ono",
+        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
+        "ArtistID": 69075
+      }
+    ]
   },
   {
     "SongID": 1274814936,
@@ -3713,7 +3725,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Perry Como",
+        "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
+        "ArtistID": 959
+      },
+      {
+        "Artist": "The Fontane Sisters",
+        "SpotifyURL": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15",
+        "ArtistID": 13539
+      },
+      {
+        "Artist": "Mitchell Ayres & His Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5",
+        "ArtistID": 10586
+      }
+    ]
   },
   {
     "SongID": 1274864391,

@@ -1409,7 +1409,19 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "John Lennon",
+        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
+        "ArtistID": 2314
+      },
+      {
+        "Artist": "Yoko Ono",
+        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
+        "ArtistID": 69075
+      }
+    ]
   },
   {
     "SongID": 1274819986,
@@ -2508,7 +2520,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mykola Dmytrovych Leontovych",
+        "ArtistID": 49639,
+        "SpotifyURL": "https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF"
+      },
+      {
+        "Artist": "John Williams",
+        "SpotifyURL": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb",
+        "ArtistID": 856
+      }
+    ]
   },
   {
     "SongID": 1249892,
@@ -4777,7 +4801,7 @@
     "SongID": 1119,
     "Position": 143,
     "Title": "Give Me Everything",
-    "Artist": "Pitbull, Ne-Yo, AFROJACK, Nayer",
+    "Artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dc7483a9fcfce54822a2f19",
     "Album": "Planet Pit (Deluxe Version)",
     "Duration": "4:12",
@@ -4804,7 +4828,29 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Pitbull",
+        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg",
+        "ArtistID": 315
+      },
+      {
+        "Artist": "AFROJACK",
+        "SpotifyURL": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz",
+        "ArtistID": 65060
+      },
+      {
+        "Artist": "Ne-Yo",
+        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj",
+        "ArtistID": 94265
+      },
+      {
+        "Artist": "Nayer",
+        "SpotifyURL": "https://open.spotify.com/artist/1ruutHJcECI7cos2n5TqpO",
+        "ArtistID": 318
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4904,7 +4950,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe"
+    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe",
+    "ArtistLinks": [
+      {
+        "Artist": "FINNEAS",
+        "SpotifyURL": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
+        "ArtistID": 6492
+      }
+    ]
   },
   {
     "SongID": 552814,
@@ -6000,7 +6053,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Perry Como",
+        "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
+        "ArtistID": 959
+      },
+      {
+        "Artist": "The Fontane Sisters",
+        "SpotifyURL": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15",
+        "ArtistID": 13539
+      },
+      {
+        "Artist": "Mitchell Ayres & His Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5",
+        "ArtistID": 10586
+      }
+    ]
   },
   {
     "SongID": 130782,
@@ -6438,7 +6508,7 @@
     "SongID": 501,
     "Position": 193,
     "Title": "Feel Good Inc",
-    "Artist": "Gorillaz",
+    "Artist": "Gorillaz, De La Soul",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",
     "Duration": "3:42",
@@ -6465,7 +6535,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Gorillaz",
+        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
+        "ArtistID": 313
+      },
+      {
+        "Artist": "De La Soul",
+        "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6",
+        "ArtistID": 12996
+      }
+    ]
   },
   {
     "SongID": 118677,

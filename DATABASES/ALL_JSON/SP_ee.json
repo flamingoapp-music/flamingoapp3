@@ -2432,7 +2432,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe"
+    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe",
+    "ArtistLinks": [
+      {
+        "Artist": "FINNEAS",
+        "SpotifyURL": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
+        "ArtistID": 6492
+      }
+    ]
   },
   {
     "SongID": 578,
@@ -6686,7 +6693,7 @@
     "SongID": 501,
     "Position": 200,
     "Title": "Feel Good Inc",
-    "Artist": "Gorillaz",
+    "Artist": "Gorillaz, De La Soul",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",
     "Duration": "3:42",
@@ -6713,6 +6720,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Gorillaz",
+        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
+        "ArtistID": 313
+      },
+      {
+        "Artist": "De La Soul",
+        "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6",
+        "ArtistID": 12996
+      }
+    ]
   }
 ]

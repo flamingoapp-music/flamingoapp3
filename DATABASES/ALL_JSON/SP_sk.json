@@ -1789,7 +1789,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mykola Dmytrovych Leontovych",
+        "ArtistID": 49639,
+        "SpotifyURL": "https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF"
+      },
+      {
+        "Artist": "John Williams",
+        "SpotifyURL": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb",
+        "ArtistID": 856
+      }
+    ]
   },
   {
     "SongID": 1677,
@@ -2025,7 +2037,19 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "John Lennon",
+        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
+        "ArtistID": 2314
+      },
+      {
+        "Artist": "Yoko Ono",
+        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
+        "ArtistID": 69075
+      }
+    ]
   },
   {
     "SongID": 1162654,
