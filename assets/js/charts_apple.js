@@ -140,7 +140,22 @@ document.addEventListener("DOMContentLoaded", function () {
             .map(part => part.trim()).filter(Boolean);
     }
 
-    function resolveArtistLinks(rawText, artistIDs, artistMapByID, artistMapByName) {
+    function resolveArtistLinks(rawText, artistIDs, artistMapByID, artistMapByName, structured) {
+        if (Array.isArray(structured) && structured.length) {
+            const links = structured.map(credit => {
+                const name = firstNonEmpty(credit.Artist, credit.name);
+                const url = firstNonEmpty(credit.SpotifyURL, credit.url);
+                return {
+                    name,
+                    url: /^https:\/\/open\.spotify\.com\/artist\/[A-Za-z0-9]{22}$/.test(url) ? url : null,
+                    artistId: credit.ArtistID ?? null
+                };
+            });
+            if (links.every(credit => credit.name && credit.url) &&
+                artistKey(links.map(credit => credit.name).join("")) === artistKey(rawText)) {
+                return links;
+            }
+        }
         const names = splitArtistNames(rawText, artistMapByName, artistIDs, artistMapByID);
         const linked = [];
         const used = new Set();
@@ -383,17 +398,15 @@ document.addEventListener("DOMContentLoaded", function () {
                 // ------------------------------------------------
 
                 const artistLinks = resolveArtistLinks(
-                    finalArtist, artistIDs, artistMapByID, artistMapByName
+                    finalArtist, artistIDs, artistMapByID, artistMapByName, entry.ArtistLinks
                 );
 
                 // ------------------------------------------------
                 // COVER
                 // ------------------------------------------------
 
-                const coverCandidate = firstNonEmpty(
-                    entry.CoverImage,
-                    tsMap[id]?.CoverImage
-                );
+                const coverCandidate = [entry.CoverImage, tsMap[id]?.CoverImage]
+                    .find(url => typeof url === "string" && /^https:\/\/[^/\s]+\//i.test(url));
 
                 const finalCover =
                     coverCandidate || DEFAULT_COVER;
