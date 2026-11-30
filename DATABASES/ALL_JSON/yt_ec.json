@@ -86,7 +86,7 @@
     "PlatformCode": "youtube"
   },
   {
-    "SongID": null,
+    "SongID": 611763,
     "Position": 4,
     "Title": "Siempre Seré",
     "Artist": "Tito Rojas",
@@ -104,13 +104,19 @@
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
     "Streams": 240256,
-    "SongIDSource": "needs_review",
+    "SongIDSource": "master_verified_spotify_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "youtube",
-    "TemporarySongID": "spotify:4ZGk5h0sIfeunWEKzXEoHr",
-    "SpotifyTrackID": "4ZGk5h0sIfeunWEKzXEoHr"
+    "SpotifyTrackID": "4ZGk5h0sIfeunWEKzXEoHr",
+    "ISRC": "USMP60060356",
+    "ArtistLinks": [
+      {
+        "Artist": "Tito Rojas",
+        "SpotifyURL": "https://open.spotify.com/artist/2kgCV0fFS0wt3q6M5B39nH"
+      }
+    ]
   },
   {
     "SongID": 1274848083,
@@ -241,7 +247,14 @@
     "IsRemix": 0,
     "PlatformCode": "youtube",
     "TemporarySongID": "spotify:25aPAxdjuY65ndMA0Q4O8X",
-    "SpotifyTrackID": "25aPAxdjuY65ndMA0Q4O8X"
+    "SpotifyTrackID": "25aPAxdjuY65ndMA0Q4O8X",
+    "ISRC": "KRA302600455",
+    "ArtistLinks": [
+      {
+        "Artist": "NCT DREAM",
+        "SpotifyURL": "https://open.spotify.com/artist/1gBUSTR3TyDdTVFIaQnc02"
+      }
+    ]
   },
   {
     "SongID": 1274813555,
@@ -528,6 +541,13 @@
     "IsRemix": 0,
     "PlatformCode": "youtube",
     "TemporarySongID": "spotify:7b3k8I1fncAzbk9PHnLkbX",
-    "SpotifyTrackID": "7b3k8I1fncAzbk9PHnLkbX"
+    "SpotifyTrackID": "7b3k8I1fncAzbk9PHnLkbX",
+    "ISRC": "MXF061100015",
+    "ArtistLinks": [
+      {
+        "Artist": "Zoé",
+        "SpotifyURL": "https://open.spotify.com/artist/6IdtcAwaNVAggwd6sCKgTI"
+      }
+    ]
   }
 ]

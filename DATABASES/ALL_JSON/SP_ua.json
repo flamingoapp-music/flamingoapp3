@@ -76,7 +76,8 @@
         "Artist": "A-THIS 52",
         "SpotifyURL": "https://open.spotify.com/artist/0UHqSfz7HUzhSAi1aq1euQ"
       }
-    ]
+    ],
+    "ISRC": "QT9WL2696109"
   },
   {
     "SongID": 1274858006,
@@ -285,7 +286,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/1ncWEkB4AQh1rxC8ObpBoH",
         "ArtistID": 5552
       }
-    ]
+    ],
+    "ISRC": "QMFMG2612336"
   },
   {
     "SongID": 800661,
@@ -392,7 +394,8 @@
         "Artist": "PANI BABLOVSKA",
         "SpotifyURL": "https://open.spotify.com/artist/3N4S8SceZGKDpljDs4tUKf"
       }
-    ]
+    ],
+    "ISRC": "DGA052635508"
   },
   {
     "SongID": 1274870609,
@@ -644,7 +647,8 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4h3tY2zV4easaHEAbHVmgj"
+    "ProvisionalSongID": "spotify:4h3tY2zV4easaHEAbHVmgj",
+    "ISRC": "USAT22608006"
   },
   {
     "SongID": 1291194,
@@ -711,7 +715,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0gj7tT1ykw5wQQQKWPvSMZ"
+    "ProvisionalSongID": "spotify:0gj7tT1ykw5wQQQKWPvSMZ",
+    "ISRC": "UABM12600843",
+    "ArtistLinks": [
+      {
+        "Artist": "Alena Omargalieva",
+        "SpotifyURL": "https://open.spotify.com/artist/1gg8DiQzv8QV2Ej1lWGIQV"
+      }
+    ]
   },
   {
     "SongID": 1274843779,
@@ -1025,7 +1036,8 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766"
   },
   {
     "SongID": 1274827640,
@@ -1401,7 +1413,8 @@
         "Artist": "prodbyjane",
         "SpotifyURL": "https://open.spotify.com/artist/2DNgI51Fu39V0NqooRcE0E"
       }
-    ]
+    ],
+    "ISRC": "DGA052629215"
   },
   {
     "SongID": 1274861701,
@@ -1669,7 +1682,8 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb"
+    "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb",
+    "ISRC": "USAT22608418"
   },
   {
     "SongID": 1274809135,
@@ -1780,7 +1794,8 @@
         "Artist": "3g0th2002",
         "SpotifyURL": "https://open.spotify.com/artist/22OvYf4VY7licuFplE5vQS"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2649443"
   },
   {
     "SongID": 1274800363,
@@ -2157,7 +2172,8 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:7LapujAtY15RbRhsJsSfOn"
+    "ProvisionalSongID": "spotify:7LapujAtY15RbRhsJsSfOn",
+    "ISRC": "RUAGW2648368"
   },
   {
     "SongID": null,
@@ -2197,7 +2213,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/7uH6CJjqK71HlHW4WHNAJg",
         "ArtistID": 54694
       }
-    ]
+    ],
+    "ISRC": "DGA052684221"
   },
   {
     "SongID": 1274839271,
@@ -2330,7 +2347,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5zApQKYIdo8o3tYgrOhhTE"
+    "ProvisionalSongID": "spotify:5zApQKYIdo8o3tYgrOhhTE",
+    "ISRC": "DGA062617776",
+    "ArtistLinks": [
+      {
+        "Artist": "MAX BARSKIH",
+        "SpotifyURL": "https://open.spotify.com/artist/5zXGVPJHUzQPUXKA7AlTi5"
+      }
+    ]
   },
   {
     "SongID": 1274861179,
@@ -2569,7 +2593,8 @@
         "Artist": "ELLA",
         "SpotifyURL": "https://open.spotify.com/artist/3Ppw3oP5nRqYhoGRDvhuUr"
       }
-    ]
+    ],
+    "ISRC": "RUAGT2492529"
   },
   {
     "SongID": 1274860609,
@@ -2838,7 +2863,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274861186,
     "Position": 82,
     "Title": "пойдем со мною",
     "Artist": "vers1zee, theroux",
@@ -2864,12 +2889,11 @@
     "TotalStreams": 331394,
     "KworbLink": "https://kworb.net/spotify/track/1ofJ4MPKCPgMmwShRLEtkM.html",
     "SpotifyTrackID": "1ofJ4MPKCPgMmwShRLEtkM",
-    "SongIDSource": "not_found",
+    "SongIDSource": "master_verified_spotify_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:1ofJ4MPKCPgMmwShRLEtkM",
     "ArtistLinks": [
       {
         "Artist": "vers1zee",
@@ -2879,7 +2903,8 @@
         "Artist": "theroux",
         "SpotifyURL": "https://open.spotify.com/artist/1cVKl2smgipVb3381jRsdJ"
       }
-    ]
+    ],
+    "ISRC": "QT3EY2666046"
   },
   {
     "SongID": 435,
@@ -3060,7 +3085,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY",
         "ArtistID": 43980
       }
-    ]
+    ],
+    "ISRC": "UAEO12601219"
   },
   {
     "SongID": null,
@@ -3093,7 +3119,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4pNnJvj56f0K1N4fCBG0zp"
+    "ProvisionalSongID": "spotify:4pNnJvj56f0K1N4fCBG0zp",
+    "ISRC": "QTAGD2635911",
+    "ArtistLinks": [
+      {
+        "Artist": "Big Baby Tape",
+        "SpotifyURL": "https://open.spotify.com/artist/5NMwoStnfHT4LdETlJSwDT"
+      }
+    ]
   },
   {
     "SongID": 1274864731,
@@ -3497,7 +3530,8 @@
         "Artist": "Weeka",
         "SpotifyURL": "https://open.spotify.com/artist/4s4yoiOQypgEro1fpJVydb"
       }
-    ]
+    ],
+    "ISRC": "FRX872646398"
   },
   {
     "SongID": 1273201,
@@ -3748,7 +3782,8 @@
         "Artist": "Pimp Schwab",
         "SpotifyURL": "https://open.spotify.com/artist/2bDLfwyzmTHwCioZJvnDpc"
       }
-    ]
+    ],
+    "ISRC": "TCAES2057962"
   },
   {
     "SongID": 1274841068,
@@ -4416,7 +4451,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5JT1WtBwz2XlPzyMlzoeaN"
+    "ProvisionalSongID": "spotify:5JT1WtBwz2XlPzyMlzoeaN",
+    "ISRC": "RUAGW2647732",
+    "ArtistLinks": [
+      {
+        "Artist": "nyan.mp3",
+        "SpotifyURL": "https://open.spotify.com/artist/7sEw8K65V52MWFCVVunhqb"
+      }
+    ]
   },
   {
     "SongID": 203616,
@@ -4781,7 +4823,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4SCuJ31JyLkJXaK2bJui3i"
+    "ProvisionalSongID": "spotify:4SCuJ31JyLkJXaK2bJui3i",
+    "ISRC": "QMFMF2653921",
+    "ArtistLinks": [
+      {
+        "Artist": "DOROFEEVA",
+        "SpotifyURL": "https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM"
+      }
+    ]
   },
   {
     "SongID": 1277909,
@@ -4948,7 +4997,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:2HlTFevyZIdL37pvNTlmUC"
+    "ProvisionalSongID": "spotify:2HlTFevyZIdL37pvNTlmUC",
+    "ISRC": "UAEO12601205",
+    "ArtistLinks": [
+      {
+        "Artist": "DOVI",
+        "SpotifyURL": "https://open.spotify.com/artist/3PI6jFJpFKYyrHmTw0yxo5"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4982,7 +5038,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:1uIbhmmdHpX4lhcNG4MLfy"
+    "ProvisionalSongID": "spotify:1uIbhmmdHpX4lhcNG4MLfy",
+    "ISRC": "QTAF22647940",
+    "ArtistLinks": [
+      {
+        "Artist": "DNK",
+        "SpotifyURL": "https://open.spotify.com/artist/5x8AWZScpQkQ4Y2iETyjun"
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -5221,7 +5284,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
         "ArtistID": 6492
       }
-    ]
+    ],
+    "ISRC": "USUG12609412"
   },
   {
     "SongID": 1248024,
@@ -5355,7 +5419,8 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4"
+    "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4",
+    "ISRC": "USAT22608297"
   },
   {
     "SongID": 267116,
@@ -5576,7 +5641,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/3NXDoDGrRoeOFS7UOoEYIK",
         "ArtistID": 95166
       }
-    ]
+    ],
+    "ISRC": "DGA052695194"
   },
   {
     "SongID": 1274856004,
@@ -5755,7 +5821,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4K3ei5BHFklf5zY06uxqxw"
+    "ProvisionalSongID": "spotify:4K3ei5BHFklf5zY06uxqxw",
+    "ISRC": "FRX872660698",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ ZUP RAlii",
+        "SpotifyURL": "https://open.spotify.com/artist/6ZzWQv9hIaPGiODRE0cMEB"
+      }
+    ]
   },
   {
     "SongID": 388,
@@ -5894,7 +5967,8 @@
         "Artist": "Maryana Ro",
         "SpotifyURL": "https://open.spotify.com/artist/5wsCz7KThusmrJBH9xdZrC"
       }
-    ]
+    ],
+    "ISRC": "FR2X41970113"
   },
   {
     "SongID": 202842,
@@ -6081,7 +6155,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/7dH8w9flSy9w81ilr0xXWe",
         "ArtistID": 14721
       }
-    ]
+    ],
+    "ISRC": "FR59R1612700"
   },
   {
     "SongID": 202540,
@@ -6180,7 +6255,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:1x6KOHDRAzdUDPLCnG9AQG"
+    "ProvisionalSongID": "spotify:1x6KOHDRAzdUDPLCnG9AQG",
+    "ISRC": "DGA052691947",
+    "ArtistLinks": [
+      {
+        "Artist": "MATRANG",
+        "SpotifyURL": "https://open.spotify.com/artist/7MVKH9fm8zwRycJpRU1UGc"
+      }
+    ]
   },
   {
     "SongID": 1161907,
@@ -6600,7 +6682,8 @@
         "Artist": "venexide",
         "SpotifyURL": "https://open.spotify.com/artist/1nQ7OOrSIjq6PUiRUzAcdX"
       }
-    ]
+    ],
+    "ISRC": "QT66C2653084"
   },
   {
     "SongID": 267153,
@@ -6957,6 +7040,7 @@
         "Artist": "Команда 2026",
         "SpotifyURL": "https://open.spotify.com/artist/258rcQYEMqZyKcPenxxoK2"
       }
-    ]
+    ],
+    "ISRC": "UABM12600889"
   }
 ]
