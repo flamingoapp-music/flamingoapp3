@@ -6329,7 +6329,7 @@
     "SongID": 605503,
     "Position": 189,
     "Title": "Necio",
-    "Artist": "Romeo Santos, null",
+    "Artist": "Romeo Santos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
     "Album": "Fórmula, Vol. 2 (Deluxe Edition)",
     "Duration": "4:24",
@@ -6356,7 +6356,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Romeo Santos",
+        "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
+      }
+    ]
   },
   {
     "SongID": 1274797588,
