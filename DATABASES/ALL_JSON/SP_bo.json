@@ -2204,7 +2204,7 @@
     "SongID": 1274801623,
     "Position": 65,
     "Title": "SOBERBIO - REMIX",
-    "Artist": "JERÔME, Corona, Mc Tota, Glosh",
+    "Artist": "JERÔME, Corona, Mc Tota",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0056b9147277635e9c18577",
     "Album": "FUNKY BOLIVIANO",
     "Duration": "3:01",
@@ -2232,7 +2232,28 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "JERÔME",
+        "SpotifyURL": "https://open.spotify.com/artist/2MFxzEk0GXxdNpCYdLnRy2"
+      },
+      {
+        "Artist": "Corona",
+        "SpotifyURL": "https://open.spotify.com/artist/61HN3ENIM36CPLXzPTvfxJ"
+      },
+      {
+        "Artist": "Mc Tota",
+        "SpotifyURL": "https://open.spotify.com/artist/3GDW0G0V4tmHof4ujHvnOW"
+      }
+    ],
+    "AdditionalCredits": [
+      {
+        "Name": "Glosh",
+        "Role": "producer",
+        "SourceURL": "https://www.youtube.com/watch?v=uJpHGhPP2q0"
+      }
+    ]
   },
   {
     "SongID": 86364,

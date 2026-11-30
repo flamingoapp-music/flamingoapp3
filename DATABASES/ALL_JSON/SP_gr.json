@@ -5978,7 +5978,7 @@
     "SongID": 1285041,
     "Position": 162,
     "Title": "PADOU",
-    "Artist": "Saske, Beyond, Issy",
+    "Artist": "Saske, Beyond",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733553e1563b416b930d28440f",
     "Album": "Saskepticism Vol. 2",
     "Duration": "3:37",
@@ -6014,11 +6014,14 @@
       },
       {
         "Artist": "Beyond",
-        "SpotifyURL": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP",
-        "ArtistID": 105726
-      },
+        "SpotifyURL": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+      }
+    ],
+    "AdditionalCredits": [
       {
-        "Artist": "Issy"
+        "Name": "Issy",
+        "Role": "producer",
+        "SourceURL": "https://offbeat.gr/saske-neo-single-padou/"
       }
     ]
   },
