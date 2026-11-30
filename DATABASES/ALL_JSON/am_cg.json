@@ -161,7 +161,7 @@
   {
     "SongID": 1274857695,
     "Position": 6,
-    "Title": "cœur De Pirate",
+    "Title": "Cœur De Pirate",
     "Artist": "Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
     "Album": "WpointM",
@@ -186,8 +186,8 @@
   {
     "SongID": 1274849266,
     "Position": 7,
-    "Title": "BIRDMAN & WEEZY (feat. Himra)",
-    "Artist": "AsapJo",
+    "Title": "BIRDMAN & WEEZY",
+    "Artist": "AsapJo, Himra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273020174e3ef5cbfd315484bba",
     "Album": "NOUCHI TRAP VOL 1",
     "Duration": "3:38",
@@ -206,13 +206,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "AsapJo",
+        "SpotifyURL": "https://open.spotify.com/artist/5cdZ7LRfcRPpHrz0DWXZgv"
+      },
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      }
+    ]
   },
   {
     "SongID": 1274857696,
     "Position": 8,
     "Title": "Jet Lag",
-    "Artist": "Tiakola & Jorja Smith",
+    "Artist": "Tiakola, Jorja Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342a127c7580690efc4adf97e",
     "Album": "Jet Lag",
     "Duration": "3:01",
@@ -231,7 +241,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -358,7 +378,7 @@
     "SongID": 1274857187,
     "Position": 13,
     "Title": "4",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273276e16a88d4d9c89153fb7e8",
     "Album": "4",
     "Duration": "2:20",
@@ -377,7 +397,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -416,7 +442,7 @@
     "SongID": 1274848799,
     "Position": 15,
     "Title": "12",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
     "Album": "L'undertaker, Pt.2",
     "Duration": "2:48",
@@ -435,7 +461,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -685,7 +717,7 @@
     "SongID": 1274857693,
     "Position": 24,
     "Title": "La Nocturne",
-    "Artist": "Tiakola & Theodora",
+    "Artist": "Tiakola, Theodora",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308dd0f71651c386f32d3e2d7",
     "Album": "La Nocturne",
     "Duration": "3:41",
@@ -704,7 +736,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 1274861141,
@@ -853,7 +895,7 @@
     "SongID": 1274848100,
     "Position": 30,
     "Title": "Wagyu",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27339e3936f624d7008e2018fad",
     "Album": "Wagyu",
     "Duration": "1:57",
@@ -872,7 +914,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1052,7 +1100,7 @@
     "SongID": 1274848101,
     "Position": 37,
     "Title": "VIVE LA MONNAIE",
-    "Artist": "GIMS & Mauvais Djo",
+    "Artist": "GIMS, Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735213f3f1cfd85a16eddcb720",
     "Album": "VIVE LA MONNAIE",
     "Duration": "3:04",
@@ -1071,13 +1119,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274840778,
     "Position": 38,
-    "Title": "Nao entende (feat. Francis Mercier, MC YOSHI, Mauvais Djo & Kokosvoice)",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Title": "Nao entende",
+    "Artist": "TRIANGLE DES BERMUDES, Francis Mercier, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d90230a78f5a8ae52fb79f27",
     "Album": "404",
     "Duration": "2:57",
@@ -1096,7 +1154,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "Francis Mercier",
+        "SpotifyURL": "https://open.spotify.com/artist/44qAhQu52dYKcHOFQd3esf"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1214,7 +1294,7 @@
     "SongID": 1274858101,
     "Position": 43,
     "Title": "DJOROBITER",
-    "Artist": "JP N'DA & Wantché",
+    "Artist": "JP N'DA, Wantché",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d8ba8d210b8abb3e584ed142",
     "Album": "DJOROBITER",
     "Duration": "1:15",
@@ -1233,13 +1313,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "JP N'DA",
+        "SpotifyURL": "https://open.spotify.com/artist/5CbbTJgFtwDyJ6nTELpZ3d"
+      },
+      {
+        "Artist": "Wantché",
+        "SpotifyURL": "https://open.spotify.com/artist/12IHM2ppR26NmIUesKOGZQ"
+      }
+    ]
   },
   {
     "SongID": 1274848797,
     "Position": 44,
     "Title": "Uber",
-    "Artist": "Franglish, KeBlack & Mauvais Djo",
+    "Artist": "Franglish, KeBlack, Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d54b808272877637e3eb6a75",
     "Album": "Uber",
     "Duration": "2:41",
@@ -1258,7 +1348,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274857804,
@@ -1289,7 +1393,7 @@
     "SongID": 1274857805,
     "Position": 46,
     "Title": "Bottega",
-    "Artist": "Tiakola, Kuluna, TVLM & Nooche",
+    "Artist": "Tiakola, Kuluna, TVLM, Nooche",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
     "Album": "WpointM",
     "Duration": "4:10",
@@ -1308,7 +1412,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Kuluna",
+        "SpotifyURL": "https://open.spotify.com/artist/18jBytaaeJvpjQvzUHUkt8"
+      },
+      {
+        "Artist": "TVLM",
+        "SpotifyURL": "https://open.spotify.com/artist/6LNDkL0VeHXi0fMuefWS1w"
+      },
+      {
+        "Artist": "Nooche",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ew5Gh5glSE5dyzXJ1APWO"
+      }
+    ]
   },
   {
     "SongID": 8930,
@@ -1339,7 +1461,7 @@
     "SongID": 1274802824,
     "Position": 48,
     "Title": "Maladie",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273196de2f4961a29abb049f2ff",
     "Album": "Maladie",
     "Duration": "03:12",
@@ -1358,7 +1480,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 12106,
@@ -1509,8 +1637,8 @@
   {
     "SongID": 1274813305,
     "Position": 54,
-    "Title": "À l'aise (feat. L2B, MC YOSHI, Mauvais Djo & Kokosvoice)",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Title": "À l'aise",
+    "Artist": "TRIANGLE DES BERMUDES, L2B, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d90230a78f5a8ae52fb79f27",
     "Album": "404",
     "Duration": "2:59",
@@ -1529,7 +1657,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "L2B",
+        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": 1274849910,
@@ -1772,7 +1922,7 @@
     "SongID": 175044,
     "Position": 64,
     "Title": "Wine",
-    "Artist": "Rema & Yseult",
+    "Artist": "Rema, Yseult",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ffa52727feedfd1935d160c4",
     "Album": "Rave & Roses",
     "Duration": "03:50",
@@ -1791,13 +1941,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      },
+      {
+        "Artist": "Yseult",
+        "SpotifyURL": "https://open.spotify.com/artist/1QsdzIKkTT5gDFj8GB1cIX"
+      }
+    ]
   },
   {
     "SongID": 1274857103,
     "Position": 65,
-    "Title": "Fille à Papa",
-    "Artist": "Vacra & La Rvfleuze",
+    "Title": "Fille à Papa",
+    "Artist": "Vacra, La Rvfleuze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aba4577db2879cde6f4c70ba",
     "Album": "Fille à Papa",
     "Duration": "2:49",
@@ -1816,7 +1976,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vacra",
+        "SpotifyURL": "https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu"
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      }
+    ]
   },
   {
     "SongID": 1274839766,
@@ -1922,7 +2092,7 @@
     "SongID": 1274857803,
     "Position": 70,
     "Title": "Vrai OG",
-    "Artist": "Tiakola & Bné",
+    "Artist": "Tiakola, Bné",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
     "Album": "WpointM",
     "Duration": "3:37",
@@ -1941,7 +2111,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Bné",
+        "SpotifyURL": "https://open.spotify.com/artist/3hQ27Y8FYXpQBG1zGBU889"
+      }
+    ]
   },
   {
     "SongID": 1274849361,
@@ -2063,7 +2243,7 @@
   {
     "SongID": 1274861836,
     "Position": 75,
-    "Title": "MI KOZAI MI STREET (Freestyle)",
+    "Title": "MI KOZAI MI STREET - Freestyle",
     "Artist": "Guy2Bezbar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae5434af2567e09656cac0f9",
     "Album": "MI KOZAI MI STREET (Freestyle)",
@@ -2113,8 +2293,8 @@
   {
     "SongID": 1274810631,
     "Position": 77,
-    "Title": "BAHI (feat. OG Mahilet)",
-    "Artist": "Wantché",
+    "Title": "BAHI",
+    "Artist": "Wantché, OG Mahilet",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b0b7849eafd74b7f7c03ce4",
     "Album": "BAHI",
     "Duration": "2:44",
@@ -2133,7 +2313,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wantché",
+        "SpotifyURL": "https://open.spotify.com/artist/12IHM2ppR26NmIUesKOGZQ"
+      },
+      {
+        "Artist": "OG Mahilet",
+        "SpotifyURL": "https://open.spotify.com/artist/3WbcgjqtToJiTxZ3IlibGT"
+      }
+    ]
   },
   {
     "SongID": 1274848883,
@@ -2188,8 +2378,8 @@
   {
     "SongID": 1274840777,
     "Position": 80,
-    "Title": "Mopao aye (feat. MC YOSHI, Mauvais Djo & Kokosvoice)",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Title": "Mopao aye",
+    "Artist": "TRIANGLE DES BERMUDES, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d90230a78f5a8ae52fb79f27",
     "Album": "404",
     "Duration": "3:18",
@@ -2208,7 +2398,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": 34661,
@@ -2334,7 +2542,7 @@
     "SongID": 1274848798,
     "Position": 85,
     "Title": "Bandela",
-    "Artist": "Mauvais Djo, Armageddon & Anderson",
+    "Artist": "Mauvais djo, Armageddon, Anderson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b706a1b3d8f432d784368b86",
     "Album": "Bandela",
     "Duration": "3:45",
@@ -2353,13 +2561,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Armageddon",
+        "SpotifyURL": "https://open.spotify.com/artist/1m8LYS7KgDBdAI8r1dhAYP"
+      },
+      {
+        "Artist": "Anderson",
+        "SpotifyURL": "https://open.spotify.com/artist/4J7UmEdjzftguZjIKlc1m6"
+      }
+    ]
   },
   {
     "SongID": 1274846410,
     "Position": 86,
-    "Title": "Ricky rosé (feat. MC YOSHI, Mauvais Djo & Kokosvoice)",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Title": "Ricky rosé",
+    "Artist": "TRIANGLE DES BERMUDES, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d90230a78f5a8ae52fb79f27",
     "Album": "404",
     "Duration": "3:36",
@@ -2378,7 +2600,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": 1274836145,
@@ -2434,7 +2674,7 @@
     "SongID": 540177,
     "Position": 89,
     "Title": "Gasolina (feat. Rsko)",
-    "Artist": "Tiakola",
+    "Artist": "Tiakola, Rsko",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bbc72ff946f55d4d3188062",
     "Album": "Mélo",
     "Duration": "03:03",
@@ -2453,7 +2693,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Rsko",
+        "SpotifyURL": "https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44"
+      }
+    ]
   },
   {
     "SongID": 1274845122,
@@ -2484,7 +2734,7 @@
     "SongID": 1274816167,
     "Position": 91,
     "Title": "Doucement",
-    "Artist": "Fally Ipupa & Joé Dwèt Filé",
+    "Artist": "Fally Ipupa, Joé Dwèt Filé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ff4048cd2b32080916d46cc6",
     "Album": "Doucement",
     "Duration": "3:47",
@@ -2503,13 +2753,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+      },
+      {
+        "Artist": "Joé Dwèt Filé",
+        "SpotifyURL": "https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8"
+      }
+    ]
   },
   {
     "SongID": 1274839770,
     "Position": 92,
     "Title": "YOUNG RICH PAPI",
-    "Artist": "Himra & Leto",
+    "Artist": "Himra, Leto",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f899245a259f2e10f4c8c35",
     "Album": "SORRY I'M BAD",
     "Duration": "2:57",
@@ -2528,7 +2788,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Leto",
+        "SpotifyURL": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY"
+      }
+    ]
   },
   {
     "SongID": 2730,
@@ -2592,7 +2862,7 @@
     "SongID": 1274819834,
     "Position": 95,
     "Title": "Pépélé",
-    "Artist": "Fally Ipupa & Guy2Bezbar",
+    "Artist": "Fally Ipupa, Guy2Bezbar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27311776a43f15f712fdda0d6f8",
     "Album": "XX",
     "Duration": "2:31",
@@ -2611,7 +2881,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+      },
+      {
+        "Artist": "Guy2Bezbar",
+        "SpotifyURL": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
+      }
+    ]
   },
   {
     "SongID": 1274839759,
@@ -2642,7 +2922,7 @@
     "SongID": 1274848801,
     "Position": 97,
     "Title": "Dingari",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
     "Album": "L'undertaker, Pt.2",
     "Duration": "3:00",
@@ -2661,13 +2941,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274857812,
     "Position": 98,
     "Title": "La vie d’un Homme",
-    "Artist": "Tiakola",
+    "Artist": "Tiakola, Zaïko Langa Langa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
     "Album": "WpointM",
     "Duration": "3:43",
@@ -2686,7 +2972,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Zaïko Langa Langa",
+        "SpotifyURL": "https://open.spotify.com/artist/0OHdN2jAGEqxSKBQQIs54k"
+      }
+    ]
   },
   {
     "SongID": 1274846330,
@@ -2742,7 +3038,7 @@
     "SongID": 1274848916,
     "Position": 101,
     "Title": "Armageddon",
-    "Artist": "døpelym, Himra & Genezio",
+    "Artist": "døpelym, Himra, Genezio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273983d773d0da9bb8c1ea35c6a",
     "Album": "Armageddon",
     "Duration": "2:40",
@@ -2761,13 +3057,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "døpelym",
+        "SpotifyURL": "https://open.spotify.com/artist/6CIALFc80ExDhcy2xI6eJs"
+      },
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Genezio",
+        "SpotifyURL": "https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz"
+      }
+    ]
   },
   {
     "SongID": 1290394,
     "Position": 102,
     "Title": "Pilé",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733100e1ee90b3190b95a08047",
     "Album": "L'undertaker Part.1",
     "Duration": "02:36",
@@ -2786,7 +3096,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1288582,
@@ -2842,7 +3158,7 @@
     "SongID": 1274857808,
     "Position": 105,
     "Title": "Best",
-    "Artist": "Tiakola & Rema",
+    "Artist": "Tiakola, Rema",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739329e5ef4adfeb29ca4c865a",
     "Album": "Best",
     "Duration": "3:42",
@@ -2861,7 +3177,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      }
+    ]
   },
   {
     "SongID": 1274803756,
@@ -2892,7 +3218,7 @@
     "SongID": 1288587,
     "Position": 107,
     "Title": "LES DIAMANTS DE BOKASSA",
-    "Artist": "Ninho & Tiakola",
+    "Artist": "Ninho, Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27309b211572e1ff81e8c626d28",
     "Album": "M.I.L.S 4",
     "Duration": "02:32",
@@ -2911,13 +3237,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      },
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      }
+    ]
   },
   {
     "SongID": 1274839772,
     "Position": 108,
     "Title": "BITCH & MONEY",
-    "Artist": "Himra, BabyDaiz & Zlatan",
+    "Artist": "Himra, BabyDaiz, Zlatan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f899245a259f2e10f4c8c35",
     "Album": "SORRY I'M BAD",
     "Duration": "3:15",
@@ -2936,13 +3272,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "BabyDaiz",
+        "SpotifyURL": "https://open.spotify.com/artist/75ffkjzl2yQm2wRvP5QL4s"
+      },
+      {
+        "Artist": "Zlatan",
+        "SpotifyURL": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep"
+      }
+    ]
   },
   {
     "SongID": 1274859320,
     "Position": 109,
-    "Title": "SO MAWA (feat. Mauvais Djo)",
-    "Artist": "R2",
+    "Title": "SO MAWA (feat. Mauvais djo)",
+    "Artist": "R2, Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273513f392391bf195859d80fe1",
     "Album": "SO MAWA (feat. Mauvais djo)",
     "Duration": "3:25",
@@ -2961,7 +3311,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "R2",
+        "SpotifyURL": "https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1247728,
@@ -3075,7 +3435,7 @@
     "SongID": 1274848914,
     "Position": 114,
     "Title": "Ah Dje Dje",
-    "Artist": "Mauvais Djo & Chily",
+    "Artist": "Mauvais djo, Chily",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
     "Album": "L'undertaker, Pt.2",
     "Duration": "2:49",
@@ -3094,7 +3454,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Chily",
+        "SpotifyURL": "https://open.spotify.com/artist/0mnNM5o7vtxo3ivC7Tmoah"
+      }
+    ]
   },
   {
     "SongID": 534050,
@@ -3125,7 +3495,7 @@
     "SongID": 1274834371,
     "Position": 116,
     "Title": "Sexy Nana",
-    "Artist": "Aya Nakamura & La Rvfleuze",
+    "Artist": "Aya Nakamura, La Rvfleuze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27367ea317da6907b58922c7549",
     "Album": "Sexy Nana",
     "Duration": "2:36",
@@ -3144,7 +3514,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      }
+    ]
   },
   {
     "SongID": 203723,
@@ -3233,7 +3613,7 @@
     "SongID": 1274819823,
     "Position": 120,
     "Title": "Jam",
-    "Artist": "Fally Ipupa & Wizkid",
+    "Artist": "Fally Ipupa, Wizkid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733ca2a5f9cec904bf41e9410a",
     "Album": "Jam",
     "Duration": "3:00",
@@ -3252,7 +3632,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+      },
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      }
+    ]
   },
   {
     "SongID": 145126,
@@ -3283,7 +3673,7 @@
     "SongID": 1274859117,
     "Position": 122,
     "Title": "Heaven Baby (feat. ZAYN)",
-    "Artist": "Ayra Starr",
+    "Artist": "Ayra Starr, ZAYN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32",
     "Album": "Starrgirl",
     "Duration": "2:38",
@@ -3302,7 +3692,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "ZAYN",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81"
+      }
+    ]
   },
   {
     "SongID": 145583,
@@ -3383,7 +3783,7 @@
     "SongID": 1274839769,
     "Position": 126,
     "Title": "STRIP",
-    "Artist": "Himra & Gazo",
+    "Artist": "Himra, Gazo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f899245a259f2e10f4c8c35",
     "Album": "SORRY I'M BAD",
     "Duration": "3:22",
@@ -3402,7 +3802,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Gazo",
+        "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3516,7 +3926,7 @@
     "SongID": 1228222,
     "Position": 131,
     "Title": "NUMBER ONE (feat. Minz)",
-    "Artist": "Himra",
+    "Artist": "Himra, Minz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735b80bf4894a31db51e25b78e",
     "Album": "NUMBER ONE (feat. Minz)",
     "Duration": "04:03",
@@ -3535,7 +3945,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Minz",
+        "SpotifyURL": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3659,7 +4079,7 @@
     "SongID": 1274855228,
     "Position": 136,
     "Title": "Airbnb 2",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731addeffee5ab85a5f80f3a2d",
     "Album": "Airbnb 2",
     "Duration": "2:03",
@@ -3678,13 +4098,19 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274802208,
     "Position": 137,
-    "Title": "Amis d'enfance (feat. RSKO)",
-    "Artist": "L2B & Rsko",
+    "Title": "Amis d'enfance",
+    "Artist": "L2B, Rsko",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27328e7abf26575169d01daf2a8",
     "Album": "94 bois, Vol. 2",
     "Duration": "03:27",
@@ -3703,7 +4129,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "L2B",
+        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+      },
+      {
+        "Artist": "Rsko",
+        "SpotifyURL": "https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44"
+      }
+    ]
   },
   {
     "SongID": 1274857813,
@@ -3925,7 +4361,7 @@
     "SongID": 1274803370,
     "Position": 146,
     "Title": "Maman ne le sait pas (feat. Niska)",
-    "Artist": "Ninho",
+    "Artist": "Ninho, Niska",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c7e885a89abd9500f39a1d0",
     "Album": "Destin",
     "Duration": "03:23",
@@ -3944,7 +4380,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      },
+      {
+        "Artist": "Niska",
+        "SpotifyURL": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4009,7 +4455,7 @@
     "SongID": 1274828882,
     "Position": 149,
     "Title": "BADMAN GANGSTA",
-    "Artist": "Asake & Tiakola",
+    "Artist": "Asake, Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db8582d51a88b1f54d9fd315",
     "Album": "BADMAN GANGSTA",
     "Duration": "2:23",
@@ -4028,7 +4474,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      },
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      }
+    ]
   },
   {
     "SongID": 1274802252,
@@ -4083,8 +4539,8 @@
   {
     "SongID": 1274862451,
     "Position": 152,
-    "Title": "HÉ TCHAI (feat. Jojo le Barbu & Suspect 95)",
-    "Artist": "Himra",
+    "Title": "HÉ TCHAI (feat. Jojo Le Barbu & Suspect95)",
+    "Artist": "Himra, Jojo le Barbu, Suspect 95",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347c0225db241500f6a1c3e78",
     "Album": "DACHIBA KOUMGBA TCHAIBA : DALSHIM",
     "Duration": "4:57",
@@ -4103,7 +4559,21 @@
     "MatchConfidence": 99,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Jojo le Barbu",
+        "SpotifyURL": "https://open.spotify.com/artist/2vTdlbSIfq0koZNrQB2WV9"
+      },
+      {
+        "Artist": "Suspect 95",
+        "SpotifyURL": "https://open.spotify.com/artist/1iOxNiCG89VJAPdTzJKKQ9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4241,7 +4711,7 @@
   {
     "SongID": 13262,
     "Position": 158,
-    "Title": "Goutte d’eau",
+    "Title": "Goutte d'eau",
     "Artist": "Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349f298c896b4e4237e2a614e",
     "Album": "Destin",
@@ -4300,7 +4770,7 @@
     "SongID": 1274805026,
     "Position": 160,
     "Title": "1h55",
-    "Artist": "Tiakola, Rsko & Hamza",
+    "Artist": "Tiakola, Rsko, Hamza",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cdf987ac047b7acc61aae83",
     "Album": "1h55",
     "Duration": "03:47",
@@ -4319,7 +4789,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Rsko",
+        "SpotifyURL": "https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44"
+      },
+      {
+        "Artist": "Hamza",
+        "SpotifyURL": "https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4358,7 +4842,7 @@
     "SongID": 1274857811,
     "Position": 162,
     "Title": "WpointM",
-    "Artist": "Tiakola",
+    "Artist": "Tiakola, Niro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
     "Album": "WpointM",
     "Duration": "4:29",
@@ -4377,13 +4861,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Niro",
+        "SpotifyURL": "https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q"
+      }
+    ]
   },
   {
     "SongID": 1284770,
     "Position": 163,
     "Title": "Dolce Camara",
-    "Artist": "Booba & SDM",
+    "Artist": "Booba, SDM",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324b6493c8778514c3e275560",
     "Album": "AD VITAM ÆTERNAM",
     "Duration": "02:58",
@@ -4402,13 +4896,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Booba",
+        "SpotifyURL": "https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL"
+      },
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+      }
+    ]
   },
   {
     "SongID": 1295284,
     "Position": 164,
     "Title": "Argent Sale - A COLORS SHOW",
-    "Artist": "La Rvfleuze",
+    "Artist": "La Rvfleuze, COLORS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e18339fa86707ccf2cd59eab",
     "Album": "Argent Sale - A COLORS SHOW",
     "Duration": "2:44",
@@ -4427,13 +4931,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      },
+      {
+        "Artist": "COLORS",
+        "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+      }
+    ]
   },
   {
     "SongID": 1274804887,
     "Position": 165,
-    "Title": "Moi, je prouve. (feat. Barack Adama)",
-    "Artist": "Tayc",
+    "Title": "Moi, je prouve.",
+    "Artist": "Tayc, Barack Adama",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a16cbb24a5be03735e1b3194",
     "Album": "NYXIA. Tome III",
     "Duration": "03:10",
@@ -4452,7 +4966,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tayc",
+        "SpotifyURL": "https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60"
+      },
+      {
+        "Artist": "Barack Adama",
+        "SpotifyURL": "https://open.spotify.com/artist/5nzb4lFHogGWcsd9njLT0M"
+      }
+    ]
   },
   {
     "SongID": 1274828884,
@@ -4557,8 +5081,8 @@
   {
     "SongID": 1272892,
     "Position": 170,
-    "Title": "Charger (feat. MC YOSHI, Mauvais djo & Kokosvoice)",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Title": "Charger",
+    "Artist": "TRIANGLE DES BERMUDES, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c3ef4b93cdfc38c008fd874",
     "Album": "Franchement !",
     "Duration": "02:35",
@@ -4577,7 +5101,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": 121138,
@@ -4850,7 +5392,7 @@
     "SongID": 1274846329,
     "Position": 181,
     "Title": "WAWA",
-    "Artist": "Kodes & Himra",
+    "Artist": "Kodes, Himra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730fc171c1a5746b3931cec570",
     "Album": "WAWA",
     "Duration": "2:40",
@@ -4869,7 +5411,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kodes",
+        "SpotifyURL": "https://open.spotify.com/artist/3fnfvu19t4JYyEkRldXsO5"
+      },
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      }
+    ]
   },
   {
     "SongID": 1228193,
@@ -4900,7 +5452,7 @@
     "SongID": 1274858197,
     "Position": 183,
     "Title": "FREESTYLE SGL #1",
-    "Artist": "La b 7",
+    "Artist": "LA B7",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27344334e9aa4b6dae3d28386dd",
     "Album": "FREESTYLE SGL #1",
     "Duration": "2:20",
@@ -4919,13 +5471,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LA B7",
+        "SpotifyURL": "https://open.spotify.com/artist/2DDfQfbUPLpF75S7bIDuod"
+      }
+    ]
   },
   {
     "SongID": 1274855227,
     "Position": 184,
-    "Title": "Champagne (feat. Genezio)",
-    "Artist": "Mayo & Guy2Bezbar",
+    "Title": "Champagne",
+    "Artist": "Mayo, Guy2Bezbar, Genezio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e5690047931486f630d0f1bf",
     "Album": "Champagne",
     "Duration": "2:54",
@@ -4944,13 +5502,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mayo",
+        "SpotifyURL": "https://open.spotify.com/artist/4NYN8zAaPqtfM9MHFTmC0a"
+      },
+      {
+        "Artist": "Guy2Bezbar",
+        "SpotifyURL": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
+      },
+      {
+        "Artist": "Genezio",
+        "SpotifyURL": "https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz"
+      }
+    ]
   },
   {
     "SongID": 1274861845,
     "Position": 185,
     "Title": "Esprit",
-    "Artist": "La b 7",
+    "Artist": "LA B7",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733245b4c76ecde7219c9e9564",
     "Album": "74Block",
     "Duration": "3:30",
@@ -4969,7 +5541,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LA B7",
+        "SpotifyURL": "https://open.spotify.com/artist/2DDfQfbUPLpF75S7bIDuod"
+      }
+    ]
   },
   {
     "SongID": 36434,
@@ -4999,8 +5577,8 @@
   {
     "SongID": 1274799958,
     "Position": 187,
-    "Title": "Grand bain (feat. Ninho)",
-    "Artist": "Dadju",
+    "Title": "Grand bain",
+    "Artist": "Dadju, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303bb9e103697ae15187f16d8",
     "Album": "Poison Ou Antidote",
     "Duration": "03:27",
@@ -5019,7 +5597,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dadju",
+        "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1228177,
@@ -5049,8 +5637,8 @@
   {
     "SongID": 144980,
     "Position": 189,
-    "Title": "Passat (feat. Maes)",
-    "Artist": "SDM",
+    "Title": "Passat",
+    "Artist": "SDM, Maes",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9df9b5a7df491536c51c922",
     "Album": "OCHO (Deluxe)",
     "Duration": "03:23",
@@ -5069,7 +5657,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+      },
+      {
+        "Artist": "Maes",
+        "SpotifyURL": "https://open.spotify.com/artist/6L34dW6SKMSDaGIfYDU19j"
+      }
+    ]
   },
   {
     "SongID": 1274800667,
@@ -5317,7 +5915,7 @@
     "SongID": 1274864472,
     "Position": 199,
     "Title": "RR (feat. Flacko cram)",
-    "Artist": "La Fève",
+    "Artist": "La Fève, Flacko cram",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b2957b37235fe14f724b033e",
     "Album": "FINIS-LES",
     "Duration": "2:21",
@@ -5336,13 +5934,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "La Fève",
+        "SpotifyURL": "https://open.spotify.com/artist/2sBKOwN0fSjx39VtL2WpjJ"
+      },
+      {
+        "Artist": "Flacko cram",
+        "SpotifyURL": "https://open.spotify.com/artist/14CMqCyT5GDbEJpzn8EmsJ"
+      }
+    ]
   },
   {
     "SongID": 1274801036,
     "Position": 200,
     "Title": "Paillettes et strass (feat. SDM)",
-    "Artist": "Guy2Bezbar",
+    "Artist": "Guy2Bezbar, SDM",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a5f29b9fe6b830be1e353929",
     "Album": "Jeunesse Dorée",
     "Duration": "02:28",
@@ -5361,6 +5969,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Guy2Bezbar",
+        "SpotifyURL": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
+      },
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+      }
+    ]
   }
 ]

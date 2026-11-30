@@ -34,7 +34,7 @@
     "SongID": 1274861387,
     "Position": 2,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -56,12 +56,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -1367,7 +1367,7 @@
   {
     "SongID": 1274865124,
     "Position": 49,
-    "Title": "ICONIC HEART (Korean Version)",
+    "Title": "ICONIC HEART - Korean Version",
     "Artist": "Hearts2Hearts",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac42ed0a00a83f97ca96c9fa",
     "Album": "ICONIC HEART (Korean Version)",
@@ -2638,7 +2638,7 @@
   {
     "SongID": 8919,
     "Position": 97,
-    "Title": "Make It to Christmas",
+    "Title": "Make It To Christmas",
     "Artist": "Alessia Cara",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27378585cace60cda0ccc2e49fb",
     "Album": "Make It To Christmas",
@@ -2800,7 +2800,7 @@
   {
     "SongID": 1282823,
     "Position": 103,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -2960,8 +2960,8 @@
   {
     "SongID": 1295786,
     "Position": 109,
-    "Title": "Sunflower (Spider-Man: Into the Spider-Verse)",
-    "Artist": "Post Malone & Swae Lee",
+    "Title": "Sunflower - Spider-Man: Into the Spider-Verse",
+    "Artist": "Post Malone, Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739478c87599550dd73bfa7e02",
     "Album": "Hollywood's Bleeding",
     "Duration": "2:37",
@@ -2980,7 +2980,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Swae Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+      }
+    ]
   },
   {
     "SongID": 1274804551,
@@ -3177,8 +3187,8 @@
   {
     "SongID": 188695,
     "Position": 117,
-    "Title": "Alone (feat. LeeHi)",
-    "Artist": "Coogie",
+    "Title": "Alone (Feat. LeeHi)",
+    "Artist": "Coogie, LEEHI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273369192860a12d0597c7bbd42",
     "Album": "ALONE",
     "Duration": "02:59",
@@ -3197,13 +3207,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Coogie",
+        "SpotifyURL": "https://open.spotify.com/artist/0IznZPMUyaPGdqfP4oqBja"
+      },
+      {
+        "Artist": "LEEHI",
+        "SpotifyURL": "https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu"
+      }
+    ]
   },
   {
     "SongID": 108652,
     "Position": 118,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -3222,7 +3242,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3275,8 +3305,8 @@
   {
     "SongID": 1274803700,
     "Position": 121,
-    "Title": "Nerdy Love (feat. Yerin Baek)",
-    "Artist": "pH-1",
+    "Title": "Nerdy Love",
+    "Artist": "pH-1, Yerin Baek",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335120749846df61d38ca1ee5",
     "Album": "Nerdy Love",
     "Duration": "03:16",
@@ -3295,7 +3325,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "pH-1",
+        "SpotifyURL": "https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W"
+      },
+      {
+        "Artist": "Yerin Baek",
+        "SpotifyURL": "https://open.spotify.com/artist/6dhfy4ByARPJdPtMyrUYJK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4051,7 +4091,7 @@
     "SongID": 1264467,
     "Position": 151,
     "Title": "너",
-    "Artist": "SYSTEM SEOUL & ycs",
+    "Artist": "SYSTEM SEOUL, ycs",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27354f439e9dc996bfdfe23b49f",
     "Album": "SS-POP",
     "Duration": "03:13",
@@ -4070,7 +4110,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SYSTEM SEOUL",
+        "SpotifyURL": "https://open.spotify.com/artist/1YBOO3E40cq9VVNUHeQGDm"
+      },
+      {
+        "Artist": "ycs",
+        "SpotifyURL": "https://open.spotify.com/artist/15Wmgj7GkO1EPXq9hZPnh6"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4106,8 +4156,8 @@
   {
     "SongID": 188791,
     "Position": 153,
-    "Title": "Joker (feat. JAMIE)",
-    "Artist": "BIG Naughty",
+    "Title": "Joker (Feat. JAMIE)",
+    "Artist": "BIG Naughty, JAMIE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c0737d1b9c3212e9c21e061",
     "Album": "Bucket List",
     "Duration": "03:19",
@@ -4126,7 +4176,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIG Naughty",
+        "SpotifyURL": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
+      },
+      {
+        "Artist": "JAMIE",
+        "SpotifyURL": "https://open.spotify.com/artist/2YXlVLKq3X3soXd2aXUtIT"
+      }
+    ]
   },
   {
     "SongID": null,

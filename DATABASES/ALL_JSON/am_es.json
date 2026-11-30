@@ -158,7 +158,7 @@
     "SongID": 1274848083,
     "Position": 6,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -177,7 +177,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -285,7 +299,7 @@
     "SongID": 1274827106,
     "Position": 10,
     "Title": "LA GRACIOSA",
-    "Artist": "Quevedo & Elvis Crespo",
+    "Artist": "Quevedo, Elvis Crespo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
     "Album": "EL BAIFO",
     "Duration": "4:17",
@@ -304,7 +318,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      },
+      {
+        "Artist": "Elvis Crespo",
+        "SpotifyURL": "https://open.spotify.com/artist/1c22GXH30ijlOfXhfLz9Df"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -804,7 +828,7 @@
     "SongID": 198103,
     "Position": 28,
     "Title": "LA NOCHE DE ANOCHE",
-    "Artist": "Bad Bunny & ROSALÍA",
+    "Artist": "Bad Bunny, ROSALÍA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005ee342f4eef2cc6e8436ab",
     "Album": "EL ÚLTIMO TOUR DEL MUNDO",
     "Duration": "03:23",
@@ -823,12 +847,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "ROSALÍA",
+        "SpotifyURL": "https://open.spotify.com/artist/7ltDVBr6mKbRvohxheJ9h1"
+      }
+    ]
   },
   {
     "SongID": 1274861278,
     "Position": 29,
-    "Title": "SORDO DE UN PIE (interludio)",
+    "Title": "SORDO DE UN PIE - interludio",
     "Artist": "Lucho RK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a544af82b6e7bbbf9aff62eb",
     "Album": "SORDO DE UN PIE",
@@ -854,7 +888,7 @@
     "SongID": 1274864433,
     "Position": 30,
     "Title": "DOGGY",
-    "Artist": "La Pantera & Quevedo",
+    "Artist": "La Pantera, Quevedo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730607556aaf98d0c4a86813c4",
     "Album": "DOGGY",
     "Duration": "3:23",
@@ -873,13 +907,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL"
+      },
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      }
+    ]
   },
   {
     "SongID": 1274863185,
     "Position": 31,
     "Title": "Jukiar",
-    "Artist": "Clarent & Quevedo",
+    "Artist": "Clarent, Quevedo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c930732daf64ea336e5ff9c",
     "Album": "NO PASA NADA HOMBRE",
     "Duration": "3:08",
@@ -900,7 +944,17 @@
     "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/1nnh1lotoDxDMcIgiyB1zi",
     "SpotifyTrackID": "1nnh1lotoDxDMcIgiyB1zi",
-    "ISRC": "USWL12604238"
+    "ISRC": "USWL12604238",
+    "ArtistLinks": [
+      {
+        "Artist": "Clarent",
+        "SpotifyURL": "https://open.spotify.com/artist/78F6Xkd46aMHkr4AP60TXY"
+      },
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -991,7 +1045,7 @@
     "SongID": 1274845799,
     "Position": 35,
     "Title": "pa ti toa <3",
-    "Artist": "Ana Mena & Lola Indigo",
+    "Artist": "Ana Mena, Lola Indigo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b3a60fa528510d0e3a4fca3",
     "Album": "pa ti toa <3",
     "Duration": "3:33",
@@ -1010,13 +1064,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ana Mena",
+        "SpotifyURL": "https://open.spotify.com/artist/6k8mwkKJKKjBILo7ypBspl"
+      },
+      {
+        "Artist": "Lola Indigo",
+        "SpotifyURL": "https://open.spotify.com/artist/3bvfu2KAve4lPHrhEFDZna"
+      }
+    ]
   },
   {
     "SongID": 1274827097,
     "Position": 36,
     "Title": "AL GOLPITO",
-    "Artist": "Quevedo & Nueva Línea",
+    "Artist": "Quevedo, Nueva Línea",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
     "Album": "EL BAIFO",
     "Duration": "3:27",
@@ -1035,7 +1099,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      },
+      {
+        "Artist": "Nueva Línea",
+        "SpotifyURL": "https://open.spotify.com/artist/0znHeiocrsC2Bj33L7FBzM"
+      }
+    ]
   },
   {
     "SongID": 1295619,
@@ -1144,7 +1218,7 @@
     "SongID": 1257882,
     "Position": 41,
     "Title": "Ojitos Lindos",
-    "Artist": "Bad Bunny & Bomba Estéreo",
+    "Artist": "Bad Bunny, Bomba Estéreo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "4:18",
@@ -1163,7 +1237,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Bomba Estéreo",
+        "SpotifyURL": "https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2"
+      }
+    ]
   },
   {
     "SongID": 1274848269,
@@ -1193,8 +1277,8 @@
   {
     "SongID": 1274864367,
     "Position": 43,
-    "Title": "Happy Monday (W Sound 10)",
-    "Artist": "W Sound, Hades66 & Ovy On the Drums",
+    "Title": "Happy Monday - W Sound 10",
+    "Artist": "W Sound, Hades66, Ovy On The Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305894745af220bbb3eef9272",
     "Album": "Happy Monday (W Sound 10)",
     "Duration": "3:06",
@@ -1213,13 +1297,27 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "W Sound",
+        "SpotifyURL": "https://open.spotify.com/artist/5uwa6tAMMfNbBFIHiI6NV4"
+      },
+      {
+        "Artist": "Hades66",
+        "SpotifyURL": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
+      },
+      {
+        "Artist": "Ovy On The Drums",
+        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+      }
+    ]
   },
   {
     "SongID": 1287580,
     "Position": 44,
     "Title": "Dardos",
-    "Artist": "Romeo Santos & Prince Royce",
+    "Artist": "Romeo Santos, Prince Royce",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351c3ab1675ae847bfd14a252",
     "Album": "Better Late Than Never",
     "Duration": "04:03",
@@ -1238,13 +1336,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Romeo Santos",
+        "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
+      },
+      {
+        "Artist": "Prince Royce",
+        "SpotifyURL": "https://open.spotify.com/artist/3MHaV05u0io8fQbZ2XPtlC"
+      }
+    ]
   },
   {
     "SongID": 1274857236,
     "Position": 45,
     "Title": "AGUA",
-    "Artist": "Maluma & Shakira",
+    "Artist": "Maluma, Shakira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273096bdd6426d2702847397470",
     "Album": "AGUA",
     "Duration": "3:11",
@@ -1263,7 +1371,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Maluma",
+        "SpotifyURL": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+      },
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      }
+    ]
   },
   {
     "SongID": 4751,
@@ -1294,7 +1412,7 @@
     "SongID": 1274862417,
     "Position": 47,
     "Title": "RESACA EMOCIONAL",
-    "Artist": "Lucho RK & Daniela Garsal",
+    "Artist": "Lucho RK, Daniela Garsal",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a544af82b6e7bbbf9aff62eb",
     "Album": "SORDO DE UN PIE",
     "Duration": "3:16",
@@ -1313,7 +1431,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      },
+      {
+        "Artist": "Daniela Garsal",
+        "SpotifyURL": "https://open.spotify.com/artist/5UA1oMfQ2oISh5SaZiVjXe"
+      }
+    ]
   },
   {
     "SongID": 1228384,
@@ -1394,7 +1522,7 @@
     "SongID": 1272780,
     "Position": 51,
     "Title": "La Perla",
-    "Artist": "ROSALÍA & Yahritza Y Su Esencia",
+    "Artist": "ROSALÍA, Yahritza Y Su Esencia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27393ee2e2f2dfb7de9befcc164",
     "Album": "LUX",
     "Duration": "03:15",
@@ -1413,7 +1541,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROSALÍA",
+        "SpotifyURL": "https://open.spotify.com/artist/7ltDVBr6mKbRvohxheJ9h1"
+      },
+      {
+        "Artist": "Yahritza Y Su Esencia",
+        "SpotifyURL": "https://open.spotify.com/artist/51ZSh80McCt7vbqHouzW0A"
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -1443,8 +1581,8 @@
   {
     "SongID": 1081,
     "Position": 53,
-    "Title": "Amanece (feat. Haze)",
-    "Artist": "Anuel AA",
+    "Title": "Amanece",
+    "Artist": "Anuel AA, Haze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
     "Album": "",
     "Duration": "",
@@ -1465,13 +1603,23 @@
     "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/1LiN0Z98FkR1t0m8KmLcAH",
     "SpotifyTrackID": "1LiN0Z98FkR1t0m8KmLcAH",
-    "ISRC": "USDXS1806044"
+    "ISRC": "USDXS1806044",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Haze",
+        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
+      }
+    ]
   },
   {
     "SongID": 1015,
     "Position": 54,
     "Title": "Hasta Que Dios Diga",
-    "Artist": "Anuel AA & Bad Bunny",
+    "Artist": "Anuel AA, Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733cb695bfc1246bdf66161fce",
     "Album": "Emmanuel",
     "Duration": "4:06",
@@ -1490,7 +1638,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      }
+    ]
   },
   {
     "SongID": 1164698,
@@ -1520,8 +1678,8 @@
   {
     "SongID": 1274841279,
     "Position": 56,
-    "Title": "De Lejitos (Remix)",
-    "Artist": "Jay Wheeler & Omar Courtz",
+    "Title": "De Lejitos - Remix",
+    "Artist": "Jay Wheeler, Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c132fb4ba462a3859c4f2ff3",
     "Album": "La Voz Favorita",
     "Duration": "4:36",
@@ -1541,7 +1699,17 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jay Wheeler",
+        "SpotifyURL": "https://open.spotify.com/artist/2cPqdH7XMvwaBJEVjheH8g"
+      },
+      {
+        "Artist": "Omar Courtz",
+        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+      }
+    ]
   },
   {
     "SongID": 1257124,
@@ -1631,7 +1799,7 @@
     "SongID": 118,
     "Position": 60,
     "Title": "Me Porto Bonito",
-    "Artist": "Bad Bunny & Chencho Corleone",
+    "Artist": "Bad Bunny, Chencho Corleone",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "2:58",
@@ -1650,13 +1818,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Chencho Corleone",
+        "SpotifyURL": "https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU"
+      }
+    ]
   },
   {
     "SongID": 948814,
     "Position": 61,
     "Title": "DÁKITI",
-    "Artist": "Bad Bunny & JHAYCO",
+    "Artist": "Bad Bunny, JHAYCO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005ee342f4eef2cc6e8436ab",
     "Album": "EL ÚLTIMO TOUR DEL MUNDO",
     "Duration": "03:25",
@@ -1692,7 +1870,7 @@
     "SongID": 1274861258,
     "Position": 62,
     "Title": "Dame Hombro",
-    "Artist": "Bulin 47 & Kevin Wai",
+    "Artist": "Bulin 47, Kevin Wai, Breyco En Producidera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e0543ee544108c29141901d",
     "Album": "Dame Hombro",
     "Duration": "2:04",
@@ -1711,13 +1889,27 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bulin 47",
+        "SpotifyURL": "https://open.spotify.com/artist/4J0m1OquRGY8HYHxMocXfy"
+      },
+      {
+        "Artist": "Kevin Wai",
+        "SpotifyURL": "https://open.spotify.com/artist/51juLUSUPiiS1aWyVPbd2o"
+      },
+      {
+        "Artist": "Breyco En Producidera",
+        "SpotifyURL": "https://open.spotify.com/artist/0paMWojkT2IhPuJOCLMiCp"
+      }
+    ]
   },
   {
     "SongID": 539838,
     "Position": 63,
-    "Title": "Callaíta",
-    "Artist": "Bad Bunny & Tainy",
+    "Title": "Callaita",
+    "Artist": "Bad Bunny, Tainy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "04:10",
@@ -1736,7 +1928,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Tainy",
+        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+      }
+    ]
   },
   {
     "SongID": 1274797588,
@@ -1826,7 +2028,7 @@
     "SongID": 1274857150,
     "Position": 67,
     "Title": "VAMO A VEL",
-    "Artist": "ROA & Anuel AA",
+    "Artist": "ROA, Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b07de57a12f32ad7493ab300",
     "Album": "VAMO A VEL",
     "Duration": "4:00",
@@ -1845,7 +2047,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROA",
+        "SpotifyURL": "https://open.spotify.com/artist/4cYbf45YbZptNISnhay0xH"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      }
+    ]
   },
   {
     "SongID": 1272713,
@@ -1901,7 +2113,7 @@
     "SongID": 1274862419,
     "Position": 70,
     "Title": "VAMOS PALLÁ",
-    "Artist": "Lucho RK & Alleh",
+    "Artist": "Lucho RK, Alleh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a544af82b6e7bbbf9aff62eb",
     "Album": "SORDO DE UN PIE",
     "Duration": "2:54",
@@ -1920,7 +2132,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      },
+      {
+        "Artist": "Alleh",
+        "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+      }
+    ]
   },
   {
     "SongID": 1240356,
@@ -1976,7 +2198,7 @@
     "SongID": 1274862418,
     "Position": 73,
     "Title": "SENTADILLA",
-    "Artist": "Lucho RK & Sech",
+    "Artist": "Lucho RK, Sech",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a544af82b6e7bbbf9aff62eb",
     "Album": "SORDO DE UN PIE",
     "Duration": "3:02",
@@ -1995,7 +2217,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      },
+      {
+        "Artist": "Sech",
+        "SpotifyURL": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
+      }
+    ]
   },
   {
     "SongID": 8536,
@@ -2051,7 +2283,7 @@
     "SongID": 198095,
     "Position": 76,
     "Title": "TQG",
-    "Artist": "KAROL G & Shakira",
+    "Artist": "KAROL G, Shakira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382de1ca074ae63cb18fce335",
     "Album": "MAÑANA SERÁ BONITO",
     "Duration": "3:17",
@@ -2074,12 +2306,10 @@
     "ArtistLinks": [
       {
         "Artist": "KAROL G",
-        "ArtistID": 376,
         "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
       },
       {
         "Artist": "Shakira",
-        "ArtistID": 92472,
         "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
       }
     ]
@@ -2144,7 +2374,7 @@
     "SongID": 1081,
     "Position": 79,
     "Title": "Amanece",
-    "Artist": "Anuel AA & Haze",
+    "Artist": "Anuel AA, Haze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
     "Album": "Amanece",
     "Duration": "3:10",
@@ -2163,13 +2393,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Haze",
+        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
+      }
+    ]
   },
   {
     "SongID": 1274836725,
     "Position": 80,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -2188,13 +2428,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1274839108,
     "Position": 81,
     "Title": "EL BACHATÓN DE LA L",
-    "Artist": "Lola Indigo & Lucho RK",
+    "Artist": "Lola Indigo, Lucho RK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b90711be912b8f71d9ae6ebf",
     "Album": "EL BACHATÓN DE LA L",
     "Duration": "3:21",
@@ -2213,13 +2463,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lola Indigo",
+        "SpotifyURL": "https://open.spotify.com/artist/3bvfu2KAve4lPHrhEFDZna"
+      },
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      }
+    ]
   },
   {
     "SongID": 1256413,
     "Position": 82,
     "Title": "Qué Pasaría...",
-    "Artist": "Rauw Alejandro & Bad Bunny",
+    "Artist": "Rauw Alejandro, Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6224f2f93c0ab4b2e01b44b",
     "Album": "Cosa Nuestra",
     "Duration": "3:11",
@@ -2238,7 +2498,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rauw Alejandro",
+        "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      }
+    ]
   },
   {
     "SongID": 1274862733,
@@ -2267,8 +2537,8 @@
   {
     "SongID": 1274811576,
     "Position": 84,
-    "Title": "Mas Rica Que Ayer (feat. Mambo Kingz & DJ Luian)",
-    "Artist": "Anuel AA",
+    "Title": "Mas Rica Que Ayer",
+    "Artist": "Anuel AA, Mambo Kingz, DJ Luian",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738155dfe8a869afd68e30e183",
     "Album": "Mas Rica Que Ayer",
     "Duration": "3:19",
@@ -2286,7 +2556,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Mambo Kingz",
+        "SpotifyURL": "https://open.spotify.com/artist/2T1aUibqR2QC2sINIDQOAK"
+      },
+      {
+        "Artist": "DJ Luian",
+        "SpotifyURL": "https://open.spotify.com/artist/64aJYyrXljOodnUG6jvhRD"
+      }
+    ]
   },
   {
     "SongID": 1274861281,
@@ -2341,7 +2625,7 @@
   {
     "SongID": 1274857780,
     "Position": 87,
-    "Title": "La Nieve (Original song from the film La Bola Negra)",
+    "Title": "La Nieve - Original song from the film La Bola Negra",
     "Artist": "Guitarricadelafuente",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739557578fa3f38b4bca47d4d5",
     "Album": "La Nieve (Original song from the film La Bola Negra)",
@@ -2391,8 +2675,8 @@
   {
     "SongID": 1274803581,
     "Position": 89,
-    "Title": "Hey Mor (feat. Feid)",
-    "Artist": "Ozuna",
+    "Title": "Hey Mor",
+    "Artist": "Ozuna, Feid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380f5e31c0a66b5aed16d98e3",
     "Album": "Hey Mor",
     "Duration": "3:16",
@@ -2411,7 +2695,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ozuna",
+        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+      },
+      {
+        "Artist": "Feid",
+        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+      }
+    ]
   },
   {
     "SongID": 3883,
@@ -2441,7 +2735,7 @@
   {
     "SongID": 4540,
     "Position": 91,
-    "Title": "Dile Que Tú Me Quieres",
+    "Title": "Dile Que Tu Me Quieres",
     "Artist": "Ozuna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0a875d7f1bfe4ec4aaffa48",
     "Album": "Odisea",
@@ -2467,7 +2761,7 @@
     "SongID": 1274848172,
     "Position": 92,
     "Title": "Ahí",
-    "Artist": "KAROL G & Drake",
+    "Artist": "KAROL G, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "2:56",
@@ -2486,13 +2780,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1274848169,
     "Position": 93,
     "Title": "Ojos Brujos",
-    "Artist": "Clarent & Omar Courtz",
+    "Artist": "Clarent, Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b9969201438d8fa49204d8e",
     "Album": "Ojos Brujos",
     "Duration": "4:10",
@@ -2511,7 +2815,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Clarent",
+        "SpotifyURL": "https://open.spotify.com/artist/78F6Xkd46aMHkr4AP60TXY"
+      },
+      {
+        "Artist": "Omar Courtz",
+        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+      }
+    ]
   },
   {
     "SongID": 517,
@@ -2542,7 +2856,7 @@
     "SongID": 19074,
     "Position": 95,
     "Title": "LA CANCIÓN",
-    "Artist": "J Balvin & Bad Bunny",
+    "Artist": "J Balvin, Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734891d9b25d8919448388f3bb",
     "Album": "OASIS",
     "Duration": "04:02",
@@ -2561,13 +2875,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "J Balvin",
+        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      }
+    ]
   },
   {
     "SongID": 1269453,
     "Position": 96,
     "Title": "LUNA",
-    "Artist": "Feid & ATL Jacob",
+    "Artist": "Feid, ATL Jacob",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1aad814a40ec7419c234242",
     "Album": "FERXXOCALIPSIS",
     "Duration": "3:16",
@@ -2586,13 +2910,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Feid",
+        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+      },
+      {
+        "Artist": "ATL Jacob",
+        "SpotifyURL": "https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq"
+      }
+    ]
   },
   {
     "SongID": 89,
     "Position": 97,
     "Title": "MOJABI GHOST",
-    "Artist": "Tainy & Bad Bunny",
+    "Artist": "Tainy, Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f885fb64a381318a1c9c14e4",
     "Album": "DATA",
     "Duration": "3:52",
@@ -2611,7 +2945,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tainy",
+        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2701,7 +3045,7 @@
     "SongID": 1228394,
     "Position": 101,
     "Title": "capaz (merengueton)",
-    "Artist": "Alleh & Yorghaki",
+    "Artist": "Alleh, Yorghaki",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736abd0fcf50a20ac09a028c92",
     "Album": "LA CIUDAD",
     "Duration": "02:53",
@@ -2720,7 +3064,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alleh",
+        "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+      },
+      {
+        "Artist": "Yorghaki",
+        "SpotifyURL": "https://open.spotify.com/artist/4eq1q0o9XPyNq9RG3fNDD1"
+      }
+    ]
   },
   {
     "SongID": 4584,
@@ -2775,7 +3129,7 @@
     "SongID": 130,
     "Position": 104,
     "Title": "QLONA",
-    "Artist": "KAROL G & Peso Pluma",
+    "Artist": "KAROL G, Peso Pluma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a8c1bbd60d89887c5016245",
     "Album": "MAÑANA SERÁ BONITO (BICHOTA SEASON)",
     "Duration": "2:52",
@@ -2794,13 +3148,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
+      }
+    ]
   },
   {
     "SongID": 8040,
     "Position": 105,
-    "Title": "El Fin del Mundo (feat. Axolotes Mexicanos)",
-    "Artist": "La La Love You",
+    "Title": "El Fin del Mundo",
+    "Artist": "La La Love You, Axolotes Mexicanos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273113e94b862587c66b88efe31",
     "Album": "La la Love You Bonus",
     "Duration": "03:08",
@@ -2819,13 +3183,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "La La Love You",
+        "SpotifyURL": "https://open.spotify.com/artist/5Q30fhTc0Sl0Q4C5dOjhhQ"
+      },
+      {
+        "Artist": "Axolotes Mexicanos",
+        "SpotifyURL": "https://open.spotify.com/artist/31IVfzTQ5bAPL8XMrO6dVx"
+      }
+    ]
   },
   {
     "SongID": 530419,
     "Position": 106,
     "Title": "Q U E V A S H A C E R H O Y ?",
-    "Artist": "Omar Courtz & De La Rose",
+    "Artist": "Omar Courtz, De La Rose",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273996764071dbd5240eefb2422",
     "Album": "PRIMERA MUSA",
     "Duration": "03:44",
@@ -2844,7 +3218,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Omar Courtz",
+        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+      },
+      {
+        "Artist": "De La Rose",
+        "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
+      }
+    ]
   },
   {
     "SongID": 1273843,
@@ -2900,7 +3284,7 @@
     "SongID": 1274827098,
     "Position": 109,
     "Title": "ALGO VA A PASAR",
-    "Artist": "Quevedo, La Pantera, Lucho RK & Juseph",
+    "Artist": "Quevedo, La Pantera, Lucho RK, Juseph",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
     "Album": "EL BAIFO",
     "Duration": "4:08",
@@ -2919,13 +3303,31 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      },
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL"
+      },
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      },
+      {
+        "Artist": "Juseph",
+        "SpotifyURL": "https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0"
+      }
+    ]
   },
   {
     "SongID": 1274799034,
     "Position": 110,
     "Title": "EL NENE",
-    "Artist": "Anuel AA & Foreign Teck",
+    "Artist": "Anuel AA, Foreign Teck",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273015e9561331b4f4fd120271c",
     "Album": "LLNM2",
     "Duration": "02:59",
@@ -2944,7 +3346,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Foreign Teck",
+        "SpotifyURL": "https://open.spotify.com/artist/12lHTAdc9T204lw5qPtasv"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3049,7 +3461,7 @@
     "SongID": 1274848264,
     "Position": 115,
     "Title": "NO ME GUILLO v2",
-    "Artist": "Anmi, La Pantera & Kabasaki",
+    "Artist": "ANMI, La Pantera, Kabasaki",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc36582a6a0ec306ac4485f6",
     "Album": "NO ME GUILLO v2",
     "Duration": "3:15",
@@ -3068,7 +3480,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ANMI",
+        "SpotifyURL": "https://open.spotify.com/artist/0V6FSnhjLqpJpS6srrNiRg"
+      },
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL"
+      },
+      {
+        "Artist": "Kabasaki",
+        "SpotifyURL": "https://open.spotify.com/artist/4rO00pQq33bIv73QyJdivX"
+      }
+    ]
   },
   {
     "SongID": 1274861290,
@@ -3304,7 +3730,7 @@
     "SongID": 1274811037,
     "Position": 125,
     "Title": "GRAN VÍA",
-    "Artist": "Quevedo & Aitana",
+    "Artist": "Quevedo, Aitana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b690afba75a356fcdad526e",
     "Album": "BUENAS NOCHES",
     "Duration": "3:33",
@@ -3323,13 +3749,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      },
+      {
+        "Artist": "Aitana",
+        "SpotifyURL": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
+      }
+    ]
   },
   {
     "SongID": 1136831,
     "Position": 126,
     "Title": "Khé?",
-    "Artist": "Rauw Alejandro & Romeo Santos",
+    "Artist": "Rauw Alejandro, Romeo Santos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6224f2f93c0ab4b2e01b44b",
     "Album": "Cosa Nuestra",
     "Duration": "3:26",
@@ -3352,12 +3788,10 @@
     "ArtistLinks": [
       {
         "Artist": "Rauw Alejandro",
-        "ArtistID": 54,
         "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
       },
       {
         "Artist": "Romeo Santos",
-        "ArtistID": 473,
         "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
       }
     ]
@@ -3518,8 +3952,8 @@
   {
     "SongID": 1274801415,
     "Position": 133,
-    "Title": "Safari (feat. Pharrell Williams, BIA & Sky)",
-    "Artist": "J Balvin",
+    "Title": "Safari",
+    "Artist": "J Balvin, Pharrell Williams, BIA, Sky Rompiendo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273734b36a0655aae40d78d70f4",
     "Album": "Energía",
     "Duration": "3:25",
@@ -3538,7 +3972,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "J Balvin",
+        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
+      },
+      {
+        "Artist": "Pharrell Williams",
+        "SpotifyURL": "https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8"
+      },
+      {
+        "Artist": "BIA",
+        "SpotifyURL": "https://open.spotify.com/artist/6veh5zbFpm31XsPdjBgPER"
+      },
+      {
+        "Artist": "Sky Rompiendo",
+        "SpotifyURL": "https://open.spotify.com/artist/51XrH5fQP2oIQynuKxSWcW"
+      }
+    ]
   },
   {
     "SongID": 1274840323,
@@ -3568,8 +4020,8 @@
   {
     "SongID": 1295733,
     "Position": 135,
-    "Title": "La Plena (W Sound 05)",
-    "Artist": "W Sound, Beéle & Ovy On the Drums",
+    "Title": "La Plena - W Sound 05",
+    "Artist": "W Sound, Beéle, Ovy On The Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0353d023daf5ebda0eb003b",
     "Album": "La Plena (W Sound 05)",
     "Duration": "2:30",
@@ -3588,13 +4040,27 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "W Sound",
+        "SpotifyURL": "https://open.spotify.com/artist/5uwa6tAMMfNbBFIHiI6NV4"
+      },
+      {
+        "Artist": "Beéle",
+        "SpotifyURL": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+      },
+      {
+        "Artist": "Ovy On The Drums",
+        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+      }
+    ]
   },
   {
     "SongID": 1274845696,
     "Position": 136,
     "Title": "Se Le Ve",
-    "Artist": "Kybba, Ryan Castro, Bad Gyal & Topboy TGR",
+    "Artist": "Kybba, Ryan Castro, Bad Gyal, Topboy TGR",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27328f1339fc31bdba46751678d",
     "Album": "Se Le Ve",
     "Duration": "2:39",
@@ -3613,13 +4079,31 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kybba",
+        "SpotifyURL": "https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA"
+      },
+      {
+        "Artist": "Ryan Castro",
+        "SpotifyURL": "https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz"
+      },
+      {
+        "Artist": "Bad Gyal",
+        "SpotifyURL": "https://open.spotify.com/artist/4F4pp8NUW08JuXwnoxglpN"
+      },
+      {
+        "Artist": "Topboy TGR",
+        "SpotifyURL": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
+      }
+    ]
   },
   {
     "SongID": 1278665,
     "Position": 137,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL & SOLTO (FR)",
+    "Artist": "HUGEL, SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273121f28faa2fca034a4028a16",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "02:36",
@@ -3638,7 +4122,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -3693,7 +4187,7 @@
   {
     "SongID": 806469,
     "Position": 140,
-    "Title": "Lapsus",
+    "Title": "LAPSUS",
     "Artist": "Ultraligera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731768b09e43a30de60b99ff11",
     "Album": "Lapsus",
@@ -3818,8 +4312,8 @@
   {
     "SongID": 1274799078,
     "Position": 145,
-    "Title": "Me Acostumbré (feat. Bad Bunny)",
-    "Artist": "Arcángel",
+    "Title": "Me Acostumbre (feat. Bad Bunny)",
+    "Artist": "Arcángel, Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e4593a7e8147f25147480a51",
     "Album": "Me Acostumbre (feat. Bad Bunny)",
     "Duration": "04:23",
@@ -3838,7 +4332,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Arcángel",
+        "SpotifyURL": "https://open.spotify.com/artist/4SsVbpTthjScTS7U2hmr1X"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      }
+    ]
   },
   {
     "SongID": 1274861294,
@@ -3894,7 +4398,7 @@
     "SongID": 177,
     "Position": 148,
     "Title": "Coco Chanel",
-    "Artist": "Eladio Carrión & Bad Bunny",
+    "Artist": "Eladio Carrion, Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc8563c0dc75d79e73c2dca0",
     "Album": "3MEN2 KBRN",
     "Duration": "3:28",
@@ -3913,7 +4417,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Eladio Carrion",
+        "SpotifyURL": "https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      }
+    ]
   },
   {
     "SongID": 1274798493,
@@ -3969,7 +4483,7 @@
     "SongID": 1277697,
     "Position": 151,
     "Title": "BANE",
-    "Artist": "Lucho RK & La Pantera",
+    "Artist": "Lucho RK, La Pantera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dde3d16b29b14773781a0931",
     "Album": "TA FACIL",
     "Duration": "3:07",
@@ -3988,7 +4502,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      },
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL"
+      }
+    ]
   },
   {
     "SongID": 1274803991,
@@ -4127,7 +4651,7 @@
     "SongID": 359,
     "Position": 157,
     "Title": "LA INOCENTE",
-    "Artist": "Mora & Feid",
+    "Artist": "Mora, Feid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273851222dc5c5681bd4c3119d3",
     "Album": "MICRODOSIS",
     "Duration": "03:22",
@@ -4146,7 +4670,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mora",
+        "SpotifyURL": "https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S"
+      },
+      {
+        "Artist": "Feid",
+        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+      }
+    ]
   },
   {
     "SongID": 1164198,
@@ -4177,7 +4711,7 @@
     "SongID": 947371,
     "Position": 159,
     "Title": "VeLDÁ",
-    "Artist": "Bad Bunny, Omar Courtz & Dei V",
+    "Artist": "Bad Bunny, Omar Courtz, Dei V",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
     "Album": "DeBÍ TiRAR MáS FOToS",
     "Duration": "03:55",
@@ -4196,13 +4730,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Omar Courtz",
+        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+      },
+      {
+        "Artist": "Dei V",
+        "SpotifyURL": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
+      }
+    ]
   },
   {
     "SongID": 1273874,
     "Position": 160,
     "Title": "PINKY PROMISE 2",
-    "Artist": "La Pantera, Lucho RK & Pana YMB",
+    "Artist": "La Pantera, Lucho RK, Pana YMB",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739882894bb44d88b498812655",
     "Album": "PINKY PROMISE 2",
     "Duration": "3:01",
@@ -4221,13 +4769,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL"
+      },
+      {
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+      },
+      {
+        "Artist": "Pana YMB",
+        "SpotifyURL": "https://open.spotify.com/artist/2e2yLgFeLOTjYE7sa15SEb"
+      }
+    ]
   },
   {
     "SongID": 1228287,
     "Position": 161,
     "Title": "DROGA",
-    "Artist": "Mora & C. Tangana",
+    "Artist": "Mora, C. Tangana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733c4cddfe8890b8a9d4788fa3",
     "Album": "LO MISMO DE SIEMPRE",
     "Duration": "03:42",
@@ -4246,7 +4808,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mora",
+        "SpotifyURL": "https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S"
+      },
+      {
+        "Artist": "C. Tangana",
+        "SpotifyURL": "https://open.spotify.com/artist/5TYxZTjIPqKM8K8NuP9woO"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4284,7 +4856,7 @@
   {
     "SongID": 68791,
     "Position": 163,
-    "Title": "Borró Cassette",
+    "Title": "Borro Cassette",
     "Artist": "Maluma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7b78f86d070f52f45ad125f",
     "Album": "Pretty Boy, Dirty Boy",
@@ -4309,8 +4881,8 @@
   {
     "SongID": 108652,
     "Position": 164,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -4329,7 +4901,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4553,8 +5135,8 @@
   {
     "SongID": 26809,
     "Position": 173,
-    "Title": "Si No Te Quiere",
-    "Artist": "Ozuna",
+    "Title": "Si No Te Quiere (feat. D.OZi)",
+    "Artist": "Ozuna, D.OZi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a7fd1ead971de7ec876afcdf",
     "Album": "Si No Te Quiere Remix",
     "Duration": "05:04",
@@ -4573,12 +5155,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ozuna",
+        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+      },
+      {
+        "Artist": "D.OZi",
+        "SpotifyURL": "https://open.spotify.com/artist/7a9gFzWS5uEHtbNNgA6xyM"
+      }
+    ]
   },
   {
     "SongID": 1273861,
     "Position": 174,
-    "Title": "Si Te Vas...",
+    "Title": "Si te vas...",
     "Artist": "Extremoduro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734db5099df3d763840e1634a9",
     "Album": "Material defectuoso",
@@ -4696,7 +5288,7 @@
     "SongID": 1273421,
     "Position": 178,
     "Title": "LA VILLA",
-    "Artist": "Ryan Castro, Kapo & Gangsta",
+    "Artist": "Ryan Castro, Kapo, Gangsta",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326d18a5ac713d07e5ac3bb63",
     "Album": "LA VILLA",
     "Duration": "3:12",
@@ -4715,7 +5307,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ryan Castro",
+        "SpotifyURL": "https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz"
+      },
+      {
+        "Artist": "Kapo",
+        "SpotifyURL": "https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i"
+      },
+      {
+        "Artist": "Gangsta",
+        "SpotifyURL": "https://open.spotify.com/artist/5ayJu41CsIbLfnMldF6bj3"
+      }
+    ]
   },
   {
     "SongID": 2457,
@@ -4772,7 +5378,7 @@
   {
     "SongID": 1274867100,
     "Position": 181,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -4830,7 +5436,7 @@
     "SongID": 3502,
     "Position": 183,
     "Title": "Adicto",
-    "Artist": "Tainy, Anuel AA & Ozuna",
+    "Artist": "Tainy, Anuel AA, Ozuna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27354e5aec17a447066f52874fb",
     "Album": "Adicto (with Anuel AA & Ozuna)",
     "Duration": "04:30",
@@ -4849,7 +5455,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tainy",
+        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Ozuna",
+        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+      }
+    ]
   },
   {
     "SongID": 1274848051,
@@ -4879,8 +5499,8 @@
   {
     "SongID": 1295650,
     "Position": 185,
-    "Title": "Cuando No Era Cantante (Remix)",
-    "Artist": "El Bogueto, Anuel AA, Fuerza Regida & Yung Beef",
+    "Title": "Cuando No Era Cantante - Remix",
+    "Artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273709825b6fdd738afbd11dafd",
     "Album": "\"EMHDM\"",
     "Duration": "03:03",
@@ -4900,7 +5520,25 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "El Bogueto",
+        "SpotifyURL": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      },
+      {
+        "Artist": "Yung Beef",
+        "SpotifyURL": "https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch"
+      }
+    ]
   },
   {
     "SongID": 211535,
@@ -4955,8 +5593,8 @@
   {
     "SongID": 722600,
     "Position": 188,
-    "Title": "Mi Refe",
-    "Artist": "Beéle & Ovy On the Drums",
+    "Title": "mi refe",
+    "Artist": "Beéle, Ovy On The Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a75477f9677120e20457cbe",
     "Album": "mi refe",
     "Duration": "02:39",
@@ -4975,7 +5613,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Beéle",
+        "SpotifyURL": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+      },
+      {
+        "Artist": "Ovy On The Drums",
+        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+      }
+    ]
   },
   {
     "SongID": 1274848271,
@@ -5033,8 +5681,8 @@
   {
     "SongID": 1252166,
     "Position": 191,
-    "Title": "OA (feat. Mambo Kingz & DJ Luian)",
-    "Artist": "Anuel AA, Quevedo & Maluma",
+    "Title": "OA",
+    "Artist": "Anuel AA, Quevedo, Maluma, Mambo Kingz, DJ Luian",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331e30ddd08dde773cd4cbbbe",
     "Album": "OA",
     "Duration": "03:55",
@@ -5053,7 +5701,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+      },
+      {
+        "Artist": "Maluma",
+        "SpotifyURL": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+      },
+      {
+        "Artist": "Mambo Kingz",
+        "SpotifyURL": "https://open.spotify.com/artist/2T1aUibqR2QC2sINIDQOAK"
+      },
+      {
+        "Artist": "DJ Luian",
+        "SpotifyURL": "https://open.spotify.com/artist/64aJYyrXljOodnUG6jvhRD"
+      }
+    ]
   },
   {
     "SongID": 1274827100,
@@ -5192,7 +5862,7 @@
     "SongID": 1256515,
     "Position": 197,
     "Title": "COQUETA",
-    "Artist": "Fuerza Regida & Grupo Frontera",
+    "Artist": "Fuerza Regida, Grupo Frontera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304874856f3c501181d060128",
     "Album": "MALA MÍA",
     "Duration": "4:01",
@@ -5211,7 +5881,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      },
+      {
+        "Artist": "Grupo Frontera",
+        "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
+      }
+    ]
   },
   {
     "SongID": 1228267,

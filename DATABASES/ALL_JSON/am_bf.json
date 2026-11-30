@@ -80,7 +80,7 @@
     "SongID": 1261653,
     "Position": 4,
     "Title": "MONEY CONSTANT",
-    "Artist": "DJ Maphorisa, DJ Tunez, Wizkid & Mavo",
+    "Artist": "DJ Maphorisa, DJ Tunez, Wizkid, Mavo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f551822965ac76c907bcfd99",
     "Album": "SOUTH GIDI",
     "Duration": "06:15",
@@ -99,13 +99,31 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Maphorisa",
+        "SpotifyURL": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
+      },
+      {
+        "Artist": "DJ Tunez",
+        "SpotifyURL": "https://open.spotify.com/artist/64oW4P0vsDhlorOxZKQi6a"
+      },
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "Artist": "Mavo",
+        "SpotifyURL": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+      }
+    ]
   },
   {
     "SongID": 1250457,
     "Position": 5,
     "Title": "Para",
-    "Artist": "XVI, Ninho & Davido",
+    "Artist": "XVI, Davido, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f69ea05c067ab5a39383cce",
     "Album": "Para",
     "Duration": "02:26",
@@ -124,7 +142,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "XVI",
+        "SpotifyURL": "https://open.spotify.com/artist/0utiBmutysHdb0zXFCLMT2"
+      },
+      {
+        "Artist": "Davido",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -157,7 +189,7 @@
     "SongID": 1289970,
     "Position": 7,
     "Title": "Jogodo",
-    "Artist": "Wizkid & Asake",
+    "Artist": "Wizkid, Asake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27306206895bb91710b0cad3a80",
     "Album": "Jogodo",
     "Duration": "03:08",
@@ -176,13 +208,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      }
+    ]
   },
   {
     "SongID": 1274838538,
     "Position": 8,
     "Title": "Chanel (feat. Asake)",
-    "Artist": "Blaqbonez",
+    "Artist": "Blaqbonez, Asake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a078c3b82c263fb88a83286a",
     "Album": "Chanel (feat. Asake)",
     "Duration": "2:30",
@@ -201,13 +243,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Blaqbonez",
+        "SpotifyURL": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      }
+    ]
   },
   {
     "SongID": 1274859326,
     "Position": 9,
     "Title": "Eja Meja (feat. Asake)",
-    "Artist": "BNXN",
+    "Artist": "BNXN, Asake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a7fa1aa096871716cda8bdc",
     "Album": "Eja Meja (feat. Asake)",
     "Duration": "2:38",
@@ -226,7 +278,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BNXN",
+        "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      }
+    ]
   },
   {
     "SongID": 1274841844,
@@ -282,7 +344,7 @@
     "SongID": 1274826101,
     "Position": 12,
     "Title": "Back Outside",
-    "Artist": "BNXN & Sarz",
+    "Artist": "BNXN, Sarz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a088f73affacb2ff9e2ca18",
     "Album": "Back Outside",
     "Duration": "3:31",
@@ -301,7 +363,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BNXN",
+        "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+      },
+      {
+        "Artist": "Sarz",
+        "SpotifyURL": "https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ"
+      }
+    ]
   },
   {
     "SongID": 118993,
@@ -357,7 +429,7 @@
     "SongID": 1274848916,
     "Position": 15,
     "Title": "Armageddon",
-    "Artist": "døpelym, Himra & Genezio",
+    "Artist": "døpelym, Himra, Genezio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273983d773d0da9bb8c1ea35c6a",
     "Album": "Armageddon",
     "Duration": "2:40",
@@ -376,13 +448,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "døpelym",
+        "SpotifyURL": "https://open.spotify.com/artist/6CIALFc80ExDhcy2xI6eJs"
+      },
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Genezio",
+        "SpotifyURL": "https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz"
+      }
+    ]
   },
   {
     "SongID": 146851,
     "Position": 16,
-    "Title": "Je fais ma vie (feat. Ninho)",
-    "Artist": "KeBlack",
+    "Title": "Je fais ma vie",
+    "Artist": "KeBlack, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d22cdf60374df5e0f57ee1ab",
     "Album": "Contrôle",
     "Duration": "02:51",
@@ -401,13 +487,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 149260,
     "Position": 17,
     "Title": "Crésus (feat. Leto)",
-    "Artist": "Ninho",
+    "Artist": "Ninho, Leto",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273775d5bf4358f40d20471fafe",
     "Album": "M.I.L.S",
     "Duration": "3:24",
@@ -432,6 +528,10 @@
       {
         "Artist": "Ninho",
         "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      },
+      {
+        "Artist": "Leto",
+        "SpotifyURL": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY"
       }
     ]
   },
@@ -489,7 +589,7 @@
     "SongID": 1274816373,
     "Position": 20,
     "Title": "Colorado",
-    "Artist": "Johnny Drille, Ayra Starr & Young Jonn",
+    "Artist": "Johnny Drille, Ayra Starr, Young Jonn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730cacf3891ca709d464b1cbe5",
     "Album": "Colorado",
     "Duration": "3:44",
@@ -508,7 +608,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Johnny Drille",
+        "SpotifyURL": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
+      },
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "Young Jonn",
+        "SpotifyURL": "https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI"
+      }
+    ]
   },
   {
     "SongID": 19847,
@@ -539,7 +653,7 @@
     "SongID": 1274849037,
     "Position": 22,
     "Title": "THAT GIRL!",
-    "Artist": "Darkoo & Asake",
+    "Artist": "Darkoo, Asake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a97549613fb7f87cb4d6af66",
     "Album": "THAT GIRL!",
     "Duration": "2:12",
@@ -558,13 +672,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Darkoo",
+        "SpotifyURL": "https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR"
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      }
+    ]
   },
   {
     "SongID": 1274848465,
     "Position": 23,
     "Title": "treat u right",
-    "Artist": "FOLA & Ayra Starr",
+    "Artist": "FOLA, Ayra Starr",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273900e9812c8d6ed75328cd8be",
     "Album": "treat u right",
     "Duration": "2:57",
@@ -583,7 +707,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+      },
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      }
+    ]
   },
   {
     "SongID": 6020,
@@ -664,7 +798,7 @@
     "SongID": 1274799132,
     "Position": 27,
     "Title": "WORSHIP",
-    "Artist": "Asake & DJ Snake",
+    "Artist": "Asake, DJ Snake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f0300e2f95fbdf24187f07cc",
     "Album": "WORSHIP",
     "Duration": "2:43",
@@ -683,13 +817,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      },
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4"
+      }
+    ]
   },
   {
     "SongID": 1228222,
     "Position": 28,
     "Title": "NUMBER ONE (feat. Minz)",
-    "Artist": "Himra",
+    "Artist": "Himra, Minz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735b80bf4894a31db51e25b78e",
     "Album": "NUMBER ONE (feat. Minz)",
     "Duration": "04:03",
@@ -708,7 +852,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Minz",
+        "SpotifyURL": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
+      }
+    ]
   },
   {
     "SongID": 1274843166,
@@ -789,7 +943,7 @@
     "SongID": 1274837829,
     "Position": 32,
     "Title": "Hercule",
-    "Artist": "Koffi Olomidé & Ninho",
+    "Artist": "Koffi Olomide, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733b56157caccfec943304c3ca",
     "Album": "Hercule",
     "Duration": "3:45",
@@ -808,13 +962,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Koffi Olomide",
+        "SpotifyURL": "https://open.spotify.com/artist/7e14Bh8oZXNRmZxjhhTARb"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1274827059,
     "Position": 33,
     "Title": "CONTRAT",
-    "Artist": "Philipayne & Himra",
+    "Artist": "Philipayne, Himra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2d4b0947be6ad7199839c7d",
     "Album": "GHOST",
     "Duration": "3:34",
@@ -833,13 +997,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Philipayne",
+        "SpotifyURL": "https://open.spotify.com/artist/4yqT8sbLpKfUkQX64ujh8D"
+      },
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      }
+    ]
   },
   {
     "SongID": 1288735,
     "Position": 34,
-    "Title": "HOW FAR (feat. Monochrome)",
-    "Artist": "NO11 & Ayjay bobo",
+    "Title": "HOW FAR",
+    "Artist": "NO11, Ayjay bobo, Monochrome",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3a2960783bac8ee13c68c14",
     "Album": "HOW FAR / SHIMA II",
     "Duration": "02:43",
@@ -858,13 +1032,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "NO11",
+        "SpotifyURL": "https://open.spotify.com/artist/1bu3a0AAJbZazQJV0tbywD"
+      },
+      {
+        "Artist": "Ayjay bobo",
+        "SpotifyURL": "https://open.spotify.com/artist/5L1Xcdtf6MxLmEvpGMw3g4"
+      },
+      {
+        "Artist": "Monochrome",
+        "SpotifyURL": "https://open.spotify.com/artist/5CuyARGesDksvuWHiMQdX2"
+      }
+    ]
   },
   {
     "SongID": 1292234,
     "Position": 35,
     "Title": "Turbulence",
-    "Artist": "Wizkid & Asake",
+    "Artist": "Wizkid, Asake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732d9d222a08cb2e589cf4288e",
     "Album": "REAL, Vol. 1",
     "Duration": "02:25",
@@ -883,7 +1071,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      }
+    ]
   },
   {
     "SongID": 8650,
@@ -964,7 +1162,7 @@
     "SongID": 1274858101,
     "Position": 39,
     "Title": "DJOROBITER",
-    "Artist": "JP N'DA & Wantché",
+    "Artist": "JP N'DA, Wantché",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d8ba8d210b8abb3e584ed142",
     "Album": "DJOROBITER",
     "Duration": "1:15",
@@ -983,13 +1181,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "JP N'DA",
+        "SpotifyURL": "https://open.spotify.com/artist/5CbbTJgFtwDyJ6nTELpZ3d"
+      },
+      {
+        "Artist": "Wantché",
+        "SpotifyURL": "https://open.spotify.com/artist/12IHM2ppR26NmIUesKOGZQ"
+      }
+    ]
   },
   {
     "SongID": 1261794,
     "Position": 40,
-    "Title": "Who’s Dat Girl",
-    "Artist": "Ayra Starr & Rema",
+    "Title": "Who's Dat Girl (feat. Rema)",
+    "Artist": "Ayra Starr, Rema",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b2ac553094996786771b49c",
     "Album": "Who’s Dat Girl",
     "Duration": "02:52",
@@ -1008,13 +1216,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      }
+    ]
   },
   {
     "SongID": 1274862451,
     "Position": 41,
-    "Title": "HÉ TCHAI (feat. Jojo le Barbu & Suspect 95)",
-    "Artist": "Himra",
+    "Title": "HÉ TCHAI (feat. Jojo Le Barbu & Suspect95)",
+    "Artist": "Himra, Jojo le Barbu, Suspect 95",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347c0225db241500f6a1c3e78",
     "Album": "DACHIBA KOUMGBA TCHAIBA : DALSHIM",
     "Duration": "4:57",
@@ -1033,7 +1251,21 @@
     "MatchConfidence": 99,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Jojo le Barbu",
+        "SpotifyURL": "https://open.spotify.com/artist/2vTdlbSIfq0koZNrQB2WV9"
+      },
+      {
+        "Artist": "Suspect 95",
+        "SpotifyURL": "https://open.spotify.com/artist/1iOxNiCG89VJAPdTzJKKQ9"
+      }
+    ]
   },
   {
     "SongID": 11148,
@@ -1089,7 +1321,7 @@
     "SongID": 145733,
     "Position": 44,
     "Title": "Tennessee",
-    "Artist": "Kalash & Ninho",
+    "Artist": "Kalash, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273966b2b28801e75d7d293c3a9",
     "Album": "Tombolo (Réédition)",
     "Duration": "03:55",
@@ -1108,7 +1340,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kalash",
+        "SpotifyURL": "https://open.spotify.com/artist/3J7r4VsNmuWixU0nXvyPd8"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1274801218,
@@ -1402,7 +1644,7 @@
     "SongID": 1274845839,
     "Position": 56,
     "Title": "L.T.P",
-    "Artist": "TVSLYM & Ninho",
+    "Artist": "Tvslym, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f21faf71f8efee57b0ad6be2",
     "Album": "L.T.P",
     "Duration": "2:06",
@@ -1421,7 +1663,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tvslym",
+        "SpotifyURL": "https://open.spotify.com/artist/7jPzAS2xqIxyKHhGHIfuyf"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1454,7 +1706,7 @@
     "SongID": 1274816167,
     "Position": 58,
     "Title": "Doucement",
-    "Artist": "Fally Ipupa & Joé Dwèt Filé",
+    "Artist": "Fally Ipupa, Joé Dwèt Filé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ff4048cd2b32080916d46cc6",
     "Album": "Doucement",
     "Duration": "3:47",
@@ -1473,7 +1725,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+      },
+      {
+        "Artist": "Joé Dwèt Filé",
+        "SpotifyURL": "https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8"
+      }
+    ]
   },
   {
     "SongID": 10096,
@@ -1529,7 +1791,7 @@
     "SongID": 1274859117,
     "Position": 61,
     "Title": "Heaven Baby (feat. ZAYN)",
-    "Artist": "Ayra Starr",
+    "Artist": "Ayra Starr, ZAYN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32",
     "Album": "Starrgirl",
     "Duration": "2:38",
@@ -1548,13 +1810,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "ZAYN",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81"
+      }
+    ]
   },
   {
     "SongID": 1274859329,
     "Position": 62,
     "Title": "GAOU LA (feat. 6uff)",
-    "Artist": "Didi B",
+    "Artist": "Didi B, 6uff",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c492f19d4ebef30d64ba1bd",
     "Album": "Gaou la (feat. 6uff)",
     "Duration": "2:27",
@@ -1573,7 +1845,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Didi B",
+        "SpotifyURL": "https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4"
+      },
+      {
+        "Artist": "6uff",
+        "SpotifyURL": "https://open.spotify.com/artist/5SKsdtrrheAS3h6qCYZYzG"
+      }
+    ]
   },
   {
     "SongID": 1274857899,
@@ -1604,7 +1886,7 @@
     "SongID": 1286626,
     "Position": 64,
     "Title": "Paparazzi",
-    "Artist": "Shoday & FOLA",
+    "Artist": "Shoday, FOLA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27352d8026348fe4d470ad32ff2",
     "Album": "Paparazzi",
     "Duration": "02:27",
@@ -1623,12 +1905,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shoday",
+        "SpotifyURL": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
+      },
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+      }
+    ]
   },
   {
     "SongID": 1274830713,
     "Position": 65,
-    "Title": "Booska Pays-Bas",
+    "Title": "Booska Pays Bas",
     "Artist": "Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273feb7e5b5c8df67cc49c8abc0",
     "Album": "Booska Pefra, Vol. 2",
@@ -1707,7 +1999,7 @@
     "SongID": 1274812853,
     "Position": 68,
     "Title": "COPING MECHANISM",
-    "Artist": "OMAH LAY & ELMAH",
+    "Artist": "OMAH LAY, ELMAH",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a53811f3799c0c60744ad4fe",
     "Album": "CLARITY OF MIND",
     "Duration": "2:48",
@@ -1726,13 +2018,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "OMAH LAY",
+        "SpotifyURL": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
+      },
+      {
+        "Artist": "ELMAH",
+        "SpotifyURL": "https://open.spotify.com/artist/0o07HRGPlEb5iAv8igSnAl"
+      }
+    ]
   },
   {
     "SongID": 1274801233,
     "Position": 69,
     "Title": "JACK / ULTRA (feat. 1ULTRAX)",
-    "Artist": "Himra",
+    "Artist": "Himra, 1ULTRAX",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347c0225db241500f6a1c3e78",
     "Album": "DACHIBA KOUMGBA TCHAIBA : DALSHIM",
     "Duration": "04:17",
@@ -1751,13 +2053,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "1ULTRAX",
+        "SpotifyURL": "https://open.spotify.com/artist/1E2ZrkrAjEWXNgtQvHM6EQ"
+      }
+    ]
   },
   {
     "SongID": 121272,
     "Position": 70,
     "Title": "Sécu",
-    "Artist": "Franglish & Ninho",
+    "Artist": "Franglish, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302126b4904afea6636175fb2",
     "Album": "Glish",
     "Duration": "03:18",
@@ -1776,13 +2088,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1274835829,
     "Position": 71,
     "Title": "Emotional High",
-    "Artist": "BNXN & Sarz",
+    "Artist": "BNXN, Sarz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315627bb27890844f0f8d88ac",
     "Album": "The Game Needs Us",
     "Duration": "3:22",
@@ -1801,13 +2123,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BNXN",
+        "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+      },
+      {
+        "Artist": "Sarz",
+        "SpotifyURL": "https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ"
+      }
+    ]
   },
   {
     "SongID": 123134,
     "Position": 72,
-    "Title": "Unforgettable (feat. Swae Lee)",
-    "Artist": "French Montana",
+    "Title": "Unforgettable",
+    "Artist": "French Montana, Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738a31195a371b2233456f6c07",
     "Album": "Jungle Rules",
     "Duration": "3:53",
@@ -1826,13 +2158,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "French Montana",
+        "SpotifyURL": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
+      },
+      {
+        "Artist": "Swae Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+      }
+    ]
   },
   {
     "SongID": 1274848101,
     "Position": 73,
     "Title": "VIVE LA MONNAIE",
-    "Artist": "GIMS & Mauvais Djo",
+    "Artist": "GIMS, Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735213f3f1cfd85a16eddcb720",
     "Album": "VIVE LA MONNAIE",
     "Duration": "3:04",
@@ -1851,13 +2193,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274855059,
     "Position": 74,
     "Title": "it's over",
-    "Artist": "FOLA, Bella Shmurda & Zlatan",
+    "Artist": "FOLA, Bella Shmurda, Zlatan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ed31b3969c4abfdb08e7e301",
     "Album": "it's over",
     "Duration": "3:10",
@@ -1876,13 +2228,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+      },
+      {
+        "Artist": "Bella Shmurda",
+        "SpotifyURL": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
+      },
+      {
+        "Artist": "Zlatan",
+        "SpotifyURL": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep"
+      }
+    ]
   },
   {
     "SongID": 1274801238,
     "Position": 75,
     "Title": "TAPER CREER (feat. Gazo)",
-    "Artist": "Himra",
+    "Artist": "Himra, Gazo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0bb3339adfca725c317d687",
     "Album": "DACHIBA KOUMGBA TCHAIBA",
     "Duration": "02:40",
@@ -1901,13 +2267,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Gazo",
+        "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
+      }
+    ]
   },
   {
     "SongID": 1274800675,
     "Position": 76,
     "Title": "Likolo (feat. Ninho)",
-    "Artist": "Fally Ipupa",
+    "Artist": "Fally Ipupa, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e653503a1acad0fbbdddc1ba",
     "Album": "Tokooos II",
     "Duration": "03:15",
@@ -1926,13 +2302,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1227238,
     "Position": 77,
     "Title": "C'est Fort",
-    "Artist": "Soolking & Ninho",
+    "Artist": "Soolking, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c89b9c815853709acc40ea9",
     "Album": "C'est Fort",
     "Duration": "02:39",
@@ -1951,7 +2337,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Soolking",
+        "SpotifyURL": "https://open.spotify.com/artist/0GgY7hjMoGDsX8ZDe2mwds"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1274812077,
@@ -2015,7 +2411,7 @@
     "SongID": 536326,
     "Position": 80,
     "Title": "MMS",
-    "Artist": "Asake & Wizkid",
+    "Artist": "Asake, Wizkid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c45c1c29c18a5e0b46fc117",
     "Album": "Lungu Boy",
     "Duration": "03:39",
@@ -2034,13 +2430,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      },
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      }
+    ]
   },
   {
     "SongID": 1274816645,
     "Position": 81,
-    "Title": "Pololo (feat. Tiakola)",
-    "Artist": "MHD",
+    "Title": "Pololo",
+    "Artist": "MHD, Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273993f33df7ad971d3e06e18b4",
     "Album": "Mansa",
     "Duration": "3:15",
@@ -2059,7 +2465,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MHD",
+        "SpotifyURL": "https://open.spotify.com/artist/4WnAHZz1pgl8hus8hidIRV"
+      },
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      }
+    ]
   },
   {
     "SongID": 7140,
@@ -2142,7 +2558,7 @@
     "SongID": 1274800915,
     "Position": 85,
     "Title": "BADDIES (feat. Jeune Morty & Himra)",
-    "Artist": "GENERATION NERF",
+    "Artist": "GENERATION NERF, Himra, Jeune Morty",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273232c1255dff355998f0b7e40",
     "Album": "BADDIES (feat. Jeune Morty & Himra)",
     "Duration": "03:54",
@@ -2161,7 +2577,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GENERATION NERF",
+        "SpotifyURL": "https://open.spotify.com/artist/3ziKkD2C372I89eVBTHL8t"
+      },
+      {
+        "Artist": "Himra",
+        "SpotifyURL": "https://open.spotify.com/artist/39SBljHcUD66edvRmiRqlS"
+      },
+      {
+        "Artist": "Jeune Morty",
+        "SpotifyURL": "https://open.spotify.com/artist/0j88iwyJrnRpKBhiJtG0je"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2219,7 +2649,7 @@
     "SongID": 1249892,
     "Position": 88,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -2238,13 +2668,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 145184,
     "Position": 89,
-    "Title": "C'est pas bon (feat. Dadju)",
-    "Artist": "Abou Debeing",
+    "Title": "C'est pas bon",
+    "Artist": "Abou Debeing, Dadju",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef298fa493640d434052a6d1",
     "Album": "C'est pas bon",
     "Duration": "3:29",
@@ -2270,6 +2710,10 @@
       {
         "Artist": "Abou Debeing",
         "SpotifyURL": "https://open.spotify.com/artist/2jFnPm8VeSO19i6B8blXB5"
+      },
+      {
+        "Artist": "Dadju",
+        "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
       }
     ]
   },
@@ -2277,7 +2721,7 @@
     "SongID": 21000,
     "Position": 90,
     "Title": "María",
-    "Artist": "Morad & Ninho",
+    "Artist": "Morad, Ninho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273937ce99b134e3586d0bfdb19",
     "Album": "Reinsertado",
     "Duration": "03:10",
@@ -2296,7 +2740,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Morad",
+        "SpotifyURL": "https://open.spotify.com/artist/4az97MtWmBQ5Db3GfDh9j9"
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1274863063,
@@ -2376,7 +2830,7 @@
     "SongID": 1274799197,
     "Position": 94,
     "Title": "Cadeau (feat. Tiakola)",
-    "Artist": "Aya Nakamura",
+    "Artist": "Aya Nakamura, Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f997898a4a4064862c682c91",
     "Album": "DNK",
     "Duration": "02:31",
@@ -2395,7 +2849,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+      },
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2462,7 +2926,7 @@
     "SongID": 1274800906,
     "Position": 97,
     "Title": "KASSAV (feat. Tiakola)",
-    "Artist": "Gazo",
+    "Artist": "Gazo, Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f696625dffd9914c6bb44292",
     "Album": "DRILL FR",
     "Duration": "03:30",
@@ -2481,7 +2945,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gazo",
+        "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
+      },
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2539,7 +3013,7 @@
     "SongID": 1274800177,
     "Position": 100,
     "Title": "ENTRE NOUS DEUX",
-    "Artist": "Didi B & DOUPI PAPILLON",
+    "Artist": "Didi B, Doupi Papillon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273608b9497951e9c06ee265936",
     "Album": "DIYILEM & BAZARHOFF : GENIUS",
     "Duration": "02:53",
@@ -2558,6 +3032,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Didi B",
+        "SpotifyURL": "https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4"
+      },
+      {
+        "Artist": "Doupi Papillon",
+        "SpotifyURL": "https://open.spotify.com/artist/4oBgTIQASlIZHyKNkXZWoO"
+      }
+    ]
   }
 ]

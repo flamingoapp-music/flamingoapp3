@@ -2100,7 +2100,7 @@
     "SongID": 1250298,
     "Position": 60,
     "Title": "Çıkmaz Bir Sokakta",
-    "Artist": "Semicenk",
+    "Artist": "Semicenk, Büken",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e6586bb10b0fa201939c7bc",
     "Album": "Çıkmaz Bir Sokakta",
     "Duration": "2:42",
@@ -2128,7 +2128,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Semicenk",
+        "SpotifyURL": "https://open.spotify.com/artist/1CcZoULzFHa8Uhwo6OlQcp"
+      },
+      {
+        "Artist": "Büken",
+        "SpotifyURL": "https://open.spotify.com/artist/5xvFmfo6COwVZoN8GHaBLs"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4984,7 +4994,7 @@
   {
     "SongID": 24925,
     "Position": 141,
-    "Title": "Masal",
+    "Title": "MASAL",
     "Artist": "Motive",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27320e03039544b3fb3b8a820ca",
     "Album": "22",
@@ -6796,7 +6806,7 @@
     "SongID": 1274864722,
     "Position": 193,
     "Title": "Yanımda Sen Olmayınca",
-    "Artist": "Kıvırcık Ali",
+    "Artist": "Kıvırcık Ali, LOXE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd3cbf40c987a2069c131c0",
     "Album": "Hepimize Yeter Dünya",
     "Duration": "4:22",
@@ -6828,6 +6838,10 @@
       {
         "Artist": "Kıvırcık Ali",
         "SpotifyURL": "https://open.spotify.com/artist/5nObFnlOBawrX748LB4ioF"
+      },
+      {
+        "Artist": "LOXE",
+        "SpotifyURL": "https://open.spotify.com/artist/4Jb1EAbXK4BpbQopoeMWKT"
       }
     ]
   },

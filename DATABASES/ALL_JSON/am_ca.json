@@ -435,7 +435,7 @@
     "SongID": 1274862445,
     "Position": 14,
     "Title": "Lies (feat. Lana Del Rey)",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -454,7 +454,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -483,7 +493,7 @@
   {
     "SongID": 1282823,
     "Position": 16,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -1259,8 +1269,8 @@
   {
     "SongID": 501300,
     "Position": 47,
-    "Title": "I Had Some Help (feat. Morgan Wallen)",
-    "Artist": "Post Malone",
+    "Title": "I Had Some Help (Feat. Morgan Wallen)",
+    "Artist": "Post Malone, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397306976e3eb8aad53b754eb",
     "Album": "I Had Some Help",
     "Duration": "02:58",
@@ -1279,7 +1289,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 1285218,
@@ -1534,7 +1554,7 @@
   {
     "SongID": 15674,
     "Position": 58,
-    "Title": "Run Away with Me",
+    "Title": "Run Away With Me",
     "Artist": "Carly Rae Jepsen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735708b3925c13b1b8d6fac466",
     "Album": "Emotion (Deluxe Expanded Edition)",
@@ -1559,8 +1579,8 @@
   {
     "SongID": 1227558,
     "Position": 59,
-    "Title": "What I Want",
-    "Artist": "Morgan Wallen & Tate McRae",
+    "Title": "What I Want (feat. Tate McRae)",
+    "Artist": "Morgan Wallen, Tate McRae",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335ea219ce47813b5e2dc3745",
     "Album": "I’m The Problem",
     "Duration": "03:04",
@@ -1579,7 +1599,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      },
+      {
+        "Artist": "Tate McRae",
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+      }
+    ]
   },
   {
     "SongID": 501337,
@@ -1635,7 +1665,7 @@
     "SongID": 1274870062,
     "Position": 62,
     "Title": "Draw You Out",
-    "Artist": "Noah Kahan & The Hunger Games",
+    "Artist": "Noah Kahan, The Hunger Games",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382e578144e25d53f95d2b145",
     "Album": "The Hunger Games: Sunrise on the Reaping - The Album",
     "Duration": "4:15",
@@ -1654,7 +1684,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Noah Kahan",
+        "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+      },
+      {
+        "Artist": "The Hunger Games",
+        "SpotifyURL": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+      }
+    ]
   },
   {
     "SongID": 1274845604,
@@ -1685,7 +1725,7 @@
     "SongID": 1274826329,
     "Position": 64,
     "Title": "I Can't Love You Anymore",
-    "Artist": "Ella Langley & Morgan Wallen",
+    "Artist": "Ella Langley, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c36bd5c2c1448ffc62ab546b",
     "Album": "I Can't Love You Anymore",
     "Duration": "3:48",
@@ -1704,7 +1744,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 13201,
@@ -1790,7 +1840,7 @@
   {
     "SongID": 128729,
     "Position": 68,
-    "Title": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
+    "Title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
     "Artist": "Bruce Springsteen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a68798b2ac41fde44823eb5",
     "Album": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
@@ -2023,7 +2073,7 @@
     "SongID": 605514,
     "Position": 77,
     "Title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "Artist": "The Pogues",
+    "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3f8a1298a361d28304377c9",
     "Album": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
     "Duration": "04:35",
@@ -2042,13 +2092,23 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Pogues",
+        "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+      },
+      {
+        "Artist": "Kirsty MacColl",
+        "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+      }
+    ]
   },
   {
     "SongID": 1038,
     "Position": 78,
-    "Title": "Cowgirls (feat. ERNEST)",
-    "Artist": "Morgan Wallen",
+    "Title": "Cowgirls",
+    "Artist": "Morgan Wallen, ERNEST",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c37a94d92b0a874ba2419ed7",
     "Album": "One Thing At A Time",
     "Duration": "3:01",
@@ -2067,7 +2127,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      },
+      {
+        "Artist": "ERNEST",
+        "SpotifyURL": "https://open.spotify.com/artist/4GGfAshSkqoxpZdoaHm7ky"
+      }
+    ]
   },
   {
     "SongID": 1274861102,
@@ -2146,8 +2216,8 @@
   {
     "SongID": 1274863166,
     "Position": 82,
-    "Title": "Solar Eclipse",
-    "Artist": "Drake & Don Toliver",
+    "Title": "Solar Eclipse (feat. Don Toliver)",
+    "Artist": "Drake, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
     "Album": "HABIBTI (FOMO)",
     "Duration": "3:38",
@@ -2258,7 +2328,7 @@
     "SongID": 1274848083,
     "Position": 86,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -2277,7 +2347,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1550,
@@ -2332,8 +2416,8 @@
   {
     "SongID": 108652,
     "Position": 89,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -2352,7 +2436,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 444,
@@ -2715,7 +2809,7 @@
   {
     "SongID": 1274867100,
     "Position": 104,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -2798,7 +2892,7 @@
     "SongID": 123842,
     "Position": 107,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -2817,7 +2911,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 804332,
@@ -2898,7 +3002,7 @@
     "SongID": 1274814936,
     "Position": 111,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -2917,7 +3021,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 1274800505,
@@ -3023,7 +3137,7 @@
     "SongID": 1226469,
     "Position": 116,
     "Title": "No Broke Boys",
-    "Artist": "Disco Lines & Tinashe",
+    "Artist": "Disco Lines, Tinashe",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27369aa159daad3e671c749f4c5",
     "Album": "No Broke Boys",
     "Duration": "02:43",
@@ -3042,7 +3156,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Disco Lines",
+        "SpotifyURL": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z"
+      },
+      {
+        "Artist": "Tinashe",
+        "SpotifyURL": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
+      }
+    ]
   },
   {
     "SongID": 1164645,
@@ -3412,7 +3536,7 @@
     "SongID": 501331,
     "Position": 131,
     "Title": "I Remember Everything (feat. Kacey Musgraves)",
-    "Artist": "Zach Bryan",
+    "Artist": "Zach Bryan, Kacey Musgraves",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733bd1de7368f5f1efd1d787b3",
     "Album": "Zach Bryan",
     "Duration": "3:47",
@@ -3431,7 +3555,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Kacey Musgraves",
+        "SpotifyURL": "https://open.spotify.com/artist/70kkdajctXSbqSMJbQO424"
+      }
+    ]
   },
   {
     "SongID": 540575,
@@ -3461,8 +3595,8 @@
   {
     "SongID": 1274859351,
     "Position": 133,
-    "Title": "Jaded",
-    "Artist": "Koe Wetzel & Ella Langley",
+    "Title": "Jaded (feat. Ella Langley)",
+    "Artist": "Koe Wetzel, Ella Langley",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adc10aa4274224af9a0e76c6",
     "Album": "Jaded (feat. Ella Langley)",
     "Duration": "3:05",
@@ -3481,13 +3615,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Koe Wetzel",
+        "SpotifyURL": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ"
+      },
+      {
+        "Artist": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      }
+    ]
   },
   {
     "SongID": 1274857682,
     "Position": 134,
     "Title": "Ashke",
-    "Artist": "Karan Aujla & MXRCI",
+    "Artist": "Karan Aujla, Mxrci",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273853b24d260cd34f67071f00a",
     "Album": "AUJLA SZN 1",
     "Duration": "3:37",
@@ -3506,7 +3650,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Karan Aujla",
+        "SpotifyURL": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
+      },
+      {
+        "Artist": "Mxrci",
+        "SpotifyURL": "https://open.spotify.com/artist/5Us2dsq4VHlfLbKOrskg7K"
+      }
+    ]
   },
   {
     "SongID": 1143,
@@ -3686,7 +3840,7 @@
   {
     "SongID": 1274844010,
     "Position": 142,
-    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
+    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
     "Album": "I Knew It, I Knew You",
@@ -3921,7 +4075,7 @@
     "SongID": 104417,
     "Position": 151,
     "Title": "Sexy Bitch (feat. Akon)",
-    "Artist": "David Guetta",
+    "Artist": "David Guetta, Akon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca77cb7e6f1951d5ab61a8e",
     "Album": "Le migliori canzoni per viaggiare",
     "Duration": "03:15",
@@ -3940,7 +4094,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Akon",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV"
+      }
+    ]
   },
   {
     "SongID": 1227648,
@@ -4120,8 +4284,8 @@
   {
     "SongID": 1286784,
     "Position": 159,
-    "Title": "you look like you love me",
-    "Artist": "Ella Langley & Riley Green",
+    "Title": "you look like you love me (feat. Riley Green)",
+    "Artist": "Ella Langley, Riley Green",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf0d0343d350f57d265484e0",
     "Album": "hungover",
     "Duration": "03:44",
@@ -4140,7 +4304,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      },
+      {
+        "Artist": "Riley Green",
+        "SpotifyURL": "https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb"
+      }
+    ]
   },
   {
     "SongID": 210,
@@ -4268,7 +4442,7 @@
   {
     "SongID": 672,
     "Position": 165,
-    "Title": "Sex On Fire",
+    "Title": "Sex on Fire",
     "Artist": "Kings of Leon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732519d01c0cca06f134eeadd8",
     "Album": "Only By The Night",
@@ -4293,8 +4467,8 @@
   {
     "SongID": 1274800355,
     "Position": 166,
-    "Title": "Too Good (feat. Rihanna)",
-    "Artist": "Drake",
+    "Title": "Too Good",
+    "Artist": "Drake, Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739416ed64daf84936d89e671c",
     "Album": "Views",
     "Duration": "4:23",
@@ -4313,13 +4487,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      }
+    ]
   },
   {
     "SongID": 1284108,
     "Position": 167,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -4516,7 +4700,7 @@
   {
     "SongID": 1228160,
     "Position": 174,
-    "Title": "Have You Ever Seen the Rain?",
+    "Title": "Have You Ever Seen The Rain",
     "Artist": "Creedence Clearwater Revival",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351f311c2fb06ad2789e3ff91",
     "Album": "Pendulum (Expanded Edition)",
@@ -4542,7 +4726,7 @@
     "SongID": 619631,
     "Position": 175,
     "Title": "Indigo (feat. Avery Anna)",
-    "Artist": "Sam Barber",
+    "Artist": "Sam Barber, Avery Anna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273294c76aa576e98529e4a3bb2",
     "Album": "Restless Mind",
     "Duration": "4:46",
@@ -4561,7 +4745,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sam Barber",
+        "SpotifyURL": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a"
+      },
+      {
+        "Artist": "Avery Anna",
+        "SpotifyURL": "https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D"
+      }
+    ]
   },
   {
     "SongID": 1291145,
@@ -4640,8 +4834,8 @@
   {
     "SongID": 544587,
     "Position": 179,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -4660,7 +4854,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 157225,
@@ -4873,8 +5077,8 @@
   {
     "SongID": 1274837604,
     "Position": 188,
-    "Title": "Ran To Atlanta",
-    "Artist": "Drake, Future & Molly Santana",
+    "Title": "Ran To Atlanta (feat. Future & Molly Santana)",
+    "Artist": "Drake, Future, Molly Santana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738e76f09489ebfa31ac920f08",
     "Album": "ICEMAN",
     "Duration": "4:07",
@@ -4893,7 +5097,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Molly Santana",
+        "SpotifyURL": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+      }
+    ]
   },
   {
     "SongID": 3144,
@@ -5122,8 +5340,8 @@
   {
     "SongID": 1274800353,
     "Position": 198,
-    "Title": "Hold On, We're Going Home (feat. Majid Jordan)",
-    "Artist": "Drake",
+    "Title": "Hold On, We're Going Home",
+    "Artist": "Drake, Majid Jordan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adfb5909ec66db5fbb4d06c8",
     "Album": "Nothing Was The Same (Deluxe)",
     "Duration": "3:47",
@@ -5142,7 +5360,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Majid Jordan",
+        "SpotifyURL": "https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk"
+      }
+    ]
   },
   {
     "SongID": 544081,

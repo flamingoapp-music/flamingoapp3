@@ -89,7 +89,7 @@
     "SongID": 1274870508,
     "Position": 4,
     "Title": "Quien Dice",
-    "Artist": "La Juntada De Los Artistas",
+    "Artist": "La Juntada De Los Artistas, El Lauti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379a701bb3f4ca60bc2b991fe",
     "Album": "EL ALBAÑIL CUMBIERO (El Lauti) / Enganchado En Vivo en LA JUNTADA DE LOS ARTISTAS 2",
     "Duration": "2:30",
@@ -109,13 +109,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "La Juntada De Los Artistas",
+        "SpotifyURL": "https://open.spotify.com/artist/7i3bAOrxjMPncmyUHRvMvN"
+      },
+      {
+        "Artist": "El Lauti",
+        "SpotifyURL": "https://open.spotify.com/artist/5mLpWP9gHfet60QwUS1Yvc"
+      }
+    ]
   },
   {
     "SongID": 1274856083,
     "Position": 5,
     "Title": "BACKROOMS",
-    "Artist": "Fede Vigevani",
+    "Artist": "Fede Vigevani, Club Misterio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f47ced39a72d813903c589b",
     "Album": "BACKROOMS",
     "Duration": "3:20",
@@ -135,7 +145,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Fede Vigevani",
+        "SpotifyURL": "https://open.spotify.com/artist/3CuloJ8QY3IiCwna8Q6SOr"
+      },
+      {
+        "Artist": "Club Misterio",
+        "SpotifyURL": "https://open.spotify.com/artist/3SF7RBtiLSJAfILCDDerO6"
+      }
+    ]
   },
   {
     "SongID": 1274857686,
@@ -167,7 +187,7 @@
     "SongID": 1274848083,
     "Position": 7,
     "Title": "BbY WOW",
-    "Artist": "KAROL G",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -187,13 +207,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1295650,
     "Position": 8,
-    "Title": "Cuando No Era Cantante (Remix)",
-    "Artist": "El Bogueto",
+    "Title": "Cuando No Era Cantante - Remix",
+    "Artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273709825b6fdd738afbd11dafd",
     "Album": "\"EMHDM\"",
     "Duration": "03:03",
@@ -214,7 +248,25 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "El Bogueto",
+        "SpotifyURL": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      },
+      {
+        "Artist": "Yung Beef",
+        "SpotifyURL": "https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -306,7 +358,7 @@
     "SongID": 1274857690,
     "Position": 12,
     "Title": "JUANO DSKT | DJ TAO Sessions #33",
-    "Artist": "DJ Tao",
+    "Artist": "DJ Tao, JUANO DSKT",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c2eaf499f40782944d538dd9",
     "Album": "JUANO DSKT | DJ TAO Sessions #33",
     "Duration": "2:02",
@@ -326,7 +378,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Tao",
+        "SpotifyURL": "https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU"
+      },
+      {
+        "Artist": "JUANO DSKT",
+        "SpotifyURL": "https://open.spotify.com/artist/5Oid3U6vpAXrJCHhfzJG5W"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -366,7 +428,7 @@
     "SongID": 1259826,
     "Position": 14,
     "Title": "Tu jardín con enanitos",
-    "Artist": "ROZE OFICIAL",
+    "Artist": "Roze Oficial, Max Carra, Valen, RAMKY EN LOS CONTROLES",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad7715e073fe028196db2047",
     "Album": "Tu jardín con enanitos",
     "Duration": "02:55",
@@ -386,13 +448,31 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Roze Oficial",
+        "SpotifyURL": "https://open.spotify.com/artist/2Hxu0Wmd7FUm0euCVInVrN"
+      },
+      {
+        "Artist": "Max Carra",
+        "SpotifyURL": "https://open.spotify.com/artist/483P9cJ9pdCoc08XvNunPL"
+      },
+      {
+        "Artist": "Valen",
+        "SpotifyURL": "https://open.spotify.com/artist/4OpKA1Qx8VYnSmrhKQ4zJz"
+      },
+      {
+        "Artist": "RAMKY EN LOS CONTROLES",
+        "SpotifyURL": "https://open.spotify.com/artist/6jXFmaC0CvsIRSzxapsnNd"
+      }
+    ]
   },
   {
     "SongID": 972915,
     "Position": 15,
     "Title": "Estaba Aquí Pensando",
-    "Artist": "La Repandilla",
+    "Artist": "La Repandilla, Aneley",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbdec2c7ccd31b366e88151e",
     "Album": "Estaba Aquí Pensando",
     "Duration": "02:44",
@@ -412,12 +492,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "La Repandilla",
+        "SpotifyURL": "https://open.spotify.com/artist/4TeM4orWQq9H1Wj2intCub"
+      },
+      {
+        "Artist": "Aneley",
+        "SpotifyURL": "https://open.spotify.com/artist/0fwYg36a0rtDscNA60ULVQ"
+      }
+    ]
   },
   {
     "SongID": 1286506,
     "Position": 16,
-    "Title": "Quédate / Soy Favela / Lo que hay x aqui (En Vivo)",
+    "Title": "Quédate / Soy Favela / Lo que hay x aqui - En Vivo",
     "Artist": "Q' Lokura",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0450b8b7dc9bdff5ff300f5",
     "Album": "Quédate / Soy Favela / Lo que hay x aqui (En Vivo)",

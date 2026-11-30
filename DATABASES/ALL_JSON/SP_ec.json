@@ -1375,7 +1375,7 @@
   {
     "SongID": 123544,
     "Position": 40,
-    "Title": "El Telefono",
+    "Title": "El Teléfono",
     "Artist": "Héctor \"El Father\", Wisin & Yandel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d48062765f4871ca6a2917e1",
     "Album": "The Bad Boy",
@@ -2507,7 +2507,7 @@
     "SongID": 1274857082,
     "Position": 73,
     "Title": "Hagalo",
-    "Artist": "Køddy G, Frvnz_la_F, Pty Audio, COLVISION COMPANY",
+    "Artist": "Køddy G, COLVISION COMPANY, Pty Audio, Frvnz_la_F",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d6b8c720acbaa01335f9951",
     "Album": "Hagalo",
     "Duration": "2:36",
@@ -2534,7 +2534,25 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Køddy G",
+        "SpotifyURL": "https://open.spotify.com/artist/4N1uqOIvymj2CbBSH33cks"
+      },
+      {
+        "Artist": "COLVISION COMPANY",
+        "SpotifyURL": "https://open.spotify.com/artist/2Tezebe9huIrSi15tUM6gE"
+      },
+      {
+        "Artist": "Pty Audio",
+        "SpotifyURL": "https://open.spotify.com/artist/6DkH4Ke70caDBhPODwoL7p"
+      },
+      {
+        "Artist": "Frvnz_la_F",
+        "SpotifyURL": "https://open.spotify.com/artist/0kSMX4Vqm3seoW1nxD8efk"
+      }
+    ]
   },
   {
     "SongID": 3996,
@@ -2738,7 +2756,7 @@
   {
     "SongID": 90635,
     "Position": 80,
-    "Title": "Salio El Sol",
+    "Title": "Salió El Sol",
     "Artist": "Don Omar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cca40647f8b57382231a94e",
     "Album": "King Of Kings",
@@ -3314,7 +3332,7 @@
   {
     "SongID": 1252424,
     "Position": 97,
-    "Title": "YOGURCITO REMIX",
+    "Title": "YOGURCITO REMIX (feat. Kris R., ROA)",
     "Artist": "Blessd, Anuel AA, Yan Block, Luar La L, Kris R., ROA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c0a3b32051a3ca160de361a",
     "Album": "YOGURCITO REMIX (feat. Kris R., ROA)",
@@ -3681,7 +3699,7 @@
   {
     "SongID": 135590,
     "Position": 107,
-    "Title": "Odio",
+    "Title": "Odio (feat. Drake)",
     "Artist": "Romeo Santos, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
     "Album": "Fórmula, Vol. 2 (Deluxe Edition)",
@@ -4777,7 +4795,7 @@
   {
     "SongID": 2617,
     "Position": 140,
-    "Title": "Solos",
+    "Title": "Solos (feat. Plan B)",
     "Artist": "Tony Dize, Plan B",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386f54c23950987a4bd0eba02",
     "Album": "La Melodia de la Calle (Remastered)",
@@ -5177,7 +5195,7 @@
     "SongID": 601570,
     "Position": 152,
     "Title": "DEPORTIVO",
-    "Artist": "Blessd, Anuel AA",
+    "Artist": "Blessd, Anuel AA, Ovy On The Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fc4d086e44711d271d75d45",
     "Album": "DEPORTIVO",
     "Duration": "3:38",
@@ -5203,7 +5221,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Blessd",
+        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Ovy On The Drums",
+        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+      }
+    ]
   },
   {
     "SongID": 8679,
@@ -5376,7 +5408,7 @@
     "SongID": 1162862,
     "Position": 158,
     "Title": "Ayer Y Hoy",
-    "Artist": "La Combinación Vallenata, Jean Carlos Centeno",
+    "Artist": "La Combinación Vallenata, Jean Carlos Centeno, Iván Calderón",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735ae07ee84f17aa53f2e5f5f7",
     "Album": "La Combinación Vallenata Vol.7",
     "Duration": "5:05",
@@ -5411,8 +5443,11 @@
       },
       {
         "Artist": "Jean Carlos Centeno",
-        "SpotifyURL": "https://open.spotify.com/artist/2w1UJL5kYJJkvjo71fQjOB",
-        "ArtistID": 26838
+        "SpotifyURL": "https://open.spotify.com/artist/2w1UJL5kYJJkvjo71fQjOB"
+      },
+      {
+        "Artist": "Iván Calderón",
+        "SpotifyURL": "https://open.spotify.com/artist/7nQZUpVqCQNmNKmqkzP0Li"
       }
     ]
   },
@@ -5486,7 +5521,7 @@
   {
     "SongID": 3587,
     "Position": 161,
-    "Title": "Cuatro Babys",
+    "Title": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
     "Artist": "Maluma, Trap Capos, Noriel, Bryant Myers, Juhn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aaa796c11497e3e61bdcff0",
     "Album": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
@@ -5586,7 +5621,7 @@
     "SongID": 358,
     "Position": 164,
     "Title": "Rara Vez",
-    "Artist": "Taiu, Milo j",
+    "Artist": "Milo j, Taiu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273591c9792502c7e80778de64b",
     "Album": "Rara Vez",
     "Duration": "2:08",
@@ -5613,7 +5648,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Milo j",
+        "SpotifyURL": "https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3"
+      },
+      {
+        "Artist": "Taiu",
+        "SpotifyURL": "https://open.spotify.com/artist/5szJHKg5xeUlQ9pTqzdpic"
+      }
+    ]
   },
   {
     "SongID": 1274856782,
@@ -6615,7 +6660,7 @@
     "SongID": 245731,
     "Position": 194,
     "Title": "Quizas - Remix",
-    "Artist": "Tony Dize, Ken-Y",
+    "Artist": "Tony Dize, Ken-Y, Marioso",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731edf9fa9a7cf927163dac012",
     "Album": "Los Vaqueros Wild Wild Mixes",
     "Duration": "4:00",
@@ -6643,7 +6688,21 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tony Dize",
+        "SpotifyURL": "https://open.spotify.com/artist/3LKXWvXFWrkwUzJWxzwVpW"
+      },
+      {
+        "Artist": "Ken-Y",
+        "SpotifyURL": "https://open.spotify.com/artist/4DYFVNKZ1uixa6SQTvzQwJ"
+      },
+      {
+        "Artist": "Marioso",
+        "SpotifyURL": "https://open.spotify.com/artist/3vK6vMiSDE0xwZXm1Z2bRz"
+      }
+    ]
   },
   {
     "SongID": 1250503,

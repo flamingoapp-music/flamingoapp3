@@ -71,7 +71,7 @@
     "SongID": 234058,
     "Position": 3,
     "Title": "しわあわせ",
-    "Artist": "VAUNDY",
+    "Artist": "Vaundy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738d88fae79a837318aadcc056",
     "Album": "replica",
     "Duration": "04:33",
@@ -90,7 +90,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vaundy",
+        "SpotifyURL": "https://open.spotify.com/artist/2IUl3m1H1EQ7QfNbNWvgru"
+      }
+    ]
   },
   {
     "SongID": 1274870489,
@@ -157,8 +163,8 @@
   {
     "SongID": 1274859400,
     "Position": 6,
-    "Title": "For Okinawa (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-    "Artist": "YAO",
+    "Title": "FOR OKINAWA (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+    "Artist": "YAO, Awich, CHICO CARLITO, ONE OK ROCK, Paledusk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bf3f7fe13d5ec98076f1a7a9",
     "Album": "FOR OKINAWA (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
     "Duration": "3:54",
@@ -177,7 +183,29 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "YAO",
+        "SpotifyURL": "https://open.spotify.com/artist/2hYEEgRuJ4XS4B8y7E75TO"
+      },
+      {
+        "Artist": "Awich",
+        "SpotifyURL": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
+      },
+      {
+        "Artist": "CHICO CARLITO",
+        "SpotifyURL": "https://open.spotify.com/artist/074tUrKhXVuH4s5Mfg0zWz"
+      },
+      {
+        "Artist": "ONE OK ROCK",
+        "SpotifyURL": "https://open.spotify.com/artist/7k73EtZwoPs516ZxE72KsO"
+      },
+      {
+        "Artist": "Paledusk",
+        "SpotifyURL": "https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa"
+      }
+    ]
   },
   {
     "SongID": 1274849492,
@@ -381,7 +409,7 @@
   {
     "SongID": 5480,
     "Position": 14,
-    "Title": "Happy Birthday",
+    "Title": "HAPPY BIRTHDAY",
     "Artist": "back number",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ce51ffc5c742ed217779cb9d",
     "Album": "MAGIC",
@@ -474,8 +502,8 @@
   {
     "SongID": 1274829479,
     "Position": 17,
-    "Title": "Bpm (feat. KREVA)",
-    "Artist": "Kvi Baba",
+    "Title": "BPM (feat. KREVA)",
+    "Artist": "Kvi Baba, KREVA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739286790d7686db6b1a44cff1",
     "Album": "BPM (feat. KREVA)",
     "Duration": "2:53",
@@ -494,7 +522,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kvi Baba",
+        "SpotifyURL": "https://open.spotify.com/artist/5VxQzcVrakID2E4UxaDPNs"
+      },
+      {
+        "Artist": "KREVA",
+        "SpotifyURL": "https://open.spotify.com/artist/6lAinPkC2U1Huibu6Vfr9R"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -843,8 +881,8 @@
   {
     "SongID": 1274803150,
     "Position": 30,
-    "Title": "Tenbyouno Uta (feat. Sonoko Inoue)",
-    "Artist": "Mrs. GREEN APPLE",
+    "Title": "Tenbyouno Uta",
+    "Artist": "Mrs. GREEN APPLE, Sonoko Inoue",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273948a307d73d468ddb539a705",
     "Album": "Tunes That Stick Vol 18",
     "Duration": "5:07",
@@ -863,7 +901,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mrs. GREEN APPLE",
+        "SpotifyURL": "https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9"
+      },
+      {
+        "Artist": "Sonoko Inoue",
+        "SpotifyURL": "https://open.spotify.com/artist/71hQB5jxdNiHk5gzZRhicQ"
+      }
+    ]
   },
   {
     "SongID": 1274833612,
@@ -950,7 +998,7 @@
     "SongID": 1274861387,
     "Position": 34,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -972,12 +1020,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -1282,7 +1330,7 @@
     "SongID": 3263,
     "Position": 45,
     "Title": "怪獣の花唄",
-    "Artist": "VAUNDY",
+    "Artist": "Vaundy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736da83ea7813b3b8d1bd22a87",
     "Album": "strobo",
     "Duration": "03:44",
@@ -1301,7 +1349,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vaundy",
+        "SpotifyURL": "https://open.spotify.com/artist/2IUl3m1H1EQ7QfNbNWvgru"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1419,7 +1473,7 @@
     "SongID": 1274849685,
     "Position": 50,
     "Title": "I Got Your Back",
-    "Artist": "ILLIT & HANA",
+    "Artist": "ILLIT, HANA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c54aa6a97c499f2d85449c7e",
     "Album": "I Got Your Back",
     "Duration": "2:22",
@@ -1438,7 +1492,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ILLIT",
+        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+      },
+      {
+        "Artist": "HANA",
+        "SpotifyURL": "https://open.spotify.com/artist/7fmXV2O48buswss04YetaN"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2143,7 +2207,7 @@
     "SongID": 164882,
     "Position": 76,
     "Title": "Never Grow Up",
-    "Artist": "Chanmina",
+    "Artist": "CHANMINA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366c40b99a73fab7a12ceb7a8",
     "Album": "Never Grow Up",
     "Duration": "03:16",
@@ -2162,7 +2226,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CHANMINA",
+        "SpotifyURL": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
+      }
+    ]
   },
   {
     "SongID": 1274862097,
@@ -2557,7 +2627,7 @@
     "SongID": 1274274,
     "Position": 91,
     "Title": "JANE DOE",
-    "Artist": "Kenshi Yonezu & Hikaru Utada",
+    "Artist": "Kenshi Yonezu, Hikaru Utada",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738131aa99fb87ff0e9c511851",
     "Album": "JANE DOE",
     "Duration": "03:55",
@@ -2576,13 +2646,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kenshi Yonezu",
+        "SpotifyURL": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+      },
+      {
+        "Artist": "Hikaru Utada",
+        "SpotifyURL": "https://open.spotify.com/artist/7lbSsjYACZHn1MSDXPxNF2"
+      }
+    ]
   },
   {
     "SongID": 1274724,
     "Position": 92,
-    "Title": "Sad Song",
-    "Artist": "Chanmina",
+    "Title": "SAD SONG",
+    "Artist": "CHANMINA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366c40b99a73fab7a12ceb7a8",
     "Album": "Never Grow Up",
     "Duration": "03:37",
@@ -2601,7 +2681,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CHANMINA",
+        "SpotifyURL": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
+      }
+    ]
   },
   {
     "SongID": 1228494,
@@ -2939,7 +3025,7 @@
   {
     "SongID": 44547,
     "Position": 106,
-    "Title": "Start",
+    "Title": "StaRt",
     "Artist": "Mrs. GREEN APPLE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731968c2c9f1e6dd70f8ec715b",
     "Album": "Variety",
@@ -2964,7 +3050,7 @@
   {
     "SongID": 154047,
     "Position": 107,
-    "Title": "I Love...",
+    "Title": "I LOVE...",
     "Artist": "OFFICIAL HIGE DANDISM",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbf9d502f3ce4a15b3c43f7a",
     "Album": "Editorial",
@@ -3052,7 +3138,7 @@
     "SongID": 1274799735,
     "Position": 110,
     "Title": "Harenchi",
-    "Artist": "Chanmina",
+    "Artist": "CHANMINA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b6274d484c9ea468882ada0d",
     "Album": "Harenchi",
     "Duration": "03:18",
@@ -3071,7 +3157,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CHANMINA",
+        "SpotifyURL": "https://open.spotify.com/artist/2vjeuQwzSP5ErC1S41gONX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3373,7 +3465,7 @@
   {
     "SongID": 164860,
     "Position": 122,
-    "Title": "Hanabi",
+    "Title": "HANABI",
     "Artist": "Mr.Children",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323ace4cae499c056f055a7de",
     "Album": "SUPERMARKET FANTASY",
@@ -3600,7 +3692,7 @@
   {
     "SongID": 164909,
     "Position": 131,
-    "Title": "Love so Sweet",
+    "Title": "Love so sweet",
     "Artist": "ARASHI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273678947aeda2dc2b7aa22b8a7",
     "Album": "Time",
@@ -3747,7 +3839,7 @@
     "SongID": 1274804340,
     "Position": 137,
     "Title": "Itsuka",
-    "Artist": "SAUCY DOG",
+    "Artist": "Saucy Dog",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a78d1ec6ed9fedac2301af7b",
     "Album": "Country Road",
     "Duration": "04:34",
@@ -3766,7 +3858,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saucy Dog",
+        "SpotifyURL": "https://open.spotify.com/artist/4WqXqPmUuenMIr4QaFrZXN"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3990,7 +4088,7 @@
     "SongID": 1274804339,
     "Position": 147,
     "Title": "Cinderella Boy",
-    "Artist": "SAUCY DOG",
+    "Artist": "Saucy Dog",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739efb3f62b3d4862c7bd5d6a1",
     "Album": "Lazy Sunday",
     "Duration": "03:54",
@@ -4009,7 +4107,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saucy Dog",
+        "SpotifyURL": "https://open.spotify.com/artist/4WqXqPmUuenMIr4QaFrZXN"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5025,7 +5129,7 @@
     "SongID": 1274805277,
     "Position": 188,
     "Title": "wasurerumaeni",
-    "Artist": "VAUNDY",
+    "Artist": "Vaundy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323d715e2efe88a09200117eb",
     "Album": "wasurerumaeni",
     "Duration": "04:02",
@@ -5044,13 +5148,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vaundy",
+        "SpotifyURL": "https://open.spotify.com/artist/2IUl3m1H1EQ7QfNbNWvgru"
+      }
+    ]
   },
   {
     "SongID": 108652,
     "Position": 189,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -5069,7 +5179,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5098,7 +5218,7 @@
   {
     "SongID": 164852,
     "Position": 191,
-    "Title": "Walking with You",
+    "Title": "Walking with you",
     "Artist": "Novelbright",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e984d27d0de318dc56f123d4",
     "Album": "SKYWALK",

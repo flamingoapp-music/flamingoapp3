@@ -3,7 +3,7 @@
     "SongID": 1274849012,
     "Position": 1,
     "Title": "Vancleef Pt 2",
-    "Artist": "Malie Donn",
+    "Artist": "Malie Donn, Dan Sky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380e55864fe42c5529ae70fe4",
     "Album": "Vancleef Pt 2",
     "Duration": "3:08",
@@ -22,13 +22,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      },
+      {
+        "Artist": "Dan Sky",
+        "SpotifyURL": "https://open.spotify.com/artist/4DsmfqYKFmW8CUlSq5esbR"
+      }
+    ]
   },
   {
     "SongID": 1274843472,
     "Position": 2,
     "Title": "Van Cleef",
-    "Artist": "Malie Donn",
+    "Artist": "Malie Donn, Attomatic",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302d43ebec5b2e6acea0dc4f3",
     "Album": "Van Cleef",
     "Duration": "2:21",
@@ -47,7 +57,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      },
+      {
+        "Artist": "Attomatic",
+        "SpotifyURL": "https://open.spotify.com/artist/5QkYxKkEofNkQc82SgamSb"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -352,7 +372,7 @@
     "SongID": 1274857142,
     "Position": 13,
     "Title": "Bad Juveniles",
-    "Artist": "Kman 6ixx, Medz Boss & Dj Big Skipp",
+    "Artist": "Kman 6ixx, Medz Boss, DJ BIG SKIPP",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734fc612ab3218a32f777419d4",
     "Album": "Bad Juveniles",
     "Duration": "2:37",
@@ -371,13 +391,27 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kman 6ixx",
+        "SpotifyURL": "https://open.spotify.com/artist/5np2XqLanbxQzpEVFG0big"
+      },
+      {
+        "Artist": "Medz Boss",
+        "SpotifyURL": "https://open.spotify.com/artist/6QJrx4J9XqIxXUBhacoJHC"
+      },
+      {
+        "Artist": "DJ BIG SKIPP",
+        "SpotifyURL": "https://open.spotify.com/artist/7D4DpilHTuRqwt9A8nEVLF"
+      }
+    ]
   },
   {
     "SongID": 1274801038,
     "Position": 14,
-    "Title": "TELL ME (feat. thaWizZarD)",
-    "Artist": "Gwada G",
+    "Title": "TELL ME",
+    "Artist": "Gwada G, Thawizzard",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27391fe3afad776929c957beca6",
     "Album": "TELL ME",
     "Duration": "03:42",
@@ -396,13 +430,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gwada G",
+        "SpotifyURL": "https://open.spotify.com/artist/1UWLxQ7yzer5Kf8MUCbdqg"
+      },
+      {
+        "Artist": "Thawizzard",
+        "SpotifyURL": "https://open.spotify.com/artist/0r3KKeGSSjX63ZNPT2sGYN"
+      }
+    ]
   },
   {
     "SongID": 1274859117,
     "Position": 15,
     "Title": "Heaven Baby (feat. ZAYN)",
-    "Artist": "Ayra Starr",
+    "Artist": "Ayra Starr, ZAYN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32",
     "Album": "Starrgirl",
     "Duration": "2:38",
@@ -421,13 +465,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "ZAYN",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81"
+      }
+    ]
   },
   {
     "SongID": 1274800821,
     "Position": 16,
-    "Title": "Death Do Us Part",
-    "Artist": "Fridayy & Mariah the Scientist",
+    "Title": "Death Do Us Part (feat. Mariah The Scientist)",
+    "Artist": "Fridayy, Mariah the Scientist",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27310837ac91d704a52fef57623",
     "Album": "Everybody Got Somebody",
     "Duration": "03:25",
@@ -446,7 +500,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fridayy",
+        "SpotifyURL": "https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i"
+      },
+      {
+        "Artist": "Mariah the Scientist",
+        "SpotifyURL": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
+      }
+    ]
   },
   {
     "SongID": 1274802623,
@@ -667,7 +731,7 @@
     "SongID": 1274803791,
     "Position": 25,
     "Title": "TWIST & TURN (feat. Drake & PARTYNEXTDOOR)",
-    "Artist": "Popcaan",
+    "Artist": "Popcaan, Drake, PARTYNEXTDOOR",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0891fd9b9c83a974645c467",
     "Album": "FIXTAPE",
     "Duration": "04:19",
@@ -686,7 +750,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Popcaan",
+        "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "PARTYNEXTDOOR",
+        "SpotifyURL": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
+      }
+    ]
   },
   {
     "SongID": 1274809909,
@@ -716,8 +794,8 @@
   {
     "SongID": 1274858245,
     "Position": 27,
-    "Title": "Up To / Miss Jude Daliway possi (feat. Gwada G & Trixx) [Live]",
-    "Artist": "DJ Taffy",
+    "Title": "Up To / Miss Jude Daliway possi - Live",
+    "Artist": "DJ Taffy, Gwada G, Trixx",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730da7ae4c340fcbc90897c977",
     "Album": "Up To / Miss Jude Daliway possi (Live)",
     "Duration": "14:39",
@@ -737,13 +815,27 @@
     "VersionType": "live",
     "VersionText": "live",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Taffy",
+        "SpotifyURL": "https://open.spotify.com/artist/6IJHtxtr6RHOjCU5cniDCH"
+      },
+      {
+        "Artist": "Gwada G",
+        "SpotifyURL": "https://open.spotify.com/artist/15W8F1B3t03VEsEAzGiUp5"
+      },
+      {
+        "Artist": "Trixx",
+        "SpotifyURL": "https://open.spotify.com/artist/1S3z9tBxNqi70Ag1zz6qSv"
+      }
+    ]
   },
   {
     "SongID": 1274805242,
     "Position": 28,
     "Title": "Passenger Princess",
-    "Artist": "Valiant & Rvssian",
+    "Artist": "Valiant, Rvssian",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b6325a08a40992b48977272",
     "Album": "Passenger Princess",
     "Duration": "02:30",
@@ -762,7 +854,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Valiant",
+        "SpotifyURL": "https://open.spotify.com/artist/7dvG18F378r7HRxmiHn3ti"
+      },
+      {
+        "Artist": "Rvssian",
+        "SpotifyURL": "https://open.spotify.com/artist/1fctva4kpRbg2k3v7kwRuS"
+      }
+    ]
   },
   {
     "SongID": 1274805235,
@@ -793,7 +895,7 @@
     "SongID": 1274848782,
     "Position": 30,
     "Title": "Queen B",
-    "Artist": "NHANCE",
+    "Artist": "Nhance, Top scheme",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c3beb04350e773673b3c9a5",
     "Album": "Queen B",
     "Duration": "2:55",
@@ -812,7 +914,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nhance",
+        "SpotifyURL": "https://open.spotify.com/artist/73euxnxC7cjb8Xy1cMzcsb"
+      },
+      {
+        "Artist": "Top scheme",
+        "SpotifyURL": "https://open.spotify.com/artist/160czkUF6hsQuEvCgRtsHq"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -842,7 +954,7 @@
     "SongID": 1274855142,
     "Position": 32,
     "Title": "Fi the Streets",
-    "Artist": "Chronic Law",
+    "Artist": "Chronic Law, Notnice, Shane Creative",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273799d59ee6fb3417f48dea7ed",
     "Album": "Fi the Streets",
     "Duration": "2:34",
@@ -861,7 +973,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Chronic Law",
+        "SpotifyURL": "https://open.spotify.com/artist/3zorWCDx017sz4UYP2fC9w"
+      },
+      {
+        "Artist": "Notnice",
+        "SpotifyURL": "https://open.spotify.com/artist/3xE5Mbgql6pnTTaTifw8UX"
+      },
+      {
+        "Artist": "Shane Creative",
+        "SpotifyURL": "https://open.spotify.com/artist/6A5nTRn5PbijxOGcAECIB9"
+      }
+    ]
   },
   {
     "SongID": 1274827071,
@@ -892,7 +1018,7 @@
     "SongID": 1274836520,
     "Position": 34,
     "Title": "Show Off",
-    "Artist": "NHance",
+    "Artist": "Nhance",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27316f7bf35f48420da251049a1",
     "Album": "Romantic Monsta",
     "Duration": "3:35",
@@ -911,13 +1037,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nhance",
+        "SpotifyURL": "https://open.spotify.com/artist/73euxnxC7cjb8Xy1cMzcsb"
+      }
+    ]
   },
   {
     "SongID": 1274859313,
     "Position": 35,
-    "Title": "Honor Roll",
-    "Artist": "Masicka & Kraff Gad",
+    "Title": "Honor Roll (feat. Kraff Gad)",
+    "Artist": "Masicka, Kraff Gad",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273288d7c2a57134f2eaf4c049c",
     "Album": "Forever Reign",
     "Duration": "3:10",
@@ -936,7 +1068,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Masicka",
+        "SpotifyURL": "https://open.spotify.com/artist/2Gzy8TYJ5xrEMDyUjZuDsK"
+      },
+      {
+        "Artist": "Kraff Gad",
+        "SpotifyURL": "https://open.spotify.com/artist/4ULg9wVZKb01ORw7AIZBDR"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -999,7 +1141,7 @@
     "SongID": 1274798893,
     "Position": 38,
     "Title": "Side Chick",
-    "Artist": "ALKALINE",
+    "Artist": "Alkaline",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733bb3dc1264cd0d21fba9961e",
     "Album": "New Level Unlocked",
     "Duration": "03:37",
@@ -1018,7 +1160,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alkaline",
+        "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1082,7 +1230,7 @@
     "SongID": 1274848732,
     "Position": 41,
     "Title": "Komplete",
-    "Artist": "Coutain, Prince Swanny & Brooklyn Decent",
+    "Artist": "Coutain, Prince Swanny, Brooklyn Decent",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27385aff1a22b50d01f63c7a38d",
     "Album": "Komplete",
     "Duration": "2:41",
@@ -1101,7 +1249,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Coutain",
+        "SpotifyURL": "https://open.spotify.com/artist/1MdzISNKOYvAhoak5FBn2C"
+      },
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      },
+      {
+        "Artist": "Brooklyn Decent",
+        "SpotifyURL": "https://open.spotify.com/artist/0kUuFJFB1xoz0HZPnhsUkB"
+      }
+    ]
   },
   {
     "SongID": 1274802884,
@@ -1157,7 +1319,7 @@
     "SongID": 1274861743,
     "Position": 44,
     "Title": "Friends",
-    "Artist": "V'ghn",
+    "Artist": "V'ghn, Weekday",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735067491ba757d69aa18a9ae8",
     "Album": "Friends",
     "Duration": "2:30",
@@ -1176,7 +1338,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "V'ghn",
+        "SpotifyURL": "https://open.spotify.com/artist/4vJ5CUGTaAXPBNzT8dVWCG"
+      },
+      {
+        "Artist": "Weekday",
+        "SpotifyURL": "https://open.spotify.com/artist/2ZoRuY63B7fzl9HaKjlWoF"
+      }
+    ]
   },
   {
     "SongID": 1274803832,
@@ -1206,7 +1378,7 @@
   {
     "SongID": 1274803827,
     "Position": 46,
-    "Title": "Relentless Ztg",
+    "Title": "Relentless ZTG",
     "Artist": "Prince Swanny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731c34b7d0e236d3f9053c74ea",
     "Album": "Relentless ZTG",
@@ -1282,7 +1454,7 @@
     "SongID": 1274802689,
     "Position": 49,
     "Title": "Always n Forever (feat. Lil Baby)",
-    "Artist": "Mariah the Scientist",
+    "Artist": "Mariah the Scientist, Lil Baby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273002c8cbceb1df76904fae95d",
     "Album": "RY RY WORLD",
     "Duration": "03:17",
@@ -1301,7 +1473,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mariah the Scientist",
+        "SpotifyURL": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      }
+    ]
   },
   {
     "SongID": 1274805234,
@@ -1483,7 +1665,7 @@
     "SongID": 1249892,
     "Position": 57,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -1502,7 +1684,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1274803811,
@@ -1607,8 +1799,8 @@
   {
     "SongID": 1274800220,
     "Position": 62,
-    "Title": "Have What They Have (feat. Faithii)",
-    "Artist": "Dirty Dawg Pudaz",
+    "Title": "Have What They Have",
+    "Artist": "Dirty Dawg Pudaz, Faithii",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec82cdecfb61602f3df78986",
     "Album": "I Doh Hear You",
     "Duration": "03:27",
@@ -1627,7 +1819,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dirty Dawg Pudaz",
+        "SpotifyURL": "https://open.spotify.com/artist/4gkAVRfmsF4llrjt9rgUSA"
+      },
+      {
+        "Artist": "Faithii",
+        "SpotifyURL": "https://open.spotify.com/artist/65fzEv5QHZht9DZkeggk5l"
+      }
+    ]
   },
   {
     "SongID": 1274802077,
@@ -1733,7 +1935,7 @@
     "SongID": 1274812133,
     "Position": 67,
     "Title": "THE KINGSHILL FREEUP",
-    "Artist": "DJMJ × MV ON DE KEYS",
+    "Artist": "DJMJ, MV ON DE KEYS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b5821444035810f011c4b0",
     "Album": "THE KINGSHILL FREEUP",
     "Duration": "25:31",
@@ -1752,7 +1954,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJMJ",
+        "SpotifyURL": "https://open.spotify.com/artist/5AVbNzlcnLHgedkma4l2lP"
+      },
+      {
+        "Artist": "MV ON DE KEYS",
+        "SpotifyURL": "https://open.spotify.com/artist/4EBLZtfP4KmNHKUpZJxPST"
+      }
+    ]
   },
   {
     "SongID": 1274804908,
@@ -1783,7 +1995,7 @@
     "SongID": 1274798907,
     "Position": 69,
     "Title": "Fine Whine",
-    "Artist": "ALKALINE & Black Shadow",
+    "Artist": "Alkaline, Black Shadow",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb60605190e83d7541051b4f",
     "Album": "Fine Whine",
     "Duration": "2:56",
@@ -1802,13 +2014,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alkaline",
+        "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+      },
+      {
+        "Artist": "Black Shadow",
+        "SpotifyURL": "https://open.spotify.com/artist/2p9Ir76xCg114T9P67Hk1z"
+      }
+    ]
   },
   {
     "SongID": 1274799900,
     "Position": 70,
     "Title": "Wedding Band",
-    "Artist": "Coutain & Tano",
+    "Artist": "Coutain, Tano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735d4ff7b3462e7b5bed73527a",
     "Album": "Wedding Band",
     "Duration": "3:22",
@@ -1827,13 +2049,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Coutain",
+        "SpotifyURL": "https://open.spotify.com/artist/1MdzISNKOYvAhoak5FBn2C"
+      },
+      {
+        "Artist": "Tano",
+        "SpotifyURL": "https://open.spotify.com/artist/0e4gZp0pGSUYifNYGse8U1"
+      }
+    ]
   },
   {
     "SongID": 1274859236,
     "Position": 71,
     "Title": "Money Walk",
-    "Artist": "DJ Mac, Skippa & CrashDummy",
+    "Artist": "DJ MAC, Skippa, CrashDummy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273590ae8f5447aaf0d668bc351",
     "Album": "Money Walk",
     "Duration": "2:46",
@@ -1852,13 +2084,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ MAC",
+        "SpotifyURL": "https://open.spotify.com/artist/3EC3CDEkhHY70vYFBVasZc"
+      },
+      {
+        "Artist": "Skippa",
+        "SpotifyURL": "https://open.spotify.com/artist/5EWUPUksGg8Gslp0xz7zbv"
+      },
+      {
+        "Artist": "CrashDummy",
+        "SpotifyURL": "https://open.spotify.com/artist/0pyehJ4fIGvJMD8EXGLUAI"
+      }
+    ]
   },
   {
     "SongID": 1274804619,
     "Position": 72,
-    "Title": "Bad Everyday (feat. Prince Swanny)",
-    "Artist": "Skillibeng",
+    "Title": "Bad Everyday",
+    "Artist": "Skillibeng, Prince Swanny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ce92f10761e259a688ac4d71",
     "Album": "The Prodigy",
     "Duration": "03:33",
@@ -1877,13 +2123,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Skillibeng",
+        "SpotifyURL": "https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst"
+      },
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/4dB6cUWmDLT7rHsFRKMpVr"
+      }
+    ]
   },
   {
     "SongID": 1274799117,
     "Position": 73,
-    "Title": "8:00 PM (feat. Malie Donn)",
-    "Artist": "Armanii",
+    "Title": "8:00 PM",
+    "Artist": "Armanii, Malie Donn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355a7217a56aca7e8e5cd0ac4",
     "Album": "WIKID LUV",
     "Duration": "2:46",
@@ -1902,7 +2158,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Armanii",
+        "SpotifyURL": "https://open.spotify.com/artist/48ZXHIYtqeBiklzhu3lAey"
+      },
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 10163,
@@ -2008,7 +2274,7 @@
     "SongID": 1274800351,
     "Position": 78,
     "Title": "Wants and Needs (feat. Lil Baby)",
-    "Artist": "Drake",
+    "Artist": "Drake, Lil Baby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b20e4631fa15d3953528bbc",
     "Album": "Scary Hours 2",
     "Duration": "3:12",
@@ -2027,13 +2293,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      }
+    ]
   },
   {
     "SongID": 1274802775,
     "Position": 79,
-    "Title": "Pain (feat. Popcaan)",
-    "Artist": "Masicka",
+    "Title": "Pain",
+    "Artist": "Masicka, Popcaan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f6341df8adfe4e3f4440e9d4",
     "Album": "438",
     "Duration": "03:27",
@@ -2052,7 +2328,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Masicka",
+        "SpotifyURL": "https://open.spotify.com/artist/2Gzy8TYJ5xrEMDyUjZuDsK"
+      },
+      {
+        "Artist": "Popcaan",
+        "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+      }
+    ]
   },
   {
     "SongID": 1274802764,
@@ -2107,8 +2393,8 @@
   {
     "SongID": 1274801037,
     "Position": 82,
-    "Title": "SING FOR ME BABY (feat. thaWizZarD)",
-    "Artist": "Gwada G",
+    "Title": "SING FOR ME BABY",
+    "Artist": "Gwada G, Thawizzard",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf49a8f5a41fa9ded429caf6",
     "Album": "SING FOR ME BABY",
     "Duration": "03:53",
@@ -2127,13 +2413,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gwada G",
+        "SpotifyURL": "https://open.spotify.com/artist/1UWLxQ7yzer5Kf8MUCbdqg"
+      },
+      {
+        "Artist": "Thawizzard",
+        "SpotifyURL": "https://open.spotify.com/artist/0r3KKeGSSjX63ZNPT2sGYN"
+      }
+    ]
   },
   {
     "SongID": 1274858249,
     "Position": 83,
-    "Title": "Bring me home (feat. thaWizZarD)",
-    "Artist": "Gwada G",
+    "Title": "Bring me home",
+    "Artist": "Gwada G, Thawizzard",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b936b5db6d6c365d14e96f69",
     "Album": "Bring me home",
     "Duration": "3:24",
@@ -2152,7 +2448,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gwada G",
+        "SpotifyURL": "https://open.spotify.com/artist/1UWLxQ7yzer5Kf8MUCbdqg"
+      },
+      {
+        "Artist": "Thawizzard",
+        "SpotifyURL": "https://open.spotify.com/artist/0r3KKeGSSjX63ZNPT2sGYN"
+      }
+    ]
   },
   {
     "SongID": 1274800131,
@@ -2183,7 +2489,7 @@
     "SongID": 1235113,
     "Position": 85,
     "Title": "Is It a Crime",
-    "Artist": "Mariah the Scientist & Kali Uchis",
+    "Artist": "Mariah the Scientist, Kali Uchis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27385ff52b3a1e03d96c915531e",
     "Album": "Is It a Crime",
     "Duration": "03:01",
@@ -2202,7 +2508,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mariah the Scientist",
+        "SpotifyURL": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
+      },
+      {
+        "Artist": "Kali Uchis",
+        "SpotifyURL": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+      }
+    ]
   },
   {
     "SongID": 1274808813,
@@ -2258,7 +2574,7 @@
     "SongID": 1274809722,
     "Position": 88,
     "Title": "Love X2",
-    "Artist": "Jquan",
+    "Artist": "Jquan, Top scheme",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a419b0babcb3db4f49533834",
     "Album": "Love X2",
     "Duration": "2:23",
@@ -2277,7 +2593,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jquan",
+        "SpotifyURL": "https://open.spotify.com/artist/6O3HCXqy2HR4pzNxhOfE4F"
+      },
+      {
+        "Artist": "Top scheme",
+        "SpotifyURL": "https://open.spotify.com/artist/160czkUF6hsQuEvCgRtsHq"
+      }
+    ]
   },
   {
     "SongID": 1274848762,
@@ -2308,7 +2634,7 @@
     "SongID": 1274798841,
     "Position": 90,
     "Title": "City",
-    "Artist": "ALKALINE",
+    "Artist": "Alkaline",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733bb3dc1264cd0d21fba9961e",
     "Album": "New Level Unlocked",
     "Duration": "02:38",
@@ -2327,7 +2653,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alkaline",
+        "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2436,7 +2768,7 @@
     "SongID": 1274845050,
     "Position": 95,
     "Title": "Go Dung",
-    "Artist": "Tee Jay",
+    "Artist": "Teejay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a104e52bd4bc2178e5e8a364",
     "Album": "Different Rankin' Riddim",
     "Duration": "3:00",
@@ -2455,7 +2787,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Teejay",
+        "SpotifyURL": "https://open.spotify.com/artist/30hElzuHCZ1qzCl364SHma"
+      }
+    ]
   },
   {
     "SongID": 1274849127,
@@ -2510,8 +2848,8 @@
   {
     "SongID": 1274803157,
     "Position": 98,
-    "Title": "Payroll (feat. Xpert Productions)",
-    "Artist": "Muddy",
+    "Title": "Payroll",
+    "Artist": "muddy, Xpert Productions",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e63a84b1a4d5e005c703cdf3",
     "Album": "Same 24 Riddim",
     "Duration": "02:38",
@@ -2530,7 +2868,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "muddy",
+        "SpotifyURL": "https://open.spotify.com/artist/1sjktWGrxErKEMVpB6QKgM"
+      },
+      {
+        "Artist": "Xpert Productions",
+        "SpotifyURL": "https://open.spotify.com/artist/52O8pzIdLGt62WYa44LRXg"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2568,8 +2916,8 @@
   {
     "SongID": 1274810183,
     "Position": 100,
-    "Title": "Dun Rich (feat. Davido)",
-    "Artist": "Popcaan",
+    "Title": "Dun Rich",
+    "Artist": "Popcaan, Davido",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fab2da38d9de3041761b0ee4",
     "Album": "Forever",
     "Duration": "3:23",
@@ -2588,7 +2936,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Popcaan",
+        "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+      },
+      {
+        "Artist": "Davido",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+      }
+    ]
   },
   {
     "SongID": 226,
@@ -2619,7 +2977,7 @@
     "SongID": 1274804722,
     "Position": 102,
     "Title": "Peace of Mind",
-    "Artist": "SQUASH",
+    "Artist": "Squash",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273008210e847135e7e0e532ce3",
     "Album": "Peace of Mind",
     "Duration": "02:35",
@@ -2638,7 +2996,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Squash",
+        "SpotifyURL": "https://open.spotify.com/artist/1HXkVBU6RwIxxN6xuI6b00"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2670,8 +3034,8 @@
   {
     "SongID": 1274863166,
     "Position": 104,
-    "Title": "Solar Eclipse",
-    "Artist": "Drake & Don Toliver",
+    "Title": "Solar Eclipse (feat. Don Toliver)",
+    "Artist": "Drake, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
     "Album": "HABIBTI (FOMO)",
     "Duration": "3:38",
@@ -2914,7 +3278,7 @@
     "SongID": 1274804712,
     "Position": 113,
     "Title": "Big Breeze",
-    "Artist": "SQUASH",
+    "Artist": "Squash",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f5e49b58dbc3987546e98e62",
     "Album": "Big Breeze",
     "Duration": "03:03",
@@ -2933,7 +3297,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Squash",
+        "SpotifyURL": "https://open.spotify.com/artist/1HXkVBU6RwIxxN6xuI6b00"
+      }
+    ]
   },
   {
     "SongID": 1274802069,
@@ -2964,7 +3334,7 @@
     "SongID": 1274804728,
     "Position": 115,
     "Title": "Shubout",
-    "Artist": "SQUASH",
+    "Artist": "Squash",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739b222f5e6bca34963fe160d0",
     "Album": "Shubout",
     "Duration": "02:38",
@@ -2983,7 +3353,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Squash",
+        "SpotifyURL": "https://open.spotify.com/artist/1HXkVBU6RwIxxN6xuI6b00"
+      }
+    ]
   },
   {
     "SongID": 1274805237,
@@ -3014,7 +3390,7 @@
     "SongID": 1274804120,
     "Position": 117,
     "Title": "Already Won (feat. Lil Durk)",
-    "Artist": "Rod Wave",
+    "Artist": "Rod Wave, Lil Durk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731234ddd76451088911b0d79f",
     "Album": "SoulFly (Deluxe Version)",
     "Duration": "03:32",
@@ -3033,7 +3409,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rod Wave",
+        "SpotifyURL": "https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z"
+      },
+      {
+        "Artist": "Lil Durk",
+        "SpotifyURL": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+      }
+    ]
   },
   {
     "SongID": 1274863078,
@@ -3296,7 +3682,7 @@
     "SongID": 1274849124,
     "Position": 128,
     "Title": "Drum",
-    "Artist": "Malie Donn & DJ Frass",
+    "Artist": "Malie Donn, DJ Frass",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a3b393cbc0d591cd9e8c528",
     "Album": "The Golden Child",
     "Duration": "2:52",
@@ -3315,7 +3701,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      },
+      {
+        "Artist": "DJ Frass",
+        "SpotifyURL": "https://open.spotify.com/artist/0OV6SkCcoRHlz2uaCo0PG9"
+      }
+    ]
   },
   {
     "SongID": 1274800127,
@@ -3370,7 +3766,7 @@
   {
     "SongID": 1274805123,
     "Position": 131,
-    "Title": "Made a Way",
+    "Title": "Made A Way",
     "Artist": "Travis Greene",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351589550cd2563d37ce96d32",
     "Album": "The Hill",
@@ -3470,8 +3866,8 @@
   {
     "SongID": 1484,
     "Position": 135,
-    "Title": "Money Trees (feat. Jay Rock)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Money Trees",
+    "Artist": "Kendrick Lamar, Jay Rock",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732cd55246d935a8a77cb4859e",
     "Album": "good kid, m.A.A.d city",
     "Duration": "06:26",
@@ -3490,7 +3886,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Jay Rock",
+        "SpotifyURL": "https://open.spotify.com/artist/28ExwzUQsvgJooOI0X1mr3"
+      }
+    ]
   },
   {
     "SongID": 8180,
@@ -3704,7 +4110,7 @@
     "SongID": 1274798885,
     "Position": 144,
     "Title": "Pretty Girl Team",
-    "Artist": "ALKALINE",
+    "Artist": "Alkaline",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c4bf6b17b23d4aae4445a4a",
     "Album": "Pretty Girl Team",
     "Duration": "03:36",
@@ -3723,13 +4129,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alkaline",
+        "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+      }
+    ]
   },
   {
     "SongID": 1274802084,
     "Position": 145,
-    "Title": "Show Them (feat. Byron Messia & Tafari)",
-    "Artist": "Kman 6ixx",
+    "Title": "Show Them",
+    "Artist": "Kman 6ixx, Byron Messia, Tafari",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737cd8ab9a3085dd82485f4437",
     "Album": "Phoenix The Ep",
     "Duration": "04:00",
@@ -3748,7 +4160,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kman 6ixx",
+        "SpotifyURL": "https://open.spotify.com/artist/5np2XqLanbxQzpEVFG0big"
+      },
+      {
+        "Artist": "Byron Messia",
+        "SpotifyURL": "https://open.spotify.com/artist/3IDfJpj4YVkaBl7Dd52Pxv"
+      },
+      {
+        "Artist": "Tafari",
+        "SpotifyURL": "https://open.spotify.com/artist/7tnzhcb2y0dtPFIFVTp0A4"
+      }
+    ]
   },
   {
     "SongID": 113505,
@@ -3804,7 +4230,7 @@
     "SongID": 1274862462,
     "Position": 148,
     "Title": "FRESH POLO (feat. Stylo G & Dane Ray)",
-    "Artist": "Popcaan",
+    "Artist": "Popcaan, Stylo G, Dane Ray",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0891fd9b9c83a974645c467",
     "Album": "FIXTAPE",
     "Duration": "3:08",
@@ -3823,7 +4249,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Popcaan",
+        "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+      },
+      {
+        "Artist": "Stylo G",
+        "SpotifyURL": "https://open.spotify.com/artist/7qPISKHhhKDLZTmYcX7bWd"
+      },
+      {
+        "Artist": "Dane Ray",
+        "SpotifyURL": "https://open.spotify.com/artist/46rVVmbyILBPP3i3Jrxmgh"
+      }
+    ]
   },
   {
     "SongID": 56623,
@@ -3929,7 +4369,7 @@
     "SongID": 1274859337,
     "Position": 153,
     "Title": "Walked In (feat. Young Thug)",
-    "Artist": "Mariah the Scientist",
+    "Artist": "Mariah the Scientist, Young Thug",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273002c8cbceb1df76904fae95d",
     "Album": "RY RY WORLD",
     "Duration": "2:55",
@@ -3948,12 +4388,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mariah the Scientist",
+        "SpotifyURL": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
+      },
+      {
+        "Artist": "Young Thug",
+        "SpotifyURL": "https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn"
+      }
+    ]
   },
   {
     "SongID": 3431,
     "Position": 154,
-    "Title": "Kevin's Heart",
+    "Title": "Kevin’s Heart",
     "Artist": "J. Cole",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf0f0affd0138a7442f13706",
     "Album": "KOD",
@@ -3979,7 +4429,7 @@
     "SongID": 1274805239,
     "Position": 155,
     "Title": "Beer & Salt",
-    "Artist": "Valiant & DJ Mac",
+    "Artist": "Valiant, DJ MAC",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1dd272fc265cd87d7950659",
     "Album": "Beer & Salt",
     "Duration": "03:01",
@@ -3998,7 +4448,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Valiant",
+        "SpotifyURL": "https://open.spotify.com/artist/7dvG18F378r7HRxmiHn3ti"
+      },
+      {
+        "Artist": "DJ MAC",
+        "SpotifyURL": "https://open.spotify.com/artist/3EC3CDEkhHY70vYFBVasZc"
+      }
+    ]
   },
   {
     "SongID": 1274816850,
@@ -4079,7 +4539,7 @@
     "SongID": 1274810599,
     "Position": 159,
     "Title": "C.A.L (Cut All Losses)",
-    "Artist": "Valiant",
+    "Artist": "Valiant, Extol",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eff1dd852aba763f21f4a0db",
     "Album": "C.A.L (Cut All Losses)",
     "Duration": "3:25",
@@ -4098,7 +4558,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Valiant",
+        "SpotifyURL": "https://open.spotify.com/artist/7dvG18F378r7HRxmiHn3ti"
+      },
+      {
+        "Artist": "Extol",
+        "SpotifyURL": "https://open.spotify.com/artist/3ReabnaThIxgrhVNwiGIQj"
+      }
+    ]
   },
   {
     "SongID": 1274808387,
@@ -4153,7 +4623,7 @@
   {
     "SongID": 397,
     "Position": 162,
-    "Title": "Love on the Brain",
+    "Title": "Love On The Brain",
     "Artist": "Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736be9bac15995f089579074de",
     "Album": "ANTI (Deluxe)",
@@ -4179,7 +4649,7 @@
     "SongID": 1274801370,
     "Position": 163,
     "Title": "V6",
-    "Artist": "Ireland Boss & Malie Donn",
+    "Artist": "Ireland Boss, Malie Donn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e1f31607b9f045363ff296a",
     "Album": "V6",
     "Duration": "02:42",
@@ -4198,7 +4668,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ireland Boss",
+        "SpotifyURL": "https://open.spotify.com/artist/3JoZVMSSVzYhhMQ5dthRuT"
+      },
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1274802763,
@@ -4254,7 +4734,7 @@
     "SongID": 1274835218,
     "Position": 166,
     "Title": "B.D.Y.M.M.",
-    "Artist": "Ridge & Dirty Dawg Pudaz",
+    "Artist": "Ridge, Dirty Dawg Pudaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e1473f3b5f3b45c89e33d07b",
     "Album": "No Time 4 Rubbish",
     "Duration": "2:28",
@@ -4273,7 +4753,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ridge",
+        "SpotifyURL": "https://open.spotify.com/artist/3Oc7o3kzzpLium0YxZPVri"
+      },
+      {
+        "Artist": "Dirty Dawg Pudaz",
+        "SpotifyURL": "https://open.spotify.com/artist/4gkAVRfmsF4llrjt9rgUSA"
+      }
+    ]
   },
   {
     "SongID": 1274802070,
@@ -4303,8 +4793,8 @@
   {
     "SongID": 1274802335,
     "Position": 168,
-    "Title": "TAKE UR TIME (feat. DJ LUCHSHIY)",
-    "Artist": "LESTEF KJF BOYZ",
+    "Title": "TAKE UR TIME",
+    "Artist": "LESTEF KJF BOYZ, Dj Luchshiy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e011499a47865e370c39d638",
     "Album": "TAKE UR TIME",
     "Duration": "02:27",
@@ -4323,13 +4813,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LESTEF KJF BOYZ",
+        "SpotifyURL": "https://open.spotify.com/artist/1AEYRTRXesrGseS8nUFExp"
+      },
+      {
+        "Artist": "Dj Luchshiy",
+        "SpotifyURL": "https://open.spotify.com/artist/5zLlf6n2D0uIM66VAwAQRm"
+      }
+    ]
   },
   {
     "SongID": 1274841600,
     "Position": 169,
     "Title": "Not Me",
-    "Artist": "Ridge & Dirty Dawg Pudaz",
+    "Artist": "Ridge, Dirty Dawg Pudaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e1473f3b5f3b45c89e33d07b",
     "Album": "No Time 4 Rubbish",
     "Duration": "2:27",
@@ -4348,13 +4848,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ridge",
+        "SpotifyURL": "https://open.spotify.com/artist/3Oc7o3kzzpLium0YxZPVri"
+      },
+      {
+        "Artist": "Dirty Dawg Pudaz",
+        "SpotifyURL": "https://open.spotify.com/artist/4gkAVRfmsF4llrjt9rgUSA"
+      }
+    ]
   },
   {
     "SongID": 1274799132,
     "Position": 170,
     "Title": "WORSHIP",
-    "Artist": "Asake & DJ Snake",
+    "Artist": "Asake, DJ Snake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f0300e2f95fbdf24187f07cc",
     "Album": "WORSHIP",
     "Duration": "2:43",
@@ -4373,7 +4883,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      },
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4569,7 +5089,7 @@
     "SongID": 1274808712,
     "Position": 178,
     "Title": "Don’t Fall",
-    "Artist": "Chronic Law",
+    "Artist": "Chronic Law, Droptop",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b79f190b900343b890ed35e7",
     "Album": "Don’t Fall",
     "Duration": "2:44",
@@ -4588,13 +5108,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Chronic Law",
+        "SpotifyURL": "https://open.spotify.com/artist/3zorWCDx017sz4UYP2fC9w"
+      },
+      {
+        "Artist": "Droptop",
+        "SpotifyURL": "https://open.spotify.com/artist/0etiX7h9nCI1CmTPD8Sh0C"
+      }
+    ]
   },
   {
     "SongID": 1274812122,
     "Position": 179,
     "Title": "Good Comfort",
-    "Artist": "DJ Frass & Shenseea",
+    "Artist": "DJ Frass, Shenseea",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d2a099e2776a92ab7dbca8c9",
     "Album": "Good Comfort",
     "Duration": "2:14",
@@ -4613,7 +5143,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Frass",
+        "SpotifyURL": "https://open.spotify.com/artist/0OV6SkCcoRHlz2uaCo0PG9"
+      },
+      {
+        "Artist": "Shenseea",
+        "SpotifyURL": "https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB"
+      }
+    ]
   },
   {
     "SongID": 1274803784,
@@ -4793,7 +5333,7 @@
     "SongID": 1274805244,
     "Position": 187,
     "Title": "Narcissistic",
-    "Artist": "Valiant & Stalk Ashley",
+    "Artist": "Valiant, Stalk Ashley",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273857759283853c1a8522f67d4",
     "Album": "Narcissistic",
     "Duration": "03:02",
@@ -4812,13 +5352,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Valiant",
+        "SpotifyURL": "https://open.spotify.com/artist/7dvG18F378r7HRxmiHn3ti"
+      },
+      {
+        "Artist": "Stalk Ashley",
+        "SpotifyURL": "https://open.spotify.com/artist/6VCt6Dh7TaZF330ZFeNHv5"
+      }
+    ]
   },
   {
     "SongID": 1274812593,
     "Position": 188,
-    "Title": "NO COME BACK (WHATCHA SAY) [feat. DJ LUCHSHIY]",
-    "Artist": "LESTEF KJF BOYZ",
+    "Title": "NO COME BACK (WHATCHA SAY)",
+    "Artist": "LESTEF KJF BOYZ, Dj Luchshiy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731894308e4f0561f2d090145c",
     "Album": "NO COME BACK (WHATCHA SAY)",
     "Duration": "2:13",
@@ -4837,13 +5387,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LESTEF KJF BOYZ",
+        "SpotifyURL": "https://open.spotify.com/artist/1AEYRTRXesrGseS8nUFExp"
+      },
+      {
+        "Artist": "Dj Luchshiy",
+        "SpotifyURL": "https://open.spotify.com/artist/5zLlf6n2D0uIM66VAwAQRm"
+      }
+    ]
   },
   {
     "SongID": 1274803833,
     "Position": 189,
-    "Title": "Not Bad (feat. Boy Boy)",
-    "Artist": "Prince Swanny",
+    "Title": "Not Bad",
+    "Artist": "Prince Swanny, Boy Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c8ce4a56a06905aca0ac48c",
     "Album": "Zuggy",
     "Duration": "02:15",
@@ -4862,7 +5422,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      },
+      {
+        "Artist": "Boy Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3UwGbC4Sl9MmonrpWo6grS"
+      }
+    ]
   },
   {
     "SongID": 8730,
@@ -4918,7 +5488,7 @@
     "SongID": 449,
     "Position": 192,
     "Title": "WAIT FOR U (feat. Drake & Tems)",
-    "Artist": "Future",
+    "Artist": "Future, Drake, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386badd635b69aea887862214",
     "Album": "I NEVER LIKED YOU",
     "Duration": "03:09",
@@ -4937,7 +5507,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1274803781,
@@ -5018,7 +5602,7 @@
     "SongID": 1274804010,
     "Position": 196,
     "Title": "No Trust No Love",
-    "Artist": "Rebel Sixx & Travis World",
+    "Artist": "Rebel Sixx, Travis World",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273593ce7b33660cd8b923604c2",
     "Album": "No Trust No Love",
     "Duration": "02:46",
@@ -5037,7 +5621,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rebel Sixx",
+        "SpotifyURL": "https://open.spotify.com/artist/3r8Hq14XJAyy6K8mlBs2s5"
+      },
+      {
+        "Artist": "Travis World",
+        "SpotifyURL": "https://open.spotify.com/artist/5AVAzwpIu9f3H1oegupPCd"
+      }
+    ]
   },
   {
     "SongID": 1274800844,

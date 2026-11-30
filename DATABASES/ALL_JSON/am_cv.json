@@ -264,7 +264,7 @@
     "SongID": 1274861495,
     "Position": 9,
     "Title": "Isaltino",
-    "Artist": "Plutónio",
+    "Artist": "Plutonio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af65510bf51ca83f1631cbbb",
     "Album": "Isaltino",
     "Duration": "3:42",
@@ -283,7 +283,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Plutonio",
+        "SpotifyURL": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -745,8 +751,8 @@
   {
     "SongID": 1274802718,
     "Position": 24,
-    "Title": "So 1 Vez (feat. KVN LOPES)",
-    "Artist": "Mark Delman",
+    "Title": "So 1 Vez",
+    "Artist": "Mark Delman, KVN LOPES",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1aca85c0d5aa38ab170c158",
     "Album": "SM!HA (Só Mas Um História D'amor...)",
     "Duration": "03:25",
@@ -765,7 +771,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "KVN LOPES",
+        "SpotifyURL": "https://open.spotify.com/artist/1Hox4aVVAzu5JMgeYA0eNL"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -870,8 +886,8 @@
   {
     "SongID": 1274799727,
     "Position": 28,
-    "Title": "Distancia (feat. Kady)",
-    "Artist": "Cesf",
+    "Title": "Distancia",
+    "Artist": "CESF, Kady",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732035c4aa170145174f682d6b",
     "Album": "Distancia",
     "Duration": "03:20",
@@ -890,7 +906,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      },
+      {
+        "Artist": "Kady",
+        "SpotifyURL": "https://open.spotify.com/artist/2tR18g0y9MW8OsxxwzqpIz"
+      }
+    ]
   },
   {
     "SongID": 1274802716,
@@ -1098,7 +1124,7 @@
     "SongID": 1274809551,
     "Position": 36,
     "Title": "Obrigado",
-    "Artist": "Helio Batalha & Djodje",
+    "Artist": "Helio Batalha, Djodje",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27378f7e08dfc1beeec1649200e",
     "Album": "Testamentu",
     "Duration": "4:01",
@@ -1117,7 +1143,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Helio Batalha",
+        "SpotifyURL": "https://open.spotify.com/artist/08ukYp96CtGT1te37kfVoz"
+      },
+      {
+        "Artist": "Djodje",
+        "SpotifyURL": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1224,7 +1260,7 @@
     "SongID": 1274801793,
     "Position": 40,
     "Title": "Go Low",
-    "Artist": "June Freedom, Djodje & Loose jr",
+    "Artist": "June Freedom, Djodje, Loose jr",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b69c3256e85f3033a326f491",
     "Album": "Casa Mira Mar",
     "Duration": "04:27",
@@ -1243,7 +1279,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "June Freedom",
+        "SpotifyURL": "https://open.spotify.com/artist/7dYb5EKtRnRaWM0GQ12cKC"
+      },
+      {
+        "Artist": "Djodje",
+        "SpotifyURL": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+      },
+      {
+        "Artist": "Loose jr",
+        "SpotifyURL": "https://open.spotify.com/artist/6bJ44XNniq1SRnY2uL1HAi"
+      }
+    ]
   },
   {
     "SongID": 1274848464,
@@ -1357,8 +1407,8 @@
   {
     "SongID": 1274802464,
     "Position": 45,
-    "Title": "Lado a Lado (feat. Apollo G)",
-    "Artist": "Loose jr",
+    "Title": "Lado a Lado",
+    "Artist": "Loose jr, Apollo G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c97726d0dc6cf644225a1735",
     "Album": "Lado a Lado",
     "Duration": "4:40",
@@ -1377,7 +1427,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Loose jr",
+        "SpotifyURL": "https://open.spotify.com/artist/6bJ44XNniq1SRnY2uL1HAi"
+      },
+      {
+        "Artist": "Apollo G",
+        "SpotifyURL": "https://open.spotify.com/artist/4rz4mDerN5qwOghqjRaFfr"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1416,7 +1476,7 @@
     "SongID": 1274802720,
     "Position": 47,
     "Title": "Destin",
-    "Artist": "Mark Delman & Neyna",
+    "Artist": "Mark Delman, Neyna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27381b89b9228ca6229743d7436",
     "Album": "Destin",
     "Duration": "03:37",
@@ -1435,7 +1495,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "Neyna",
+        "SpotifyURL": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
+      }
+    ]
   },
   {
     "SongID": 1274826934,
@@ -1500,7 +1570,7 @@
     "SongID": 1274848083,
     "Position": 50,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -1519,13 +1589,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1274812675,
     "Position": 51,
-    "Title": "Konumba (feat. Renata & Kiddye Bonz)",
-    "Artist": "Mark Delman",
+    "Title": "Konumba",
+    "Artist": "Mark Delman, Kiddye Bonz, Renata",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e058a3df4bf8eaf840ae8d82",
     "Album": "#1991",
     "Duration": "4:36",
@@ -1544,7 +1628,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "Kiddye Bonz",
+        "SpotifyURL": "https://open.spotify.com/artist/4p7mOmJqtCVIvD7R5A2S13"
+      },
+      {
+        "Artist": "Renata",
+        "SpotifyURL": "https://open.spotify.com/artist/1l0mvzgDDW1QMl1g520kac"
+      }
+    ]
   },
   {
     "SongID": 540577,
@@ -1624,8 +1722,8 @@
   {
     "SongID": 1274799728,
     "Position": 55,
-    "Title": "SODADE (feat. Michelle)",
-    "Artist": "Cesf",
+    "Title": "SODADE",
+    "Artist": "CESF, Michelle",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273562a355a57a6c6e64e1d28d7",
     "Album": "SODADE",
     "Duration": "03:27",
@@ -1644,7 +1742,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      },
+      {
+        "Artist": "Michelle",
+        "SpotifyURL": "https://open.spotify.com/artist/2E7IcXTWQKLbIZ9ZqCDBnO"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1758,7 +1866,7 @@
     "SongID": 1274816258,
     "Position": 60,
     "Title": "Kulpa D Kes Mc's",
-    "Artist": "Helio Batalha",
+    "Artist": "Helio Batalha, Golbeats",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d68021b5bca45568cabdb84",
     "Album": "Kulpa D Kes Mc´s",
     "Duration": "4:04",
@@ -1777,7 +1885,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Helio Batalha",
+        "SpotifyURL": "https://open.spotify.com/artist/08ukYp96CtGT1te37kfVoz"
+      },
+      {
+        "Artist": "Golbeats",
+        "SpotifyURL": "https://open.spotify.com/artist/6IZuNxHnnu6GEMDEiljonC"
+      }
+    ]
   },
   {
     "SongID": 1274800279,
@@ -1807,7 +1925,7 @@
   {
     "SongID": 1274809930,
     "Position": 62,
-    "Title": "K.T.P.D.A (K t pode dob amor)",
+    "Title": "K.T.P.D.A - K t pode dob amor",
     "Artist": "Mark Delman",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1aca85c0d5aa38ab170c158",
     "Album": "SM!HA (Só Mas Um História D'amor...)",
@@ -1832,8 +1950,8 @@
   {
     "SongID": 1274801128,
     "Position": 63,
-    "Title": "Continua Pa Li (feat. Trakinuz)",
-    "Artist": "Helio Batalha",
+    "Title": "Continua Pa Li",
+    "Artist": "Helio Batalha, Trakinuz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733e0d031930d3f132f88b2523",
     "Album": "Nuta Kontinua Pali",
     "Duration": "04:17",
@@ -1852,7 +1970,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Helio Batalha",
+        "SpotifyURL": "https://open.spotify.com/artist/08ukYp96CtGT1te37kfVoz"
+      },
+      {
+        "Artist": "Trakinuz",
+        "SpotifyURL": "https://open.spotify.com/artist/0LOsSno4aZOU55xOJjLDfV"
+      }
+    ]
   },
   {
     "SongID": 1274800891,
@@ -1917,7 +2045,7 @@
     "SongID": 1249892,
     "Position": 66,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -1936,7 +2064,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1274810064,
@@ -1967,7 +2105,7 @@
     "SongID": 1274826943,
     "Position": 68,
     "Title": "Não Deixa",
-    "Artist": "Nelson Freitas & Nuno Ribeiro",
+    "Artist": "Nelson Freitas, Nuno Ribeiro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bf0f5e9b8b6346a27cfe8233",
     "Album": "Não Deixa",
     "Duration": "3:16",
@@ -1986,7 +2124,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Nuno Ribeiro",
+        "SpotifyURL": "https://open.spotify.com/artist/6vgClJhn4BAJ4pmLvsT8lt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2026,7 +2174,7 @@
     "SongID": 1274803318,
     "Position": 70,
     "Title": "Ka Ficam Sábi",
-    "Artist": "Neyna & Loose jr",
+    "Artist": "Neyna, Loose Jr",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cea1f8de9a27d392386a9ee",
     "Album": "Ka Ficam Sábi",
     "Duration": "3:11",
@@ -2045,13 +2193,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Neyna",
+        "SpotifyURL": "https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7"
+      },
+      {
+        "Artist": "Loose Jr",
+        "SpotifyURL": "https://open.spotify.com/artist/5R9M2sKLD6ojDpYTTBa7Sk"
+      }
+    ]
   },
   {
     "SongID": 1274844325,
     "Position": 71,
     "Title": "Djan Reforma",
-    "Artist": "Ricky Boy & Djodje",
+    "Artist": "Ricky Boy, Djodje",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aa7aaa70de435d358e91b75a",
     "Album": "6",
     "Duration": "2:53",
@@ -2070,13 +2228,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ricky Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3b2fO7uOvR5bgzd5IVBGSZ"
+      },
+      {
+        "Artist": "Djodje",
+        "SpotifyURL": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+      }
+    ]
   },
   {
     "SongID": 1274805341,
     "Position": 72,
-    "Title": "Ka Pode Finda (feat. Riv, Ritxa Kursha, Cesf, Mark Delman, Lucy Monteiro & Renata Santos)",
-    "Artist": "Voz & Versu",
+    "Title": "Ka Pode Finda",
+    "Artist": "Voz & Versu, Riv, Ritxa Kursha, CESF, Mark Delman, Lucy Monteiro, Renata Santos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739935042d8c9490c34245d016",
     "Album": "Ka Pode Finda",
     "Duration": "04:36",
@@ -2095,7 +2263,37 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Voz & Versu",
+        "SpotifyURL": "https://open.spotify.com/artist/6T1L7fJXOJJ026Vb28pUGg"
+      },
+      {
+        "Artist": "Riv",
+        "SpotifyURL": "https://open.spotify.com/artist/5PETtSVtGdWmLP2UIuSIS4"
+      },
+      {
+        "Artist": "Ritxa Kursha",
+        "SpotifyURL": "https://open.spotify.com/artist/33bzwEAN61GlzcCky8Xvs8"
+      },
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      },
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/4yRCdeB1gIPJffUdnQAfXj"
+      },
+      {
+        "Artist": "Lucy Monteiro",
+        "SpotifyURL": "https://open.spotify.com/artist/3lT17XDKRYQ5bJ2KzNgacB"
+      },
+      {
+        "Artist": "Renata Santos",
+        "SpotifyURL": "https://open.spotify.com/artist/0jp4pKZskDrwfyPfmUUHGZ"
+      }
+    ]
   },
   {
     "SongID": 1274802717,
@@ -2209,8 +2407,8 @@
   {
     "SongID": 1274802721,
     "Position": 77,
-    "Title": "Dzem (feat. Renata Santos)",
-    "Artist": "Mark Delman",
+    "Title": "Dzem",
+    "Artist": "Mark Delman, Renata Santos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1aca85c0d5aa38ab170c158",
     "Album": "SM!HA (Só Mas Um História D'amor...)",
     "Duration": "02:40",
@@ -2229,13 +2427,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "Renata Santos",
+        "SpotifyURL": "https://open.spotify.com/artist/0jp4pKZskDrwfyPfmUUHGZ"
+      }
+    ]
   },
   {
     "SongID": 1274799726,
     "Position": 78,
     "Title": "Controla",
-    "Artist": "Cesf & Elji Beatzkilla",
+    "Artist": "CESF, Elji Beatzkilla",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737132f744ef74bac8c60e8af8",
     "Album": "Controla",
     "Duration": "02:40",
@@ -2254,13 +2462,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      },
+      {
+        "Artist": "Elji Beatzkilla",
+        "SpotifyURL": "https://open.spotify.com/artist/04EppuwbkCAhuLAVvYbqDJ"
+      }
+    ]
   },
   {
     "SongID": 1274840471,
     "Position": 79,
-    "Title": "C'est La Vie (feat. Plutónio)",
-    "Artist": "Richie Campbell",
+    "Title": "C'est La Vie (feat. Plutonio)",
+    "Artist": "Richie Campbell, Plutonio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e0e401dc9b12077709dc5e2",
     "Album": "Elephant In The Room",
     "Duration": "3:08",
@@ -2279,13 +2497,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Richie Campbell",
+        "SpotifyURL": "https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS"
+      },
+      {
+        "Artist": "Plutonio",
+        "SpotifyURL": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+      }
+    ]
   },
   {
     "SongID": 539950,
     "Position": 80,
     "Title": "FE!N (feat. Playboi Carti)",
-    "Artist": "Travis Scott",
+    "Artist": "Travis Scott, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273881d8d8378cd01099babcd44",
     "Album": "UTOPIA",
     "Duration": "03:11",
@@ -2304,13 +2532,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   },
   {
     "SongID": 1274855243,
     "Position": 81,
     "Title": "TÁ CALORÉ",
-    "Artist": "Deejay Rifox & TIA VIVIX",
+    "Artist": "Deejay Rifox, TIA VIVIX",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273607dbccd299cf6a7284aa0da",
     "Album": "TÁ CALORÉ",
     "Duration": "2:08",
@@ -2329,13 +2567,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Deejay Rifox",
+        "SpotifyURL": "https://open.spotify.com/artist/3Hl21P35ibOe7iYpN0fDMs"
+      },
+      {
+        "Artist": "TIA VIVIX",
+        "SpotifyURL": "https://open.spotify.com/artist/33TjwVJL8mf0ifiYLIyatA"
+      }
+    ]
   },
   {
     "SongID": 1274801295,
     "Position": 82,
     "Title": "Nha Preta",
-    "Artist": "Helio Batalha & Garry",
+    "Artist": "Helio Batalha, Garry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273928a0604a9c78f5053967add",
     "Album": "Nha Preta",
     "Duration": "3:56",
@@ -2354,13 +2602,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Helio Batalha",
+        "SpotifyURL": "https://open.spotify.com/artist/08ukYp96CtGT1te37kfVoz"
+      },
+      {
+        "Artist": "Garry",
+        "SpotifyURL": "https://open.spotify.com/artist/3U0IGidZSk3ObLUMwDxVxS"
+      }
+    ]
   },
   {
     "SongID": 1274826942,
     "Position": 83,
-    "Title": "Tetete (feat. Manecas Costa)",
-    "Artist": "Nelson Freitas",
+    "Title": "Tetete",
+    "Artist": "Nelson Freitas, Manecas Costa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733556a15b62a1a00ecbbbd2a9",
     "Album": "Legacy",
     "Duration": "3:03",
@@ -2379,7 +2637,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Manecas Costa",
+        "SpotifyURL": "https://open.spotify.com/artist/1NjCmJ9bLpyl5PfZTVz0r8"
+      }
+    ]
   },
   {
     "SongID": 1274805001,
@@ -2410,7 +2678,7 @@
     "SongID": 1274834988,
     "Position": 85,
     "Title": "SEXY SEXY",
-    "Artist": "LZ, XROOTZ & Kats Mx",
+    "Artist": "LZ, XROOTZ, Kats Mx",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734217616a1422990f1ce9fdea",
     "Album": "MAKAVELZ",
     "Duration": "2:17",
@@ -2429,13 +2697,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LZ",
+        "SpotifyURL": "https://open.spotify.com/artist/7ylnIZOT3I0EdTMcWVTLud"
+      },
+      {
+        "Artist": "XROOTZ",
+        "SpotifyURL": "https://open.spotify.com/artist/0ZDuMqcz7YEc0sJDijQmEb"
+      },
+      {
+        "Artist": "Kats Mx",
+        "SpotifyURL": "https://open.spotify.com/artist/4dJqbUZWFTtuqP7nkgEnMt"
+      }
+    ]
   },
   {
     "SongID": 1274859117,
     "Position": 86,
     "Title": "Heaven Baby (feat. ZAYN)",
-    "Artist": "Ayra Starr",
+    "Artist": "Ayra Starr, ZAYN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32",
     "Album": "Starrgirl",
     "Duration": "2:38",
@@ -2454,7 +2736,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "ZAYN",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81"
+      }
+    ]
   },
   {
     "SongID": 734,
@@ -2510,7 +2802,7 @@
     "SongID": 1274836387,
     "Position": 89,
     "Title": "SUPER",
-    "Artist": "LZ, Horrid Mx & XROOTZ",
+    "Artist": "LZ, XROOTZ, Horrid Mx",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4166701f6ee40f4f0745862",
     "Album": "SUPER",
     "Duration": "3:42",
@@ -2529,7 +2821,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LZ",
+        "SpotifyURL": "https://open.spotify.com/artist/7ylnIZOT3I0EdTMcWVTLud"
+      },
+      {
+        "Artist": "XROOTZ",
+        "SpotifyURL": "https://open.spotify.com/artist/0ZDuMqcz7YEc0sJDijQmEb"
+      },
+      {
+        "Artist": "Horrid Mx",
+        "SpotifyURL": "https://open.spotify.com/artist/4cCrZCtMwCzFFvEXfHf1AK"
+      }
+    ]
   },
   {
     "SongID": 105785,
@@ -2559,8 +2865,8 @@
   {
     "SongID": 1274836416,
     "Position": 91,
-    "Title": "Kel Ké Dmeu (feat. Renata)",
-    "Artist": "Mark Delman",
+    "Title": "Kel Ké Dmeu",
+    "Artist": "Mark Delman, Renata",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e058a3df4bf8eaf840ae8d82",
     "Album": "#1991",
     "Duration": "4:15",
@@ -2579,7 +2885,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "Renata",
+        "SpotifyURL": "https://open.spotify.com/artist/1l0mvzgDDW1QMl1g520kac"
+      }
+    ]
   },
   {
     "SongID": 6478,
@@ -2692,8 +3008,8 @@
   {
     "SongID": 1274826938,
     "Position": 96,
-    "Title": "I Need You (feat. Anderson Mário)",
-    "Artist": "Nelson Freitas",
+    "Title": "I Need You",
+    "Artist": "Nelson Freitas, Anderson Mário",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733556a15b62a1a00ecbbbd2a9",
     "Album": "Legacy",
     "Duration": "2:51",
@@ -2712,7 +3028,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Anderson Mário",
+        "SpotifyURL": "https://open.spotify.com/artist/1CS75XxFYNouLuB55te4YO"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2911,8 +3237,8 @@
   {
     "SongID": 1274803305,
     "Position": 104,
-    "Title": "Bem Pa Mi (feat. Djodje)",
-    "Artist": "Nelson Freitas",
+    "Title": "Bem Pa Mi",
+    "Artist": "Nelson Freitas, Djodje",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea932104c443dafe583222b3",
     "Album": "Elevate",
     "Duration": "04:11",
@@ -2931,7 +3257,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Djodje",
+        "SpotifyURL": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+      }
+    ]
   },
   {
     "SongID": 1274816600,
@@ -2996,7 +3332,7 @@
     "SongID": 1274808677,
     "Position": 107,
     "Title": "Pom 1 Pe",
-    "Artist": "Cesf",
+    "Artist": "CESF",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739ab5c7ce2f2e1daecbbd4ca1",
     "Album": "Pom 1 Pe",
     "Duration": "3:26",
@@ -3015,7 +3351,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      }
+    ]
   },
   {
     "SongID": 1274826937,
@@ -3046,7 +3388,7 @@
     "SongID": 1274826157,
     "Position": 109,
     "Title": "Distinu",
-    "Artist": "Calema & Dino d'Santiago",
+    "Artist": "Calema, Dino d'Santiago",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d1c13d2bbb8317619f58bec",
     "Album": "Voyage (Part I)",
     "Duration": "3:30",
@@ -3065,13 +3407,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Calema",
+        "SpotifyURL": "https://open.spotify.com/artist/6PIIKavZx20FlVKyIvb4Um"
+      },
+      {
+        "Artist": "Dino d'Santiago",
+        "SpotifyURL": "https://open.spotify.com/artist/7qb2GMJaX4HeXqqPPyYdlr"
+      }
+    ]
   },
   {
     "SongID": 1274829266,
     "Position": 110,
-    "Title": "Loukidown (feat. Miguel KR)",
-    "Artist": "Giiio",
+    "Title": "Loukidown",
+    "Artist": "Giiio, Miguel KR",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2ad4801cf2432b6993d40f8",
     "Album": "Loukidown",
     "Duration": "2:36",
@@ -3090,7 +3442,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Giiio",
+        "SpotifyURL": "https://open.spotify.com/artist/5cuuTpbaOIihIwfV85LoHq"
+      },
+      {
+        "Artist": "Miguel KR",
+        "SpotifyURL": "https://open.spotify.com/artist/1MLFFmcB0PjMZ95bO1612G"
+      }
+    ]
   },
   {
     "SongID": 1274848932,
@@ -3120,7 +3482,7 @@
   {
     "SongID": 1274798930,
     "Position": 112,
-    "Title": "SO BO",
+    "Title": "So Bo",
     "Artist": "Alyrio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e920d6b2264fed09ce315ef",
     "Album": "FIDJO DI PRETA",
@@ -3195,8 +3557,8 @@
   {
     "SongID": 1274826939,
     "Position": 115,
-    "Title": "Lisboa (feat. Agatchu)",
-    "Artist": "Nelson Freitas",
+    "Title": "Lisboa",
+    "Artist": "Nelson Freitas, Agatchu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733556a15b62a1a00ecbbbd2a9",
     "Album": "Legacy",
     "Duration": "2:46",
@@ -3215,7 +3577,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Agatchu",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZQuf1hFcYWTqEJoWSkp65"
+      }
+    ]
   },
   {
     "SongID": 1266,
@@ -3270,7 +3642,7 @@
   {
     "SongID": 1274819410,
     "Position": 118,
-    "Title": "HOLD ON",
+    "Title": "Hold On",
     "Artist": "Alyrio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e920d6b2264fed09ce315ef",
     "Album": "FIDJO DI PRETA",
@@ -3296,7 +3668,7 @@
     "SongID": 6824,
     "Position": 119,
     "Title": "Amapiano",
-    "Artist": "Asake & Olamide",
+    "Artist": "Asake, Olamide",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e2b5827ffc185e44c3e6ef0",
     "Album": "Work Of Art",
     "Duration": "02:45",
@@ -3315,7 +3687,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+      },
+      {
+        "Artist": "Olamide",
+        "SpotifyURL": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
+      }
+    ]
   },
   {
     "SongID": 1274826936,
@@ -3345,8 +3727,8 @@
   {
     "SongID": 1274800389,
     "Position": 121,
-    "Title": "Ka Ta Consigui (feat. Djodje)",
-    "Artist": "dynamo",
+    "Title": "Ka Ta Consigui",
+    "Artist": "Dynamo, Djodje",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e35b578b5f32e72db129a66e",
     "Album": "Ka Ta Consigui",
     "Duration": "03:29",
@@ -3365,13 +3747,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dynamo",
+        "SpotifyURL": "https://open.spotify.com/artist/6QIDj58kioY2urnpvAttwi"
+      },
+      {
+        "Artist": "Djodje",
+        "SpotifyURL": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+      }
+    ]
   },
   {
     "SongID": 2092,
     "Position": 122,
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
-    "Artist": "DJ Khaled",
+    "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
     "Album": "Grateful",
     "Duration": "3:24",
@@ -3396,6 +3788,14 @@
       {
         "Artist": "DJ Khaled",
         "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Bryson Tiller",
+        "SpotifyURL": "https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs"
       }
     ]
   },
@@ -3428,7 +3828,7 @@
     "SongID": 1274802824,
     "Position": 124,
     "Title": "Maladie",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273196de2f4961a29abb049f2ff",
     "Album": "Maladie",
     "Duration": "03:12",
@@ -3447,7 +3847,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274835960,
@@ -3651,8 +4057,8 @@
   {
     "SongID": 4557,
     "Position": 132,
-    "Title": "You (feat. Lil Wayne)",
-    "Artist": "Lloyd featuring Lil Wayne",
+    "Title": "You",
+    "Artist": "Lloyd, Lil Wayne",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eec376776dc8377060f2be5c",
     "Album": "Street Love",
     "Duration": "4:33",
@@ -3671,13 +4077,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lloyd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xfmvd48oOhEWkscWyEbh9"
+      },
+      {
+        "Artist": "Lil Wayne",
+        "SpotifyURL": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+      }
+    ]
   },
   {
     "SongID": 1274838046,
     "Position": 133,
     "Title": "BELIEVE IT",
-    "Artist": "PARTYNEXTDOOR & Rihanna",
+    "Artist": "PARTYNEXTDOOR, Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27345beaf5f98f27b2b5c10ec11",
     "Album": "PARTYMOBILE",
     "Duration": "3:03",
@@ -3696,13 +4112,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "PARTYNEXTDOOR",
+        "SpotifyURL": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      }
+    ]
   },
   {
     "SongID": 1274824225,
     "Position": 134,
     "Title": "WAP (feat. Megan Thee Stallion)",
-    "Artist": "Cardi B",
+    "Artist": "Cardi B, Megan Thee Stallion",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a761e55b720a0778f2170dc9",
     "Album": "WAP (feat. Megan Thee Stallion)",
     "Duration": "3:07",
@@ -3721,12 +4147,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cardi B",
+        "SpotifyURL": "https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB"
+      },
+      {
+        "Artist": "Megan Thee Stallion",
+        "SpotifyURL": "https://open.spotify.com/artist/181bsRPaVXVlUKXrxwZfHK"
+      }
+    ]
   },
   {
     "SongID": 1274811846,
     "Position": 135,
-    "Title": "KORPU VIOLA",
+    "Title": "Korpu Viola",
     "Artist": "Alyrio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e920d6b2264fed09ce315ef",
     "Album": "FIDJO DI PRETA",
@@ -3776,8 +4212,8 @@
   {
     "SongID": 1274799045,
     "Position": 137,
-    "Title": "Resolve (feat. DENNYH)",
-    "Artist": "Apollo G",
+    "Title": "Resolve",
+    "Artist": "Apollo G, DENNYH",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0720076b9dc3b844bed76b6",
     "Album": "Resolve",
     "Duration": "2:58",
@@ -3796,7 +4232,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Apollo G",
+        "SpotifyURL": "https://open.spotify.com/artist/4spmzPX02Jg0rnuyIWFngi"
+      },
+      {
+        "Artist": "DENNYH",
+        "SpotifyURL": "https://open.spotify.com/artist/3hfYUtuERUNyMTi8OKvE5u"
+      }
+    ]
   },
   {
     "SongID": 1578,
@@ -3826,8 +4272,8 @@
   {
     "SongID": 1274810066,
     "Position": 139,
-    "Title": "Só Sodadi (feat. Twenty Fingers & Teo no Beat)",
-    "Artist": "Nelson Freitas",
+    "Title": "Só Sodadi",
+    "Artist": "Nelson Freitas, Twenty Fingers, Teo No Beat",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273329798bb669b71a147446ee8",
     "Album": "Waves",
     "Duration": "3:47",
@@ -3846,7 +4292,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Twenty Fingers",
+        "SpotifyURL": "https://open.spotify.com/artist/3hZ2JuVlcM4yFRDwPUSXvC"
+      },
+      {
+        "Artist": "Teo No Beat",
+        "SpotifyURL": "https://open.spotify.com/artist/4HLRxCBJE5n6Mm0sTzUEv2"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3903,8 +4363,8 @@
   {
     "SongID": 611268,
     "Position": 142,
-    "Title": "tv off (feat. Lefty Gunplay)",
-    "Artist": "Kendrick Lamar",
+    "Title": "tv off (feat. lefty gunplay)",
+    "Artist": "Kendrick Lamar, Lefty Gunplay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9985092cd88bffd97653b58",
     "Album": "GNX",
     "Duration": "03:40",
@@ -3923,13 +4383,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Lefty Gunplay",
+        "SpotifyURL": "https://open.spotify.com/artist/1jiZvw42D4oquLl24x2VWV"
+      }
+    ]
   },
   {
     "SongID": 1274809318,
     "Position": 143,
     "Title": "Pull Up",
-    "Artist": "Cesf",
+    "Artist": "CESF",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736228ff6508b86adc25d4590a",
     "Album": "Pull Up",
     "Duration": "3:23",
@@ -3948,7 +4418,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3986,8 +4462,8 @@
   {
     "SongID": 1274855240,
     "Position": 145,
-    "Title": "Sonhador (feat. Mark Delman)",
-    "Artist": "Giiio",
+    "Title": "Sonhador",
+    "Artist": "Giiio, Mark Delman",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b537d9a5f6a780696e761047",
     "Album": "Ah Giovanni",
     "Duration": "2:51",
@@ -4005,13 +4481,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Giiio",
+        "SpotifyURL": "https://open.spotify.com/artist/5cuuTpbaOIihIwfV85LoHq"
+      },
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      }
+    ]
   },
   {
     "SongID": 1484,
     "Position": 146,
-    "Title": "Money Trees (feat. Jay Rock)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Money Trees",
+    "Artist": "Kendrick Lamar, Jay Rock",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732cd55246d935a8a77cb4859e",
     "Album": "good kid, m.A.A.d city",
     "Duration": "06:26",
@@ -4030,7 +4516,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Jay Rock",
+        "SpotifyURL": "https://open.spotify.com/artist/28ExwzUQsvgJooOI0X1mr3"
+      }
+    ]
   },
   {
     "SongID": 1287702,
@@ -4118,8 +4614,8 @@
   {
     "SongID": 1274830564,
     "Position": 150,
-    "Title": "Little Bwoi (feat. Mark Delman & Hernani Almeida)",
-    "Artist": "Kiddye Bonz",
+    "Title": "Little Bwoi",
+    "Artist": "Kiddye Bonz, Mark Delman, hernani almeida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ecc4c797dd10236922107bbc",
     "Album": "Fortunas do Thug, Amém",
     "Duration": "5:04",
@@ -4138,7 +4634,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kiddye Bonz",
+        "SpotifyURL": "https://open.spotify.com/artist/4p7mOmJqtCVIvD7R5A2S13"
+      },
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "hernani almeida",
+        "SpotifyURL": "https://open.spotify.com/artist/3ANpTefSTAFn14diYC0mYD"
+      }
+    ]
   },
   {
     "SongID": 121606,
@@ -4245,8 +4755,8 @@
   {
     "SongID": 1274820245,
     "Position": 155,
-    "Title": "SIKI SIKI (Remix)",
-    "Artist": "Lisandro Cuxi & Loony Johnson",
+    "Title": "SIKI SIKI - Remix",
+    "Artist": "Lisandro Cuxi, Loony Johnson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735072388759160f5366cd2ded",
     "Album": "SIKI SIKI (Remix)",
     "Duration": "3:07",
@@ -4266,7 +4776,17 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lisandro Cuxi",
+        "SpotifyURL": "https://open.spotify.com/artist/18B188KE3gPEhXfx15XnhY"
+      },
+      {
+        "Artist": "Loony Johnson",
+        "SpotifyURL": "https://open.spotify.com/artist/0AJ7gzFhNKeCeIpFNikyWv"
+      }
+    ]
   },
   {
     "SongID": 182921,
@@ -4297,7 +4817,7 @@
     "SongID": 602701,
     "Position": 157,
     "Title": "Interestelar",
-    "Artist": "Plutónio",
+    "Artist": "Plutonio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e33a56819f6894ed0f5b98d",
     "Album": "Interestelar",
     "Duration": "03:08",
@@ -4316,12 +4836,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Plutonio",
+        "SpotifyURL": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+      }
+    ]
   },
   {
     "SongID": 1262905,
     "Position": 158,
-    "Title": "Power",
+    "Title": "POWER",
     "Artist": "Kanye West",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
     "Album": "My Beautiful Dark Twisted Fantasy",
@@ -4346,7 +4872,7 @@
   {
     "SongID": 1274822570,
     "Position": 159,
-    "Title": "It Feels so Good",
+    "Title": "It Feels So Good",
     "Artist": "Sonique",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739ec532c19f60053a2d23979a",
     "Album": "It Feels So Good",
@@ -4411,8 +4937,8 @@
   {
     "SongID": 1274850055,
     "Position": 161,
-    "Title": "TIC TAC (feat. Apollo G)",
-    "Artist": "Boy Game",
+    "Title": "TIC TAC",
+    "Artist": "Boy Game, Apollo G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358456ccc673ed19ca2fa9179",
     "Album": "TIC TAC",
     "Duration": "2:19",
@@ -4430,7 +4956,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Boy Game",
+        "SpotifyURL": "https://open.spotify.com/artist/0uUqFjPffTb1fW3spN0spk"
+      },
+      {
+        "Artist": "Apollo G",
+        "SpotifyURL": "https://open.spotify.com/artist/4spmzPX02Jg0rnuyIWFngi"
+      }
+    ]
   },
   {
     "SongID": 1274816075,
@@ -4460,8 +4996,8 @@
   {
     "SongID": 605357,
     "Position": 163,
-    "Title": "Hate It Or Love It (feat. 50 Cent)",
-    "Artist": "The Game",
+    "Title": "Hate It Or Love It",
+    "Artist": "The Game, 50 Cent",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b1d860ab1ba847e778b2796d",
     "Album": "The Documentary",
     "Duration": "03:26",
@@ -4480,7 +5016,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Game",
+        "SpotifyURL": "https://open.spotify.com/artist/0NbfKEOTQCcwd6o7wSDOHI"
+      },
+      {
+        "Artist": "50 Cent",
+        "SpotifyURL": "https://open.spotify.com/artist/3q7HBObVc0L8jNeTe5Gofh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4519,7 +5065,7 @@
     "SongID": 1274799960,
     "Position": 165,
     "Title": "I love you",
-    "Artist": "Dadju & Tayc",
+    "Artist": "Dadju, Tayc",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324805a68fdded5f9cec3f69c",
     "Album": "I love you",
     "Duration": "03:57",
@@ -4538,7 +5084,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dadju",
+        "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+      },
+      {
+        "Artist": "Tayc",
+        "SpotifyURL": "https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60"
+      }
+    ]
   },
   {
     "SongID": 1274834175,
@@ -4568,7 +5124,7 @@
     "SongID": 1274798933,
     "Position": 167,
     "Title": "NHA FIDJO MATCHO",
-    "Artist": "Alyrio, Mark Delman & Boy Game",
+    "Artist": "Alyrio, Mark Delman, Boy Game",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737ad83cb7f1890b466f35378b",
     "Album": "MALDITO SENTIMENTO",
     "Duration": "04:00",
@@ -4587,7 +5143,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alyrio",
+        "SpotifyURL": "https://open.spotify.com/artist/0ekwmZNIoeWMNq5p0knklA"
+      },
+      {
+        "Artist": "Mark Delman",
+        "SpotifyURL": "https://open.spotify.com/artist/0HMwMJguzXwhI9TX09MVMy"
+      },
+      {
+        "Artist": "Boy Game",
+        "SpotifyURL": "https://open.spotify.com/artist/0uUqFjPffTb1fW3spN0spk"
+      }
+    ]
   },
   {
     "SongID": 1274864904,
@@ -4617,8 +5187,8 @@
   {
     "SongID": 1274836317,
     "Position": 169,
-    "Title": "Waridu (LBEATZ Sessions #1)",
-    "Artist": "LBEATZ & Djodje",
+    "Title": "Waridu - LBEATZ Sessions #1",
+    "Artist": "LBEATZ, Djodje",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4a8956b4035ffc1092e3c0e",
     "Album": "Waridu (LBEATZ Sessions #1)",
     "Duration": "3:10",
@@ -4637,7 +5207,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LBEATZ",
+        "SpotifyURL": "https://open.spotify.com/artist/5KxNau7gSEhC7NhCNLjJBi"
+      },
+      {
+        "Artist": "Djodje",
+        "SpotifyURL": "https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo"
+      }
+    ]
   },
   {
     "SongID": 1274810069,
@@ -4668,7 +5248,7 @@
     "SongID": 1274799788,
     "Position": 171,
     "Title": "Sensational (feat. Davido & Lojay)",
-    "Artist": "Chris Brown",
+    "Artist": "Chris Brown, Davido, Lojay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a4382d28ea0d58b5a422a21",
     "Album": "11:11",
     "Duration": "3:51",
@@ -4687,13 +5267,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Chris Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+      },
+      {
+        "Artist": "Davido",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+      },
+      {
+        "Artist": "Lojay",
+        "SpotifyURL": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
+      }
+    ]
   },
   {
     "SongID": 1273151,
     "Position": 172,
-    "Title": "Posso Até Não Te Dar Flores (feat. DJ DAVI DOGDOG)",
-    "Artist": "DJ Japa NK, MC Meno K, MC Ryan SP & Mc Jacaré",
+    "Title": "Posso Até Não Te Dar Flores",
+    "Artist": "DJ Japa NK, MC Meno K, MC Ryan SP, Mc Jacaré, DJ DAVI DOGDOG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735ed03182ae8c1215b54c1fca",
     "Album": "Posso Até Não Te Dar Flores",
     "Duration": "2:42",
@@ -4712,7 +5306,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Japa NK",
+        "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
+      },
+      {
+        "Artist": "MC Meno K",
+        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+      },
+      {
+        "Artist": "MC Ryan SP",
+        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
+      },
+      {
+        "Artist": "Mc Jacaré",
+        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
+      },
+      {
+        "Artist": "DJ DAVI DOGDOG",
+        "SpotifyURL": "https://open.spotify.com/artist/5ffbqOCrcxCejQ7oqfWXm9"
+      }
+    ]
   },
   {
     "SongID": 1274855241,
@@ -4742,8 +5358,8 @@
   {
     "SongID": 1274801726,
     "Position": 174,
-    "Title": "No Air",
-    "Artist": "Jordin Sparks & Chris Brown",
+    "Title": "No Air (feat. Chris Brown)",
+    "Artist": "Jordin Sparks, Chris Brown",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273260e2444b3431b3b8b559bc3",
     "Album": "Jordin Sparks",
     "Duration": "04:24",
@@ -4762,12 +5378,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jordin Sparks",
+        "SpotifyURL": "https://open.spotify.com/artist/2AQjGvtT0pFYfxR3neFcvz"
+      },
+      {
+        "Artist": "Chris Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+      }
+    ]
   },
   {
     "SongID": 1274819384,
     "Position": 175,
-    "Title": "Carry Me Home",
+    "Title": "Carry me home",
     "Artist": "Afro House Galaxy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ffbd59fa6f8edbc411ed6c9d",
     "Album": "SOUL TO SOUL",
@@ -4792,8 +5418,8 @@
   {
     "SongID": 1274805207,
     "Position": 176,
-    "Title": "Love In This Club (feat. Young Jeezy)",
-    "Artist": "USHER",
+    "Title": "Love in This Club (feat. Young Jeezy)",
+    "Artist": "USHER, Jeezy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738be38d9324cc1ccb94ccafd9",
     "Album": "Here I Stand",
     "Duration": "4:19",
@@ -4812,7 +5438,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "USHER",
+        "SpotifyURL": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+      },
+      {
+        "Artist": "Jeezy",
+        "SpotifyURL": "https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH"
+      }
+    ]
   },
   {
     "SongID": 1274800278,
@@ -5032,7 +5668,7 @@
   {
     "SongID": 1274811844,
     "Position": 185,
-    "Title": "FELINA",
+    "Title": "Felina",
     "Artist": "Alyrio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e920d6b2264fed09ce315ef",
     "Album": "FIDJO DI PRETA",
@@ -5176,7 +5812,7 @@
   {
     "SongID": 1274811845,
     "Position": 190,
-    "Title": "KENHA KI TA PARAM ?",
+    "Title": "Kenha Ki Ta Param ?",
     "Artist": "Alyrio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e920d6b2264fed09ce315ef",
     "Album": "FIDJO DI PRETA",
@@ -5201,8 +5837,8 @@
   {
     "SongID": 1274812730,
     "Position": 191,
-    "Title": "Walk It Talk It (feat. Drake)",
-    "Artist": "Migos",
+    "Title": "Walk It Talk It",
+    "Artist": "Migos, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c188c494d8bfaf895411890",
     "Album": "Culture II",
     "Duration": "4:36",
@@ -5221,13 +5857,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Migos",
+        "SpotifyURL": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 183006,
     "Position": 192,
-    "Title": "Break of Dawn (feat. Richie Campbell)",
-    "Artist": "Nelson Freitas",
+    "Title": "Break Of Dawn",
+    "Artist": "Nelson Freitas, Richie Campbell",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc2fcc88fd8cc17e7cd3a0cc",
     "Album": "Four",
     "Duration": "03:34",
@@ -5246,7 +5892,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelson Freitas",
+        "SpotifyURL": "https://open.spotify.com/artist/6yWyIM8jA96kl3jlCXpabB"
+      },
+      {
+        "Artist": "Richie Campbell",
+        "SpotifyURL": "https://open.spotify.com/artist/2swvbEAfN70ZFcQB4Y7MaS"
+      }
+    ]
   },
   {
     "SongID": 1274809441,
@@ -5302,7 +5958,7 @@
     "SongID": 1274812024,
     "Position": 195,
     "Title": "Nha Crush",
-    "Artist": "Cesf",
+    "Artist": "CESF",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273021418ddbdffcd8ef0f31db5",
     "Album": "SOL & LUA",
     "Duration": "3:09",
@@ -5321,7 +5977,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CESF",
+        "SpotifyURL": "https://open.spotify.com/artist/2vuYAHr48feo9PXfmvpNsW"
+      }
+    ]
   },
   {
     "SongID": 175369,
@@ -5401,8 +6063,8 @@
   {
     "SongID": 1274804818,
     "Position": 199,
-    "Title": "Live Your Life (feat. Rihanna)",
-    "Artist": "T.I.",
+    "Title": "Live Your Life",
+    "Artist": "T.I., Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b6d4478c6f91f1cb2d326c78",
     "Album": "Paper Trail",
     "Duration": "05:38",
@@ -5422,7 +6084,17 @@
     "VersionType": "live",
     "VersionText": "live",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "T.I.",
+        "SpotifyURL": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      }
+    ]
   },
   {
     "SongID": 1274859208,

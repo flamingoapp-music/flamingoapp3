@@ -59,7 +59,7 @@
   {
     "SongID": 1281434,
     "Position": 3,
-    "Title": "All I Want For Christmas Is You",
+    "Title": "All I Want for Christmas Is You",
     "Artist": "Mariah Carey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
     "Album": "Merry Christmas",
@@ -122,7 +122,7 @@
   {
     "SongID": 1274848095,
     "Position": 5,
-    "Title": "Stop The Wedding",
+    "Title": "Stop The Wedding!",
     "Artist": "Ashe",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
     "Album": "Stop The Wedding!",
@@ -151,7 +151,7 @@
     "SongID": 1274848083,
     "Position": 6,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -173,7 +173,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1271,
@@ -234,7 +248,7 @@
   {
     "SongID": 1282823,
     "Position": 9,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -498,7 +512,7 @@
   {
     "SongID": 578,
     "Position": 18,
-    "Title": "Let It Snow Let It Snow Let It Snow",
+    "Title": "Let It Snow! Let It Snow! Let It Snow!",
     "Artist": "Dean Martin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
     "Album": "A Winter Romance",
@@ -689,7 +703,7 @@
   {
     "SongID": 1281423,
     "Position": 25,
-    "Title": "Rockin' Around the Christmas Tree",
+    "Title": "Rockin' Around The Christmas Tree",
     "Artist": "Brenda Lee",
     "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/6a/20/5b6a2081-5029-a5af-625d-e22e4a41dea0/06UMGIM16678.rgb.jpg/600x600bb.jpg",
     "Album": "The Definitive Collection",
@@ -807,7 +821,7 @@
     "SongID": 1274861387,
     "Position": 29,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -831,12 +845,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -1118,7 +1132,7 @@
     "SongID": 1274814936,
     "Position": 40,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -1139,13 +1153,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 1466,
     "Position": 41,
-    "Title": "Beauty and a Beat",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1d02a6cec967f8b6b78f76e",
     "Album": "Believe",
     "Duration": "3:47",
@@ -1167,7 +1191,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1274813184,
@@ -1199,7 +1233,7 @@
   {
     "SongID": 6215,
     "Position": 43,
-    "Title": "Driving Home For Christmas",
+    "Title": "Driving Home for Christmas",
     "Artist": "Chris Rea",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c8d257b1af6187595e7c087",
     "Album": "The Works",
@@ -1253,8 +1287,8 @@
   {
     "SongID": 1274862445,
     "Position": 45,
-    "Title": "Lies",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Title": "Lies (feat. Lana Del Rey)",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/e0/36/7ae03609-5f83-a8b2-c34f-fd9a2706f615/054391207142.jpg/1200x630wp-60.jpg",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -1277,7 +1311,17 @@
     "PlatformCode": "apple_music",
     "CoverSourceURL": "https://music.apple.com/us/album/lies-single/6822938067",
     "SpotifyTrackID": "4EVSMqqVEehvyyOBmjNTlA",
-    "ISRC": "USWB12604723"
+    "ISRC": "USWB12604723",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 1274845604,
@@ -1501,7 +1545,7 @@
   {
     "SongID": 29947,
     "Position": 54,
-    "Title": "Do They Know It's Christmas",
+    "Title": "Do They Know It's Christmas?",
     "Artist": "Band Aid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d549b09f0264901929eaa6e8",
     "Album": "Do They Know It’s Christmas?",
@@ -1583,7 +1627,7 @@
     "SongID": 1274836725,
     "Position": 57,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -1605,7 +1649,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 3647,
@@ -1837,8 +1891,8 @@
   {
     "SongID": 118758,
     "Position": 66,
-    "Title": "Santa, Can't You Hear Me",
-    "Artist": "Kelly Clarkson & Ariana Grande",
+    "Title": "Santa, Can’t You Hear Me",
+    "Artist": "Kelly Clarkson, Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fa667a7a53c7072fed91a17",
     "Album": "When Christmas Comes Around...",
     "Duration": "04:02",
@@ -1859,7 +1913,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kelly Clarkson",
+        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+      },
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": 473,
@@ -2163,8 +2227,8 @@
   {
     "SongID": 123842,
     "Position": 77,
-    "Title": "Just Give Me a Reason",
-    "Artist": "P!nk",
+    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -2185,7 +2249,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3149,7 +3223,7 @@
     "SongID": 1274848799,
     "Position": 107,
     "Title": "12",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
     "Album": "L'undertaker, Pt.2",
     "Duration": "2:48",
@@ -3170,13 +3244,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1284108,
     "Position": 108,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -3227,7 +3307,7 @@
     "SongID": 1274857696,
     "Position": 109,
     "Title": "Jet Lag",
-    "Artist": "Tiakola & Jorja Smith",
+    "Artist": "Tiakola, Jorja Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342a127c7580690efc4adf97e",
     "Album": "Jet Lag",
     "Duration": "3:01",
@@ -3248,7 +3328,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3290,7 +3380,7 @@
     "SongID": 1274848140,
     "Position": 111,
     "Title": "ДИНАСТИЯ",
-    "Artist": "VILLIAN & madk1d",
+    "Artist": "VILLIAN, madk1d",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f49aca7a14ea9f19f664a7ca",
     "Album": "Красивое Зло",
     "Duration": "2:30",
@@ -3311,7 +3401,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "VILLIAN",
+        "SpotifyURL": "https://open.spotify.com/artist/4UsmVGTdKwCWC0B86P6N7L"
+      },
+      {
+        "Artist": "madk1d",
+        "SpotifyURL": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
+      }
+    ]
   },
   {
     "SongID": 198463,
@@ -3500,7 +3600,7 @@
     "SongID": 1249892,
     "Position": 118,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -3522,7 +3622,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1274848391,
@@ -3573,8 +3683,8 @@
   {
     "SongID": 539584,
     "Position": 120,
-    "Title": "Starboy",
-    "Artist": "The Weeknd",
+    "Title": "Starboy (feat. Daft Punk)",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "03:50",
@@ -3595,7 +3705,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 27,
@@ -3692,8 +3812,8 @@
   {
     "SongID": 1274863166,
     "Position": 124,
-    "Title": "Solar Eclipse",
-    "Artist": "Drake & Don Toliver",
+    "Title": "Solar Eclipse (feat. Don Toliver)",
+    "Artist": "Drake, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
     "Album": "HABIBTI (FOMO)",
     "Duration": "3:38",
@@ -3730,8 +3850,8 @@
   {
     "SongID": 1274857103,
     "Position": 125,
-    "Title": "Fille à Papa",
-    "Artist": "Vacra & La Rvfleuze",
+    "Title": "Fille à Papa",
+    "Artist": "Vacra, La Rvfleuze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aba4577db2879cde6f4c70ba",
     "Album": "Fille à Papa",
     "Duration": "2:49",
@@ -3752,7 +3872,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vacra",
+        "SpotifyURL": "https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu"
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      }
+    ]
   },
   {
     "SongID": 1274861104,
@@ -3933,7 +4063,7 @@
     "SongID": 1257882,
     "Position": 132,
     "Title": "Ojitos Lindos",
-    "Artist": "Bad Bunny & Bomba Estéreo",
+    "Artist": "Bad Bunny, Bomba Estéreo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "4:18",
@@ -3954,12 +4084,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Bomba Estéreo",
+        "SpotifyURL": "https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2"
+      }
+    ]
   },
   {
     "SongID": 1272678,
     "Position": 133,
-    "Title": "WHERE IS MY HUSBAND",
+    "Title": "WHERE IS MY HUSBAND!",
     "Artist": "RAYE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736ac3c7938191585c53c8180d",
     "Album": "WHERE IS MY HUSBAND!",
@@ -4305,8 +4445,8 @@
   {
     "SongID": 12452,
     "Position": 144,
-    "Title": "I Had Some Help",
-    "Artist": "Post Malone",
+    "Title": "I Had Some Help (Feat. Morgan Wallen)",
+    "Artist": "Post Malone, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27388208159b1b3c69eefdeb2e0",
     "Album": "F-1 Trillion",
     "Duration": "2:58",
@@ -4327,7 +4467,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 13630,
@@ -4423,8 +4573,8 @@
   {
     "SongID": 1274859400,
     "Position": 148,
-    "Title": "For Okinawa",
-    "Artist": "YAO",
+    "Title": "FOR OKINAWA (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+    "Artist": "YAO, Awich, CHICO CARLITO, ONE OK ROCK, Paledusk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bf3f7fe13d5ec98076f1a7a9",
     "Album": "FOR OKINAWA (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
     "Duration": "3:54",
@@ -4445,7 +4595,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "YAO",
+        "SpotifyURL": "https://open.spotify.com/artist/2hYEEgRuJ4XS4B8y7E75TO"
+      },
+      {
+        "Artist": "Awich",
+        "SpotifyURL": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
+      },
+      {
+        "Artist": "CHICO CARLITO",
+        "SpotifyURL": "https://open.spotify.com/artist/074tUrKhXVuH4s5Mfg0zWz"
+      },
+      {
+        "Artist": "ONE OK ROCK",
+        "SpotifyURL": "https://open.spotify.com/artist/7k73EtZwoPs516ZxE72KsO"
+      },
+      {
+        "Artist": "Paledusk",
+        "SpotifyURL": "https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa"
+      }
+    ]
   },
   {
     "SongID": 802525,
@@ -4478,7 +4650,7 @@
     "SongID": 1274857187,
     "Position": 150,
     "Title": "4",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273276e16a88d4d9c89153fb7e8",
     "Album": "4",
     "Duration": "2:20",
@@ -4499,7 +4671,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 12521,
@@ -4624,7 +4802,7 @@
   {
     "SongID": 1274802545,
     "Position": 155,
-    "Title": "Sukisugite METSU",
+    "Title": "Sukisugite METSU!",
     "Artist": "M!LK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27309fb0acaaf2416132c914eb5",
     "Album": "Sukisugite METSU!",
@@ -4746,7 +4924,7 @@
     "SongID": 948814,
     "Position": 159,
     "Title": "DÁKITI",
-    "Artist": "Bad Bunny & Jhayco",
+    "Artist": "Bad Bunny, JHAYCO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005ee342f4eef2cc6e8436ab",
     "Album": "EL ÚLTIMO TOUR DEL MUNDO",
     "Duration": "03:25",
@@ -4934,7 +5112,7 @@
     "SongID": 199,
     "Position": 165,
     "Title": "In the End",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
     "Album": "Hybrid Theory (Bonus Edition)",
     "Duration": "03:36",
@@ -4955,7 +5133,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5021,7 +5205,7 @@
     "SongID": 1274834460,
     "Position": 168,
     "Title": "Шадэ",
-    "Artist": "By Индия, Xcho & МОТ",
+    "Artist": "By Индия, Xcho, МОТ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c2467ff30230a7e7307aaca",
     "Album": "Шадэ",
     "Duration": "2:48",
@@ -5042,7 +5226,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "By Индия",
+        "SpotifyURL": "https://open.spotify.com/artist/0BPOpRKw4vLwPFp4LsFRpO"
+      },
+      {
+        "Artist": "Xcho",
+        "SpotifyURL": "https://open.spotify.com/artist/774od4b04zDMQMGxrJDeuB"
+      },
+      {
+        "Artist": "МОТ",
+        "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
+      }
+    ]
   },
   {
     "SongID": 1272643,
@@ -5285,7 +5483,7 @@
     "SongID": 1274870533,
     "Position": 177,
     "Title": "PROPAGANDA",
-    "Artist": "Sido & Fler",
+    "Artist": "Sido, Fler",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380eeb681fd0dc42011ae60cc",
     "Album": "PROPAGANDA",
     "Duration": "2:38",
@@ -5306,7 +5504,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sido",
+        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
+      },
+      {
+        "Artist": "Fler",
+        "SpotifyURL": "https://open.spotify.com/artist/75ctWsRuGXmxMxnFPkuEwA"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5376,8 +5584,8 @@
   {
     "SongID": 449,
     "Position": 180,
-    "Title": "WAIT FOR U",
-    "Artist": "Future",
+    "Title": "WAIT FOR U (feat. Drake & Tems)",
+    "Artist": "Future, Drake, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386badd635b69aea887862214",
     "Album": "I NEVER LIKED YOU",
     "Duration": "03:09",
@@ -5398,13 +5606,27 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1274826329,
     "Position": 181,
     "Title": "I Can't Love You Anymore",
-    "Artist": "Ella Langley & Morgan Wallen",
+    "Artist": "Ella Langley, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c36bd5c2c1448ffc62ab546b",
     "Album": "I Can't Love You Anymore",
     "Duration": "3:48",
@@ -5425,7 +5647,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 13584,
@@ -5606,7 +5838,7 @@
     "SongID": 1274863190,
     "Position": 188,
     "Title": "Bodycount",
-    "Artist": "Le Crime & TK",
+    "Artist": "Le Crime, TK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734aaef5426cdc44542d1c8a69",
     "Album": "Casus Belli",
     "Duration": "2:34",
@@ -5629,7 +5861,17 @@
     "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4tJWZr9CkDDbiUPOShhvZY",
     "SpotifyTrackID": "4tJWZr9CkDDbiUPOShhvZY",
-    "ISRC": "FR8FB2610030"
+    "ISRC": "FR8FB2610030",
+    "ArtistLinks": [
+      {
+        "Artist": "Le Crime",
+        "SpotifyURL": "https://open.spotify.com/artist/00edlcHg3ILdHtrYL54bxX"
+      },
+      {
+        "Artist": "TK",
+        "SpotifyURL": "https://open.spotify.com/artist/5vnUF9uAL0ly7qw25ERLuC"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5753,7 +5995,7 @@
     "SongID": 1228578,
     "Position": 193,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -5775,13 +6017,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1274813305,
     "Position": 194,
     "Title": "À l'aise",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Artist": "TRIANGLE DES BERMUDES, L2B, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d90230a78f5a8ae52fb79f27",
     "Album": "404",
     "Duration": "2:59",
@@ -5802,7 +6054,29 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "L2B",
+        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5844,7 +6118,7 @@
     "SongID": 1274864595,
     "Position": 196,
     "Title": "Olimpo",
-    "Artist": "Neton Vega & Fuerza Regida",
+    "Artist": "Neton Vega, Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e1ad864f2e476cdd9ebc42b",
     "Album": "Olimpo",
     "Duration": "2:29",
@@ -5865,7 +6139,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      }
+    ]
   },
   {
     "SongID": 1234921,

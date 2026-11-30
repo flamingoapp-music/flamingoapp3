@@ -199,7 +199,7 @@
     "SongID": 1274861387,
     "Position": 8,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -221,12 +221,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -895,7 +895,7 @@
   {
     "SongID": 1274293,
     "Position": 35,
-    "Title": "我看見今晚的月色很美,你呢?",
+    "Title": "我看見今晚的月色很美，你呢？",
     "Artist": "晚安莉莉",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f5016ba5f079601cab8ba384",
     "Album": "Goodnight, Lillie.",
@@ -1101,7 +1101,7 @@
     "SongID": 1274280,
     "Position": 43,
     "Title": "168.5 (feat. Billy Choi)",
-    "Artist": "MC 張天賦",
+    "Artist": "MC 張天賦, Billy Choi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d311c17558f640076b3d9de",
     "Album": "168.5 (feat. Billy Choi)",
     "Duration": "02:29",
@@ -1120,13 +1120,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MC 張天賦",
+        "SpotifyURL": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+      },
+      {
+        "Artist": "Billy Choi",
+        "SpotifyURL": "https://open.spotify.com/artist/1tHLv9kMiqAZhpMEGZ4rFw"
+      }
+    ]
   },
   {
     "SongID": 1274802875,
     "Position": 44,
     "Title": "誰能避開戀愛這事情",
-    "Artist": "MC 張天賦 & 姚焯菲",
+    "Artist": "MC 張天賦, 姚焯菲",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737955ea6656542a999cf44989",
     "Album": "誰能避開戀愛這事情",
     "Duration": "04:22",
@@ -1145,7 +1155,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MC 張天賦",
+        "SpotifyURL": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+      },
+      {
+        "Artist": "姚焯菲",
+        "SpotifyURL": "https://open.spotify.com/artist/2SpMhKM97GGLaQ7Laequuh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1907,7 +1927,7 @@
     "SongID": 1284108,
     "Position": 76,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -2306,7 +2326,7 @@
     "SongID": 600127,
     "Position": 91,
     "Title": "APT.",
-    "Artist": "ROSÉ & Bruno Mars",
+    "Artist": "ROSÉ, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a",
     "Album": "APT.",
     "Duration": "2:49",
@@ -2325,7 +2345,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2403,7 +2433,7 @@
     "SongID": 1274288,
     "Position": 95,
     "Title": "跟悲傷結了帳",
-    "Artist": "Gareth.T & 攬佬SKAI ISYOURGOD",
+    "Artist": "Gareth.T, 攬佬SKAI ISYOURGOD",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c80581297d02dbba5aaa7b64",
     "Album": "跟悲傷結了帳",
     "Duration": "3:03",
@@ -2422,7 +2452,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gareth.T",
+        "SpotifyURL": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+      },
+      {
+        "Artist": "攬佬SKAI ISYOURGOD",
+        "SpotifyURL": "https://open.spotify.com/artist/4LUmhH4A1lvFljre6d00NI"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -2701,7 +2741,7 @@
     "SongID": 1228578,
     "Position": 107,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -2720,7 +2760,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3101,7 +3151,7 @@
     "SongID": 618625,
     "Position": 123,
     "Title": "HOME SWEET HOME (feat. TAEYANG & DAESUNG)",
-    "Artist": "G-DRAGON",
+    "Artist": "G-DRAGON, TAEYANG, DAESUNG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bcacb16531b21146ed9dc2a0",
     "Album": "HOME SWEET HOME (feat. TAEYANG & DAESUNG)",
     "Duration": "03:31",
@@ -3120,7 +3170,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "G-DRAGON",
+        "SpotifyURL": "https://open.spotify.com/artist/30b9WulBM8sFuBo17nNq9c"
+      },
+      {
+        "Artist": "TAEYANG",
+        "SpotifyURL": "https://open.spotify.com/artist/6udveWUgX4vu75FF0DTrXV"
+      },
+      {
+        "Artist": "DAESUNG",
+        "SpotifyURL": "https://open.spotify.com/artist/1OQxmfKN9UG5C7nr4MkasO"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3304,7 +3368,7 @@
   {
     "SongID": 1274806184,
     "Position": 131,
-    "Title": "早到的u",
+    "Title": "早到的U",
     "Artist": "Gareth.T",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732035a5836430a5acf8b9ca98",
     "Album": "THE PROTÉGÉ",
@@ -3455,7 +3519,7 @@
     "SongID": 802808,
     "Position": 137,
     "Title": "金童子",
-    "Artist": "Gareth.T & MC 張天賦",
+    "Artist": "Gareth.T, MC 張天賦",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734516a9029553837877f360a8",
     "Album": "金童子",
     "Duration": "03:19",
@@ -3474,7 +3538,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gareth.T",
+        "SpotifyURL": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+      },
+      {
+        "Artist": "MC 張天賦",
+        "SpotifyURL": "https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5023,8 +5097,8 @@
   {
     "SongID": 108652,
     "Position": 200,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -5043,6 +5117,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   }
 ]

@@ -62,7 +62,7 @@
     "SongID": 1274848448,
     "Position": 3,
     "Title": "Garee2a Awy - A COLORS SHOW",
-    "Artist": "TUL8TE",
+    "Artist": "TUL8TE, COLORS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373aa5127d0871a45c130ea55",
     "Album": "Garee2a Awy - A COLORS SHOW",
     "Duration": "2:38",
@@ -81,7 +81,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TUL8TE",
+        "SpotifyURL": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
+      },
+      {
+        "Artist": "COLORS",
+        "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+      }
+    ]
   },
   {
     "SongID": 1274862711,
@@ -193,7 +203,7 @@
   {
     "SongID": 137226,
     "Position": 8,
-    "Title": "Ma'lesh",
+    "Title": "Malesh",
     "Artist": "Hamza Namira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315f9f150da5529e4dfc87e81",
     "Album": "Mawloud Sanat 80",
@@ -252,7 +262,7 @@
     "SongID": 1194309,
     "Position": 10,
     "Title": "Rani out",
-    "Artist": "Abdou Gambetta & Raouf Samourai",
+    "Artist": "Abdou Gambetta, Raouf Samourai",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d5d1ff1396f3f781ce74c1e4",
     "Album": "Rani out",
     "Duration": "04:32",
@@ -271,7 +281,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Abdou Gambetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1tK2o8xfVFCjGVs41FWhT2"
+      },
+      {
+        "Artist": "Raouf Samourai",
+        "SpotifyURL": "https://open.spotify.com/artist/68sGJdtxTd8GgSc9oVcaIK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -358,8 +378,8 @@
   {
     "SongID": 1281437,
     "Position": 14,
-    "Title": "Turn The Lights Off (feat. Jon)",
-    "Artist": "KATO",
+    "Title": "Turn The Lights Off",
+    "Artist": "Kato, Jon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273177824960dfbc46b1a4817be",
     "Album": "Turn The Lights Off (feat. Jon)",
     "Duration": "02:58",
@@ -378,7 +398,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kato",
+        "SpotifyURL": "https://open.spotify.com/artist/1udruffum7CorOphFUMB9A"
+      },
+      {
+        "Artist": "Jon",
+        "SpotifyURL": "https://open.spotify.com/artist/1WD5Hdopwbbx8OdDR6jRZI"
+      }
+    ]
   },
   {
     "SongID": 1274849129,
@@ -458,8 +488,8 @@
   {
     "SongID": 506,
     "Position": 18,
-    "Title": "Love the Way You Lie (feat. Rihanna)",
-    "Artist": "Eminem",
+    "Title": "Love The Way You Lie",
+    "Artist": "Eminem, Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c08d5fa5c0f1a834acef5100",
     "Album": "Recovery",
     "Duration": "4:23",
@@ -477,7 +507,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Eminem",
+        "SpotifyURL": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      }
+    ]
   },
   {
     "SongID": 137173,
@@ -896,7 +936,7 @@
   {
     "SongID": 1274866615,
     "Position": 35,
-    "Title": "Bills, Bills, Bills (#1's Edit)",
+    "Title": "Bills, Bills, Bills - #1's Edit",
     "Artist": "Destiny's Child",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5a1b7c7397205e6d5d57cb3",
     "Album": "#1's",
@@ -956,7 +996,7 @@
     "SongID": 1274816445,
     "Position": 37,
     "Title": "AUDI",
-    "Artist": "Ktyb & Feddini",
+    "Artist": "Ktyb, Feddini",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382d1ecf3e575f95986619c0a",
     "Album": "15",
     "Duration": "3:20",
@@ -975,12 +1015,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ktyb",
+        "SpotifyURL": "https://open.spotify.com/artist/1i85OjmZoPeQqdnqX0NXBa"
+      },
+      {
+        "Artist": "Feddini",
+        "SpotifyURL": "https://open.spotify.com/artist/3PEXA0COjIMn9LfNuHQmuI"
+      }
+    ]
   },
   {
     "SongID": 1274831199,
     "Position": 38,
-    "Title": "New Raï (Bonus track) [Live]",
+    "Title": "New Raï (Bonus track) - Live",
     "Artist": "El Besta",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d32c2bbff16cb5d7854cf63",
     "Album": "Live Paris",
@@ -1717,7 +1767,7 @@
     "SongID": 1274855571,
     "Position": 63,
     "Title": "Mama",
-    "Artist": "Master Sina & Akram Mag",
+    "Artist": "Master Sina, Akram Mag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f2807ed0d8a95bfbe8cc779",
     "Album": "Clandestino",
     "Duration": "4:03",
@@ -1736,7 +1786,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Master Sina",
+        "SpotifyURL": "https://open.spotify.com/artist/50YiAJFQLuv0Ncrl9zuhZq"
+      },
+      {
+        "Artist": "Akram Mag",
+        "SpotifyURL": "https://open.spotify.com/artist/2RN3sars5oJnOWYJYLFzU1"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1766,7 +1826,7 @@
     "SongID": 1274855569,
     "Position": 65,
     "Title": "Clandestino",
-    "Artist": "Master Sina & Balti",
+    "Artist": "Master Sina, Balti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3f231bdb03bcc70f79b0dc2",
     "Album": "Clandestino",
     "Duration": "3:52",
@@ -1785,7 +1845,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Master Sina",
+        "SpotifyURL": "https://open.spotify.com/artist/50YiAJFQLuv0Ncrl9zuhZq"
+      },
+      {
+        "Artist": "Balti",
+        "SpotifyURL": "https://open.spotify.com/artist/4cgw3nEf6uOQ2NqHwSXErR"
+      }
+    ]
   },
   {
     "SongID": 1274862520,
@@ -1816,7 +1886,7 @@
     "SongID": 1274865543,
     "Position": 67,
     "Title": "Khalouni",
-    "Artist": "G.G.A & Nordo",
+    "Artist": "G.G.A, Nordo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739cfa81d5df10b4f3777f3369",
     "Album": "Believe",
     "Duration": "4:27",
@@ -1835,7 +1905,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "G.G.A",
+        "SpotifyURL": "https://open.spotify.com/artist/3Ofbm810VXiC3VaO76oMPP"
+      },
+      {
+        "Artist": "Nordo",
+        "SpotifyURL": "https://open.spotify.com/artist/4UNykXoF5SxUpgyX4nSOVC"
+      }
+    ]
   },
   {
     "SongID": 1242027,
@@ -2156,7 +2236,7 @@
     "SongID": 1274815979,
     "Position": 79,
     "Title": "How We Roll",
-    "Artist": "Ciara & Chris Brown",
+    "Artist": "Ciara, Chris Brown",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735100449968bf0f0b8ad31db0",
     "Album": "CiCi",
     "Duration": "3:19",
@@ -2175,7 +2255,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ciara",
+        "SpotifyURL": "https://open.spotify.com/artist/2NdeV5rLm47xAvogXrYhJX"
+      },
+      {
+        "Artist": "Chris Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2214,7 +2304,7 @@
     "SongID": 1274854588,
     "Position": 81,
     "Title": "Got 2 Luv U (feat. Alexis Jordan)",
-    "Artist": "Sean Paul",
+    "Artist": "Sean Paul, Alexis Jordan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4bfbe259784a4215453dd9c",
     "Album": "Tomahawk Technique",
     "Duration": "204626",
@@ -2233,7 +2323,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sean Paul",
+        "SpotifyURL": "https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9"
+      },
+      {
+        "Artist": "Alexis Jordan",
+        "SpotifyURL": "https://open.spotify.com/artist/5LmYIx9kSWBJOWbP4xAxb1"
+      }
+    ]
   },
   {
     "SongID": 547029,
@@ -2670,8 +2770,8 @@
   {
     "SongID": 618631,
     "Position": 99,
-    "Title": "hey now (feat. Dody6)",
-    "Artist": "Kendrick Lamar",
+    "Title": "hey now (feat. dody6)",
+    "Artist": "Kendrick Lamar, Dody6",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9985092cd88bffd97653b58",
     "Album": "GNX",
     "Duration": "03:37",
@@ -2690,7 +2790,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Dody6",
+        "SpotifyURL": "https://open.spotify.com/artist/4VHa48wXlsDA2vWfgIi7cX"
+      }
+    ]
   },
   {
     "SongID": 1274840838,
@@ -2819,8 +2929,8 @@
   {
     "SongID": 501300,
     "Position": 105,
-    "Title": "I Had Some Help (feat. Morgan Wallen)",
-    "Artist": "Post Malone",
+    "Title": "I Had Some Help (Feat. Morgan Wallen)",
+    "Artist": "Post Malone, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397306976e3eb8aad53b754eb",
     "Album": "I Had Some Help",
     "Duration": "02:58",
@@ -2839,7 +2949,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 1274848240,
@@ -3019,7 +3139,7 @@
     "SongID": 2297,
     "Position": 113,
     "Title": "Drifting",
-    "Artist": "Tiësto & Poppy Baskcomb",
+    "Artist": "Tiësto, Poppy Baskcomb",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313671c57c95ad8523d7ef824",
     "Album": "Drifting",
     "Duration": "02:27",
@@ -3038,7 +3158,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiësto",
+        "SpotifyURL": "https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z"
+      },
+      {
+        "Artist": "Poppy Baskcomb",
+        "SpotifyURL": "https://open.spotify.com/artist/4STmXOXUF3UieHU46NWLVt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3076,8 +3206,8 @@
   {
     "SongID": 1274816444,
     "Position": 115,
-    "Title": "Mestwi",
-    "Artist": "Ktyb",
+    "Title": "MESTWI",
+    "Artist": "Ktyb, DON PAC",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3e7a7b878b1f29321a8f1ae",
     "Album": "MESTWI",
     "Duration": "4:13",
@@ -3096,7 +3226,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ktyb",
+        "SpotifyURL": "https://open.spotify.com/artist/1i85OjmZoPeQqdnqX0NXBa"
+      },
+      {
+        "Artist": "DON PAC",
+        "SpotifyURL": "https://open.spotify.com/artist/4pHDepQgiozHdmlY65PJDZ"
+      }
+    ]
   },
   {
     "SongID": 3951,
@@ -3152,7 +3292,7 @@
     "SongID": 1274830531,
     "Position": 118,
     "Title": "Devotion (Sweetest Emotion)",
-    "Artist": "Joel Corry & RAHH",
+    "Artist": "Joel Corry, RAHH",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe4bfd4fe6c85d8ba5ba81be",
     "Album": "Devotion (Sweetest Emotion)",
     "Duration": "2:37",
@@ -3171,7 +3311,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Joel Corry",
+        "SpotifyURL": "https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp"
+      },
+      {
+        "Artist": "RAHH",
+        "SpotifyURL": "https://open.spotify.com/artist/1WR2sls6n0N1usqywvysnX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4948,7 +5098,7 @@
     "SongID": 1274848243,
     "Position": 185,
     "Title": "Lola El Banat",
-    "Artist": "Amr Diab",
+    "Artist": "Amr Diab, Orange",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e30a9797f3c50630515e402",
     "Album": "Habeitek",
     "Duration": "3:32",
@@ -4967,7 +5117,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Amr Diab",
+        "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+      },
+      {
+        "Artist": "Orange",
+        "SpotifyURL": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5220,7 +5380,7 @@
     "SongID": 30451,
     "Position": 195,
     "Title": "Désolé (feat. Fatoumata Diawara)",
-    "Artist": "Gorillaz",
+    "Artist": "Gorillaz, Fatoumata Diawara",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305a3c11cb2cb7c60d30316a3",
     "Album": "Song Machine, Season One: Strange Timez (Deluxe)",
     "Duration": "05:33",
@@ -5239,7 +5399,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gorillaz",
+        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ"
+      },
+      {
+        "Artist": "Fatoumata Diawara",
+        "SpotifyURL": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5329,7 +5499,7 @@
   {
     "SongID": 1274857443,
     "Position": 199,
-    "Title": "Tired of Being Sorry",
+    "Title": "Tired Of Being Sorry",
     "Artist": "Enrique Iglesias",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad1c8cfd1116a23034e6ceb4",
     "Album": "Insomniac (Deluxe Edition)",

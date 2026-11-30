@@ -56,7 +56,7 @@
     "SongID": 1274848527,
     "Position": 3,
     "Title": "Alfaaz",
-    "Artist": "Hamza Malik & Zain Zohaib",
+    "Artist": "Hamza Malik, Zain Zohaib",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
     "Album": "Alfaaz",
     "Duration": "3:04",
@@ -75,7 +75,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hamza Malik",
+        "SpotifyURL": "https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9"
+      },
+      {
+        "Artist": "Zain Zohaib",
+        "SpotifyURL": "https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP"
+      }
+    ]
   },
   {
     "SongID": 1274799558,
@@ -332,7 +342,7 @@
     "SongID": 1285141,
     "Position": 14,
     "Title": "Hawayein",
-    "Artist": "Pritam & Arijit Singh",
+    "Artist": "Pritam, Arijit Singh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273faa6cbca4fd36358245390f7",
     "Album": "Jab Harry Met Sejal (Original Motion Picture Soundtrack)",
     "Duration": "04:50",
@@ -351,7 +361,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      }
+    ]
   },
   {
     "SongID": 1274799553,
@@ -556,7 +576,7 @@
   {
     "SongID": 1272667,
     "Position": 23,
-    "Title": "Arz Kiya Hai Coke Studio Bharat",
+    "Title": "Arz Kiya Hai | Coke Studio Bharat",
     "Artist": "Anuv Jain",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325fa2d19b2363a9520a34409",
     "Album": "Arz Kiya Hai | Coke Studio Bharat",
@@ -581,8 +601,8 @@
   {
     "SongID": 1274801667,
     "Position": 24,
-    "Title": "Hawa Jastai (feat. Changa Productions)",
-    "Artist": "John Rai",
+    "Title": "Hawa Jastai",
+    "Artist": "John Rai, Changa Productions",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e049fd7fa5d270e86a69e017",
     "Album": "Hawa Jastai",
     "Duration": "04:34",
@@ -601,7 +621,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "John Rai",
+        "SpotifyURL": "https://open.spotify.com/artist/0HeDIdaYWPE0mpdfT4yIUt"
+      },
+      {
+        "Artist": "Changa Productions",
+        "SpotifyURL": "https://open.spotify.com/artist/0W9GOaLy7nPqEoR9ix5PXS"
+      }
+    ]
   },
   {
     "SongID": 1274845596,
@@ -706,8 +736,8 @@
   {
     "SongID": 158507,
     "Position": 29,
-    "Title": "Darkhaast (feat. Arijit Singh, Sunidhi Chauhan)",
-    "Artist": "Mithoon",
+    "Title": "Darkhaast",
+    "Artist": "Mithoon, Arijit Singh, Sunidhi Chauhan, Sayeed Quadri",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e7fe7d656750737e8d369f95",
     "Album": "Shivaay",
     "Duration": "06:14",
@@ -726,7 +756,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mithoon",
+        "SpotifyURL": "https://open.spotify.com/artist/09UmIX92EUH9hAK4bxvHx6"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      },
+      {
+        "Artist": "Sunidhi Chauhan",
+        "SpotifyURL": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
+      },
+      {
+        "Artist": "Sayeed Quadri",
+        "SpotifyURL": "https://open.spotify.com/artist/2pGRniGOJSOvYoK3dGaBb8"
+      }
+    ]
   },
   {
     "SongID": 1274839364,
@@ -832,7 +880,7 @@
     "SongID": 1274804792,
     "Position": 34,
     "Title": "Badal Sari",
-    "Artist": "Swar & John Rai",
+    "Artist": "Swar, John Rai",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273751b868d88964bae442e069a",
     "Album": "Badal Sari",
     "Duration": "05:10",
@@ -851,12 +899,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Swar",
+        "SpotifyURL": "https://open.spotify.com/artist/6uAvP0g4fZiF5zl8RJ4Lac"
+      },
+      {
+        "Artist": "John Rai",
+        "SpotifyURL": "https://open.spotify.com/artist/0HeDIdaYWPE0mpdfT4yIUt"
+      }
+    ]
   },
   {
     "SongID": 1274808174,
     "Position": 35,
-    "Title": "Makhamali (Official Studio Version)",
+    "Title": "Makhamali - Official Studio Version",
     "Artist": "The Hulaki",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730128fffe15559867d7f0a422",
     "Album": "Makhamali (Official Studio Version)",
@@ -932,7 +990,7 @@
     "SongID": 1274799167,
     "Position": 38,
     "Title": "Pehli Nazar Mein",
-    "Artist": "Atif Aslam & Pritam",
+    "Artist": "Atif Aslam, Pritam",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27376d2a4ed8b935f366d9612d8",
     "Album": "Race (Original Motion Picture Soundtrack)",
     "Duration": "5:12",
@@ -951,7 +1009,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Atif Aslam",
+        "SpotifyURL": "https://open.spotify.com/artist/2oSONSC9zQ4UonDKnLqksx"
+      },
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      }
+    ]
   },
   {
     "SongID": 502135,
@@ -1207,7 +1275,7 @@
     "SongID": 1274803845,
     "Position": 49,
     "Title": "Kesariya (From \"Brahmastra\")",
-    "Artist": "Pritam, Arijit Singh & Amitabh Bhattacharya",
+    "Artist": "Pritam, Arijit Singh, Amitabh Bhattacharya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f9de0806dd65b1d5e15cefd1",
     "Album": "Kesariya (From \"Brahmastra\")",
     "Duration": "4:28",
@@ -1226,7 +1294,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1258,7 +1340,7 @@
   {
     "SongID": 1274867100,
     "Position": 51,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -1344,7 +1426,7 @@
     "SongID": 1274804793,
     "Position": 54,
     "Title": "Aparibhasit",
-    "Artist": "Swar, Swapnil Sharma & Rohit Shakya",
+    "Artist": "Swar, Swapnil Sharma, Rohit Shakya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332d82d6badd5cb532ee4a94e",
     "Album": "Aparibhasit",
     "Duration": "04:41",
@@ -1363,13 +1445,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Swar",
+        "SpotifyURL": "https://open.spotify.com/artist/6uAvP0g4fZiF5zl8RJ4Lac"
+      },
+      {
+        "Artist": "Swapnil Sharma",
+        "SpotifyURL": "https://open.spotify.com/artist/2cvvF4TRQ40eW2v28MNXO3"
+      },
+      {
+        "Artist": "Rohit Shakya",
+        "SpotifyURL": "https://open.spotify.com/artist/7mz57vhpn0t6ETubyNa2Lp"
+      }
+    ]
   },
   {
     "SongID": 1274863166,
     "Position": 55,
-    "Title": "Solar Eclipse",
-    "Artist": "Drake & Don Toliver",
+    "Title": "Solar Eclipse (feat. Don Toliver)",
+    "Artist": "Drake, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
     "Album": "HABIBTI (FOMO)",
     "Duration": "3:38",
@@ -1753,7 +1849,7 @@
   {
     "SongID": 1274855669,
     "Position": 70,
-    "Title": "Aagya (Official)",
+    "Title": "Aagya - Official",
     "Artist": "Rachana Dahal",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e047c3fe4f9ebf2f41102662",
     "Album": "Aagya (Official)",
@@ -1779,7 +1875,7 @@
     "SongID": 157395,
     "Position": 71,
     "Title": "Khuda Jaane",
-    "Artist": "Vishal & Shekhar, KK & Shilpa Rao",
+    "Artist": "Vishal-Shekhar, KK, Shilpa Rao, Anvita Dutt Guptan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27319beb7ceaa4fb95633718305",
     "Album": "Bachna Ae Haseeno",
     "Duration": "05:33",
@@ -1798,7 +1894,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vishal-Shekhar",
+        "SpotifyURL": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+      },
+      {
+        "Artist": "KK",
+        "SpotifyURL": "https://open.spotify.com/artist/4fEkbug6kZzzJ8eYX6Kbbp"
+      },
+      {
+        "Artist": "Shilpa Rao",
+        "SpotifyURL": "https://open.spotify.com/artist/19LIHDDSHBD5NyYHI3gpzB"
+      },
+      {
+        "Artist": "Anvita Dutt Guptan",
+        "SpotifyURL": "https://open.spotify.com/artist/4GEyPR3J4DYvuTRuPJQ0CW"
+      }
+    ]
   },
   {
     "SongID": 1274799554,
@@ -2062,7 +2176,7 @@
     "SongID": 1274848294,
     "Position": 82,
     "Title": "Barsaat",
-    "Artist": "Banjaare & Roni",
+    "Artist": "Banjaare, Roni",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a0b110307ee3dc10a74e3562",
     "Album": "Barsaat",
     "Duration": "3:05",
@@ -2081,7 +2195,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Banjaare",
+        "SpotifyURL": "https://open.spotify.com/artist/7IbxsPdlYelceWNyHAor55"
+      },
+      {
+        "Artist": "Roni",
+        "SpotifyURL": "https://open.spotify.com/artist/2yCnfrc4kI0XxzqLUMPiBk"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2118,7 +2242,7 @@
     "SongID": 227828,
     "Position": 84,
     "Title": "Tum Ho",
-    "Artist": "Mohit Chauhan & Suzanne D'Mello",
+    "Artist": "Mohit Chauhan, Suzanne D'Mello",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27354e544672baa16145d67612b",
     "Album": "Rockstar",
     "Duration": "05:16",
@@ -2137,7 +2261,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mohit Chauhan",
+        "SpotifyURL": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS"
+      },
+      {
+        "Artist": "Suzanne D'Mello",
+        "SpotifyURL": "https://open.spotify.com/artist/4HQeSXwG2BVH0KvxHE5oCf"
+      }
+    ]
   },
   {
     "SongID": 1274842314,
@@ -2192,8 +2326,8 @@
   {
     "SongID": 544587,
     "Position": 87,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -2212,13 +2346,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 1274803941,
     "Position": 88,
     "Title": "Afreen Afreen (Coke Studio Season 9)",
-    "Artist": "Rahat Fateh Ali Khan & Momina Mustehsan",
+    "Artist": "Rahat Fateh Ali Khan, Momina Mustehsan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f9ca20eb76734b6361588b0",
     "Album": "Afreen Afreen (Coke Studio Season 9)",
     "Duration": "06:40",
@@ -2237,7 +2381,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rahat Fateh Ali Khan",
+        "SpotifyURL": "https://open.spotify.com/artist/3OLGltG8UPIea8sA4w0yg0"
+      },
+      {
+        "Artist": "Momina Mustehsan",
+        "SpotifyURL": "https://open.spotify.com/artist/7J2gs5q2wLq6lU4q4wkyuV"
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -2501,7 +2655,7 @@
     "SongID": 1274815087,
     "Position": 99,
     "Title": "Tum Se Hi",
-    "Artist": "Pritam & Mohit Chauhan",
+    "Artist": "Pritam, Mohit Chauhan, Irshad Kamil",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27352fe6875028c892308ffc2f7",
     "Album": "Jab We Met",
     "Duration": "5:21",
@@ -2520,13 +2674,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Mohit Chauhan",
+        "SpotifyURL": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS"
+      },
+      {
+        "Artist": "Irshad Kamil",
+        "SpotifyURL": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
+      }
+    ]
   },
   {
     "SongID": 1274812415,
     "Position": 100,
-    "Title": "WE POKHARA (feat. Laure)",
-    "Artist": "Jamesy",
+    "Title": "WE POKHARA",
+    "Artist": "Jamesy, Laure",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27301d7a639ba96e3c4ad68b9be",
     "Album": "WE POKHARA",
     "Duration": "3:21",
@@ -2545,7 +2713,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jamesy",
+        "SpotifyURL": "https://open.spotify.com/artist/3Z3yPo3SbczpDs4FpY9ixA"
+      },
+      {
+        "Artist": "Laure",
+        "SpotifyURL": "https://open.spotify.com/artist/6YLrENtv01blZGXnqOuxuy"
+      }
+    ]
   },
   {
     "SongID": 1274803877,
@@ -2625,8 +2803,8 @@
   {
     "SongID": 31751,
     "Position": 104,
-    "Title": "I Feel It Coming (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "I Feel It Coming",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738ad8f5243d6534e03b656c8b",
     "Album": "Starboy (Deluxe)",
     "Duration": "04:29",
@@ -2645,7 +2823,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 1274799563,
@@ -2675,7 +2863,7 @@
   {
     "SongID": 763,
     "Position": 106,
-    "Title": "Chemtrails Over the Country Club",
+    "Title": "Chemtrails Over The Country Club",
     "Artist": "Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca929c6e766cb8591a286e0d",
     "Album": "Chemtrails Over The Country Club",
@@ -2700,7 +2888,7 @@
   {
     "SongID": 1228160,
     "Position": 107,
-    "Title": "Have You Ever Seen the Rain?",
+    "Title": "Have You Ever Seen The Rain",
     "Artist": "Creedence Clearwater Revival",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351f311c2fb06ad2789e3ff91",
     "Album": "Pendulum (Expanded Edition)",
@@ -2775,7 +2963,7 @@
     "SongID": 1274848083,
     "Position": 110,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -2794,7 +2982,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1281434,
@@ -2824,8 +3026,8 @@
   {
     "SongID": 158014,
     "Position": 112,
-    "Title": "Intezaar (feat. Arijit Singh & Asees Kaur)",
-    "Artist": "Mithoon",
+    "Title": "Intezaar",
+    "Artist": "Arijit Singh, Mithoon, Asees Kaur",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323720a83ad3be73d436df7b5",
     "Album": "Intezaar",
     "Duration": "4:27",
@@ -2849,8 +3051,16 @@
     "ISRC": "INUM71900053",
     "ArtistLinks": [
       {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      },
+      {
         "Artist": "Mithoon",
         "SpotifyURL": "https://open.spotify.com/artist/09UmIX92EUH9hAK4bxvHx6"
+      },
+      {
+        "Artist": "Asees Kaur",
+        "SpotifyURL": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
       }
     ]
   },
@@ -2881,8 +3091,8 @@
   {
     "SongID": 1274849076,
     "Position": 114,
-    "Title": "Vaaroon Forever (From “Mirzapur The Movie”)",
-    "Artist": "Anand Bhaskar, Romy, Shreya Ghoshal & Ginny Diwan",
+    "Title": "Vaaroon Forever - From “Mirzapur The Movie”",
+    "Artist": "Anand Bhaskar, Romy, Shreya Ghoshal, Ginny Diwan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736341242d7117d48696c8b81b",
     "Album": "Vaaroon Forever (From “Mirzapur The Movie”)",
     "Duration": "4:12",
@@ -2901,7 +3111,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anand Bhaskar",
+        "SpotifyURL": "https://open.spotify.com/artist/4aykldlxvwj6cRQfhbfNMO"
+      },
+      {
+        "Artist": "Romy",
+        "SpotifyURL": "https://open.spotify.com/artist/3iOdnMKAKOjXGTWWm19Wbk"
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+      },
+      {
+        "Artist": "Ginny Diwan",
+        "SpotifyURL": "https://open.spotify.com/artist/4EZ6GDVebknxx5Funcp0X2"
+      }
+    ]
   },
   {
     "SongID": 1239483,
@@ -2931,7 +3159,7 @@
   {
     "SongID": 1274813031,
     "Position": 116,
-    "Title": "Samarpan ( )",
+    "Title": "Samarpan",
     "Artist": "Sabin Rai & The Pharaoh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303f92304d7a2c0b497c1664b",
     "Album": "Dhanyavaad",
@@ -2982,7 +3210,7 @@
     "SongID": 1274804208,
     "Position": 118,
     "Title": "Galatfehmi - From \"Nadaaniyan\"",
-    "Artist": "Sachin-Jigar, Tushar Joshi, Madhubanti Bagchi & Amitabh Bhattacharya",
+    "Artist": "Sachin-Jigar, TUSHAR JOSHI, Madhubanti Bagchi, Amitabh Bhattacharya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f2acf62195f6d0eba2a5758",
     "Album": "Nadaaniyan (Original Motion Picture Soundtrack)",
     "Duration": "04:26",
@@ -3001,7 +3229,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+      },
+      {
+        "Artist": "TUSHAR JOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/324yz9K4ufBcGkcgUhTiHH"
+      },
+      {
+        "Artist": "Madhubanti Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+      }
+    ]
   },
   {
     "SongID": 1274810506,
@@ -3031,8 +3277,8 @@
   {
     "SongID": 1274843172,
     "Position": 120,
-    "Title": "Aakhale (feat. TWK)",
-    "Artist": "Yabesh Thapa",
+    "Title": "Aakhale",
+    "Artist": "Yabesh Thapa, TWK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731482139e7d06d971dd7d6ef8",
     "Album": "Aakhale",
     "Duration": "2:53",
@@ -3051,13 +3297,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Yabesh Thapa",
+        "SpotifyURL": "https://open.spotify.com/artist/1D0B4qrMRfjzDfBlijs3YH"
+      },
+      {
+        "Artist": "TWK",
+        "SpotifyURL": "https://open.spotify.com/artist/0tWshaiF7jgT3BxuKt72qp"
+      }
+    ]
   },
   {
     "SongID": 1274811885,
     "Position": 121,
     "Title": "Baaf",
-    "Artist": "ArtMandu, Sujan Chapagain & Bidhya Tiwari",
+    "Artist": "ArtMandu, Sujan Chapagain, Bidhya Tiwari",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732004c6ab4de9ec5b5e350031",
     "Album": "Baaf",
     "Duration": "11:12",
@@ -3076,13 +3332,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ArtMandu",
+        "SpotifyURL": "https://open.spotify.com/artist/4Og9GjMrwiiQC9HWF7Fyz7"
+      },
+      {
+        "Artist": "Sujan Chapagain",
+        "SpotifyURL": "https://open.spotify.com/artist/59kBqCjoUv2hZEKyeRucT6"
+      },
+      {
+        "Artist": "Bidhya Tiwari",
+        "SpotifyURL": "https://open.spotify.com/artist/52a4DesyWYreC8WoN6SeA8"
+      }
+    ]
   },
   {
     "SongID": 1274805503,
     "Position": 122,
-    "Title": "Tadha (feat. Oshin Karki)",
-    "Artist": "Yabesh Thapa",
+    "Title": "Tadha",
+    "Artist": "Yabesh Thapa, Oshin Karki",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef174702264e13643fc76c9e",
     "Album": "GhaamChhaya",
     "Duration": "03:09",
@@ -3101,7 +3371,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Yabesh Thapa",
+        "SpotifyURL": "https://open.spotify.com/artist/1D0B4qrMRfjzDfBlijs3YH"
+      },
+      {
+        "Artist": "Oshin Karki",
+        "SpotifyURL": "https://open.spotify.com/artist/6IBUhbQW13AQJ9c2u0d56F"
+      }
+    ]
   },
   {
     "SongID": 120,
@@ -3156,7 +3436,7 @@
     "SongID": 200,
     "Position": 125,
     "Title": "Flashing Lights",
-    "Artist": "Kanye West",
+    "Artist": "Kanye West, Dwele",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
     "Album": "Graduation",
     "Duration": "3:57",
@@ -3175,7 +3455,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      },
+      {
+        "Artist": "Dwele",
+        "SpotifyURL": "https://open.spotify.com/artist/7u6LfVyYpEzMpHLL7jTyvU"
+      }
+    ]
   },
   {
     "SongID": 1274849284,
@@ -3230,8 +3520,8 @@
   {
     "SongID": 22054,
     "Position": 128,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -3250,7 +3540,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 1274831081,
@@ -3379,8 +3679,8 @@
   {
     "SongID": 1274829974,
     "Position": 134,
-    "Title": "Aunla Haru (Reimagined)",
-    "Artist": "Swar & Arbitrary Records",
+    "Title": "Aunla Haru - Reimagined",
+    "Artist": "Swar, Arbitrary Records",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735589766d0e35987cbf2dbd3e",
     "Album": "Aunla Haru (Reimagined)",
     "Duration": "5:21",
@@ -3399,7 +3699,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Swar",
+        "SpotifyURL": "https://open.spotify.com/artist/6uAvP0g4fZiF5zl8RJ4Lac"
+      },
+      {
+        "Artist": "Arbitrary Records",
+        "SpotifyURL": "https://open.spotify.com/artist/1LmXcrjTZiOCwVRCejgqPQ"
+      }
+    ]
   },
   {
     "SongID": 211,
@@ -3505,8 +3815,8 @@
   {
     "SongID": 1168811,
     "Position": 139,
-    "Title": "Vaaroon (feat. Romy & Ginny Diwan)",
-    "Artist": "Anand Bhaskar",
+    "Title": "Vaaroon",
+    "Artist": "Anand Bhaskar, Romy, Ginny Diwan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2a26cf8a10ba6762275fcd7",
     "Album": "Ufaq",
     "Duration": "04:03",
@@ -3525,7 +3835,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anand Bhaskar",
+        "SpotifyURL": "https://open.spotify.com/artist/4aykldlxvwj6cRQfhbfNMO"
+      },
+      {
+        "Artist": "Romy",
+        "SpotifyURL": "https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh"
+      },
+      {
+        "Artist": "Ginny Diwan",
+        "SpotifyURL": "https://open.spotify.com/artist/4EZ6GDVebknxx5Funcp0X2"
+      }
+    ]
   },
   {
     "SongID": 49156,
@@ -3690,7 +4014,7 @@
     "SongID": 3851,
     "Position": 146,
     "Title": "Shayad",
-    "Artist": "Pritam & Arijit Singh",
+    "Artist": "Pritam, Arijit Singh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273095191f6b96fd9eff585befc",
     "Album": "Love Aaj Kal (Original Motion Picture Soundtrack)",
     "Duration": "04:07",
@@ -3709,7 +4033,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      }
+    ]
   },
   {
     "SongID": 12450,
@@ -3790,7 +4124,7 @@
     "SongID": 157335,
     "Position": 150,
     "Title": "Kabira",
-    "Artist": "Pritam, Tochi Raina & Rekha Bhardwaj",
+    "Artist": "Pritam, Tochi Raina, Rekha Bhardwaj, Amitabh Bhattacharya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273707ea5b8023ac77d31756ed4",
     "Album": "Yeh Jawaani Hai Deewani",
     "Duration": "03:43",
@@ -3809,7 +4143,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Tochi Raina",
+        "SpotifyURL": "https://open.spotify.com/artist/6k6dimE4a6OFnD0HWmkIUW"
+      },
+      {
+        "Artist": "Rekha Bhardwaj",
+        "SpotifyURL": "https://open.spotify.com/artist/3cqeO3muWIW5uSmUDNCmyT"
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+      }
+    ]
   },
   {
     "SongID": 1274804786,
@@ -3987,8 +4339,8 @@
   {
     "SongID": 1274862244,
     "Position": 158,
-    "Title": "Makhamali (From Oonko SweaterThe Woolen Sweater)",
-    "Artist": "Sujan Chapagain & ArtMandu",
+    "Title": "Makhamali - From Oonko SweaterThe Woolen Sweater",
+    "Artist": "Sujan Chapagain, ArtMandu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec16373b2950c66a00ea547a",
     "Album": "Makhamali (From Oonko SweaterThe Woolen Sweater)",
     "Duration": "5:06",
@@ -4007,7 +4359,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sujan Chapagain",
+        "SpotifyURL": "https://open.spotify.com/artist/59kBqCjoUv2hZEKyeRucT6"
+      },
+      {
+        "Artist": "ArtMandu",
+        "SpotifyURL": "https://open.spotify.com/artist/4Og9GjMrwiiQC9HWF7Fyz7"
+      }
+    ]
   },
   {
     "SongID": 109783,
@@ -4113,7 +4475,7 @@
     "SongID": 1274803844,
     "Position": 163,
     "Title": "Raabta",
-    "Artist": "Pritam & Arijit Singh",
+    "Artist": "Pritam, Arijit Singh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e810a88d506b30bdc0935247",
     "Album": "Agent Vinod",
     "Duration": "4:03",
@@ -4132,13 +4494,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      }
+    ]
   },
   {
     "SongID": 1274799986,
     "Position": 164,
     "Title": "Best Part (feat. H.E.R.)",
-    "Artist": "Daniel Caesar",
+    "Artist": "Daniel Caesar, H.E.R.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737aa8783ad8def37cc548a9cf",
     "Album": "Freudian",
     "Duration": "3:29",
@@ -4157,13 +4529,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Daniel Caesar",
+        "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      },
+      {
+        "Artist": "H.E.R.",
+        "SpotifyURL": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+      }
+    ]
   },
   {
     "SongID": 1274843657,
     "Position": 165,
-    "Title": "Laijau Hai Timro Ghar (feat. Bizen)",
-    "Artist": "Yabesh Thapa",
+    "Title": "Laijau Hai Timro Ghar",
+    "Artist": "Yabesh Thapa, Bizen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef174702264e13643fc76c9e",
     "Album": "GhaamChhaya",
     "Duration": "3:47",
@@ -4182,7 +4564,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Yabesh Thapa",
+        "SpotifyURL": "https://open.spotify.com/artist/1D0B4qrMRfjzDfBlijs3YH"
+      },
+      {
+        "Artist": "Bizen",
+        "SpotifyURL": "https://open.spotify.com/artist/3lVjPNVSxQxVAp8XPF3nJi"
+      }
+    ]
   },
   {
     "SongID": 1274804108,
@@ -4213,7 +4605,7 @@
     "SongID": 1274815096,
     "Position": 167,
     "Title": "Channa Mereya",
-    "Artist": "Pritam & Arijit Singh",
+    "Artist": "Pritam, Arijit Singh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358397d59e15b5149adf86033",
     "Album": "Ae Dil Hai Mushkil (Original Motion Picture Soundtrack) [Deluxe Edition]",
     "Duration": "4:49",
@@ -4232,7 +4624,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4295,7 +4697,7 @@
   {
     "SongID": 1239394,
     "Position": 170,
-    "Title": "Thinking Out Loud",
+    "Title": "Thinking out Loud",
     "Artist": "Ed Sheeran",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
     "Album": "x (Deluxe Edition)",
@@ -4461,8 +4863,8 @@
   {
     "SongID": 542195,
     "Position": 176,
-    "Title": "Ae Dil Hai Mushkil (Title Track)",
-    "Artist": "Pritam & Arijit Singh",
+    "Title": "Ae Dil Hai Mushkil Title Track",
+    "Artist": "Pritam, Arijit Singh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358397d59e15b5149adf86033",
     "Album": "Ae Dil Hai Mushkil (Original Motion Picture Soundtrack) [Deluxe Edition]",
     "Duration": "4:29",
@@ -4481,7 +4883,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      }
+    ]
   },
   {
     "SongID": 1274802136,
@@ -4740,7 +5152,7 @@
     "SongID": 557545,
     "Position": 187,
     "Title": "Enna Sona",
-    "Artist": "A.R. Rahman & Arijit Singh",
+    "Artist": "A.R. Rahman, Arijit Singh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273958422c04e81e5c48ad110b2",
     "Album": "Enna Sona (Remix By DJ NYK) [From \"OK Jaanu\"]",
     "Duration": "04:04",
@@ -4759,7 +5171,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A.R. Rahman",
+        "SpotifyURL": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      }
+    ]
   },
   {
     "SongID": 1274813046,
@@ -4790,7 +5212,7 @@
     "SongID": 1274799168,
     "Position": 189,
     "Title": "Be Intehaan",
-    "Artist": "Atif Aslam, Sunidhi Chauhan & Pritam",
+    "Artist": "Atif Aslam, Sunidhi Chauhan, Pritam",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e335a523158ef70bd1b93b6",
     "Album": "Race 2 (Original Motion Picture Soundtrack)",
     "Duration": "4:50",
@@ -4809,7 +5231,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Atif Aslam",
+        "SpotifyURL": "https://open.spotify.com/artist/2oSONSC9zQ4UonDKnLqksx"
+      },
+      {
+        "Artist": "Sunidhi Chauhan",
+        "SpotifyURL": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
+      },
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+      }
+    ]
   },
   {
     "SongID": 1274810098,
@@ -4840,7 +5276,7 @@
     "SongID": 1274804795,
     "Position": 191,
     "Title": "Bidaai",
-    "Artist": "Swar, Swapnil Sharma, Rohit Shakya & Gautam Tandukar",
+    "Artist": "Swar, Swapnil Sharma, Rohit Shakya, Gautam Tandukar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358b52f3b00685bdba03c15a0",
     "Album": "Bidaai",
     "Duration": "05:37",
@@ -4859,12 +5295,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Swar",
+        "SpotifyURL": "https://open.spotify.com/artist/6uAvP0g4fZiF5zl8RJ4Lac"
+      },
+      {
+        "Artist": "Swapnil Sharma",
+        "SpotifyURL": "https://open.spotify.com/artist/2cvvF4TRQ40eW2v28MNXO3"
+      },
+      {
+        "Artist": "Rohit Shakya",
+        "SpotifyURL": "https://open.spotify.com/artist/7mz57vhpn0t6ETubyNa2Lp"
+      },
+      {
+        "Artist": "Gautam Tandukar",
+        "SpotifyURL": "https://open.spotify.com/artist/78DH6sheHne24rfse0zFiL"
+      }
+    ]
   },
   {
     "SongID": 1274801536,
     "Position": 192,
-    "Title": "Rausi layo",
+    "Title": "RAUSI LAYO",
     "Artist": "Jamesy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351998ddb8ea2235752585d8e",
     "Album": "RISKTAPE",
@@ -4890,7 +5344,7 @@
     "SongID": 1274804547,
     "Position": 193,
     "Title": "Saibo (From \"Shor in the City\")",
-    "Artist": "Shreya Ghoshal, Tochi Raina & Sachin-Jigar",
+    "Artist": "Sachin-Jigar, Shreya Ghoshal, Tochi Raina",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d3e58c886b4493767048742d",
     "Album": "Jee Ve Sohaneya",
     "Duration": "3:15",
@@ -4909,7 +5363,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+      },
+      {
+        "Artist": "Tochi Raina",
+        "SpotifyURL": "https://open.spotify.com/artist/6k6dimE4a6OFnD0HWmkIUW"
+      }
+    ]
   },
   {
     "SongID": 131267,
@@ -5065,7 +5533,7 @@
     "SongID": 1274823178,
     "Position": 200,
     "Title": "Sambodhan Timilai",
-    "Artist": "1974 AD",
+    "Artist": "1974 A.D",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732ec5e79d6c36d5dc62fcdf36",
     "Album": "Limited Edition",
     "Duration": "4:46",
@@ -5084,6 +5552,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "1974 A.D",
+        "SpotifyURL": "https://open.spotify.com/artist/1bhmp8nhm8Bddn9OKiptAT"
+      }
+    ]
   }
 ]

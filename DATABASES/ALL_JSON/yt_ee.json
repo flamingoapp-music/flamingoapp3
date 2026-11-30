@@ -37,7 +37,7 @@
     "SongID": 1274844075,
     "Position": 2,
     "Title": "esmaspäev",
-    "Artist": "sam",
+    "Artist": "säm",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273280ca77f09ab84e599215572",
     "Album": "esmaspäev",
     "Duration": "3:19",
@@ -57,13 +57,19 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "säm",
+        "SpotifyURL": "https://open.spotify.com/artist/6kvEy25jX5e1RtdFn1Eo3X"
+      }
+    ]
   },
   {
     "SongID": 1274861265,
     "Position": 3,
     "Title": "n ä e m e . v e e l",
-    "Artist": "Sadu",
+    "Artist": "SADU",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357f1fc883b6c69a60cd686b6",
     "Album": "n ä e m e . v e e l",
     "Duration": "4:37",
@@ -83,13 +89,19 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "SADU",
+        "SpotifyURL": "https://open.spotify.com/artist/15lwjkERMR7PNuyja5wX5K"
+      }
+    ]
   },
   {
     "SongID": 1274836725,
     "Position": 4,
     "Title": "Dai Dai",
-    "Artist": "Shakira",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -109,7 +121,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1273691,
@@ -175,7 +197,7 @@
     "SongID": 1273683,
     "Position": 7,
     "Title": "Luukered",
-    "Artist": "Sadu",
+    "Artist": "SADU",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730dca6e2f45ab7d14ed2b6cbb",
     "Album": "PROBLEEMID PARADIISIS",
     "Duration": "03:56",
@@ -195,13 +217,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "SADU",
+        "SpotifyURL": "https://open.spotify.com/artist/15lwjkERMR7PNuyja5wX5K"
+      }
+    ]
   },
   {
     "SongID": 1274861266,
     "Position": 8,
     "Title": "rongikupee",
-    "Artist": "sam",
+    "Artist": "säm",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3b23cc7ede9cd85066d39d8",
     "Album": "rongikupee",
     "Duration": "2:38",
@@ -221,13 +249,19 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "säm",
+        "SpotifyURL": "https://open.spotify.com/artist/6kvEy25jX5e1RtdFn1Eo3X"
+      }
+    ]
   },
   {
     "SongID": 1294294,
     "Position": 9,
-    "Title": "kesselaid (feat. TIEF CITY 44)",
-    "Artist": "nublu",
+    "Title": "kesselaid",
+    "Artist": "nublu, TIEF CITY 44",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273298a43f59e1f7ec5514d1f0f",
     "Album": "kesselaid",
     "Duration": "02:19",
@@ -247,7 +281,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "nublu",
+        "SpotifyURL": "https://open.spotify.com/artist/2cNMMulo6S2a0tHrwX2s6i"
+      },
+      {
+        "Artist": "TIEF CITY 44",
+        "SpotifyURL": "https://open.spotify.com/artist/1JOcoCBg5LSeNZqNoZGozi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -277,8 +321,8 @@
   {
     "SongID": 1274807655,
     "Position": 11,
-    "Title": "GRL VMP (feat. nublu)",
-    "Artist": "maria kallastu",
+    "Title": "GRL VMP",
+    "Artist": "maria kallastu, nublu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738e43ea9d4b40364c55ee819c",
     "Album": "DIGIPALAVIK",
     "Duration": "2:52",
@@ -302,6 +346,10 @@
       {
         "Artist": "maria kallastu",
         "SpotifyURL": "https://open.spotify.com/artist/6kSiYWWt4597uZNH0Cpjig"
+      },
+      {
+        "Artist": "nublu",
+        "SpotifyURL": "https://open.spotify.com/artist/2cNMMulo6S2a0tHrwX2s6i"
       }
     ],
     "SpotifyTrackID": "4jZfysJokwkmydQY0NgaKH",
@@ -311,7 +359,7 @@
     "SongID": 1274840516,
     "Position": 12,
     "Title": "p õ u d",
-    "Artist": "Sadu",
+    "Artist": "SADU",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27393c633e86e2c8543f6731ee3",
     "Album": "p õ u d",
     "Duration": "2:41",
@@ -331,7 +379,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "SADU",
+        "SpotifyURL": "https://open.spotify.com/artist/15lwjkERMR7PNuyja5wX5K"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -370,8 +424,8 @@
   {
     "SongID": 1274849582,
     "Position": 14,
-    "Title": "l a u l u . s e e s t . v ä l j a . e i . s a a",
-    "Artist": "Sadu",
+    "Title": "l a u l u . s e e s t . v ä l j a . e i . s a a",
+    "Artist": "SADU",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27364c3d121366687f90f188072",
     "Album": "l a u l u . s e e s t . v ä l j a . e i . s a a",
     "Duration": "2:42",
@@ -391,7 +445,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "SADU",
+        "SpotifyURL": "https://open.spotify.com/artist/15lwjkERMR7PNuyja5wX5K"
+      }
+    ]
   },
   {
     "SongID": 10073,
@@ -456,8 +516,8 @@
   {
     "SongID": 1274843824,
     "Position": 17,
-    "Title": "Igaüks (feat. Valk)",
-    "Artist": "Beatrice",
+    "Title": "Igaüks",
+    "Artist": "Beatrice, Valk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea16f8e0f56e97c88631c82c",
     "Album": "Igaüks",
     "Duration": "2:20",
@@ -477,7 +537,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Beatrice",
+        "SpotifyURL": "https://open.spotify.com/artist/2JwEiVkGIuCxy70AClY24s"
+      },
+      {
+        "Artist": "Valk",
+        "SpotifyURL": "https://open.spotify.com/artist/3kVL50DLwKx0VbsOeU6phE"
+      }
+    ]
   },
   {
     "SongID": 1274836456,

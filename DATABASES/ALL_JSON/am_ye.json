@@ -178,7 +178,7 @@
     "SongID": 1231,
     "Position": 7,
     "Title": "Señorita",
-    "Artist": "Shawn Mendes & Camila Cabello",
+    "Artist": "Shawn Mendes, Camila Cabello",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6095c382c2853667c1623eb",
     "Album": "Señorita",
     "Duration": "3:10",
@@ -197,13 +197,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shawn Mendes",
+        "SpotifyURL": "https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr"
+      },
+      {
+        "Artist": "Camila Cabello",
+        "SpotifyURL": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF"
+      }
+    ]
   },
   {
     "SongID": 1274810227,
     "Position": 8,
     "Title": "Aqool Astreeh",
-    "Artist": "Rashed Al Majid",
+    "Artist": "Hussain Aljassmi, Rashed Al Majid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb5cf7319b46f39bbabdf2a0",
     "Album": "Aqool Astreeh",
     "Duration": "5:06",
@@ -222,7 +232,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hussain Aljassmi",
+        "SpotifyURL": "https://open.spotify.com/artist/1TcEy92Hugt8o9STqUDz2D"
+      },
+      {
+        "Artist": "Rashed Al Majid",
+        "SpotifyURL": "https://open.spotify.com/artist/4HIntQo1E92O0pfztOa7FD"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -400,7 +420,7 @@
     "SongID": 1242186,
     "Position": 16,
     "Title": "Базовый минимум",
-    "Artist": "SABI & MIA BOYKA",
+    "Artist": "SABI, MIA BOYKA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273342a36898b1baac77ec2d07a",
     "Album": "Базовый минимум",
     "Duration": "02:15",
@@ -419,13 +439,23 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SABI",
+        "SpotifyURL": "https://open.spotify.com/artist/0jDBG1EeQiw6n273ZPq2D8"
+      },
+      {
+        "Artist": "MIA BOYKA",
+        "SpotifyURL": "https://open.spotify.com/artist/7lC9GiVHVMSIGt7yCQS0U5"
+      }
+    ]
   },
   {
     "SongID": 544587,
     "Position": 17,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -444,12 +474,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 7,
     "Position": 18,
-    "Title": "What Was I Made For? (From The Motion Picture \"Barbie\")",
+    "Title": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
     "Artist": "Billie Eilish",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ed317ec13d3de9e01fb99c9e",
     "Album": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
@@ -926,7 +966,7 @@
     "SongID": 1274848243,
     "Position": 35,
     "Title": "Lola El Banat",
-    "Artist": "Amr Diab",
+    "Artist": "Amr Diab, Orange",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e30a9797f3c50630515e402",
     "Album": "Habeitek",
     "Duration": "3:32",
@@ -945,7 +985,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Amr Diab",
+        "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+      },
+      {
+        "Artist": "Orange",
+        "SpotifyURL": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1288,7 +1338,7 @@
     "SongID": 972658,
     "Position": 49,
     "Title": "Fat Juicy & Wet",
-    "Artist": "Sexyy Red & Bruno Mars",
+    "Artist": "Sexyy Red, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382097ce9e19cee164a8d8a9e",
     "Album": "Fat Juicy & Wet",
     "Duration": "02:21",
@@ -1307,7 +1357,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sexyy Red",
+        "SpotifyURL": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1273777,
@@ -1460,7 +1520,7 @@
     "SongID": 1274818772,
     "Position": 56,
     "Title": "Bodies",
-    "Artist": "Offset & JID",
+    "Artist": "Offset, JID",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27392fd8d03014dc27eb37e858b",
     "Album": "Bodies",
     "Duration": "2:58",
@@ -1479,7 +1539,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Offset",
+        "SpotifyURL": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+      },
+      {
+        "Artist": "JID",
+        "SpotifyURL": "https://open.spotify.com/artist/6U3ybJ9UHNKEdsH7ktGBZ7"
+      }
+    ]
   },
   {
     "SongID": 1274798705,
@@ -1672,7 +1742,7 @@
   {
     "SongID": 1274830619,
     "Position": 64,
-    "Title": "الصبر جميل (المقطع المحذوف)",
+    "Title": "الصبر جميل - المقطع المحذوف",
     "Artist": "Maha Ftouni",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738a8cff8bfbca6dbe96b62bac",
     "Album": "الصبر جميل (المقطع المحذوف)",
@@ -1826,7 +1896,7 @@
   {
     "SongID": 16357,
     "Position": 70,
-    "Title": "Back That Up To The Beat (Demo Version)",
+    "Title": "Back That Up To The Beat - demo version",
     "Artist": "Madonna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735c44a4ff670342cbadfef542",
     "Album": "Back That Up To The Beat",
@@ -2144,7 +2214,7 @@
     "SongID": 1274849316,
     "Position": 82,
     "Title": "Shoft Kalam",
-    "Artist": "Marwan Pablo, Lege-Cy & HatemBas",
+    "Artist": "Marwan Pablo, Lege-Cy, HatemBas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c4bfff9e6dd736b943023e94",
     "Album": "Shoft Kalam",
     "Duration": "3:29",
@@ -2163,7 +2233,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marwan Pablo",
+        "SpotifyURL": "https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3"
+      },
+      {
+        "Artist": "Lege-Cy",
+        "SpotifyURL": "https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9"
+      },
+      {
+        "Artist": "HatemBas",
+        "SpotifyURL": "https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2334,7 +2418,7 @@
     "SongID": 1274815425,
     "Position": 89,
     "Title": "Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",
-    "Artist": "Calvin Harris",
+    "Artist": "Calvin Harris, Pharrell Williams, Katy Perry, Big Sean, Funk Wav",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d3fa5ce7ba599f4fd7803ef",
     "Album": "Funk Wav Bounces Vol.1",
     "Duration": "3:43",
@@ -2353,7 +2437,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Calvin Harris",
+        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+      },
+      {
+        "Artist": "Pharrell Williams",
+        "SpotifyURL": "https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8"
+      },
+      {
+        "Artist": "Katy Perry",
+        "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+      },
+      {
+        "Artist": "Big Sean",
+        "SpotifyURL": "https://open.spotify.com/artist/0c173mlxpT3dSFRgMO8XPh"
+      },
+      {
+        "Artist": "Funk Wav",
+        "SpotifyURL": "https://open.spotify.com/artist/4A0TivfinfALCAMJqqjZIk"
+      }
+    ]
   },
   {
     "SongID": 288,
@@ -2384,7 +2490,7 @@
     "SongID": 1274848448,
     "Position": 91,
     "Title": "Garee2a Awy - A COLORS SHOW",
-    "Artist": "TUL8TE",
+    "Artist": "TUL8TE, COLORS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373aa5127d0871a45c130ea55",
     "Album": "Garee2a Awy - A COLORS SHOW",
     "Duration": "2:38",
@@ -2403,7 +2509,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TUL8TE",
+        "SpotifyURL": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
+      },
+      {
+        "Artist": "COLORS",
+        "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+      }
+    ]
   },
   {
     "SongID": 2317,
@@ -2630,7 +2746,7 @@
     "SongID": 21263,
     "Position": 100,
     "Title": "Jealousy (feat. Leemckrazy & Ceeka RSA)",
-    "Artist": "Khalil Harrison & Tyler ICU",
+    "Artist": "Khalil Harrison, Tyler ICU, LeeMcKrazy, Ceeka RSA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730543bb904774044220a71b38",
     "Album": "Jealousy (feat. Leemckrazy & Ceeka RSA)",
     "Duration": "6:30",
@@ -2650,7 +2766,25 @@
     "IsRemix": 0,
     "PlatformCode": "apple_music",
     "SpotifyTrackID": "6OGNF7mro80pMi5q1HhylS",
-    "ISRC": "ZBOOX2300001"
+    "ISRC": "ZBOOX2300001",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalil Harrison",
+        "SpotifyURL": "https://open.spotify.com/artist/2zq3Zm57y4TxZRbMZ05CGp"
+      },
+      {
+        "Artist": "Tyler ICU",
+        "SpotifyURL": "https://open.spotify.com/artist/2oIQCM7hRZI9tS5b9S8rj4"
+      },
+      {
+        "Artist": "LeeMcKrazy",
+        "SpotifyURL": "https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg"
+      },
+      {
+        "Artist": "Ceeka RSA",
+        "SpotifyURL": "https://open.spotify.com/artist/5DuhT9Ix9p7qvE42w9liWY"
+      }
+    ]
   },
   {
     "SongID": 109,
@@ -2838,7 +2972,7 @@
     "SongID": 1228258,
     "Position": 108,
     "Title": "Beautiful People",
-    "Artist": "David Guetta & Sia",
+    "Artist": "David Guetta, Sia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737091ac4e6518b4c612831312",
     "Album": "Beautiful People",
     "Duration": "03:07",
@@ -2857,7 +2991,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+      }
+    ]
   },
   {
     "SongID": 6105,
@@ -3077,8 +3221,8 @@
   {
     "SongID": 108652,
     "Position": 117,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -3097,7 +3241,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1274848093,
@@ -3499,7 +3653,7 @@
   {
     "SongID": 1274855526,
     "Position": 133,
-    "Title": "BOSA",
+    "Title": "Bosa",
     "Artist": "Elyanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27339306616f73f3f25a93622ec",
     "Album": "Bosa",
@@ -3764,7 +3918,7 @@
     "SongID": 1274848083,
     "Position": 143,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -3783,7 +3937,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 130843,
@@ -3813,8 +3981,8 @@
   {
     "SongID": 1274798749,
     "Position": 145,
-    "Title": "طيبة تاني لأ (feat. Karim Mahmoud Abdelaziz) [من فيلم طلقني]",
-    "Artist": "Ahmed Saad",
+    "Title": "طيبة تاني لأ - من فيلم طلقني",
+    "Artist": "Ahmed Saad, Karim Mahmoud Abdelaziz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273952635af25cb930c0fe49f34",
     "Album": "طيبة تاني لأ (من فيلم طلقني)",
     "Duration": "02:28",
@@ -3833,7 +4001,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ahmed Saad",
+        "SpotifyURL": "https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V"
+      },
+      {
+        "Artist": "Karim Mahmoud Abdelaziz",
+        "SpotifyURL": "https://open.spotify.com/artist/0jDk5u8slIxP4B5AtbyZq6"
+      }
+    ]
   },
   {
     "SongID": 1274862887,
@@ -3888,8 +4066,8 @@
   {
     "SongID": 1274870292,
     "Position": 148,
-    "Title": "Digidi Digidi",
-    "Artist": "DJ ILHAM",
+    "Title": "DIGIDI DIGIDI",
+    "Artist": "DJ.ILHAM, DJ MIRO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349524d418fdc84247c00d762",
     "Album": "DIGIDI DIGIDI",
     "Duration": "3:34",
@@ -3908,7 +4086,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ.ILHAM",
+        "SpotifyURL": "https://open.spotify.com/artist/083hRoYcPhIWTvsyeKYveP"
+      },
+      {
+        "Artist": "DJ MIRO",
+        "SpotifyURL": "https://open.spotify.com/artist/4yaaON9tZGdu2gzMmcWaK3"
+      }
+    ]
   },
   {
     "SongID": 251270,
@@ -4103,7 +4291,7 @@
     "SongID": 1274802824,
     "Position": 156,
     "Title": "Maladie",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273196de2f4961a29abb049f2ff",
     "Album": "Maladie",
     "Duration": "03:12",
@@ -4122,7 +4310,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274831601,
@@ -4225,8 +4419,8 @@
   {
     "SongID": 137190,
     "Position": 161,
-    "Title": "3 Daqat (feat. Yousra)",
-    "Artist": "Abu",
+    "Title": "3 Daqat",
+    "Artist": "Abu, Youssra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380d29b632ef9a7776bc5eb0f",
     "Album": "3 Daqat",
     "Duration": "04:35",
@@ -4245,7 +4439,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Abu",
+        "SpotifyURL": "https://open.spotify.com/artist/0oXeb3Z8lPe5ObsbBGicML"
+      },
+      {
+        "Artist": "Youssra",
+        "SpotifyURL": "https://open.spotify.com/artist/3OOsp0nm674o3Ih8T7wgRJ"
+      }
+    ]
   },
   {
     "SongID": 2334,
@@ -4699,7 +4903,7 @@
     "SongID": 1274848706,
     "Position": 179,
     "Title": "MASKARA / مسكرة",
-    "Artist": "Saint Levant & Mohammed Assaf",
+    "Artist": "Saint Levant, Mohammed Assaf",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349f4ace3aeeccdb73a87dffa",
     "Album": "AFANDI / افندي",
     "Duration": "2:55",
@@ -4718,7 +4922,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Levant",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+      },
+      {
+        "Artist": "Mohammed Assaf",
+        "SpotifyURL": "https://open.spotify.com/artist/5A9UhpgElhMFohpvsjFQJk"
+      }
+    ]
   },
   {
     "SongID": 619867,
@@ -4797,7 +5011,7 @@
   {
     "SongID": 1228259,
     "Position": 183,
-    "Title": "Me Gustas Tú",
+    "Title": "Me Gustas Tu",
     "Artist": "Manu Chao",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dcba4a728ca0b17cbd204a5",
     "Album": "Próxima Estación: Esperanza",
@@ -4883,8 +5097,8 @@
   {
     "SongID": 1274841928,
     "Position": 186,
-    "Title": "Brazil (feat. Marwan Moussa)",
-    "Artist": "Afroto",
+    "Title": "Brazil",
+    "Artist": "Afroto, Marwan Moussa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d67f4b7e9100a60b6fd108fd",
     "Album": "SAN STEFANO",
     "Duration": "3:32",
@@ -4902,7 +5116,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Afroto",
+        "SpotifyURL": "https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR"
+      },
+      {
+        "Artist": "Marwan Moussa",
+        "SpotifyURL": "https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4941,7 +5165,7 @@
     "SongID": 1274800998,
     "Position": 188,
     "Title": "Just the Two of Us (feat. Bill Withers)",
-    "Artist": "Grover Washington, Jr.",
+    "Artist": "Grover Washington, Jr., Bill Withers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273472fbc1d5743c7d3c75b9ec0",
     "Album": "Anthology",
     "Duration": "07:18",
@@ -4960,7 +5184,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Grover Washington, Jr.",
+        "SpotifyURL": "https://open.spotify.com/artist/05YVYeV4HxYp5rrWalvuE1"
+      },
+      {
+        "Artist": "Bill Withers",
+        "SpotifyURL": "https://open.spotify.com/artist/1ThoqLcyIYvZn7iWbj8fsj"
+      }
+    ]
   },
   {
     "SongID": 64303,
@@ -4990,8 +5224,8 @@
   {
     "SongID": 1274839055,
     "Position": 190,
-    "Title": "Heaven On Your Mind (feat. Dan Tyminski)",
-    "Artist": "Kygo",
+    "Title": "Heaven On Your Mind",
+    "Artist": "Kygo, Dan Tyminski",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef4fea9ed6282a7208a0574d",
     "Album": "Heaven On Your Mind",
     "Duration": "3:44",
@@ -5010,13 +5244,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kygo",
+        "SpotifyURL": "https://open.spotify.com/artist/23fqKkggKUBHNkbKtXEls4"
+      },
+      {
+        "Artist": "Dan Tyminski",
+        "SpotifyURL": "https://open.spotify.com/artist/1eNxt1JI2Bgjl8bPDQ5sG8"
+      }
+    ]
   },
   {
     "SongID": 544047,
     "Position": 191,
-    "Title": "Dark Horse (feat. Juicy J)",
-    "Artist": "Katy Perry",
+    "Title": "Dark Horse",
+    "Artist": "Katy Perry, Juicy J",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347f930accd8ac01686401fa2",
     "Album": "PRISM (Deluxe)",
     "Duration": "3:35",
@@ -5041,6 +5285,10 @@
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+      },
+      {
+        "Artist": "Juicy J",
+        "SpotifyURL": "https://open.spotify.com/artist/5gCRApTajqwbnHHPbr2Fpi"
       }
     ]
   },

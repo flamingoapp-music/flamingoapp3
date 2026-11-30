@@ -7,7 +7,7 @@
   },
   {
     "SongID": 41,
-    "Title": "August",
+    "Title": "august",
     "Artist": "Taylor Swift",
     "ArtistID": "42696"
   },
@@ -79,7 +79,7 @@
   },
   {
     "SongID": 199,
-    "Title": "In The End",
+    "Title": "In the End",
     "Artist": "Linkin Park",
     "ArtistID": "152"
   },
@@ -187,7 +187,7 @@
   },
   {
     "SongID": 371,
-    "Title": "Just The Way You Are",
+    "Title": "Just the Way You Are",
     "Artist": "Bruno Mars",
     "ArtistID": "113"
   },
@@ -277,15 +277,21 @@
   },
   {
     "SongID": 658,
-    "Title": "Hips Don't Lie",
+    "Title": "Hips Don't Lie (feat. Wyclef Jean)",
     "Artist": "Shakira, Wyclef Jean",
     "ArtistID": "5480, 92472"
   },
   {
     "SongID": 672,
-    "Title": "Sex On Fire",
-    "Artist": "Kings Of Leon",
-    "ArtistID": "43898"
+    "Title": "Sex on Fire",
+    "Artist": "Kings of Leon",
+    "ArtistID": "43898",
+    "ArtistLinks": [
+      {
+        "Artist": "Kings of Leon",
+        "SpotifyURL": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
+      }
+    ]
   },
   {
     "SongID": 683,
@@ -343,7 +349,7 @@
   },
   {
     "SongID": 1306,
-    "Title": "Total Eclipse of The Heart",
+    "Title": "Total Eclipse of the Heart",
     "Artist": "Bonnie Tyler",
     "ArtistID": "672"
   },
@@ -692,8 +698,18 @@
   {
     "SongID": 501300,
     "Title": "I Had Some Help (Feat. Morgan Wallen)",
-    "Artist": "Post Malone",
-    "ArtistID": "120"
+    "Artist": "Post Malone, Morgan Wallen",
+    "ArtistID": "120",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 501325,
@@ -775,9 +791,19 @@
   },
   {
     "SongID": 605467,
-    "Title": "On The Floor (feat. Pitbull)",
-    "Artist": "Jennifer Lopez",
-    "ArtistID": "315, 749"
+    "Title": "On The Floor",
+    "Artist": "Jennifer Lopez, Pitbull",
+    "ArtistID": "315, 749",
+    "ArtistLinks": [
+      {
+        "Artist": "Jennifer Lopez",
+        "SpotifyURL": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+      },
+      {
+        "Artist": "Pitbull",
+        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
+      }
+    ]
   },
   {
     "SongID": 800002,
@@ -1003,7 +1029,7 @@
   },
   {
     "SongID": 1240674,
-    "Title": "Can’t Get You out of My Head",
+    "Title": "Can't Get You out of My Head",
     "Artist": "Kylie Minogue",
     "ArtistID": "7001"
   },
@@ -1040,8 +1066,18 @@
   {
     "SongID": 1259841,
     "Title": "Show Me Love",
-    "Artist": "WizTheMc & bees & honey",
-    "ArtistID": "11759, 48656"
+    "Artist": "WizTheMc, bees & honey",
+    "ArtistID": "11759, 48656",
+    "ArtistLinks": [
+      {
+        "Artist": "WizTheMc",
+        "SpotifyURL": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
+      },
+      {
+        "Artist": "bees & honey",
+        "SpotifyURL": "https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi"
+      }
+    ]
   },
   {
     "SongID": 1261361,
@@ -1190,14 +1226,46 @@
   {
     "SongID": 1278665,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL & SOLTO (FR)",
-    "ArtistID": "3874, 91208"
+    "Artist": "HUGEL, SOLTO (FR)",
+    "ArtistID": "3874, 91208",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1284108,
     "Title": "Golden",
-    "Artist": "HUNTRX, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
-    "ArtistID": "65748, 65749, 65750, 89658, 89659"
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "ArtistID": "65748, 65749, 65750, 89658, 89659",
+    "ArtistLinks": [
+      {
+        "Artist": "HUNTR/X",
+        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+      },
+      {
+        "Artist": "EJAE",
+        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+      },
+      {
+        "Artist": "AUDREY NUNA",
+        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
+      },
+      {
+        "Artist": "REI AMI",
+        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
+      },
+      {
+        "Artist": "KPop Demon Hunters Cast",
+        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+      }
+    ]
   },
   {
     "SongID": 1286697,
@@ -1304,8 +1372,14 @@
   {
     "SongID": 1292795,
     "Title": "Todo Lo Fue",
-    "Artist": "Lenin Ramirez",
-    "ArtistID": "6080"
+    "Artist": "Lenin Ramírez",
+    "ArtistID": "6080",
+    "ArtistLinks": [
+      {
+        "Artist": "Lenin Ramírez",
+        "SpotifyURL": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
+      }
+    ]
   },
   {
     "SongID": 1292912,
@@ -1351,15 +1425,31 @@
   },
   {
     "SongID": 1274797791,
-    "Title": "Talk To You (ft 54 Ultra) [feat. 54 Ultra]",
-    "Artist": "ANOTR",
-    "ArtistID": "1160"
+    "Title": "Talk To You (ft. 54 Ultra)",
+    "Artist": "ANOTR, 54 Ultra",
+    "ArtistID": "1160",
+    "ArtistLinks": [
+      {
+        "Artist": "ANOTR",
+        "SpotifyURL": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
+      },
+      {
+        "Artist": "54 Ultra",
+        "SpotifyURL": "https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ"
+      }
+    ]
   },
   {
     "SongID": 1274798035,
     "Title": "Motion Party",
-    "Artist": "Bossman Dlow",
-    "ArtistID": "6392"
+    "Artist": "BossMan Dlow",
+    "ArtistID": "6392",
+    "ArtistLinks": [
+      {
+        "Artist": "BossMan Dlow",
+        "SpotifyURL": "https://open.spotify.com/artist/23xFbA9rYgRX8mreqysWPc"
+      }
+    ]
   },
   {
     "SongID": 1274799549,
@@ -1759,7 +1849,7 @@
   },
   {
     "SongID": 1274824744,
-    "Title": "White Keys",
+    "Title": "WHITE KEYS",
     "Artist": "Dominic Fike",
     "ArtistID": "97562"
   },

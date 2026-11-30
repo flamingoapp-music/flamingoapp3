@@ -29,7 +29,7 @@
     "SongID": 1274848083,
     "Position": 2,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -48,7 +48,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -104,7 +118,7 @@
     "SongID": 1274849316,
     "Position": 5,
     "Title": "Shoft Kalam",
-    "Artist": "Marwan Pablo, Lege-Cy & HatemBas",
+    "Artist": "Marwan Pablo, Lege-Cy, HatemBas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c4bfff9e6dd736b943023e94",
     "Album": "Shoft Kalam",
     "Duration": "3:29",
@@ -123,7 +137,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marwan Pablo",
+        "SpotifyURL": "https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3"
+      },
+      {
+        "Artist": "Lege-Cy",
+        "SpotifyURL": "https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9"
+      },
+      {
+        "Artist": "HatemBas",
+        "SpotifyURL": "https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU"
+      }
+    ]
   },
   {
     "SongID": 1274849432,
@@ -179,7 +207,7 @@
     "SongID": 1274842582,
     "Position": 8,
     "Title": "Nano",
-    "Artist": "TUL8TE & Saint Levant",
+    "Artist": "TUL8TE, Saint Levant",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273281e4b2361521e07d6ea65da",
     "Album": "Nano",
     "Duration": "3:36",
@@ -198,7 +226,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TUL8TE",
+        "SpotifyURL": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
+      },
+      {
+        "Artist": "Saint Levant",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+      }
+    ]
   },
   {
     "SongID": 1274840323,
@@ -279,7 +317,7 @@
     "SongID": 1249892,
     "Position": 12,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -298,7 +336,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 540577,
@@ -410,8 +458,8 @@
   {
     "SongID": 108652,
     "Position": 17,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -430,13 +478,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1228578,
     "Position": 18,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -455,7 +513,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1274800369,
@@ -667,7 +735,7 @@
     "SongID": 1274861092,
     "Position": 27,
     "Title": "One Name",
-    "Artist": "Anirudh Ravichander & Super Subu",
+    "Artist": "Anirudh Ravichander, Super Subu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a07d4231adb84ee13a34afc",
     "Album": "Jailer 2 (Original Motion Picture Soundtrack)",
     "Duration": "3:24",
@@ -686,7 +754,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anirudh Ravichander",
+        "SpotifyURL": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+      },
+      {
+        "Artist": "Super Subu",
+        "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -717,7 +795,7 @@
     "SongID": 1274800351,
     "Position": 29,
     "Title": "Wants and Needs (feat. Lil Baby)",
-    "Artist": "Drake",
+    "Artist": "Drake, Lil Baby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b20e4631fa15d3953528bbc",
     "Album": "Scary Hours 2",
     "Duration": "3:12",
@@ -736,13 +814,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      }
+    ]
   },
   {
     "SongID": 1274842644,
     "Position": 30,
     "Title": "Khatem",
-    "Artist": "Zaid Khaled & Ahmed Diaa",
+    "Artist": "Zaid Khaled, Ahmed Diaa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6da7e01382249c102e4dcca",
     "Album": "Sahar El Layaly",
     "Duration": "2:22",
@@ -761,7 +849,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zaid Khaled",
+        "SpotifyURL": "https://open.spotify.com/artist/5z3HM8XrdwIb4AcyMMHj4r"
+      },
+      {
+        "Artist": "Ahmed Diaa",
+        "SpotifyURL": "https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy"
+      }
+    ]
   },
   {
     "SongID": 603724,
@@ -817,7 +915,7 @@
     "SongID": 1274848527,
     "Position": 33,
     "Title": "Alfaaz",
-    "Artist": "Hamza Malik & Zain Zohaib",
+    "Artist": "Hamza Malik, Zain Zohaib",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
     "Album": "Alfaaz",
     "Duration": "3:04",
@@ -836,13 +934,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hamza Malik",
+        "SpotifyURL": "https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9"
+      },
+      {
+        "Artist": "Zain Zohaib",
+        "SpotifyURL": "https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP"
+      }
+    ]
   },
   {
     "SongID": 1274848448,
     "Position": 34,
     "Title": "Garee2a Awy - A COLORS SHOW",
-    "Artist": "TUL8TE",
+    "Artist": "TUL8TE, COLORS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373aa5127d0871a45c130ea55",
     "Album": "Garee2a Awy - A COLORS SHOW",
     "Duration": "2:38",
@@ -861,7 +969,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TUL8TE",
+        "SpotifyURL": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
+      },
+      {
+        "Artist": "COLORS",
+        "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1000,8 +1118,8 @@
   {
     "SongID": 22054,
     "Position": 40,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -1020,7 +1138,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1131,7 +1259,7 @@
     "SongID": 1278665,
     "Position": 45,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL & SOLTO (FR)",
+    "Artist": "HUGEL, SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273121f28faa2fca034a4028a16",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "02:36",
@@ -1150,7 +1278,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274864424,
@@ -1205,8 +1343,8 @@
   {
     "SongID": 1227592,
     "Position": 48,
-    "Title": "Timeless",
-    "Artist": "The Weeknd & Playboi Carti",
+    "Title": "Timeless (feat Playboi Carti)",
+    "Artist": "The Weeknd, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273982320da137d0de34410df61",
     "Album": "Hurry Up Tomorrow",
     "Duration": "04:16",
@@ -1225,7 +1363,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   },
   {
     "SongID": 1274849130,
@@ -1486,8 +1634,8 @@
   {
     "SongID": 1274863166,
     "Position": 59,
-    "Title": "Solar Eclipse",
-    "Artist": "Drake & Don Toliver",
+    "Title": "Solar Eclipse (feat. Don Toliver)",
+    "Artist": "Drake, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
     "Album": "HABIBTI (FOMO)",
     "Duration": "3:38",
@@ -1522,8 +1670,8 @@
   {
     "SongID": 544587,
     "Position": 60,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -1542,7 +1690,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 300,
@@ -1598,7 +1756,7 @@
     "SongID": 1274836725,
     "Position": 63,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -1617,7 +1775,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1272627,
@@ -1672,8 +1840,8 @@
   {
     "SongID": 1274800353,
     "Position": 66,
-    "Title": "Hold On, We're Going Home (feat. Majid Jordan)",
-    "Artist": "Drake",
+    "Title": "Hold On, We're Going Home",
+    "Artist": "Drake, Majid Jordan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adfb5909ec66db5fbb4d06c8",
     "Album": "Nothing Was The Same (Deluxe)",
     "Duration": "3:47",
@@ -1692,7 +1860,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Majid Jordan",
+        "SpotifyURL": "https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk"
+      }
+    ]
   },
   {
     "SongID": 2479,
@@ -1722,8 +1900,8 @@
   {
     "SongID": 1274848705,
     "Position": 68,
-    "Title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-    "Artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+    "Title": "Radhimaa - From \"Think Indie\"",
+    "Artist": "Sai Abhyankkar, Nargis Teji, Asma Teji, Vivek, Sai Smriti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a93a0b07380c034f7d9d74",
     "Album": "Radhimaa (From \"Think Indie\")",
     "Duration": "4:19",
@@ -1742,7 +1920,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Nargis Teji",
+        "SpotifyURL": "https://open.spotify.com/artist/6rgek99Mjy548jM7aQpBnd"
+      },
+      {
+        "Artist": "Asma Teji",
+        "SpotifyURL": "https://open.spotify.com/artist/4nTgmp4xA89rC3gKhHwrWg"
+      },
+      {
+        "Artist": "Vivek",
+        "SpotifyURL": "https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx"
+      },
+      {
+        "Artist": "Sai Smriti",
+        "SpotifyURL": "https://open.spotify.com/artist/139FRgoVcJ82jogPttiWcc"
+      }
+    ]
   },
   {
     "SongID": 503594,
@@ -1797,8 +1997,8 @@
   {
     "SongID": 1274857667,
     "Position": 71,
-    "Title": "Magale (From \"Baththa\")",
-    "Artist": "Sai Abhyankkar, Harini & Karthik Netha",
+    "Title": "Magale - From \"Baththa\"",
+    "Artist": "Sai Abhyankkar, Harini, Karthik Netha",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27314b7fa7cd19d07215ace13d4",
     "Album": "Magale (From \"Baththa\")",
     "Duration": "4:17",
@@ -1817,7 +2017,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Harini",
+        "SpotifyURL": "https://open.spotify.com/artist/41BeeC5hYqvtGkM79RYvN4"
+      },
+      {
+        "Artist": "Karthik Netha",
+        "SpotifyURL": "https://open.spotify.com/artist/3o7GGc9KjbLzTCwOq9WL55"
+      }
+    ]
   },
   {
     "SongID": 1281434,
@@ -1873,7 +2087,7 @@
     "SongID": 1274848706,
     "Position": 74,
     "Title": "MASKARA / مسكرة",
-    "Artist": "Saint Levant & Mohammed Assaf",
+    "Artist": "Saint Levant, Mohammed Assaf",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349f4ace3aeeccdb73a87dffa",
     "Album": "AFANDI / افندي",
     "Duration": "2:55",
@@ -1892,7 +2106,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Levant",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+      },
+      {
+        "Artist": "Mohammed Assaf",
+        "SpotifyURL": "https://open.spotify.com/artist/5A9UhpgElhMFohpvsjFQJk"
+      }
+    ]
   },
   {
     "SongID": 975097,
@@ -2142,8 +2366,8 @@
   {
     "SongID": 4498,
     "Position": 84,
-    "Title": "Intentions (feat. Quavo)",
-    "Artist": "Justin Bieber",
+    "Title": "Intentions",
+    "Artist": "Justin Bieber, Quavo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308e30ab6a058429303d75876",
     "Album": "Intentions",
     "Duration": "3:32",
@@ -2162,7 +2386,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Quavo",
+        "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+      }
+    ]
   },
   {
     "SongID": 150,
@@ -2193,7 +2427,7 @@
     "SongID": 1274850856,
     "Position": 86,
     "Title": "BL3ANAA بالعـنه",
-    "Artist": "SASY, Rocket, VIBEY & DDG'S",
+    "Artist": "SASY, Rocket, VIBEY, DDG'S",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f27747cb0e24b6d1ac1920f5",
     "Album": "BL3ANAA بالعـنه",
     "Duration": "2:50",
@@ -2212,13 +2446,31 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SASY",
+        "SpotifyURL": "https://open.spotify.com/artist/7Mj5jdQZDXOiRU3ujl3MFY"
+      },
+      {
+        "Artist": "Rocket",
+        "SpotifyURL": "https://open.spotify.com/artist/11ok0LW3S07Yh7OGRCRHUZ"
+      },
+      {
+        "Artist": "VIBEY",
+        "SpotifyURL": "https://open.spotify.com/artist/1YtSCBYuZNVRZogUeFlFL6"
+      },
+      {
+        "Artist": "DDG'S",
+        "SpotifyURL": "https://open.spotify.com/artist/5pTsiQIOGMiQSLlpfkLmuj"
+      }
+    ]
   },
   {
     "SongID": 1274848243,
     "Position": 87,
     "Title": "Lola El Banat",
-    "Artist": "Amr Diab",
+    "Artist": "Amr Diab, Orange",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e30a9797f3c50630515e402",
     "Album": "Habeitek",
     "Duration": "3:32",
@@ -2237,7 +2489,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Amr Diab",
+        "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+      },
+      {
+        "Artist": "Orange",
+        "SpotifyURL": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
+      }
+    ]
   },
   {
     "SongID": 1274799090,
@@ -2443,7 +2705,7 @@
     "SongID": 1291149,
     "Position": 96,
     "Title": "Secondhand (feat. Rema)",
-    "Artist": "Don Toliver",
+    "Artist": "Don Toliver, Rema",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
     "Album": "OCTANE",
     "Duration": "03:46",
@@ -2462,7 +2724,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      },
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      }
+    ]
   },
   {
     "SongID": 1593,
@@ -2492,8 +2764,8 @@
   {
     "SongID": 1484,
     "Position": 98,
-    "Title": "Money Trees (feat. Jay Rock)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Money Trees",
+    "Artist": "Kendrick Lamar, Jay Rock",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732cd55246d935a8a77cb4859e",
     "Album": "good kid, m.A.A.d city",
     "Duration": "06:26",
@@ -2512,7 +2784,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Jay Rock",
+        "SpotifyURL": "https://open.spotify.com/artist/28ExwzUQsvgJooOI0X1mr3"
+      }
+    ]
   },
   {
     "SongID": 1143,
@@ -2567,8 +2849,8 @@
   {
     "SongID": 605285,
     "Position": 101,
-    "Title": "Love Me (feat. Drake & Future)",
-    "Artist": "Lil Wayne",
+    "Title": "Love Me",
+    "Artist": "Lil Wayne, Drake, Future",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380c64a084164867806ea617a",
     "Album": "I Am Not A Human Being II (Deluxe)",
     "Duration": "4:15",
@@ -2587,7 +2869,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Wayne",
+        "SpotifyURL": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      }
+    ]
   },
   {
     "SongID": 36,
@@ -2668,7 +2964,7 @@
     "SongID": 104417,
     "Position": 105,
     "Title": "Sexy Bitch (feat. Akon)",
-    "Artist": "David Guetta",
+    "Artist": "David Guetta, Akon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca77cb7e6f1951d5ab61a8e",
     "Album": "Le migliori canzoni per viaggiare",
     "Duration": "03:15",
@@ -2687,7 +2983,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Akon",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV"
+      }
+    ]
   },
   {
     "SongID": 1603,
@@ -2768,7 +3074,7 @@
     "SongID": 1019911,
     "Position": 109,
     "Title": "KALAMANTINA / كلمنتينا",
-    "Artist": "Saint Levant & Marwan Moussa",
+    "Artist": "Saint Levant, Marwan Moussa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a0fce4a818e7d680d6ab5c40",
     "Album": "Love Letters / رسائل حب",
     "Duration": "03:26",
@@ -2787,13 +3093,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Levant",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+      },
+      {
+        "Artist": "Marwan Moussa",
+        "SpotifyURL": "https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb"
+      }
+    ]
   },
   {
     "SongID": 605272,
     "Position": 110,
-    "Title": "Let Me Love You (feat. Justin Bieber)",
-    "Artist": "DJ Snake",
+    "Title": "Let Me Love You",
+    "Artist": "DJ Snake, Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273212d776c31027c511f0ee3bc",
     "Album": "Encore",
     "Duration": "03:25",
@@ -2812,13 +3128,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4"
+      },
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      }
+    ]
   },
   {
     "SongID": 1274861099,
     "Position": 111,
     "Title": "Bindaas",
-    "Artist": "Deepthi Suresh, Anirudh Ravichander & Super Subu",
+    "Artist": "Deepthi Suresh, Anirudh Ravichander, Super Subu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a07d4231adb84ee13a34afc",
     "Album": "Jailer 2 (Original Motion Picture Soundtrack)",
     "Duration": "4:14",
@@ -2837,13 +3163,27 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Deepthi Suresh",
+        "SpotifyURL": "https://open.spotify.com/artist/4PY2xnTu90K0hvkgcljRJl"
+      },
+      {
+        "Artist": "Anirudh Ravichander",
+        "SpotifyURL": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+      },
+      {
+        "Artist": "Super Subu",
+        "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
+      }
+    ]
   },
   {
     "SongID": 1274848809,
     "Position": 112,
     "Title": "MITSUBISHI / متسوبيشي",
-    "Artist": "Saint Levant & Haifa Wehbe",
+    "Artist": "Saint Levant, Haifa Wehbe",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739b40d24be9a6adc9c2f6d85a",
     "Album": "MITSUBISHI / متسوبيشي",
     "Duration": "2:34",
@@ -2862,13 +3202,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Levant",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+      },
+      {
+        "Artist": "Haifa Wehbe",
+        "SpotifyURL": "https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj"
+      }
+    ]
   },
   {
     "SongID": 200,
     "Position": 113,
-    "Title": "Flashing Lights (feat. Dwele)",
-    "Artist": "Kanye West",
+    "Title": "Flashing Lights",
+    "Artist": "Kanye West, Dwele",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
     "Album": "Graduation",
     "Duration": "3:57",
@@ -2887,13 +3237,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      },
+      {
+        "Artist": "Dwele",
+        "SpotifyURL": "https://open.spotify.com/artist/7u6LfVyYpEzMpHLL7jTyvU"
+      }
+    ]
   },
   {
     "SongID": 539950,
     "Position": 114,
     "Title": "FE!N (feat. Playboi Carti)",
-    "Artist": "Travis Scott",
+    "Artist": "Travis Scott, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273881d8d8378cd01099babcd44",
     "Album": "UTOPIA",
     "Duration": "03:11",
@@ -2912,7 +3272,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   },
   {
     "SongID": 1274862116,
@@ -2967,8 +3337,8 @@
   {
     "SongID": 1229249,
     "Position": 117,
-    "Title": "Closer (feat. Halsey)",
-    "Artist": "The Chainsmokers",
+    "Title": "Closer",
+    "Artist": "The Chainsmokers, Halsey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273495ce6da9aeb159e94eaa453",
     "Album": "Closer",
     "Duration": "4:04",
@@ -2987,13 +3357,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Halsey",
+        "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
+      }
+    ]
   },
   {
     "SongID": 123842,
     "Position": 118,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -3012,7 +3392,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 113457,
@@ -3068,7 +3458,7 @@
     "SongID": 1274856045,
     "Position": 121,
     "Title": "لك اماني",
-    "Artist": "BDR & DEE PRODUCTION",
+    "Artist": "BDR, DEE PRODUCTION",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e1ffcb8c02a33bbf287f345",
     "Album": "لك اماني",
     "Duration": "2:28",
@@ -3087,13 +3477,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BDR",
+        "SpotifyURL": "https://open.spotify.com/artist/6PWyw2TIZkZ3CWQMl4DOlr"
+      },
+      {
+        "Artist": "DEE PRODUCTION",
+        "SpotifyURL": "https://open.spotify.com/artist/1lzOr9GbqOQs0ElwEtgj66"
+      }
+    ]
   },
   {
     "SongID": 1274804071,
     "Position": 122,
-    "Title": "Work (feat. Drake)",
-    "Artist": "Rihanna",
+    "Title": "Work",
+    "Artist": "Rihanna, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736be9bac15995f089579074de",
     "Album": "ANTI (Deluxe)",
     "Duration": "3:39",
@@ -3112,13 +3512,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1274819634,
     "Position": 123,
-    "Title": "We Don’t Talk Anymore (feat. Selena Gomez)",
-    "Artist": "Charlie Puth",
+    "Title": "We Don’t Talk Anymore",
+    "Artist": "Charlie Puth, Selena Gomez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
     "Album": "Románticas en Inglés",
     "Duration": "3:37",
@@ -3137,13 +3547,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Charlie Puth",
+        "SpotifyURL": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
+      }
+    ]
   },
   {
     "SongID": 1284108,
     "Position": 124,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -3241,7 +3661,7 @@
     "SongID": 2092,
     "Position": 127,
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
-    "Artist": "DJ Khaled",
+    "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
     "Album": "Grateful",
     "Duration": "3:24",
@@ -3266,6 +3686,14 @@
       {
         "Artist": "DJ Khaled",
         "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Bryson Tiller",
+        "SpotifyURL": "https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs"
       }
     ]
   },
@@ -3399,7 +3827,7 @@
     "SongID": 1274859117,
     "Position": 133,
     "Title": "Heaven Baby (feat. ZAYN)",
-    "Artist": "Ayra Starr",
+    "Artist": "Ayra Starr, ZAYN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32",
     "Album": "Starrgirl",
     "Duration": "2:38",
@@ -3418,7 +3846,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      },
+      {
+        "Artist": "ZAYN",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81"
+      }
+    ]
   },
   {
     "SongID": 914,
@@ -3599,7 +4037,7 @@
     "SongID": 1274861093,
     "Position": 141,
     "Title": "One Sun One Moon",
-    "Artist": "Anirudh Ravichander, Super Subu, M.S Krsna & HEISENBERG",
+    "Artist": "Anirudh Ravichander, Super Subu, M.S Krsna, Heisenberg",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a07d4231adb84ee13a34afc",
     "Album": "Jailer 2 (Original Motion Picture Soundtrack)",
     "Duration": "3:37",
@@ -3618,7 +4056,25 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anirudh Ravichander",
+        "SpotifyURL": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+      },
+      {
+        "Artist": "Super Subu",
+        "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
+      },
+      {
+        "Artist": "M.S Krsna",
+        "SpotifyURL": "https://open.spotify.com/artist/4qVLx0XPsO5EInvKYH6Pxx"
+      },
+      {
+        "Artist": "Heisenberg",
+        "SpotifyURL": "https://open.spotify.com/artist/3bsrlEbnX8sWwXlTe80RSr"
+      }
+    ]
   },
   {
     "SongID": 131267,
@@ -3958,7 +4414,7 @@
     "SongID": 1241561,
     "Position": 155,
     "Title": "DO YOU LOVE ME? / سنيورة",
-    "Artist": "Saint Levant & Fares Sokar",
+    "Artist": "Saint Levant, Fares Sokar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d6839f150198f1c23fb40e6",
     "Album": "Love Letters / رسائل حب (Deluxe)",
     "Duration": "02:38",
@@ -3977,7 +4433,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Levant",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+      },
+      {
+        "Artist": "Fares Sokar",
+        "SpotifyURL": "https://open.spotify.com/artist/748zEAbda3IIsAkIxN62Hw"
+      }
+    ]
   },
   {
     "SongID": 1274799089,
@@ -4032,7 +4498,7 @@
     "SongID": 449,
     "Position": 158,
     "Title": "WAIT FOR U (feat. Drake & Tems)",
-    "Artist": "Future",
+    "Artist": "Future, Drake, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386badd635b69aea887862214",
     "Album": "I NEVER LIKED YOU",
     "Duration": "03:09",
@@ -4051,7 +4517,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1272663,
@@ -4081,8 +4561,8 @@
   {
     "SongID": 921,
     "Position": 160,
-    "Title": "Don't Let Me Down (feat. Daya)",
-    "Artist": "The Chainsmokers",
+    "Title": "Don't Let Me Down",
+    "Artist": "The Chainsmokers, Daya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302df2d642b572cf4f284a5c3",
     "Album": "Don't Let Me Down",
     "Duration": "3:28",
@@ -4101,12 +4581,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Daya",
+        "SpotifyURL": "https://open.spotify.com/artist/6Dd3NScHWwnW6obMFbl1BH"
+      }
+    ]
   },
   {
     "SongID": 1274804259,
     "Position": 161,
-    "Title": "Too Good at Goodbyes",
+    "Title": "Too Good At Goodbyes",
     "Artist": "Sam Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005cd7d0ae87b081601f6cca",
     "Album": "The Thrill Of It All (Special Edition)",
@@ -4156,7 +4646,7 @@
   {
     "SongID": 170,
     "Position": 163,
-    "Title": "Under the Influence",
+    "Title": "Under The Influence",
     "Artist": "Chris Brown",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27348f69a441c575fa5926a0831",
     "Album": "Indigo (Extended)",
@@ -4381,8 +4871,8 @@
   {
     "SongID": 1504,
     "Position": 172,
-    "Title": "Runaway (feat. Pusha T)",
-    "Artist": "Kanye West",
+    "Title": "Runaway",
+    "Artist": "Kanye West, Pusha T",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
     "Album": "My Beautiful Dark Twisted Fantasy",
     "Duration": "9:07",
@@ -4401,7 +4891,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      },
+      {
+        "Artist": "Pusha T",
+        "SpotifyURL": "https://open.spotify.com/artist/0ONHkAv9pCAFxb0zJwDNTy"
+      }
+    ]
   },
   {
     "SongID": 540572,
@@ -4481,7 +4981,7 @@
   {
     "SongID": 1274861596,
     "Position": 176,
-    "Title": "Ako ang bagyo",
+    "Title": "ako ang bagyo",
     "Artist": "SHEAN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738accea63a5492488f764e8fb",
     "Album": "ako ang bagyo",
@@ -4556,8 +5056,8 @@
   {
     "SongID": 1274797667,
     "Position": 179,
-    "Title": "Pavazha Malli (From \"Think Indie\")",
-    "Artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
+    "Title": "Pavazha Malli - From \"Think Indie\"",
+    "Artist": "Sai Abhyankkar, Shruti Haasan, Vivek",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f5f2a6705dfe3c2fe11028c8",
     "Album": "Pavazha Malli (From \"Think Indie\")",
     "Duration": "04:12",
@@ -4576,7 +5076,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Shruti Haasan",
+        "SpotifyURL": "https://open.spotify.com/artist/06vOoTzj6cIac9FMbNXz9h"
+      },
+      {
+        "Artist": "Vivek",
+        "SpotifyURL": "https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx"
+      }
+    ]
   },
   {
     "SongID": 793,
@@ -4707,7 +5221,7 @@
     "SongID": 1274861094,
     "Position": 185,
     "Title": "Ala Bolelo",
-    "Artist": "Anirudh Ravichander & Arunraja Kamaraj",
+    "Artist": "Anirudh Ravichander, Arunraja Kamaraj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a07d4231adb84ee13a34afc",
     "Album": "Jailer 2 (Original Motion Picture Soundtrack)",
     "Duration": "4:00",
@@ -4726,7 +5240,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anirudh Ravichander",
+        "SpotifyURL": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+      },
+      {
+        "Artist": "Arunraja Kamaraj",
+        "SpotifyURL": "https://open.spotify.com/artist/3jw6WnDlhrKkNjgcp8JGQe"
+      }
+    ]
   },
   {
     "SongID": 1271,
@@ -4963,7 +5487,7 @@
   {
     "SongID": 397,
     "Position": 195,
-    "Title": "Love on the Brain",
+    "Title": "Love On The Brain",
     "Artist": "Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736be9bac15995f089579074de",
     "Album": "ANTI (Deluxe)",
@@ -4988,7 +5512,7 @@
   {
     "SongID": 3083,
     "Position": 196,
-    "Title": "Born to Die",
+    "Title": "Born To Die",
     "Artist": "Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
     "Album": "Born To Die – Paradise Edition (Special Version)",
@@ -5089,7 +5613,7 @@
     "SongID": 1274800849,
     "Position": 200,
     "Title": "Type Shit",
-    "Artist": "Future, Metro Boomin, Travis Scott & Playboi Carti",
+    "Artist": "Future, Metro Boomin, Travis Scott, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cec3fc072352b5f4f637d9fa",
     "Album": "WE DON'T TRUST YOU",
     "Duration": "03:48",
@@ -5108,6 +5632,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Metro Boomin",
+        "SpotifyURL": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
+      },
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   }
 ]

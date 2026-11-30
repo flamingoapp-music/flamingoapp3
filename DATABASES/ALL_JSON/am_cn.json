@@ -174,7 +174,7 @@
     "SongID": 1274861387,
     "Position": 8,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -196,12 +196,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -1717,8 +1717,8 @@
   {
     "SongID": 22054,
     "Position": 71,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -1737,7 +1737,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2114,8 +2124,8 @@
   {
     "SongID": 108652,
     "Position": 87,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -2134,7 +2144,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1274859373,
@@ -2774,7 +2794,7 @@
     "SongID": 1274861465,
     "Position": 114,
     "Title": "SUPERSTAR",
-    "Artist": "A2O & A2O SOUL",
+    "Artist": "A2O, A2O SOUL",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e699deef903c0aa8c1d84ad9",
     "Album": "SUPERSTAR",
     "Duration": "4:08",
@@ -2793,7 +2813,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
+      },
+      {
+        "Artist": "A2O SOUL",
+        "SpotifyURL": "https://open.spotify.com/artist/1sqWFSwBcJ6eunJRrCsmYb"
+      }
+    ]
   },
   {
     "SongID": 258525,
@@ -3409,8 +3439,8 @@
   {
     "SongID": 544587,
     "Position": 140,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -3429,7 +3459,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3751,8 +3791,8 @@
   {
     "SongID": 1274819634,
     "Position": 154,
-    "Title": "We Don’t Talk Anymore (feat. Selena Gomez)",
-    "Artist": "Charlie Puth",
+    "Title": "We Don’t Talk Anymore",
+    "Artist": "Charlie Puth, Selena Gomez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
     "Album": "Románticas en Inglés",
     "Duration": "3:37",
@@ -3771,7 +3811,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Charlie Puth",
+        "SpotifyURL": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4240,7 +4290,7 @@
     "SongID": 601476,
     "Position": 174,
     "Title": "我知道",
-    "Artist": "By2",
+    "Artist": "BY2",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273691ad8457c6e896ca39ab979",
     "Album": "TWINS",
     "Duration": "04:10",
@@ -4259,7 +4309,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BY2",
+        "SpotifyURL": "https://open.spotify.com/artist/3DOs7Bsr9x4eJHqv6ViPvR"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4338,7 +4394,7 @@
     "SongID": 1291997,
     "Position": 178,
     "Title": "一半一半",
-    "Artist": "Top Barry & INDE company",
+    "Artist": "Top Barry, INDEcompany",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b581842eaf194382c21a30da",
     "Album": "一半一半",
     "Duration": "3:55",
@@ -4357,7 +4413,17 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/21x0N6lu6D9kO8rVtTU3mH"
+    "CoverSourceURL": "https://open.spotify.com/track/21x0N6lu6D9kO8rVtTU3mH",
+    "ArtistLinks": [
+      {
+        "Artist": "Top Barry",
+        "SpotifyURL": "https://open.spotify.com/artist/3CSQfCUHVB3sZBfUfdWuph"
+      },
+      {
+        "Artist": "INDEcompany",
+        "SpotifyURL": "https://open.spotify.com/artist/3bFdBTYErmHlLmdRZZxffh"
+      }
+    ]
   },
   {
     "SongID": 1274859382,
@@ -4533,7 +4599,7 @@
   {
     "SongID": 1288728,
     "Position": 186,
-    "Title": "The Time of Walking On Remembrance",
+    "Title": "The time of walking on remembrance",
     "Artist": "NELL",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27348dbdbc6b9eacca1cc668ef4",
     "Album": "Separation Anxiety",
@@ -4559,7 +4625,7 @@
     "SongID": 1274805827,
     "Position": 187,
     "Title": "春娇与志明",
-    "Artist": "街道办GDC & 欧阳耀莹",
+    "Artist": "街道办GDC, 欧阳耀莹",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e202e0556a3dea967c5b883b",
     "Album": "大城市中央",
     "Duration": "03:24",
@@ -4578,7 +4644,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "街道办GDC",
+        "SpotifyURL": "https://open.spotify.com/artist/2Fx1kbR8Oe8diru7ZsdlFi"
+      },
+      {
+        "Artist": "欧阳耀莹",
+        "SpotifyURL": "https://open.spotify.com/artist/440d6YZ66LFgruYaYlkx62"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4837,7 +4913,7 @@
     "SongID": 1274859368,
     "Position": 198,
     "Title": "盛夏的果实",
-    "Artist": "莫文蔚",
+    "Artist": "夏蔓蔓, 莫文蔚-",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739309a2f1049bac0a7a1dcd92",
     "Album": "盛夏的果实",
     "Duration": "4:07",
@@ -4856,7 +4932,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "夏蔓蔓",
+        "SpotifyURL": "https://open.spotify.com/artist/6SO6EbZ94X2IoI6jvxGSIS"
+      },
+      {
+        "Artist": "莫文蔚-",
+        "SpotifyURL": "https://open.spotify.com/artist/6z5uxYc50ozijRjyFllgRa"
+      }
+    ]
   },
   {
     "SongID": null,

@@ -907,7 +907,7 @@
   {
     "SongID": 123842,
     "Position": 26,
-    "Title": "Just Give Me a Reason",
+    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
@@ -1518,7 +1518,7 @@
     "SongID": 1274819986,
     "Position": 42,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL",
+    "Artist": "HUGEL, SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450a730dd72f3bf49882ae9d",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "2:36",
@@ -1545,7 +1545,17 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2980,8 +2990,8 @@
   {
     "SongID": 1274802572,
     "Position": 85,
-    "Title": "Can't Hold Us",
-    "Artist": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Ray Dalton",
+    "Title": "Can't Hold Us (feat. Ray Dalton)",
+    "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
     "Album": "The Heist",
     "Duration": "4:18",
@@ -3008,7 +3018,25 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Macklemore",
+        "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+      },
+      {
+        "Artist": "Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
+      },
+      {
+        "Artist": "Macklemore & Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
+      },
+      {
+        "Artist": "Ray Dalton",
+        "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
+      }
+    ]
   },
   {
     "SongID": 1274861119,
@@ -3220,7 +3248,7 @@
   {
     "SongID": 11272,
     "Position": 92,
-    "Title": "Cinderella",
+    "Title": "Cinderella (feat. Ty Dolla $ign)",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e92f776279eaf45d14a33fd",
     "Album": "The Divine Feminine",
@@ -4004,7 +4032,7 @@
   {
     "SongID": 1274815354,
     "Position": 115,
-    "Title": "Hips Don't Lie",
+    "Title": "Hips Don't Lie (feat. Wyclef Jean)",
     "Artist": "Shakira, Wyclef Jean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27385432abc16fd92be0d435cb9",
     "Album": "Oral Fixation, Vol. 2 (Expanded Edition)",
@@ -4535,7 +4563,7 @@
     "SongID": 1274799353,
     "Position": 130,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha",
+    "Artist": "Bebe Rexha, Faithless",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273855eca6b0b66944a7682c3b9",
     "Album": "DIRTY BLONDE",
     "Duration": "2:54",
@@ -4562,7 +4590,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      },
+      {
+        "Artist": "Faithless",
+        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
+      }
+    ]
   },
   {
     "SongID": 1274863190,
@@ -4876,7 +4914,7 @@
   {
     "SongID": 1269405,
     "Position": 140,
-    "Title": "I Adore You",
+    "Title": "I Adore You (feat. Daecolm)",
     "Artist": "HUGEL, Topic, Arash, Daecolm",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305005dc483e9f8a73ccc6d3d",
     "Album": "I Adore You (feat. Daecolm)",
@@ -4977,7 +5015,7 @@
   {
     "SongID": 1119,
     "Position": 143,
-    "Title": "Give Me Everything",
+    "Title": "Give Me Everything (feat. Nayer)",
     "Artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dc7483a9fcfce54822a2f19",
     "Album": "Planet Pit (Deluxe Version)",
@@ -5307,7 +5345,7 @@
   {
     "SongID": 1291149,
     "Position": 152,
-    "Title": "Secondhand",
+    "Title": "Secondhand (feat. Rema)",
     "Artist": "Don Toliver, Rema",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
     "Album": "OCTANE",
@@ -5672,7 +5710,7 @@
   {
     "SongID": 1274860227,
     "Position": 163,
-    "Title": "Titanium",
+    "Title": "Titanium (feat. Sia)",
     "Artist": "David Guetta, Sia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387e2f8346625bb6fd20d52be",
     "Album": "Nothing but the Beat 2.0",
@@ -6703,7 +6741,7 @@
   {
     "SongID": 1238976,
     "Position": 191,
-    "Title": "My Love",
+    "Title": "My Love (feat. T.I.)",
     "Artist": "Justin Timberlake, T.I.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c68f26a3d34fbd0faed2b473",
     "Album": "FutureSex/LoveSounds Deluxe Edition",
@@ -6780,7 +6818,7 @@
   {
     "SongID": 501,
     "Position": 193,
-    "Title": "Feel Good Inc",
+    "Title": "Feel Good Inc.",
     "Artist": "Gorillaz, De La Soul",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",

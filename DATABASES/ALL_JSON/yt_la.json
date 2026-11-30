@@ -54,7 +54,7 @@
     "SongID": 1274857978,
     "Position": 3,
     "Title": "อย่ามากกว่าฉันก็พอ (Jealous)",
-    "Artist": "GAVIND",
+    "Artist": "GAVIN:D",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dff3f8fad5c3c0a439f14547",
     "Album": "ROOM101",
     "Duration": "4:02",
@@ -74,7 +74,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "GAVIN:D",
+        "SpotifyURL": "https://open.spotify.com/artist/6gYafDbRgLFc6zFKxKCP22"
+      }
+    ]
   },
   {
     "SongID": 1274850968,
@@ -294,8 +300,8 @@
   {
     "SongID": 1274819897,
     "Position": 12,
-    "Title": "ได้แค่เดินมาส่ง (The Last Walk) (feat. BLVCKHEART)",
-    "Artist": "GAVIND",
+    "Title": "ได้แค่เดินมาส่ง (The Last Walk)",
+    "Artist": "GAVIN:D, BLVCKHEART",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dff3f8fad5c3c0a439f14547",
     "Album": "ROOM101",
     "Duration": "3:47",
@@ -315,7 +321,17 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "youtube",
-    "SpotifyTrackID": "1FhxX1Su9kwKFEqM4qqEJ6"
+    "SpotifyTrackID": "1FhxX1Su9kwKFEqM4qqEJ6",
+    "ArtistLinks": [
+      {
+        "Artist": "GAVIN:D",
+        "SpotifyURL": "https://open.spotify.com/artist/6gYafDbRgLFc6zFKxKCP22"
+      },
+      {
+        "Artist": "BLVCKHEART",
+        "SpotifyURL": "https://open.spotify.com/artist/3Ld1g6LjfR2ILDB6SD8aJV"
+      }
+    ]
   },
   {
     "SongID": 1274865750,
@@ -449,8 +465,8 @@
   {
     "SongID": 1274850962,
     "Position": 18,
-    "Title": "ทิ้งกันไม่ได้หรอก (feat. เกมส์ สุจิตรา)",
-    "Artist": "JSPKK",
+    "Title": "ทิ้งกันไม่ได้หรอก",
+    "Artist": "JSPKK, แจ๊ส สปุ๊กนิค ปาปิยอง กุ๊กกุ๊ก, เกมส์ สุจิตรา",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738496c2619cfa64377d977f08",
     "Album": "ทิ้งกันไม่ได้หรอก",
     "Duration": "5:40",
@@ -470,7 +486,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "JSPKK",
+        "SpotifyURL": "https://open.spotify.com/artist/0orE70f1CAcYImIZfPx9dP"
+      },
+      {
+        "Artist": "แจ๊ส สปุ๊กนิค ปาปิยอง กุ๊กกุ๊ก",
+        "SpotifyURL": "https://open.spotify.com/artist/2RbvgCiwctsYq9FpDrHySX"
+      },
+      {
+        "Artist": "เกมส์ สุจิตรา",
+        "SpotifyURL": "https://open.spotify.com/artist/5dj9lIti8qr3ITdxjM18e0"
+      }
+    ]
   },
   {
     "SongID": 1274805814,

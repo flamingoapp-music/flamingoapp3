@@ -363,8 +363,8 @@
   {
     "SongID": 108652,
     "Position": 15,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -383,7 +383,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1274804796,
@@ -413,8 +423,8 @@
   {
     "SongID": 22054,
     "Position": 17,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -433,7 +443,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 800002,
@@ -463,7 +483,7 @@
   {
     "SongID": 803471,
     "Position": 19,
-    "Title": "Iqro'",
+    "Title": "iqro'",
     "Artist": "Raim Laode",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c11c7c210f5b9579c927814",
     "Album": "Iqro'",
@@ -488,8 +508,8 @@
   {
     "SongID": 1274820272,
     "Position": 20,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
-    "Artist": "Mac Miller",
+    "Title": "Cinderella",
+    "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
     "Album": "Make Me Feel - Throwback R&B",
     "Duration": "8:00",
@@ -515,6 +535,10 @@
       {
         "Artist": "Mac Miller",
         "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
       }
     ]
   },
@@ -547,7 +571,7 @@
     "SongID": 1274800639,
     "Position": 22,
     "Title": "Sesi Potret",
-    "Artist": "eńau & Ari Lesmana",
+    "Artist": "eńau, Ari Lesmana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273172768978c7f929803ad7e8b",
     "Album": "Sesi Potret",
     "Duration": "4:03",
@@ -566,7 +590,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "eńau",
+        "SpotifyURL": "https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u"
+      },
+      {
+        "Artist": "Ari Lesmana",
+        "SpotifyURL": "https://open.spotify.com/artist/3MMDw11m6HJrXlGOE3honc"
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -622,7 +656,7 @@
     "SongID": 1274861387,
     "Position": 25,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -644,12 +678,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -915,8 +949,8 @@
   {
     "SongID": 600502,
     "Position": 36,
-    "Title": "São Paulo",
-    "Artist": "The Weeknd & Anitta",
+    "Title": "São Paulo (feat. Anitta)",
+    "Artist": "The Weeknd, Anitta",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273935a1712f56a9ee9d51ffd6e",
     "Album": "São Paulo",
     "Duration": "05:01",
@@ -935,7 +969,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Anitta",
+        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+      }
+    ]
   },
   {
     "SongID": 1287702,
@@ -1040,8 +1084,8 @@
   {
     "SongID": 1227592,
     "Position": 41,
-    "Title": "Timeless",
-    "Artist": "The Weeknd & Playboi Carti",
+    "Title": "Timeless (feat Playboi Carti)",
+    "Artist": "The Weeknd, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273982320da137d0de34410df61",
     "Album": "Hurry Up Tomorrow",
     "Duration": "04:16",
@@ -1060,13 +1104,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   },
   {
     "SongID": 1274848083,
     "Position": 42,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -1085,7 +1139,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1400,7 +1468,7 @@
     "SongID": 1228578,
     "Position": 55,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -1419,7 +1487,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -1601,7 +1679,7 @@
     "SongID": 1274848336,
     "Position": 63,
     "Title": "Astaga Bercanda",
-    "Artist": "Akbar Chalay & Mingse",
+    "Artist": "Akbar Chalay, Mingse",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db45ed33946536fd099548b0",
     "Album": "Astaga Bercanda",
     "Duration": "2:46",
@@ -1620,7 +1698,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Akbar Chalay",
+        "SpotifyURL": "https://open.spotify.com/artist/0dIJRlr9m4hUwdBYmKUTjW"
+      },
+      {
+        "Artist": "Mingse",
+        "SpotifyURL": "https://open.spotify.com/artist/7n6UYi8ahl0SOStLqjWf6I"
+      }
+    ]
   },
   {
     "SongID": 113457,
@@ -1650,8 +1738,8 @@
   {
     "SongID": 544587,
     "Position": 65,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -1670,7 +1758,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 210,
@@ -1751,7 +1849,7 @@
     "SongID": 1274848337,
     "Position": 69,
     "Title": "Terbelah Jadi Dua",
-    "Artist": "Gloria Jessica & Ade Govinda",
+    "Artist": "Gloria Jessica, Ade Govinda",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739e1a03b05439a32c53cc04a1",
     "Album": "Terbelah Jadi Dua",
     "Duration": "4:15",
@@ -1770,12 +1868,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gloria Jessica",
+        "SpotifyURL": "https://open.spotify.com/artist/0W1RLAMxDfMFW5w5pUsJpS"
+      },
+      {
+        "Artist": "Ade Govinda",
+        "SpotifyURL": "https://open.spotify.com/artist/1lg1jqQMMJQQFFMnkxn0zV"
+      }
+    ]
   },
   {
     "SongID": 500,
     "Position": 70,
-    "Title": "Bring Me to Life",
+    "Title": "Bring Me To Life",
     "Artist": "Evanescence",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
     "Album": "Fallen",
@@ -2175,8 +2283,8 @@
   {
     "SongID": 4498,
     "Position": 86,
-    "Title": "Intentions (feat. Quavo)",
-    "Artist": "Justin Bieber",
+    "Title": "Intentions",
+    "Artist": "Justin Bieber, Quavo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308e30ab6a058429303d75876",
     "Album": "Intentions",
     "Duration": "3:32",
@@ -2195,7 +2303,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Quavo",
+        "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+      }
+    ]
   },
   {
     "SongID": 270,
@@ -2226,7 +2344,7 @@
     "SongID": 600127,
     "Position": 88,
     "Title": "APT.",
-    "Artist": "ROSÉ & Bruno Mars",
+    "Artist": "ROSÉ, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a",
     "Album": "APT.",
     "Duration": "2:49",
@@ -2245,7 +2363,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -2575,8 +2703,8 @@
   {
     "SongID": 1274377,
     "Position": 102,
-    "Title": "Mangu (feat. Charita Utami)",
-    "Artist": "Fourtwnty",
+    "Title": "Mangu",
+    "Artist": "Fourtwnty, Charita Utami",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332ab17f5515e51490841f648",
     "Album": "Nalar",
     "Duration": "04:21",
@@ -2595,7 +2723,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fourtwnty",
+        "SpotifyURL": "https://open.spotify.com/artist/46cVq2dwPgzPE3X1VR9TMj"
+      },
+      {
+        "Artist": "Charita Utami",
+        "SpotifyURL": "https://open.spotify.com/artist/48yQuRfvklyupKmridU1du"
+      }
+    ]
   },
   {
     "SongID": 1239705,
@@ -2776,7 +2914,7 @@
     "SongID": 40343,
     "Position": 110,
     "Title": "Masing Masing",
-    "Artist": "Ernie Zakri & Ade Govinda",
+    "Artist": "Ernie Zakri, Ade Govinda",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b2854c3503911cc7625992e2",
     "Album": "Aura",
     "Duration": "03:54",
@@ -2795,7 +2933,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ernie Zakri",
+        "SpotifyURL": "https://open.spotify.com/artist/5Plk4JdCzMxhAHSRTEsxJp"
+      },
+      {
+        "Artist": "Ade Govinda",
+        "SpotifyURL": "https://open.spotify.com/artist/1lg1jqQMMJQQFFMnkxn0zV"
+      }
+    ]
   },
   {
     "SongID": 2766,
@@ -2959,7 +3107,7 @@
   {
     "SongID": 115,
     "Position": 117,
-    "Title": "Locked Out of Heaven",
+    "Title": "Locked out of Heaven",
     "Artist": "Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
     "Album": "Unorthodox Jukebox",
@@ -3035,7 +3183,7 @@
     "SongID": 1284108,
     "Position": 120,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -3158,7 +3306,7 @@
     "SongID": 1291149,
     "Position": 124,
     "Title": "Secondhand (feat. Rema)",
-    "Artist": "Don Toliver",
+    "Artist": "Don Toliver, Rema",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
     "Album": "OCTANE",
     "Duration": "03:46",
@@ -3177,7 +3325,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      },
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      }
+    ]
   },
   {
     "SongID": 1274824445,
@@ -3257,8 +3415,8 @@
   {
     "SongID": 1274849246,
     "Position": 128,
-    "Title": "Sang Penikam 2026 (feat. Aina Abdul)",
-    "Artist": "Noh Salleh",
+    "Title": "Sang Penikam 2026",
+    "Artist": "Noh Salleh, Aina Abdul",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386cbd46b2c72ac42c7d33aee",
     "Album": "Sang Penikam 2026",
     "Duration": "5:44",
@@ -3277,13 +3435,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Noh Salleh",
+        "SpotifyURL": "https://open.spotify.com/artist/4fVYwG8RsbJsREFFniszhf"
+      },
+      {
+        "Artist": "Aina Abdul",
+        "SpotifyURL": "https://open.spotify.com/artist/48FNCGA8dKjcsfTO3TMcAV"
+      }
+    ]
   },
   {
     "SongID": 1229249,
     "Position": 129,
-    "Title": "Closer (feat. Halsey)",
-    "Artist": "The Chainsmokers",
+    "Title": "Closer",
+    "Artist": "The Chainsmokers, Halsey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273495ce6da9aeb159e94eaa453",
     "Album": "Closer",
     "Duration": "4:04",
@@ -3302,7 +3470,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Halsey",
+        "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
+      }
+    ]
   },
   {
     "SongID": 105785,
@@ -3607,8 +3785,8 @@
   {
     "SongID": 975118,
     "Position": 142,
-    "Title": "The Abyss",
-    "Artist": "The Weeknd & Lana Del Rey",
+    "Title": "The Abyss (feat. Lana Del Rey)",
+    "Artist": "The Weeknd, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e7f1d0bdb2bb5a2afc4fb25",
     "Album": "Hurry Up Tomorrow",
     "Duration": "04:42",
@@ -3627,7 +3805,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 1274824434,
@@ -3707,7 +3895,7 @@
   {
     "SongID": 1274804259,
     "Position": 146,
-    "Title": "Too Good at Goodbyes",
+    "Title": "Too Good At Goodbyes",
     "Artist": "Sam Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005cd7d0ae87b081601f6cca",
     "Album": "The Thrill Of It All (Special Edition)",
@@ -3990,7 +4178,7 @@
     "SongID": 123842,
     "Position": 157,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -4009,7 +4197,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 2957,
@@ -4064,8 +4262,8 @@
   {
     "SongID": 1274819634,
     "Position": 160,
-    "Title": "We Don’t Talk Anymore (feat. Selena Gomez)",
-    "Artist": "Charlie Puth",
+    "Title": "We Don’t Talk Anymore",
+    "Artist": "Charlie Puth, Selena Gomez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
     "Album": "Románticas en Inglés",
     "Duration": "3:37",
@@ -4084,7 +4282,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Charlie Puth",
+        "SpotifyURL": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
+      }
+    ]
   },
   {
     "SongID": 34960,
@@ -4364,7 +4572,7 @@
     "SongID": 1274829543,
     "Position": 172,
     "Title": "Mencintaimu",
-    "Artist": "Mahalini",
+    "Artist": "Mahalini, Dewa Budjana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de6fb8cf79c489f203f51f1",
     "Album": "Mencintaimu",
     "Duration": "5:26",
@@ -4383,7 +4591,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mahalini",
+        "SpotifyURL": "https://open.spotify.com/artist/3wOsYKZM0zcKNasi3I7fP4"
+      },
+      {
+        "Artist": "Dewa Budjana",
+        "SpotifyURL": "https://open.spotify.com/artist/1DvbGHKUGTOIns3BXzyKhB"
+      }
+    ]
   },
   {
     "SongID": 1274838841,
@@ -4439,7 +4657,7 @@
     "SongID": 1274857107,
     "Position": 175,
     "Title": "Amnesia",
-    "Artist": "Al Ghazali",
+    "Artist": "Al-Ghazali",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0e2b5e8f68a2dc600c12478",
     "Album": "Amnesia",
     "Duration": "3:38",
@@ -4458,7 +4676,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Al-Ghazali",
+        "SpotifyURL": "https://open.spotify.com/artist/574Sftrqpo7OKHWPXprSMx"
+      }
+    ]
   },
   {
     "SongID": 604584,
@@ -4562,8 +4786,8 @@
   {
     "SongID": 1274814796,
     "Position": 180,
-    "Title": "Peaches (feat. Daniel Caesar & GIVĒON)",
-    "Artist": "Justin Bieber",
+    "Title": "Peaches (feat. Daniel Caesar & Giveon)",
+    "Artist": "Justin Bieber, Daniel Caesar, GIVĒON",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6f407c7f3a0ec98845e4431",
     "Album": "Justice",
     "Duration": "3:18",
@@ -4582,7 +4806,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Daniel Caesar",
+        "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      },
+      {
+        "Artist": "GIVĒON",
+        "SpotifyURL": "https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP"
+      }
+    ]
   },
   {
     "SongID": 1274820530,
@@ -4837,8 +5075,8 @@
   {
     "SongID": 528,
     "Position": 191,
-    "Title": "Payphone (feat. Wiz Khalifa)",
-    "Artist": "Maroon 5",
+    "Title": "Payphone",
+    "Artist": "Maroon 5, Wiz Khalifa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733119f490f02fcee6514e8604",
     "Album": "Overexposed",
     "Duration": "3:51",
@@ -4857,7 +5095,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Maroon 5",
+        "SpotifyURL": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+      },
+      {
+        "Artist": "Wiz Khalifa",
+        "SpotifyURL": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
+      }
+    ]
   },
   {
     "SongID": 1272694,
@@ -5012,8 +5260,8 @@
   {
     "SongID": 1295786,
     "Position": 198,
-    "Title": "Sunflower (Spider-Man: Into the Spider-Verse)",
-    "Artist": "Post Malone & Swae Lee",
+    "Title": "Sunflower - Spider-Man: Into the Spider-Verse",
+    "Artist": "Post Malone, Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739478c87599550dd73bfa7e02",
     "Album": "Hollywood's Bleeding",
     "Duration": "2:37",
@@ -5032,7 +5280,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Swae Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+      }
+    ]
   },
   {
     "SongID": 610107,

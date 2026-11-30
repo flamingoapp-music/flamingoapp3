@@ -27,7 +27,7 @@
   {
     "SongID": 1274861596,
     "Position": 2,
-    "Title": "Ako ang bagyo",
+    "Title": "ako ang bagyo",
     "Artist": "SHEAN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738accea63a5492488f764e8fb",
     "Album": "ako ang bagyo",
@@ -102,8 +102,8 @@
   {
     "SongID": 1274860589,
     "Position": 5,
-    "Title": "Baby 123 (feat. MADAM SAUCE)",
-    "Artist": "RAPROJECT SIX",
+    "Title": "Baby 123",
+    "Artist": "RAPROJECT SIX, MADAM SAUCE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca852dfb68191de84c37b404",
     "Album": "Baby 123",
     "Duration": "2:56",
@@ -121,13 +121,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RAPROJECT SIX",
+        "SpotifyURL": "https://open.spotify.com/artist/02QBz6b5fpeADDbuTE1C59"
+      },
+      {
+        "Artist": "MADAM SAUCE",
+        "SpotifyURL": "https://open.spotify.com/artist/3yL6zbQBFZbBp2cUG38Eu2"
+      }
+    ]
   },
   {
     "SongID": 1274857613,
     "Position": 6,
-    "Title": "Weng Weng (feat. Gaspari)",
-    "Artist": "Uncle Dags",
+    "Title": "Weng Weng",
+    "Artist": "Uncle Dags, Gaspari",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27314795c6392bb3090c435943b",
     "Album": "Weng Weng",
     "Duration": "3:39",
@@ -146,7 +156,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "Gaspari",
+        "SpotifyURL": "https://open.spotify.com/artist/32pwg5wo0jdAWgDIAiKKzi"
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -646,8 +666,8 @@
   {
     "SongID": 1292325,
     "Position": 26,
-    "Title": "Since Day One (feat. Flow G)",
-    "Artist": "Skusta Clee",
+    "Title": "Since Day One",
+    "Artist": "Skusta Clee, Flow G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fcf257c309992480a08120c6",
     "Album": "Since Day One",
     "Duration": "03:11",
@@ -666,7 +686,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Skusta Clee",
+        "SpotifyURL": "https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc"
+      },
+      {
+        "Artist": "Flow G",
+        "SpotifyURL": "https://open.spotify.com/artist/3PDFGpPl4ienSn5Vwisfrh"
+      }
+    ]
   },
   {
     "SongID": 1274848518,
@@ -696,8 +726,8 @@
   {
     "SongID": 1274848525,
     "Position": 28,
-    "Title": "MATIKAS (feat. Smugglaz, Icetizy & Uncle Dags)",
-    "Artist": "Gat Putch",
+    "Title": "MATIKAS",
+    "Artist": "Gat Putch, Icetizy, Uncle Dags, Smugglaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450119ec4549d04983087ccb",
     "Album": "MATIKAS",
     "Duration": "4:43",
@@ -716,7 +746,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gat Putch",
+        "SpotifyURL": "https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v"
+      },
+      {
+        "Artist": "Icetizy",
+        "SpotifyURL": "https://open.spotify.com/artist/29HItbAuiAW54evQC60jOh"
+      },
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "Smugglaz",
+        "SpotifyURL": "https://open.spotify.com/artist/2FvXtuMlYRrEkSF7kdAfFq"
+      }
+    ]
   },
   {
     "SongID": 1250226,
@@ -747,7 +795,7 @@
     "SongID": 1274848524,
     "Position": 30,
     "Title": "TMA",
-    "Artist": "groundZERO Records, Tyler, Primera & ODP",
+    "Artist": "groundZERO Records, Tyler, Primera, ODP",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b272da99108b801da0818ce",
     "Album": "TMA",
     "Duration": "3:18",
@@ -766,12 +814,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "groundZERO Records",
+        "SpotifyURL": "https://open.spotify.com/artist/4LsXG0tI52IkUbQmWJwRc1"
+      },
+      {
+        "Artist": "Tyler",
+        "SpotifyURL": "https://open.spotify.com/artist/37sFfU15cboEujZY15L1SF"
+      },
+      {
+        "Artist": "Primera",
+        "SpotifyURL": "https://open.spotify.com/artist/2R33KWsIDR49UwHcxuROyv"
+      },
+      {
+        "Artist": "ODP",
+        "SpotifyURL": "https://open.spotify.com/artist/2pCzdBodmkDTTZZHtfFLTQ"
+      }
+    ]
   },
   {
     "SongID": 1274851758,
     "Position": 31,
-    "Title": "ICED COFFEE O MANGO SHAKE",
+    "Title": "Iced Coffee o Mango Shake",
     "Artist": "Hev Abi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7c1354b5e492c5bce63c088",
     "Album": "Iced Coffee o Mango Shake",
@@ -855,8 +921,8 @@
   {
     "SongID": 1274848523,
     "Position": 34,
-    "Title": "Alam Ko Na (feat. Just Hush & Third Flo')",
-    "Artist": "DENȲ",
+    "Title": "Alam Ko Na",
+    "Artist": "DENȲ, Just Hush, Third Flo'",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f3fa8fcb3ac5aaded1fee68",
     "Album": "Alam Ko Na",
     "Duration": "4:00",
@@ -875,13 +941,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DENȲ",
+        "SpotifyURL": "https://open.spotify.com/artist/2Q2uIXpaRSH3Or0oT5nFXR"
+      },
+      {
+        "Artist": "Just Hush",
+        "SpotifyURL": "https://open.spotify.com/artist/3KovZIDNYgQY8chiNZo2ZF"
+      },
+      {
+        "Artist": "Third Flo'",
+        "SpotifyURL": "https://open.spotify.com/artist/4oq3ZPun2GUPkUBo8BzuTW"
+      }
+    ]
   },
   {
     "SongID": 1274805637,
     "Position": 35,
-    "Title": "Rosas (feat. Skusta Clee)",
-    "Artist": "Yuridope",
+    "Title": "Rosas",
+    "Artist": "Yuridope, Skusta Clee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b8bae6553d170668a5202696",
     "Album": "Rosas",
     "Duration": "04:10",
@@ -900,7 +980,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Yuridope",
+        "SpotifyURL": "https://open.spotify.com/artist/5xOvrnVpLjzfGi69GDlzQY"
+      },
+      {
+        "Artist": "Skusta Clee",
+        "SpotifyURL": "https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc"
+      }
+    ]
   },
   {
     "SongID": 1274844199,
@@ -1231,7 +1321,7 @@
     "SongID": 3543,
     "Position": 49,
     "Title": "Walang Alam",
-    "Artist": "Hev Abi",
+    "Artist": "Hev Abi, NJ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737300c1e7edcdbd15a42e1579",
     "Album": "Kung Alam Mo Lang",
     "Duration": "03:05",
@@ -1250,7 +1340,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hev Abi",
+        "SpotifyURL": "https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T"
+      },
+      {
+        "Artist": "NJ",
+        "SpotifyURL": "https://open.spotify.com/artist/4XWvCCHZE2UL68R0XpPUbF"
+      }
+    ]
   },
   {
     "SongID": 3475,
@@ -1364,8 +1464,8 @@
   {
     "SongID": 805579,
     "Position": 54,
-    "Title": "Halik Sobrang Diin Pt. 2 (feat. Louie Grammz & Mi'Kel)",
-    "Artist": "Gat Putch",
+    "Title": "Halik Sobrang Diin Pt. 2",
+    "Artist": "Gat Putch, Louie Grammz, Mi'Kel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27312fc73f7a20f65645d538927",
     "Album": "Halik Sobrang Diin Pt. 2",
     "Duration": "03:33",
@@ -1384,13 +1484,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gat Putch",
+        "SpotifyURL": "https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v"
+      },
+      {
+        "Artist": "Louie Grammz",
+        "SpotifyURL": "https://open.spotify.com/artist/0BB8aL0LTCZqyhOmahbE3N"
+      },
+      {
+        "Artist": "Mi'Kel",
+        "SpotifyURL": "https://open.spotify.com/artist/107G4dbmWXjiAsYc0sz0lx"
+      }
+    ]
   },
   {
     "SongID": 108652,
     "Position": 55,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -1409,7 +1523,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 158903,
@@ -1523,7 +1647,7 @@
     "SongID": 1284478,
     "Position": 60,
     "Title": "Palayo Sa Mundo",
-    "Artist": "Jolianne & Arthur Nery",
+    "Artist": "Jolianne, Arthur Nery",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27336558a5c77443a73d1e1254b",
     "Album": "Palayo Sa Mundo",
     "Duration": "04:28",
@@ -1542,7 +1666,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jolianne",
+        "SpotifyURL": "https://open.spotify.com/artist/0GuaoBVOFuVXuhbrmSD1je"
+      },
+      {
+        "Artist": "Arthur Nery",
+        "SpotifyURL": "https://open.spotify.com/artist/7uDdl5V5AETSFY7K3muu22"
+      }
+    ]
   },
   {
     "SongID": 1262,
@@ -1623,7 +1757,7 @@
     "SongID": 539462,
     "Position": 64,
     "Title": "Fortnight (feat. Post Malone)",
-    "Artist": "Taylor Swift",
+    "Artist": "Taylor Swift, Post Malone",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735076e4160d018e378f488c33",
     "Album": "THE TORTURED POETS DEPARTMENT",
     "Duration": "03:48",
@@ -1642,7 +1776,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Taylor Swift",
+        "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+      },
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      }
+    ]
   },
   {
     "SongID": 1037575,
@@ -1873,7 +2017,7 @@
     "SongID": 1274839249,
     "Position": 74,
     "Title": "Dominga",
-    "Artist": "Nateman & La Mave",
+    "Artist": "Nateman, La Mave",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273768834ced010a03f7c11a666",
     "Album": "Dominga",
     "Duration": "3:47",
@@ -1892,7 +2036,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nateman",
+        "SpotifyURL": "https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE"
+      },
+      {
+        "Artist": "La Mave",
+        "SpotifyURL": "https://open.spotify.com/artist/1G1mO2mSe2pO8yIfIX7kEx"
+      }
+    ]
   },
   {
     "SongID": 1274799088,
@@ -1972,8 +2126,8 @@
   {
     "SongID": 1274831718,
     "Position": 78,
-    "Title": "Origimal (feat. RJD)",
-    "Artist": "Uncle Dags",
+    "Title": "Origimal",
+    "Artist": "Uncle Dags, RJD",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730808e2ea799954b456a898ed",
     "Album": "IMPAKTO",
     "Duration": "2:38",
@@ -1992,7 +2146,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "RJD",
+        "SpotifyURL": "https://open.spotify.com/artist/1kJy7Wvh16Yf7TSIBOIS7v"
+      }
+    ]
   },
   {
     "SongID": 2974,
@@ -2073,7 +2237,7 @@
     "SongID": 43886,
     "Position": 82,
     "Title": "Tequila Rose",
-    "Artist": "HELLMERRY & Al James",
+    "Artist": "HELLMERRY, Al James",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27376d36f2cd27599c36e74dd4f",
     "Album": "Tequila Rose",
     "Duration": "03:30",
@@ -2092,7 +2256,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HELLMERRY",
+        "SpotifyURL": "https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc"
+      },
+      {
+        "Artist": "Al James",
+        "SpotifyURL": "https://open.spotify.com/artist/2G7VQ1kVhVfNagytlousgm"
+      }
+    ]
   },
   {
     "SongID": 6590,
@@ -2122,7 +2296,7 @@
   {
     "SongID": 1274810479,
     "Position": 84,
-    "Title": "All Too Well (10 Minute Version) [Taylor's Version] [From The Vault]",
+    "Title": "All Too Well (10 Minute Version) (Taylor's Version) (From The Vault)",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273318443aab3531a0558e79a4d",
     "Album": "Red (Taylor's Version)",
@@ -2348,7 +2522,7 @@
     "SongID": 2749,
     "Position": 93,
     "Title": "Mahika",
-    "Artist": "Adie & Janine Berdin",
+    "Artist": "Adie, Janine Berdin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e529281ba0fa960297a26c94",
     "Album": "Mahika",
     "Duration": "03:21",
@@ -2367,13 +2541,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Adie",
+        "SpotifyURL": "https://open.spotify.com/artist/1DlYnIiliftt6R21Y5NOW2"
+      },
+      {
+        "Artist": "Janine Berdin",
+        "SpotifyURL": "https://open.spotify.com/artist/4qPhnQfRgdgcZEdXgENOnr"
+      }
+    ]
   },
   {
     "SongID": 4498,
     "Position": 94,
-    "Title": "Intentions (feat. Quavo)",
-    "Artist": "Justin Bieber",
+    "Title": "Intentions",
+    "Artist": "Justin Bieber, Quavo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308e30ab6a058429303d75876",
     "Album": "Intentions",
     "Duration": "3:32",
@@ -2392,13 +2576,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Quavo",
+        "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+      }
+    ]
   },
   {
     "SongID": 1274814819,
     "Position": 95,
-    "Title": "Overboard (feat. Jessica Jarrell)",
-    "Artist": "Justin Bieber",
+    "Title": "Overboard",
+    "Artist": "Justin Bieber, Jessica Jarrell",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "4:11",
@@ -2417,12 +2611,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Jessica Jarrell",
+        "SpotifyURL": "https://open.spotify.com/artist/6sjsQahFYXgmOmocbuHou3"
+      }
+    ]
   },
   {
     "SongID": 1274844010,
     "Position": 96,
-    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
+    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
     "Album": "I Knew It, I Knew You",
@@ -2547,8 +2751,8 @@
   {
     "SongID": 1274861597,
     "Position": 101,
-    "Title": "Blow My Mind (feat. Louie Grammz)",
-    "Artist": "BLAZiNBONE",
+    "Title": "Blow My Mind",
+    "Artist": "BLAZiNBONE, Louie Grammz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732365faddc1b43e6712ac9a28",
     "Album": "Blow My Mind",
     "Duration": "4:07",
@@ -2567,7 +2771,17 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "AUQ9D2689671"
+    "ISRC": "AUQ9D2689671",
+    "ArtistLinks": [
+      {
+        "Artist": "BLAZiNBONE",
+        "SpotifyURL": "https://open.spotify.com/artist/3M2qdM68zYqRYtUbJXQl2r"
+      },
+      {
+        "Artist": "Louie Grammz",
+        "SpotifyURL": "https://open.spotify.com/artist/0BB8aL0LTCZqyhOmahbE3N"
+      }
+    ]
   },
   {
     "SongID": 210,
@@ -2597,8 +2811,8 @@
   {
     "SongID": 4797,
     "Position": 103,
-    "Title": "Babaero (feat. Hev Abi)",
-    "Artist": "gins&melodies",
+    "Title": "Babaero",
+    "Artist": "gins&melodies, Hev Abi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d5b5fd52ad1196eb5306665",
     "Album": "Babaero",
     "Duration": "02:55",
@@ -2617,13 +2831,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "gins&melodies",
+        "SpotifyURL": "https://open.spotify.com/artist/2WzWSpOB41g3gb78Raj6RK"
+      },
+      {
+        "Artist": "Hev Abi",
+        "SpotifyURL": "https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T"
+      }
+    ]
   },
   {
     "SongID": 179542,
     "Position": 104,
     "Title": "Pakundangan (feat. Hev Abi)",
-    "Artist": "DEMI",
+    "Artist": "DEMI, Hev Abi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f715bb234127ad3e56bf91c9",
     "Album": "Pakundangan (feat. Hev Abi)",
     "Duration": "3:17",
@@ -2648,6 +2872,10 @@
       {
         "Artist": "DEMI",
         "SpotifyURL": "https://open.spotify.com/artist/1bvOB4esBO2VFoCnaEheBO"
+      },
+      {
+        "Artist": "Hev Abi",
+        "SpotifyURL": "https://open.spotify.com/artist/4zpGxqF6oI1h3f6Md2v42T"
       }
     ]
   },
@@ -2679,8 +2907,8 @@
   {
     "SongID": 5129,
     "Position": 106,
-    "Title": "Silly Hoes (feat. HELLMERRY)",
-    "Artist": "CK YG",
+    "Title": "Silly Hoes",
+    "Artist": "CK YG, HELLMERRY",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a017db103dd87d22ba995668",
     "Album": "Silly Hoes",
     "Duration": "2:59",
@@ -2699,7 +2927,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "CK YG",
+        "SpotifyURL": "https://open.spotify.com/artist/57yOAX6apIrclpBG736Uy2"
+      },
+      {
+        "Artist": "HELLMERRY",
+        "SpotifyURL": "https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc"
+      }
+    ]
   },
   {
     "SongID": 179445,
@@ -2879,8 +3117,8 @@
   {
     "SongID": 1138187,
     "Position": 114,
-    "Title": "Ipagdadamot Kita (feat. CK YG)",
-    "Artist": "OLG Zak, Realest Cram & Nateman",
+    "Title": "Ipagdadamot Kita",
+    "Artist": "OLG Zak, Realest Cram, Nateman, CK YG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fa595e35877a4dd5362b40da",
     "Album": "Ipagdadamot Kita",
     "Duration": "04:07",
@@ -2899,7 +3137,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "OLG Zak",
+        "SpotifyURL": "https://open.spotify.com/artist/3cAaV8C5Lgdvtib9ub4EGs"
+      },
+      {
+        "Artist": "Realest Cram",
+        "SpotifyURL": "https://open.spotify.com/artist/3d0hhzHPK0jA5mKTeFIZc5"
+      },
+      {
+        "Artist": "Nateman",
+        "SpotifyURL": "https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE"
+      },
+      {
+        "Artist": "CK YG",
+        "SpotifyURL": "https://open.spotify.com/artist/57yOAX6apIrclpBG736Uy2"
+      }
+    ]
   },
   {
     "SongID": 154378,
@@ -2955,7 +3211,7 @@
     "SongID": 1228578,
     "Position": 117,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -2974,13 +3230,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 805313,
     "Position": 118,
     "Title": "MYSB (Miss You so Bad)",
-    "Artist": "kira",
+    "Artist": "Kira, OCDawgs",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dab1646742034d2d1d25933",
     "Album": "MYSB (Miss You so Bad)",
     "Duration": "04:44",
@@ -2999,13 +3265,23 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kira",
+        "SpotifyURL": "https://open.spotify.com/artist/5QS9kt4vpBuruMJDplhsIq"
+      },
+      {
+        "Artist": "OCDawgs",
+        "SpotifyURL": "https://open.spotify.com/artist/192odLOD44XmjHRwdOlhQN"
+      }
+    ]
   },
   {
     "SongID": 1274798386,
     "Position": 119,
     "Title": "Moolah",
-    "Artist": "Scoop Dogg & Daarth",
+    "Artist": "SCOOP DOGG, Daarth",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f65d2a281a5946bc3186f0e",
     "Album": "Moolah",
     "Duration": "02:37",
@@ -3024,13 +3300,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SCOOP DOGG",
+        "SpotifyURL": "https://open.spotify.com/artist/5RLP1KKuSvzYTWDujE3bi2"
+      },
+      {
+        "Artist": "Daarth",
+        "SpotifyURL": "https://open.spotify.com/artist/1tAln3eaP4KDXezHvfy1a3"
+      }
+    ]
   },
   {
     "SongID": 1274857920,
     "Position": 120,
-    "Title": "Tamaraw (feat. kkram)",
-    "Artist": "Uncle Dags",
+    "Title": "Tamaraw",
+    "Artist": "Uncle Dags, kkram",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cde8fa11a1bbf55508b9aa8e",
     "Album": "Tamaraw",
     "Duration": "3:00",
@@ -3048,7 +3334,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "kkram",
+        "SpotifyURL": "https://open.spotify.com/artist/0AVcIuXoUEDUHG3Gz4ApAq"
+      }
+    ]
   },
   {
     "SongID": 1274857919,
@@ -3103,8 +3399,8 @@
   {
     "SongID": 1274861599,
     "Position": 123,
-    "Title": "Hasta La Vista (feat. J-High & Big Lane)",
-    "Artist": "Uncle Dags",
+    "Title": "Hasta La Vista",
+    "Artist": "Uncle Dags, J-High, Big Lane",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273805bc9a9a9e5d18ee1699557",
     "Album": "Hasta La Vista",
     "Duration": "4:24",
@@ -3123,7 +3419,21 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "AUQ9D2682996"
+    "ISRC": "AUQ9D2682996",
+    "ArtistLinks": [
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "J-High",
+        "SpotifyURL": "https://open.spotify.com/artist/5ABz2DKDX8skrwyvJu5dEb"
+      },
+      {
+        "Artist": "Big Lane",
+        "SpotifyURL": "https://open.spotify.com/artist/3l2NyO4Ou9mRm4Y4mu51zp"
+      }
+    ]
   },
   {
     "SongID": 1274801100,
@@ -3228,8 +3538,8 @@
   {
     "SongID": 544587,
     "Position": 128,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -3248,7 +3558,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 501290,
@@ -3278,8 +3598,8 @@
   {
     "SongID": 1274849302,
     "Position": 130,
-    "Title": "Viva La Raza (feat. THUGSTA)",
-    "Artist": "Uncle Dags",
+    "Title": "Viva La Raza",
+    "Artist": "Uncle Dags, THUGSTA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d2cf43592ae867f658cff9df",
     "Album": "Viva La Raza",
     "Duration": "3:19",
@@ -3298,7 +3618,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "THUGSTA",
+        "SpotifyURL": "https://open.spotify.com/artist/5EmXpuTNIJc6YTD2su7L4x"
+      }
+    ]
   },
   {
     "SongID": 1274800369,
@@ -3328,8 +3658,8 @@
   {
     "SongID": 6568,
     "Position": 132,
-    "Title": "BMW (feat. Leslie)",
-    "Artist": "Because",
+    "Title": "BMW",
+    "Artist": "Because, Leslie",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ebc2d83fc690de33b451a1d5",
     "Album": "Heartbreak SZN 2",
     "Duration": "02:48",
@@ -3348,7 +3678,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Because",
+        "SpotifyURL": "https://open.spotify.com/artist/0n4a5imdLBN24fIrBWoqrv"
+      },
+      {
+        "Artist": "Leslie",
+        "SpotifyURL": "https://open.spotify.com/artist/4ISAzgKYMuonWbDhueeoEq"
+      }
+    ]
   },
   {
     "SongID": 3009,
@@ -3378,8 +3718,8 @@
   {
     "SongID": 179409,
     "Position": 134,
-    "Title": "Dance With You (feat. Yuri Dope)",
-    "Artist": "Skusta Clee",
+    "Title": "Dance With You",
+    "Artist": "Skusta Clee, Yuridope",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730523a49e7926c3218701609a",
     "Album": "Dance With You",
     "Duration": "04:04",
@@ -3398,7 +3738,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Skusta Clee",
+        "SpotifyURL": "https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc"
+      },
+      {
+        "Artist": "Yuridope",
+        "SpotifyURL": "https://open.spotify.com/artist/5xOvrnVpLjzfGi69GDlzQY"
+      }
+    ]
   },
   {
     "SongID": 925,
@@ -3479,7 +3829,7 @@
     "SongID": 1250227,
     "Position": 138,
     "Title": "Dugkat",
-    "Artist": "Uncle Dags & Gat Putch",
+    "Artist": "Uncle Dags, Gat Putch",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee9c6899484d9ae253837a05",
     "Album": "IMPAKTO",
     "Duration": "03:04",
@@ -3498,7 +3848,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Uncle Dags",
+        "SpotifyURL": "https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l"
+      },
+      {
+        "Artist": "Gat Putch",
+        "SpotifyURL": "https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v"
+      }
+    ]
   },
   {
     "SongID": 5394,
@@ -3629,7 +3989,7 @@
     "SongID": 720,
     "Position": 144,
     "Title": "I Like Me Better",
-    "Artist": "LAUV",
+    "Artist": "Lauv",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739ed5fcf212f05d55b1e61eae",
     "Album": "I met you when I was 18. (the playlist)",
     "Duration": "3:17",
@@ -3648,7 +4008,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lauv",
+        "SpotifyURL": "https://open.spotify.com/artist/5JZ7CnR6gTvEMKX4g70Amv"
+      }
+    ]
   },
   {
     "SongID": 179386,
@@ -3803,7 +4169,7 @@
   {
     "SongID": 15674,
     "Position": 151,
-    "Title": "Run Away with Me",
+    "Title": "Run Away With Me",
     "Artist": "Carly Rae Jepsen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735708b3925c13b1b8d6fac466",
     "Album": "Emotion (Deluxe Expanded Edition)",
@@ -3828,7 +4194,7 @@
   {
     "SongID": 115,
     "Position": 152,
-    "Title": "Locked Out of Heaven",
+    "Title": "Locked out of Heaven",
     "Artist": "Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
     "Album": "Unorthodox Jukebox",
@@ -3879,7 +4245,7 @@
     "SongID": 1285334,
     "Position": 154,
     "Title": "Tingin",
-    "Artist": "Cup of Joe & Janine",
+    "Artist": "Cup of Joe, Janine",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734428cfe2f5f0b5e1230bbb61",
     "Album": "Tingin",
     "Duration": "03:42",
@@ -3898,13 +4264,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cup of Joe",
+        "SpotifyURL": "https://open.spotify.com/artist/61nn6nOoLWjVC1ER2qFAvN"
+      },
+      {
+        "Artist": "Janine",
+        "SpotifyURL": "https://open.spotify.com/artist/09Xydf4dlkr29dH99DmsvQ"
+      }
+    ]
   },
   {
     "SongID": 1229249,
     "Position": 155,
-    "Title": "Closer (feat. Halsey)",
-    "Artist": "The Chainsmokers",
+    "Title": "Closer",
+    "Artist": "The Chainsmokers, Halsey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273495ce6da9aeb159e94eaa453",
     "Album": "Closer",
     "Duration": "4:04",
@@ -3923,13 +4299,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Halsey",
+        "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
+      }
+    ]
   },
   {
     "SongID": 1274804801,
     "Position": 156,
     "Title": "30 For 30 (with Kendrick Lamar)",
-    "Artist": "SZA",
+    "Artist": "SZA, Kendrick Lamar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27316fdde9f6b5606419ca9b7ca",
     "Album": "SOS Deluxe: LANA",
     "Duration": "04:38",
@@ -3948,7 +4334,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+      },
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 1603,
@@ -4104,8 +4500,8 @@
   {
     "SongID": 1274820272,
     "Position": 163,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
-    "Artist": "Mac Miller",
+    "Title": "Cinderella",
+    "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
     "Album": "Make Me Feel - Throwback R&B",
     "Duration": "8:00",
@@ -4131,6 +4527,10 @@
       {
         "Artist": "Mac Miller",
         "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
       }
     ]
   },
@@ -4265,8 +4665,8 @@
   {
     "SongID": 1274814796,
     "Position": 169,
-    "Title": "Peaches (feat. Daniel Caesar & GIVĒON)",
-    "Artist": "Justin Bieber",
+    "Title": "Peaches (feat. Daniel Caesar & Giveon)",
+    "Artist": "Justin Bieber, Daniel Caesar, GIVĒON",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6f407c7f3a0ec98845e4431",
     "Album": "Justice",
     "Duration": "3:18",
@@ -4285,7 +4685,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Daniel Caesar",
+        "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      },
+      {
+        "Artist": "GIVĒON",
+        "SpotifyURL": "https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP"
+      }
+    ]
   },
   {
     "SongID": 1272647,
@@ -4515,7 +4929,7 @@
   {
     "SongID": 1274809755,
     "Position": 179,
-    "Title": "Thinking of You",
+    "Title": "Thinking Of You",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd3978ebe35d93a07249b97f",
     "Album": "One Of The Boys",
@@ -4724,7 +5138,7 @@
     "SongID": 179390,
     "Position": 187,
     "Title": "Pauwi Nako",
-    "Artist": "PdL, Skusta Clee, Jnske, Bullet D, Yuridope & Flow-G",
+    "Artist": "PDL, Skusta Clee, Jnske, Bullet D, Yuridope, Flow G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e79447782758701854a62cef",
     "Album": "Pauwi Nako",
     "Duration": "05:41",
@@ -4743,12 +5157,38 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "PDL",
+        "SpotifyURL": "https://open.spotify.com/artist/1Dlwdk88pCDKkHvThkSdqc"
+      },
+      {
+        "Artist": "Skusta Clee",
+        "SpotifyURL": "https://open.spotify.com/artist/117XFtbZPnCI1EYKjYZWJc"
+      },
+      {
+        "Artist": "Jnske",
+        "SpotifyURL": "https://open.spotify.com/artist/0uD1WQbTE0pNDiJe0iGEaU"
+      },
+      {
+        "Artist": "Bullet D",
+        "SpotifyURL": "https://open.spotify.com/artist/5MfvrLwRcs98YwS3C9Uf1u"
+      },
+      {
+        "Artist": "Yuridope",
+        "SpotifyURL": "https://open.spotify.com/artist/5xOvrnVpLjzfGi69GDlzQY"
+      },
+      {
+        "Artist": "Flow G",
+        "SpotifyURL": "https://open.spotify.com/artist/3PDFGpPl4ienSn5Vwisfrh"
+      }
+    ]
   },
   {
     "SongID": 1274803343,
     "Position": 188,
-    "Title": "You'll Be In My Heart",
+    "Title": "You'll Be in My Heart",
     "Artist": "NIKI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737cd329ea4a204a8a47caf3d5",
     "Album": "You'll Be In My Heart",
@@ -4773,8 +5213,8 @@
   {
     "SongID": 245954,
     "Position": 189,
-    "Title": "Co-Pilot (feat. Jolo & R-Jay Ty)",
-    "Artist": "Just Hush",
+    "Title": "Co-Pilot",
+    "Artist": "Just Hush, JOLO, Rjay Ty",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cace1bdabda6d847f3bd81ab",
     "Album": "Flight School Era",
     "Duration": "4:10",
@@ -4800,6 +5240,14 @@
       {
         "Artist": "Just Hush",
         "SpotifyURL": "https://open.spotify.com/artist/3KovZIDNYgQY8chiNZo2ZF"
+      },
+      {
+        "Artist": "JOLO",
+        "SpotifyURL": "https://open.spotify.com/artist/1r5cXPqjg3R4Q1FpKG1UJs"
+      },
+      {
+        "Artist": "Rjay Ty",
+        "SpotifyURL": "https://open.spotify.com/artist/6LCHWj94a1aMMGf3L3CVhx"
       }
     ]
   },
@@ -4807,7 +5255,7 @@
     "SongID": 5133,
     "Position": 190,
     "Title": "Rapstar",
-    "Artist": "Flow-G",
+    "Artist": "Flow G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739ec1ea9e58788625bc66c3cd",
     "Album": "Rapstar",
     "Duration": "03:39",
@@ -4826,7 +5274,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Flow G",
+        "SpotifyURL": "https://open.spotify.com/artist/3PDFGpPl4ienSn5Vwisfrh"
+      }
+    ]
   },
   {
     "SongID": 2300,
@@ -4932,7 +5386,7 @@
     "SongID": 5132,
     "Position": 195,
     "Title": "Ikaw Lang",
-    "Artist": "Nobita",
+    "Artist": "NOBITA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c4c0f8a3f5973ecbe5959188",
     "Album": "Ikaw Lang",
     "Duration": "04:23",
@@ -4951,7 +5405,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "NOBITA",
+        "SpotifyURL": "https://open.spotify.com/artist/5GVk1KCKa1tdHRev4bMw7V"
+      }
+    ]
   },
   {
     "SongID": 179572,

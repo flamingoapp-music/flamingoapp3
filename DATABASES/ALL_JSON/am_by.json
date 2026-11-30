@@ -54,7 +54,7 @@
     "SongID": 1274834460,
     "Position": 3,
     "Title": "Шадэ",
-    "Artist": "By Индия, Xcho & МОТ",
+    "Artist": "By Индия, Xcho, МОТ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c2467ff30230a7e7307aaca",
     "Album": "Шадэ",
     "Duration": "2:48",
@@ -73,7 +73,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "By Индия",
+        "SpotifyURL": "https://open.spotify.com/artist/0BPOpRKw4vLwPFp4LsFRpO"
+      },
+      {
+        "Artist": "Xcho",
+        "SpotifyURL": "https://open.spotify.com/artist/774od4b04zDMQMGxrJDeuB"
+      },
+      {
+        "Artist": "МОТ",
+        "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
+      }
+    ]
   },
   {
     "SongID": 1274808634,
@@ -279,7 +293,7 @@
     "SongID": 202630,
     "Position": 12,
     "Title": "Пожары",
-    "Artist": "XOLIDAYBOY",
+    "Artist": "Xolidayboy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738856fc3a01f26fe035372c31",
     "Album": "Пожары",
     "Duration": "03:17",
@@ -298,7 +312,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Xolidayboy",
+        "SpotifyURL": "https://open.spotify.com/artist/6oTirjGdJPFt3hycC1Rfxb"
+      }
+    ]
   },
   {
     "SongID": 1274861177,
@@ -486,7 +506,7 @@
     "SongID": 199,
     "Position": 20,
     "Title": "In the End",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
     "Album": "Hybrid Theory (Bonus Edition)",
     "Duration": "03:36",
@@ -505,7 +525,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 249759,
@@ -560,7 +586,7 @@
     "SongID": 1249930,
     "Position": 23,
     "Title": "БАНК",
-    "Artist": "Icegergert & Zivert",
+    "Artist": "Icegergert, Zivert",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366003fc17c014ca4174564e2",
     "Album": "БАНК",
     "Duration": "02:57",
@@ -579,13 +605,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Icegergert",
+        "SpotifyURL": "https://open.spotify.com/artist/4z3TiM4dsnvWDRcnqf3l0r"
+      },
+      {
+        "Artist": "Zivert",
+        "SpotifyURL": "https://open.spotify.com/artist/1pvmXh50KezixmCHnp9XvV"
+      }
+    ]
   },
   {
     "SongID": 22054,
     "Position": 24,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -604,7 +640,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 914,
@@ -777,7 +823,7 @@
     "SongID": 1274836725,
     "Position": 31,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -796,7 +842,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -954,7 +1010,7 @@
     "SongID": 1274810438,
     "Position": 37,
     "Title": "Desert Rose",
-    "Artist": "Sting",
+    "Artist": "Sting, Cheb Mami",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27318be6844944384291d1c1e32",
     "Album": "Brand New Day",
     "Duration": "4:45",
@@ -973,7 +1029,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sting",
+        "SpotifyURL": "https://open.spotify.com/artist/0Ty63ceoRnnJKVEYP0VQpk"
+      },
+      {
+        "Artist": "Cheb Mami",
+        "SpotifyURL": "https://open.spotify.com/artist/6vZXamchcIOKzC1c3Elp4J"
+      }
+    ]
   },
   {
     "SongID": 1274848871,
@@ -1053,8 +1119,8 @@
   {
     "SongID": 1274844268,
     "Position": 41,
-    "Title": "Абсолютно всё (feat. Бьянка)",
-    "Artist": "МОТ",
+    "Title": "Абсолютно всё",
+    "Artist": "МОТ, Bianka",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370ef3134aaee332258532916",
     "Album": "Абсолютно всё",
     "Duration": "3:08",
@@ -1073,7 +1139,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "МОТ",
+        "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
+      },
+      {
+        "Artist": "Bianka",
+        "SpotifyURL": "https://open.spotify.com/artist/76ZDdIwxzIsdzCAgf8gXaJ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1106,8 +1182,8 @@
   {
     "SongID": 1274802237,
     "Position": 43,
-    "Title": "Telephone (feat. Beyoncé)",
-    "Artist": "Lady Gaga",
+    "Title": "Telephone",
+    "Artist": "Lady Gaga, Beyoncé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735c9890c0456a3719eeecd8aa",
     "Album": "The Fame Monster (Deluxe Edition)",
     "Duration": "3:40",
@@ -1126,7 +1202,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Beyoncé",
+        "SpotifyURL": "https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m"
+      }
+    ]
   },
   {
     "SongID": 1274799553,
@@ -1157,7 +1243,7 @@
     "SongID": 1274857727,
     "Position": 45,
     "Title": "Земляк",
-    "Artist": "Koss & ПЛУТТО",
+    "Artist": "Koss, ПЛУТТО",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8f421ab734174d81c277dc7",
     "Album": "Земляк",
     "Duration": "2:42",
@@ -1176,7 +1262,17 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7uPOnWGKajCRMnaK98UNkI"
+    "CoverSourceURL": "https://open.spotify.com/track/7uPOnWGKajCRMnaK98UNkI",
+    "ArtistLinks": [
+      {
+        "Artist": "Koss",
+        "SpotifyURL": "https://open.spotify.com/artist/0JL4IAt0BAA0gdycED60BO"
+      },
+      {
+        "Artist": "ПЛУТТО",
+        "SpotifyURL": "https://open.spotify.com/artist/2Kny4OxWcYRcanhLl3mkpc"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1315,7 +1411,7 @@
     "SongID": 202126,
     "Position": 51,
     "Title": "Кукла колдуна",
-    "Artist": "Korol I Shut",
+    "Artist": "Korol i Shut",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273338205e0e049ac305a6530c8",
     "Album": "Акустический альбом",
     "Duration": "3:23",
@@ -1334,7 +1430,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Korol i Shut",
+        "SpotifyURL": "https://open.spotify.com/artist/0qc4X567Fs1DUbQ7bS2XSJ"
+      }
+    ]
   },
   {
     "SongID": 202693,
@@ -1565,7 +1667,7 @@
     "SongID": 1274799339,
     "Position": 61,
     "Title": "неболей",
-    "Artist": "Basta & Zivert",
+    "Artist": "Basta, Zivert",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1f4048d337f301712fc74f0",
     "Album": "неболей",
     "Duration": "05:34",
@@ -1584,13 +1686,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Basta",
+        "SpotifyURL": "https://open.spotify.com/artist/7as5DY4Rz9jac9tgoTrj9H"
+      },
+      {
+        "Artist": "Zivert",
+        "SpotifyURL": "https://open.spotify.com/artist/1pvmXh50KezixmCHnp9XvV"
+      }
+    ]
   },
   {
     "SongID": 274,
     "Position": 62,
     "Title": "Numb",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27310b4bd659193bc34476e066f",
     "Album": "Meteora (Bonus Edition)",
     "Duration": "3:07",
@@ -1609,7 +1721,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 1274799552,
@@ -1665,7 +1783,7 @@
     "SongID": 3325,
     "Position": 65,
     "Title": "Somewhere I Belong",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27389a8fab8bf8cd2b77da1fd17",
     "Album": "Meteora (Bonus Edition)",
     "Duration": "03:33",
@@ -1684,7 +1802,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 725913,
@@ -1765,7 +1889,7 @@
     "SongID": 1274805748,
     "Position": 69,
     "Title": "Поезда",
-    "Artist": "Женя Трофимов & Комната культуры",
+    "Artist": "Женя Трофимов, Комната культуры",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f83b93d9037ad292fc30f1a",
     "Album": "Поезда",
     "Duration": "02:59",
@@ -1784,7 +1908,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Женя Трофимов",
+        "SpotifyURL": "https://open.spotify.com/artist/3JYowG5k65ROJjN5PXx9Ce"
+      },
+      {
+        "Artist": "Комната культуры",
+        "SpotifyURL": "https://open.spotify.com/artist/0dTuwuNVB1hXbxaDM42ncA"
+      }
+    ]
   },
   {
     "SongID": 203193,
@@ -1973,8 +2107,8 @@
   {
     "SongID": 1144,
     "Position": 77,
-    "Title": "Just Dance (feat. Colby O'Donis)",
-    "Artist": "Lady Gaga",
+    "Title": "Just Dance",
+    "Artist": "Lady Gaga, Colby O'Donis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
     "Album": "The Fame",
     "Duration": "4:01",
@@ -1993,7 +2127,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Colby O'Donis",
+        "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
+      }
+    ]
   },
   {
     "SongID": 1274859325,
@@ -2099,7 +2243,7 @@
     "SongID": 4940,
     "Position": 82,
     "Title": "Enjoy the Silence",
-    "Artist": "Depeche Mode",
+    "Artist": "Depeche Mode, Daniel Miller, Phil Legg",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273972ac79d249efed1c7b2c8c1",
     "Album": "Violator | The 12\" Singles",
     "Duration": "04:17",
@@ -2118,7 +2262,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Depeche Mode",
+        "SpotifyURL": "https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX"
+      },
+      {
+        "Artist": "Daniel Miller",
+        "SpotifyURL": "https://open.spotify.com/artist/4zvLVP1siaenGVnUBDo2nt"
+      },
+      {
+        "Artist": "Phil Legg",
+        "SpotifyURL": "https://open.spotify.com/artist/7CXlqxbfckEDH2hQMjrGyZ"
+      }
+    ]
   },
   {
     "SongID": 113590,
@@ -2149,7 +2307,7 @@
     "SongID": 202158,
     "Position": 84,
     "Title": "Лесник",
-    "Artist": "Korol I Shut",
+    "Artist": "Korol i Shut",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bde69aab842e4dee1d82a900",
     "Album": "Будь как дома, Путник...",
     "Duration": "03:11",
@@ -2168,7 +2326,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Korol i Shut",
+        "SpotifyURL": "https://open.spotify.com/artist/0qc4X567Fs1DUbQ7bS2XSJ"
+      }
+    ]
   },
   {
     "SongID": 97,
@@ -2198,8 +2362,8 @@
   {
     "SongID": 1274804073,
     "Position": 86,
-    "Title": "Umbrella (feat. JAŸ-Z)",
-    "Artist": "Rihanna",
+    "Title": "Umbrella",
+    "Artist": "Rihanna, JAŸ-Z",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f9f27162ab1ed45b8d7a7e98",
     "Album": "Good Girl Gone Bad: Reloaded",
     "Duration": "4:35",
@@ -2218,7 +2382,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "JAŸ-Z",
+        "SpotifyURL": "https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB"
+      }
+    ]
   },
   {
     "SongID": 1274815205,
@@ -2530,7 +2704,7 @@
   {
     "SongID": 1274818067,
     "Position": 99,
-    "Title": "Bad (2012 Remaster)",
+    "Title": "Bad - 2012 Remaster",
     "Artist": "Michael Jackson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
     "Album": "Bad (Remastered)",
@@ -2905,7 +3079,7 @@
   {
     "SongID": 1274867100,
     "Position": 114,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -3137,7 +3311,7 @@
   {
     "SongID": 293,
     "Position": 123,
-    "Title": "Livin' On a Prayer",
+    "Title": "Livin' On A Prayer",
     "Artist": "Bon Jovi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
     "Album": "Slippery When Wet",
@@ -3221,7 +3395,7 @@
     "SongID": 1274848870,
     "Position": 126,
     "Title": "Давай на самый верх",
-    "Artist": "Zivert, Эвер & directoreels",
+    "Artist": "Zivert, Эвер, directoreels",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ecc1d72e79e1b55c772b29b7",
     "Album": "Давай на самый верх",
     "Duration": "3:20",
@@ -3240,7 +3414,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zivert",
+        "SpotifyURL": "https://open.spotify.com/artist/1pvmXh50KezixmCHnp9XvV"
+      },
+      {
+        "Artist": "Эвер",
+        "SpotifyURL": "https://open.spotify.com/artist/7tZijXgVyCjjwcWBD4EbhS"
+      },
+      {
+        "Artist": "directoreels",
+        "SpotifyURL": "https://open.spotify.com/artist/6hC8nJcYdZzY2inBGnat4y"
+      }
+    ]
   },
   {
     "SongID": 51,
@@ -3271,7 +3459,7 @@
     "SongID": 111580,
     "Position": 128,
     "Title": "What I've Done",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738145b51d1cdca483aff64358",
     "Album": "Minutes to Midnight",
     "Duration": "3:25",
@@ -3290,7 +3478,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 1274804212,
@@ -3504,7 +3698,7 @@
     "SongID": 542,
     "Position": 137,
     "Title": "This Is What You Came For",
-    "Artist": "Calvin Harris & Rihanna",
+    "Artist": "Calvin Harris, Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732b0b6b4b5f493dbccacd0de4",
     "Album": "This Is What You Came For",
     "Duration": "3:41",
@@ -3523,13 +3717,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Calvin Harris",
+        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      }
+    ]
   },
   {
     "SongID": 1274805692,
     "Position": 138,
-    "Title": "Двусмысленно (feat. M'Dee)",
-    "Artist": "Zivert",
+    "Title": "Двусмысленно",
+    "Artist": "Zivert, M'Dee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732002e871c67851390c916cfa",
     "Album": "Vinyl #1",
     "Duration": "03:04",
@@ -3548,7 +3752,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zivert",
+        "SpotifyURL": "https://open.spotify.com/artist/1pvmXh50KezixmCHnp9XvV"
+      },
+      {
+        "Artist": "M'Dee",
+        "SpotifyURL": "https://open.spotify.com/artist/3misL6JBwo2ozOQh3OTDPw"
+      }
+    ]
   },
   {
     "SongID": 1274798778,
@@ -3579,7 +3793,7 @@
     "SongID": 1274848145,
     "Position": 140,
     "Title": "Если я буду танцевать",
-    "Artist": "Basta & Moya Mishel",
+    "Artist": "Basta, Moya Mishel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d43d52d14a501a81be700018",
     "Album": "Если я буду танцевать",
     "Duration": "2:59",
@@ -3598,7 +3812,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Basta",
+        "SpotifyURL": "https://open.spotify.com/artist/7as5DY4Rz9jac9tgoTrj9H"
+      },
+      {
+        "Artist": "Moya Mishel",
+        "SpotifyURL": "https://open.spotify.com/artist/28oFVU5sNejm6p76RkSwtQ"
+      }
+    ]
   },
   {
     "SongID": 202805,
@@ -3804,7 +4028,7 @@
     "SongID": 538401,
     "Position": 149,
     "Title": "Angel",
-    "Artist": "Massive Attack",
+    "Artist": "Massive Attack, Horace Andy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
     "Album": "Mezzanine",
     "Duration": "06:19",
@@ -3823,13 +4047,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Massive Attack",
+        "SpotifyURL": "https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X"
+      },
+      {
+        "Artist": "Horace Andy",
+        "SpotifyURL": "https://open.spotify.com/artist/2ieAXAuLe6qQ3RJsqCxpoC"
+      }
+    ]
   },
   {
     "SongID": 1259813,
     "Position": 150,
     "Title": "Силуэт (из к/ф «Алиса в Стране Чудес»)",
-    "Artist": "Ваня Дмитриенко & Аня Пересильд",
+    "Artist": "Ваня Дмитриенко, Аня Пересильд",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba3f091696189cc3c8507d8f",
     "Album": "Силуэт (из к/ф «Алиса в Стране Чудес»)",
     "Duration": "02:28",
@@ -3848,7 +4082,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ваня Дмитриенко",
+        "SpotifyURL": "https://open.spotify.com/artist/1kxqshyCqWuOQJNCTgHKzM"
+      },
+      {
+        "Artist": "Аня Пересильд",
+        "SpotifyURL": "https://open.spotify.com/artist/3vz7YOTm6wZUxQkvaq2Mu3"
+      }
+    ]
   },
   {
     "SongID": 1274810699,
@@ -3929,7 +4173,7 @@
     "SongID": 1127,
     "Position": 154,
     "Title": "Faint",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b4ad7ebaf4575f120eb3f193",
     "Album": "Meteora",
     "Duration": "02:42",
@@ -3948,7 +4192,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3978,7 +4228,7 @@
     "SongID": 4940,
     "Position": 156,
     "Title": "Enjoy the Silence",
-    "Artist": "Depeche Mode",
+    "Artist": "Depeche Mode, Daniel Miller, Phil Legg",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273972ac79d249efed1c7b2c8c1",
     "Album": "Violator | The 12\" Singles",
     "Duration": "04:17",
@@ -3997,7 +4247,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Depeche Mode",
+        "SpotifyURL": "https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX"
+      },
+      {
+        "Artist": "Daniel Miller",
+        "SpotifyURL": "https://open.spotify.com/artist/4zvLVP1siaenGVnUBDo2nt"
+      },
+      {
+        "Artist": "Phil Legg",
+        "SpotifyURL": "https://open.spotify.com/artist/7CXlqxbfckEDH2hQMjrGyZ"
+      }
+    ]
   },
   {
     "SongID": 1274817047,
@@ -4121,7 +4385,7 @@
     "SongID": 1274826846,
     "Position": 161,
     "Title": "Smooth Criminal",
-    "Artist": "Michael Jackson",
+    "Artist": "Michael Jackson, David Garrett, Ivan Kojouharov, Bulgarian Symphony Orchestra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273da082517e0c662277b076618",
     "Album": "Encore",
     "Duration": "3:08",
@@ -4140,7 +4404,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Michael Jackson",
+        "SpotifyURL": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+      },
+      {
+        "Artist": "David Garrett",
+        "SpotifyURL": "https://open.spotify.com/artist/33k6kPYIS5TgseAc70LZjy"
+      },
+      {
+        "Artist": "Ivan Kojouharov",
+        "SpotifyURL": "https://open.spotify.com/artist/2uQFkI3sRnrkcudFjpSrWP"
+      },
+      {
+        "Artist": "Bulgarian Symphony Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/1W77aQWfts1OQGp6WyMRtR"
+      }
+    ]
   },
   {
     "SongID": 1274858168,
@@ -4438,7 +4720,7 @@
     "SongID": 202846,
     "Position": 173,
     "Title": "Не Бруклин",
-    "Artist": "МОТ & LYRIQ",
+    "Artist": "МОТ, LYRIQ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273570e0307fda9150c540e0489",
     "Album": "Не Бруклин",
     "Duration": "03:05",
@@ -4457,7 +4739,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "МОТ",
+        "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
+      },
+      {
+        "Artist": "LYRIQ",
+        "SpotifyURL": "https://open.spotify.com/artist/2vggePK4EeOD8UkZxGNNGw"
+      }
+    ]
   },
   {
     "SongID": 124118,
@@ -4662,7 +4954,7 @@
     "SongID": 600516,
     "Position": 181,
     "Title": "Худи",
-    "Artist": "GeeGun, ARTIK & ASTI & NILETTO",
+    "Artist": "Geegun, ARTIK & ASTI, NILETTO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f75afcfde67244ec815b9a3d",
     "Album": "Худи",
     "Duration": "02:46",
@@ -4681,7 +4973,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Geegun",
+        "SpotifyURL": "https://open.spotify.com/artist/5W7N6u4EjCEMKj7bDyzPEC"
+      },
+      {
+        "Artist": "ARTIK & ASTI",
+        "SpotifyURL": "https://open.spotify.com/artist/4ywf1iH1ruKEcfpCgfJvyA"
+      },
+      {
+        "Artist": "NILETTO",
+        "SpotifyURL": "https://open.spotify.com/artist/7wHvox8DtmBBPpDFRVURv4"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4802,8 +5108,8 @@
   {
     "SongID": 262,
     "Position": 186,
-    "Title": "Gangsta's Paradise (feat. L.V.)",
-    "Artist": "Coolio",
+    "Title": "Gangsta's Paradise",
+    "Artist": "Coolio, L.V.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737438996f6fe67c59d75d4e43",
     "Album": "Gangsta's Paradise",
     "Duration": "4:00",
@@ -4822,7 +5128,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Coolio",
+        "SpotifyURL": "https://open.spotify.com/artist/3y24n3XhZ96wgwRXjvS17T"
+      },
+      {
+        "Artist": "L.V.",
+        "SpotifyURL": "https://open.spotify.com/artist/2LhsePRtgCo4THVKULQBL7"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4918,7 +5234,7 @@
   {
     "SongID": 226704,
     "Position": 190,
-    "Title": "Shape of My Heart",
+    "Title": "Shape Of My Heart",
     "Artist": "Sting",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273653b110d9560eb1656f4c583",
     "Album": "Ten Summoner's Tales",

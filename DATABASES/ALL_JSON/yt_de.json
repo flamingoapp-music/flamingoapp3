@@ -3,7 +3,7 @@
     "SongID": 1274836725,
     "Position": 1,
     "Title": "Dai Dai",
-    "Artist": "Shakira",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -23,7 +23,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1274870529,
@@ -270,8 +280,8 @@
   {
     "SongID": 1274843839,
     "Position": 11,
-    "Title": "Çok Güzel Gülüyorsun",
-    "Artist": "BLOK3",
+    "Title": "Çok Güzel Gülüyorsun",
+    "Artist": "BLOK3, Poizi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329728fe23025da14d5695ddb",
     "Album": "KAYIP PERSONA",
     "Duration": "4:00",
@@ -291,13 +301,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "BLOK3",
+        "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
+      },
+      {
+        "Artist": "Poizi",
+        "SpotifyURL": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
+      }
+    ]
   },
   {
     "SongID": 1274864315,
     "Position": 12,
     "Title": "ASSALAMUALEIKUM",
-    "Artist": "Samra",
+    "Artist": "Samra, Capital Bra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bc215e28fb26fbcd730a646e",
     "Album": "ASSALAMUALEIKUM",
     "Duration": "2:35",
@@ -317,12 +337,22 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Samra",
+        "SpotifyURL": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
+      },
+      {
+        "Artist": "Capital Bra",
+        "SpotifyURL": "https://open.spotify.com/artist/4WZGDpNwrC0vNQyl9QzF7d"
+      }
+    ]
   },
   {
     "SongID": 1274812951,
     "Position": 13,
-    "Title": "Valhalla Calling",
+    "Title": "VALHALLA CALLING",
     "Artist": "Ragal Ironbull",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fb14c7e1dd208112d72891d",
     "Album": "VALHALLA CALLING",
@@ -408,7 +438,7 @@
     "SongID": 1284108,
     "Position": 16,
     "Title": "Golden",
-    "Artist": "HUNTR/X",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273333392a83a4514ae635ed982",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -428,7 +458,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "HUNTR/X",
+        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+      },
+      {
+        "Artist": "EJAE",
+        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+      },
+      {
+        "Artist": "AUDREY NUNA",
+        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
+      },
+      {
+        "Artist": "REI AMI",
+        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
+      },
+      {
+        "Artist": "KPop Demon Hunters Cast",
+        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+      }
+    ]
   },
   {
     "SongID": 934,

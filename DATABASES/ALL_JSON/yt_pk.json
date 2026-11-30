@@ -113,7 +113,7 @@
     "SongID": 1274848527,
     "Position": 5,
     "Title": "Alfaaz",
-    "Artist": "Hamza Malik",
+    "Artist": "Hamza Malik, Zain Zohaib",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
     "Album": "Alfaaz",
     "Duration": "3:04",
@@ -133,13 +133,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Hamza Malik",
+        "SpotifyURL": "https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9"
+      },
+      {
+        "Artist": "Zain Zohaib",
+        "SpotifyURL": "https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP"
+      }
+    ]
   },
   {
     "SongID": 1274800195,
     "Position": 6,
     "Title": "Lehnga",
-    "Artist": "Diljit Dosanjh",
+    "Artist": "Diljit Dosanjh, Jaani",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731e4d6810fcbfdb037868da7f",
     "Album": "Jatt & Juliet 3 (Original Motion Picture Soundtrack)",
     "Duration": "3:09",
@@ -159,7 +169,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Diljit Dosanjh",
+        "SpotifyURL": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+      },
+      {
+        "Artist": "Jaani",
+        "SpotifyURL": "https://open.spotify.com/artist/5gZhfbckaWo89OzDSk3gdT"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -189,8 +209,8 @@
   {
     "SongID": 1274857923,
     "Position": 8,
-    "Title": "Casa Tupka Anthemo (feat. Priyanshi Srivastava)",
-    "Artist": "Yo Yo Honey Singh",
+    "Title": "Casa Tupka Anthemo",
+    "Artist": "Yo Yo Honey Singh, Priyanshi Srivastava",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a14d6ecc28bacc51e45e2fa9",
     "Album": "Casa Tupka Anthemo",
     "Duration": "3:03",
@@ -210,13 +230,23 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "youtube",
-    "SpotifyTrackID": "0cbmbkbCIg97a0CTt2c0Y0"
+    "SpotifyTrackID": "0cbmbkbCIg97a0CTt2c0Y0",
+    "ArtistLinks": [
+      {
+        "Artist": "Yo Yo Honey Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR"
+      },
+      {
+        "Artist": "Priyanshi Srivastava",
+        "SpotifyURL": "https://open.spotify.com/artist/1Vt7a0YpqiUoIcWnIiLXMo"
+      }
+    ]
   },
   {
     "SongID": 1227582,
     "Position": 9,
     "Title": "Pal Pal",
-    "Artist": "Afusic",
+    "Artist": "Afusic, AliSoomroMusic",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27385c5968be0d0d9c545241124",
     "Album": "Pal Pal",
     "Duration": "2:27",
@@ -236,13 +266,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Afusic",
+        "SpotifyURL": "https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx"
+      },
+      {
+        "Artist": "AliSoomroMusic",
+        "SpotifyURL": "https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm"
+      }
+    ]
   },
   {
     "SongID": 1274848294,
     "Position": 10,
     "Title": "Barsaat",
-    "Artist": "Banjaare",
+    "Artist": "Banjaare, Roni",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a0b110307ee3dc10a74e3562",
     "Album": "Barsaat",
     "Duration": "3:05",
@@ -262,13 +302,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Banjaare",
+        "SpotifyURL": "https://open.spotify.com/artist/7IbxsPdlYelceWNyHAor55"
+      },
+      {
+        "Artist": "Roni",
+        "SpotifyURL": "https://open.spotify.com/artist/2yCnfrc4kI0XxzqLUMPiBk"
+      }
+    ]
   },
   {
     "SongID": 1283853,
     "Position": 11,
     "Title": "Shararat",
-    "Artist": "Shashwat Sachdev",
+    "Artist": "Shashwat Sachdev, Madhubanti Bagchi, Jasmine Sandlas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d4983835036172fddd93936",
     "Album": "Shararat (From \"Dhurandhar\")",
     "Duration": "03:44",
@@ -288,7 +338,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Shashwat Sachdev",
+        "SpotifyURL": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
+      },
+      {
+        "Artist": "Madhubanti Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+      },
+      {
+        "Artist": "Jasmine Sandlas",
+        "SpotifyURL": "https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c"
+      }
+    ]
   },
   {
     "SongID": 245010,
@@ -430,7 +494,7 @@
     "SongID": 1274806037,
     "Position": 17,
     "Title": "Aaj Ki Raat",
-    "Artist": "Madhubanti Bagchi",
+    "Artist": "Madhubanti Bagchi, Divya Kumar, Sachin-Jigar, Amitabh Bhattacharya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4b354ed1b37bcea8d7163c2",
     "Album": "Stree 2 (Original Motion Picture Soundtrack)",
     "Duration": "3:48",
@@ -450,7 +514,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Madhubanti Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+      },
+      {
+        "Artist": "Divya Kumar",
+        "SpotifyURL": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
+      },
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+      }
+    ]
   },
   {
     "SongID": 803453,
@@ -482,7 +564,7 @@
     "SongID": 1274857682,
     "Position": 19,
     "Title": "Ashke",
-    "Artist": "Karan Aujla",
+    "Artist": "Karan Aujla, Mxrci",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273853b24d260cd34f67071f00a",
     "Album": "AUJLA SZN 1",
     "Duration": "3:37",
@@ -502,13 +584,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Karan Aujla",
+        "SpotifyURL": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
+      },
+      {
+        "Artist": "Mxrci",
+        "SpotifyURL": "https://open.spotify.com/artist/5Us2dsq4VHlfLbKOrskg7K"
+      }
+    ]
   },
   {
     "SongID": 1274829650,
     "Position": 20,
     "Title": "Banjaara",
-    "Artist": "Mohammed Irfan",
+    "Artist": "Mohammed Irfan, Mithoon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2ef89ae0f8d1848081c1449",
     "Album": "Ek Villain",
     "Duration": "5:36",
@@ -528,6 +620,16 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Mohammed Irfan",
+        "SpotifyURL": "https://open.spotify.com/artist/6QtJ6BVdj43aDpgjnVp2tY"
+      },
+      {
+        "Artist": "Mithoon",
+        "SpotifyURL": "https://open.spotify.com/artist/09UmIX92EUH9hAK4bxvHx6"
+      }
+    ]
   }
 ]

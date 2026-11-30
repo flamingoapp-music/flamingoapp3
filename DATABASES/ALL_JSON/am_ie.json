@@ -52,7 +52,7 @@
     "SongID": 605514,
     "Position": 3,
     "Title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "Artist": "The Pogues",
+    "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3f8a1298a361d28304377c9",
     "Album": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
     "Duration": "04:35",
@@ -71,7 +71,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Pogues",
+        "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+      },
+      {
+        "Artist": "Kirsty MacColl",
+        "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+      }
+    ]
   },
   {
     "SongID": 1677,
@@ -227,7 +237,7 @@
   {
     "SongID": 1282823,
     "Position": 10,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -528,7 +538,7 @@
     "SongID": 1274814936,
     "Position": 22,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -547,7 +557,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 13005,
@@ -828,7 +848,7 @@
     "SongID": 1274862445,
     "Position": 34,
     "Title": "Lies (feat. Lana Del Rey)",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -847,7 +867,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 1274838900,
@@ -1091,7 +1121,7 @@
   {
     "SongID": 12059,
     "Position": 44,
-    "Title": "Stop the Cavalry",
+    "Title": "Stop The Cavalry",
     "Artist": "Jona Lewie",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273323201d90d2cfe54ad0ffe87",
     "Album": "Heart Skips Beat",
@@ -1691,7 +1721,7 @@
     "SongID": 1274870062,
     "Position": 68,
     "Title": "Draw You Out",
-    "Artist": "Noah Kahan & The Hunger Games",
+    "Artist": "Noah Kahan, The Hunger Games",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382e578144e25d53f95d2b145",
     "Album": "The Hunger Games: Sunrise on the Reaping - The Album",
     "Duration": "4:15",
@@ -1710,7 +1740,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Noah Kahan",
+        "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+      },
+      {
+        "Artist": "The Hunger Games",
+        "SpotifyURL": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+      }
+    ]
   },
   {
     "SongID": 925,
@@ -1740,8 +1780,8 @@
   {
     "SongID": 118758,
     "Position": 70,
-    "Title": "Santa, Can't You Hear Me",
-    "Artist": "Kelly Clarkson & Ariana Grande",
+    "Title": "Santa, Can’t You Hear Me",
+    "Artist": "Kelly Clarkson, Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fa667a7a53c7072fed91a17",
     "Album": "When Christmas Comes Around...",
     "Duration": "04:02",
@@ -1760,7 +1800,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kelly Clarkson",
+        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+      },
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": 1274422,
@@ -2000,7 +2050,7 @@
     "SongID": 1274836725,
     "Position": 80,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -2019,7 +2069,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1239705,
@@ -2100,7 +2160,7 @@
     "SongID": 1274854997,
     "Position": 84,
     "Title": "Betty's in the Band",
-    "Artist": "Abigail Rose & Weston Hunter",
+    "Artist": "Abigail Rose, Weston Hunter",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27314f2b92d10f724b1aeba843a",
     "Album": "Betty's in the Band",
     "Duration": "3:26",
@@ -2119,7 +2179,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Abigail Rose",
+        "SpotifyURL": "https://open.spotify.com/artist/2CraSvnAIaUnmEaNEVBwYd"
+      },
+      {
+        "Artist": "Weston Hunter",
+        "SpotifyURL": "https://open.spotify.com/artist/2LlrTkoqkuyqzbO9C7DttQ"
+      }
+    ]
   },
   {
     "SongID": 473,
@@ -2483,7 +2553,7 @@
   {
     "SongID": 1273577,
     "Position": 99,
-    "Title": "Santa Claus Is Coming To Town",
+    "Title": "Santa Claus Is Coming to Town",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27395517befb15ad5d63af701ab",
     "Album": "Christmas",
@@ -2590,7 +2660,7 @@
     "SongID": 123842,
     "Position": 103,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -2609,7 +2679,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 1274857252,
@@ -2639,7 +2719,7 @@
   {
     "SongID": 1274867100,
     "Position": 105,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -3297,7 +3377,7 @@
     "SongID": 1284108,
     "Position": 130,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -3604,7 +3684,7 @@
     "SongID": 679,
     "Position": 141,
     "Title": "Dog Days Are Over",
-    "Artist": "Florence + the Machine",
+    "Artist": "Florence + The Machine",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730672b0f8756ae2af86e8a5ce",
     "Album": "Lungs (Deluxe Edition)",
     "Duration": "4:11",
@@ -3623,7 +3703,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Florence + The Machine",
+        "SpotifyURL": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG"
+      }
+    ]
   },
   {
     "SongID": 1274815516,
@@ -3678,7 +3764,7 @@
   {
     "SongID": 124264,
     "Position": 144,
-    "Title": "With or Without You",
+    "Title": "With Or Without You",
     "Artist": "U2",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b7bea3d01f04e6d0408d2afe",
     "Album": "The Joshua Tree (Super Deluxe)",
@@ -3727,8 +3813,8 @@
   {
     "SongID": 3043,
     "Position": 146,
-    "Title": "Deck the Hall",
-    "Artist": "Nat \"King\" Cole",
+    "Title": "Deck The Hall",
+    "Artist": "Nat King Cole",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
     "Album": "The Christmas Song (Expanded Edition)",
     "Duration": "01:08",
@@ -3747,7 +3833,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nat King Cole",
+        "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+      }
+    ]
   },
   {
     "SongID": 533,
@@ -3813,7 +3905,7 @@
   {
     "SongID": 1274844010,
     "Position": 149,
-    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
+    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
     "Album": "I Knew It, I Knew You",
@@ -3971,7 +4063,7 @@
     "SongID": 5518,
     "Position": 155,
     "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
-    "Artist": "Gwen Stefani",
+    "Artist": "Gwen Stefani, Blake Shelton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
     "Album": "You Make It Feel Like Christmas",
     "Duration": "2:36",
@@ -3996,6 +4088,10 @@
       {
         "Artist": "Gwen Stefani",
         "SpotifyURL": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
+      },
+      {
+        "Artist": "Blake Shelton",
+        "SpotifyURL": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
       }
     ]
   },
@@ -4078,7 +4174,7 @@
     "SongID": 1274799353,
     "Position": 159,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha & Faithless",
+    "Artist": "Bebe Rexha, Faithless",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b032b989cb6d28908bde1c6",
     "Album": "New Religion",
     "Duration": "2:54",
@@ -4097,7 +4193,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      },
+      {
+        "Artist": "Faithless",
+        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
+      }
+    ]
   },
   {
     "SongID": 600918,
@@ -4178,7 +4284,7 @@
     "SongID": 1274815427,
     "Position": 163,
     "Title": "Sweet Nothing (feat. Florence Welch)",
-    "Artist": "Calvin Harris",
+    "Artist": "Calvin Harris, Florence Welch",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dcef905cb144d4867119850b",
     "Album": "18 Months",
     "Duration": "3:32",
@@ -4197,13 +4303,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Calvin Harris",
+        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+      },
+      {
+        "Artist": "Florence Welch",
+        "SpotifyURL": "https://open.spotify.com/artist/0IROOdQ2fQUcoaEPqt1Isg"
+      }
+    ]
   },
   {
     "SongID": 1274814386,
     "Position": 164,
-    "Title": "Break Free (feat. Zedd)",
-    "Artist": "Ariana Grande",
+    "Title": "Break Free",
+    "Artist": "Ariana Grande, Zedd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273deec12a28d1e336c5052e9aa",
     "Album": "My Everything (Deluxe)",
     "Duration": "3:34",
@@ -4222,7 +4338,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      },
+      {
+        "Artist": "Zedd",
+        "SpotifyURL": "https://open.spotify.com/artist/2qxJFvFYMEDqd7ui6kSAcq"
+      }
+    ]
   },
   {
     "SongID": 1274815205,
@@ -4574,8 +4700,8 @@
   {
     "SongID": 108652,
     "Position": 179,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -4594,7 +4720,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 131267,
@@ -4757,7 +4893,7 @@
   {
     "SongID": 131216,
     "Position": 186,
-    "Title": "Winter Wonderland (Remastered 2006)",
+    "Title": "Winter Wonderland - Remastered 2006",
     "Artist": "Bing Crosby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737459a0913548d00ff4455259",
     "Album": "Bing Crosby - Christmas Classics",
@@ -4883,7 +5019,7 @@
     "SongID": 1249892,
     "Position": 191,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -4902,7 +5038,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1603,

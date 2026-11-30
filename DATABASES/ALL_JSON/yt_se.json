@@ -3,7 +3,7 @@
     "SongID": 1274836725,
     "Position": 1,
     "Title": "Dai Dai",
-    "Artist": "Shakira",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -24,7 +24,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -146,7 +156,7 @@
     "SongID": 1284108,
     "Position": 6,
     "Title": "Golden",
-    "Artist": "HUNTR/X",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273333392a83a4514ae635ed982",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -167,7 +177,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "HUNTR/X",
+        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+      },
+      {
+        "Artist": "EJAE",
+        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+      },
+      {
+        "Artist": "AUDREY NUNA",
+        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
+      },
+      {
+        "Artist": "REI AMI",
+        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
+      },
+      {
+        "Artist": "KPop Demon Hunters Cast",
+        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+      }
+    ]
   },
   {
     "SongID": 1274826282,
@@ -442,7 +474,7 @@
     "SongID": 1274864701,
     "Position": 16,
     "Title": "Marbella",
-    "Artist": "RB",
+    "Artist": "RB, Nummeruno",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a8e271fc73bca4131e48adc",
     "Album": "Marbella",
     "Duration": "3:17",
@@ -463,7 +495,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "RB",
+        "SpotifyURL": "https://open.spotify.com/artist/1eKXAhxFdb1maqTQE8za3D"
+      },
+      {
+        "Artist": "Nummeruno",
+        "SpotifyURL": "https://open.spotify.com/artist/3fqyGN8369e3uhq4TjsSiJ"
+      }
+    ]
   },
   {
     "SongID": 1274849778,
@@ -557,7 +599,7 @@
     "SongID": 1274808164,
     "Position": 20,
     "Title": "Waka Waka (This Time for Africa) (feat. Freshlyground)",
-    "Artist": "Shakira",
+    "Artist": "Shakira, Freshlyground",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b33e4b3384a7a0428f990757",
     "Album": "Happiness Forever",
     "Duration": "3:23",
@@ -578,6 +620,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Freshlyground",
+        "SpotifyURL": "https://open.spotify.com/artist/7AcV1lk8Zrgo1691PDWEle"
+      }
+    ]
   }
 ]

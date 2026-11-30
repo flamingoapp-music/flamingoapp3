@@ -3,7 +3,7 @@
     "SongID": 1274861862,
     "Position": 1,
     "Title": "ERRO & ACERTO",
-    "Artist": "Loose Jr",
+    "Artist": "Loose jr",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ed6864f35d379946caf8fb5c",
     "Album": "ERRO & ACERTO",
     "Duration": "2:34",
@@ -23,7 +23,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Loose jr",
+        "SpotifyURL": "https://open.spotify.com/artist/6bJ44XNniq1SRnY2uL1HAi"
+      }
+    ]
   },
   {
     "SongID": 1274862872,
@@ -200,8 +206,8 @@
   {
     "SongID": 1274856130,
     "Position": 8,
-    "Title": "Nha bro (feat. Luffy 238)",
-    "Artist": "Puto Fox",
+    "Title": "Nha bro",
+    "Artist": "Puto Fox, Luffy 238",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d5729b00f2b88cb707d95a07",
     "Album": "Nha bro",
     "Duration": "3:24",
@@ -221,7 +227,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Puto Fox",
+        "SpotifyURL": "https://open.spotify.com/artist/2VfW4bw2HIhCvDuhNKaitq"
+      },
+      {
+        "Artist": "Luffy 238",
+        "SpotifyURL": "https://open.spotify.com/artist/0PuKd4EmU0voQo54WxhQak"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -456,8 +472,8 @@
   {
     "SongID": 1274802464,
     "Position": 17,
-    "Title": "Lado a Lado (feat. Apollo G)",
-    "Artist": "Loose Jr",
+    "Title": "Lado a Lado",
+    "Artist": "Loose jr, Apollo G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c97726d0dc6cf644225a1735",
     "Album": "Lado a Lado",
     "Duration": "4:40",
@@ -477,7 +493,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Loose jr",
+        "SpotifyURL": "https://open.spotify.com/artist/6bJ44XNniq1SRnY2uL1HAi"
+      },
+      {
+        "Artist": "Apollo G",
+        "SpotifyURL": "https://open.spotify.com/artist/4rz4mDerN5qwOghqjRaFfr"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -516,8 +542,8 @@
   {
     "SongID": 1274799045,
     "Position": 19,
-    "Title": "Resolve (feat. DENNYH)",
-    "Artist": "Apollo G",
+    "Title": "Resolve",
+    "Artist": "Apollo G, DENNYH",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0720076b9dc3b844bed76b6",
     "Album": "Resolve",
     "Duration": "2:58",
@@ -537,13 +563,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Apollo G",
+        "SpotifyURL": "https://open.spotify.com/artist/4spmzPX02Jg0rnuyIWFngi"
+      },
+      {
+        "Artist": "DENNYH",
+        "SpotifyURL": "https://open.spotify.com/artist/3hfYUtuERUNyMTi8OKvE5u"
+      }
+    ]
   },
   {
     "SongID": 1274850879,
     "Position": 20,
-    "Title": "So bo 2 (feat. Luffy 238)",
-    "Artist": "Puto Fox",
+    "Title": "So bo 2",
+    "Artist": "Puto Fox, Luffy 238",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732054645d53ddb630dcc9bd89",
     "Album": "So bo 2",
     "Duration": "2:59",
@@ -563,6 +599,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Puto Fox",
+        "SpotifyURL": "https://open.spotify.com/artist/2VfW4bw2HIhCvDuhNKaitq"
+      },
+      {
+        "Artist": "Luffy 238",
+        "SpotifyURL": "https://open.spotify.com/artist/0PuKd4EmU0voQo54WxhQak"
+      }
+    ]
   }
 ]

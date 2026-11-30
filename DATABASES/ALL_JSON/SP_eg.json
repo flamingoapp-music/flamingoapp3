@@ -1743,7 +1743,7 @@
     "SongID": 1273766,
     "Position": 51,
     "Title": "WALA MEEN",
-    "Artist": "ZIAD ZAZA, Ismail Nosrat, Lege Cy",
+    "Artist": "ZIAD ZAZA, Ismail Nosrat, Lege-Cy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a764828bf7e82bf14672be66",
     "Album": "WALA MEEN",
     "Duration": "3:12",
@@ -1771,7 +1771,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ZIAD ZAZA",
+        "SpotifyURL": "https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM"
+      },
+      {
+        "Artist": "Ismail Nosrat",
+        "SpotifyURL": "https://open.spotify.com/artist/1PZvPgfsfNge3ln8NLjl87"
+      },
+      {
+        "Artist": "Lege-Cy",
+        "SpotifyURL": "https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9"
+      }
+    ]
   },
   {
     "SongID": 972439,
@@ -5640,7 +5654,7 @@
     "SongID": 801985,
     "Position": 164,
     "Title": "هنا مصر هفضل كل مرة اجيلك",
-    "Artist": "Banque Misr, Bahaa Sultan, Mahmoud El Esseily",
+    "Artist": "Mahmoud El Esseily, Bahaa Sultan, Banque Misr",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273259d974308967fb5f041b437",
     "Album": "هنا مصر هفضل كل مرة اجيلك",
     "Duration": "2:38",
@@ -5668,7 +5682,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mahmoud El Esseily",
+        "SpotifyURL": "https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB"
+      },
+      {
+        "Artist": "Bahaa Sultan",
+        "SpotifyURL": "https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7"
+      },
+      {
+        "Artist": "Banque Misr",
+        "SpotifyURL": "https://open.spotify.com/artist/52ZYmo8Rhz3Xgxr7RUJ3ql"
+      }
+    ]
   },
   {
     "SongID": 600575,
@@ -6677,7 +6705,7 @@
   {
     "SongID": 136765,
     "Position": 194,
-    "Title": "Racore",
+    "Title": "RACORE",
     "Artist": "Marwan Pablo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273579ffd90f4d0d541bf45582d",
     "Album": "Racore",

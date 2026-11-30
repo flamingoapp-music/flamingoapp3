@@ -1740,7 +1740,7 @@
   {
     "SongID": 123544,
     "Position": 50,
-    "Title": "El Telefono",
+    "Title": "El Teléfono",
     "Artist": "Héctor \"El Father\", Wisin & Yandel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d48062765f4871ca6a2917e1",
     "Album": "The Bad Boy",
@@ -2805,7 +2805,7 @@
   {
     "SongID": 135590,
     "Position": 82,
-    "Title": "Odio",
+    "Title": "Odio (feat. Drake)",
     "Artist": "Romeo Santos, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
     "Album": "Fórmula, Vol. 2 (Deluxe Edition)",
@@ -2937,7 +2937,7 @@
   {
     "SongID": 1252424,
     "Position": 86,
-    "Title": "YOGURCITO REMIX",
+    "Title": "YOGURCITO REMIX (feat. Kris R., ROA)",
     "Artist": "Blessd, Anuel AA, Yan Block, Luar La L, Kris R., ROA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c0a3b32051a3ca160de361a",
     "Album": "YOGURCITO REMIX (feat. Kris R., ROA)",
@@ -3907,7 +3907,7 @@
     "SongID": 601570,
     "Position": 114,
     "Title": "DEPORTIVO",
-    "Artist": "Blessd, Anuel AA",
+    "Artist": "Blessd, Anuel AA, Ovy On The Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fc4d086e44711d271d75d45",
     "Album": "DEPORTIVO",
     "Duration": "3:38",
@@ -3933,7 +3933,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Blessd",
+        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Ovy On The Drums",
+        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
+      }
+    ]
   },
   {
     "SongID": 1136,
@@ -4245,7 +4259,7 @@
   {
     "SongID": 90635,
     "Position": 124,
-    "Title": "Salio El Sol",
+    "Title": "Salió El Sol",
     "Artist": "Don Omar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cca40647f8b57382231a94e",
     "Album": "King Of Kings",
@@ -5715,7 +5729,7 @@
   {
     "SongID": 3587,
     "Position": 168,
-    "Title": "Cuatro Babys",
+    "Title": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
     "Artist": "Maluma, Trap Capos, Noriel, Bryant Myers, Juhn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aaa796c11497e3e61bdcff0",
     "Album": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
@@ -5980,7 +5994,7 @@
     "SongID": 552779,
     "Position": 176,
     "Title": "Todo a Su Tiempo",
-    "Artist": "Neton Vega",
+    "Artist": "Neton Vega, JR",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273693b59436e283c3ca2d8b248",
     "Album": "Todo a Su Tiempo",
     "Duration": "3:58",
@@ -6007,7 +6021,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
+      },
+      {
+        "Artist": "JR",
+        "SpotifyURL": "https://open.spotify.com/artist/5lVrLnOGxIY3q8TTqDd5m2"
+      }
+    ]
   },
   {
     "SongID": 1227675,
@@ -6413,8 +6437,8 @@
   {
     "SongID": 605503,
     "Position": 189,
-    "Title": "Necio",
-    "Artist": "Romeo Santos",
+    "Title": "Necio (feat. Carlos Santana)",
+    "Artist": "Romeo Santos, Carlos Santana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
     "Album": "Fórmula, Vol. 2 (Deluxe Edition)",
     "Duration": "4:24",
@@ -6446,6 +6470,10 @@
       {
         "Artist": "Romeo Santos",
         "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
+      },
+      {
+        "Artist": "Carlos Santana",
+        "SpotifyURL": "https://open.spotify.com/artist/0MsXN56oNCyqorqEPViWgQ"
       }
     ]
   },

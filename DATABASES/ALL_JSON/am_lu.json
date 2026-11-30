@@ -202,7 +202,7 @@
   {
     "SongID": 1282823,
     "Position": 9,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -262,7 +262,7 @@
     "SongID": 1274857696,
     "Position": 11,
     "Title": "Jet Lag",
-    "Artist": "Tiakola & Jorja Smith",
+    "Artist": "Tiakola, Jorja Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342a127c7580690efc4adf97e",
     "Album": "Jet Lag",
     "Duration": "3:01",
@@ -281,7 +281,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+      }
+    ]
   },
   {
     "SongID": 1277459,
@@ -363,7 +373,7 @@
     "SongID": 1274848083,
     "Position": 15,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -382,7 +392,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -446,7 +470,7 @@
     "SongID": 1274836725,
     "Position": 18,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -465,7 +489,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1274845628,
@@ -569,7 +603,7 @@
     "SongID": 1274802824,
     "Position": 23,
     "Title": "Maladie",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273196de2f4961a29abb049f2ff",
     "Album": "Maladie",
     "Duration": "03:12",
@@ -588,13 +622,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274848799,
     "Position": 24,
     "Title": "12",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
     "Album": "L'undertaker, Pt.2",
     "Duration": "2:48",
@@ -613,7 +653,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274804551,
@@ -978,7 +1024,7 @@
     "SongID": 1274857187,
     "Position": 38,
     "Title": "4",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273276e16a88d4d9c89153fb7e8",
     "Album": "4",
     "Duration": "2:20",
@@ -997,7 +1043,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274846258,
@@ -1053,7 +1105,7 @@
     "SongID": 1290394,
     "Position": 41,
     "Title": "Pilé",
-    "Artist": "Mauvais Djo",
+    "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733100e1ee90b3190b95a08047",
     "Album": "L'undertaker Part.1",
     "Duration": "02:36",
@@ -1072,7 +1124,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274840323,
@@ -1177,8 +1235,8 @@
   {
     "SongID": 1274857103,
     "Position": 46,
-    "Title": "Fille à Papa",
-    "Artist": "Vacra & La Rvfleuze",
+    "Title": "Fille à Papa",
+    "Artist": "Vacra, La Rvfleuze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aba4577db2879cde6f4c70ba",
     "Album": "Fille à Papa",
     "Duration": "2:49",
@@ -1197,7 +1255,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vacra",
+        "SpotifyURL": "https://open.spotify.com/artist/5OLkn5GT6EcMuJzjwgvQnu"
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      }
+    ]
   },
   {
     "SongID": 64,
@@ -1302,7 +1370,7 @@
     "SongID": 1274834371,
     "Position": 51,
     "Title": "Sexy Nana",
-    "Artist": "Aya Nakamura & La Rvfleuze",
+    "Artist": "Aya Nakamura, La Rvfleuze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27367ea317da6907b58922c7549",
     "Album": "Sexy Nana",
     "Duration": "2:36",
@@ -1321,13 +1389,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      }
+    ]
   },
   {
     "SongID": 1249892,
     "Position": 52,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -1346,7 +1424,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 22688,
@@ -1501,7 +1589,7 @@
   {
     "SongID": 22929,
     "Position": 59,
-    "Title": "Here (For Christmas)",
+    "Title": "HERE (For Christmas)",
     "Artist": "Lukas Graham",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731394af02244a0a6e4c4c19c5",
     "Album": "HERE (For Christmas)",
@@ -1552,7 +1640,7 @@
     "SongID": 199,
     "Position": 61,
     "Title": "In the End",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
     "Album": "Hybrid Theory (Bonus Edition)",
     "Duration": "03:36",
@@ -1571,7 +1659,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 113593,
@@ -1602,7 +1696,7 @@
     "SongID": 123842,
     "Position": 63,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -1621,13 +1715,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 1274813305,
     "Position": 64,
-    "Title": "À l'aise (feat. L2B, MC YOSHI, Mauvais Djo & Kokosvoice)",
-    "Artist": "TRIANGLE DES BERMUDES",
+    "Title": "À l'aise",
+    "Artist": "TRIANGLE DES BERMUDES, L2B, MC YOSHI, Mauvais djo, Kokosvoice",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d90230a78f5a8ae52fb79f27",
     "Album": "404",
     "Duration": "2:59",
@@ -1646,13 +1750,35 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "L2B",
+        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+      },
+      {
+        "Artist": "MC YOSHI",
+        "SpotifyURL": "https://open.spotify.com/artist/33zatJq0MdffoK8tEpWVFu"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      },
+      {
+        "Artist": "Kokosvoice",
+        "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
+      }
+    ]
   },
   {
     "SongID": 1272907,
     "Position": 65,
     "Title": "PARISIENNE",
-    "Artist": "GIMS & La Mano 1.9",
+    "Artist": "GIMS, La Mano 1.9",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a",
     "Album": "LE NORD SE SOUVIENT : L'ODYSSÉE",
     "Duration": "2:38",
@@ -1671,7 +1797,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+      },
+      {
+        "Artist": "La Mano 1.9",
+        "SpotifyURL": "https://open.spotify.com/artist/78iJ2FMbYAFY3djO4PbWZi"
+      }
+    ]
   },
   {
     "SongID": 1274832162,
@@ -1765,7 +1901,7 @@
   {
     "SongID": 1274867100,
     "Position": 69,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -1822,7 +1958,7 @@
   {
     "SongID": 1274857695,
     "Position": 71,
-    "Title": "cœur De Pirate",
+    "Title": "Cœur De Pirate",
     "Artist": "Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
     "Album": "WpointM",
@@ -1848,7 +1984,7 @@
     "SongID": 1284108,
     "Position": 72,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -2055,7 +2191,7 @@
     "SongID": 1278665,
     "Position": 79,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL & SOLTO (FR)",
+    "Artist": "HUGEL, SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273121f28faa2fca034a4028a16",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "02:36",
@@ -2074,7 +2210,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 106,
@@ -2455,7 +2601,7 @@
   {
     "SongID": 200804,
     "Position": 94,
-    "Title": "Est-ce que tu m'aimes ? (Pilule Bleue)",
+    "Title": "Est-ce que tu m'aimes ? - Pilule bleue",
     "Artist": "GIMS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e524693aba8849958b1f7e39",
     "Album": "Mon coeur avait raison",
@@ -2509,7 +2655,7 @@
     "SongID": 1274802572,
     "Position": 96,
     "Title": "Can't Hold Us (feat. Ray Dalton)",
-    "Artist": "Macklemore & Ryan Lewis",
+    "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
     "Album": "The Heist",
     "Duration": "4:18",
@@ -2528,7 +2674,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Macklemore",
+        "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+      },
+      {
+        "Artist": "Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
+      },
+      {
+        "Artist": "Macklemore & Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
+      },
+      {
+        "Artist": "Ray Dalton",
+        "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
+      }
+    ]
   },
   {
     "SongID": 1593,
@@ -2659,7 +2823,7 @@
     "SongID": 1272920,
     "Position": 102,
     "Title": "melodrama",
-    "Artist": "disiz & Theodora",
+    "Artist": "disiz, Theodora",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee5f01b81fd02d6b2dbd70c5",
     "Album": "melodrama",
     "Duration": "02:56",
@@ -2678,13 +2842,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "disiz",
+        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 1274861495,
     "Position": 103,
     "Title": "Isaltino",
-    "Artist": "Plutónio",
+    "Artist": "Plutonio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af65510bf51ca83f1631cbbb",
     "Album": "Isaltino",
     "Duration": "3:42",
@@ -2703,7 +2877,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Plutonio",
+        "SpotifyURL": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+      }
+    ]
   },
   {
     "SongID": 216,
@@ -2734,7 +2914,7 @@
     "SongID": 1295284,
     "Position": 105,
     "Title": "Argent Sale - A COLORS SHOW",
-    "Artist": "La Rvfleuze",
+    "Artist": "La Rvfleuze, COLORS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e18339fa86707ccf2cd59eab",
     "Album": "Argent Sale - A COLORS SHOW",
     "Duration": "2:44",
@@ -2753,7 +2933,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+      },
+      {
+        "Artist": "COLORS",
+        "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+      }
+    ]
   },
   {
     "SongID": 1272929,
@@ -2834,7 +3024,7 @@
     "SongID": 1274870533,
     "Position": 109,
     "Title": "PROPAGANDA",
-    "Artist": "Sido & Fler",
+    "Artist": "Sido, Fler",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380eeb681fd0dc42011ae60cc",
     "Album": "PROPAGANDA",
     "Duration": "2:38",
@@ -2853,7 +3043,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sido",
+        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
+      },
+      {
+        "Artist": "Fler",
+        "SpotifyURL": "https://open.spotify.com/artist/75ctWsRuGXmxMxnFPkuEwA"
+      }
+    ]
   },
   {
     "SongID": 247513,
@@ -2993,7 +3193,7 @@
     "SongID": 1228578,
     "Position": 115,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -3012,7 +3212,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 34661,
@@ -3170,7 +3380,7 @@
   {
     "SongID": 128729,
     "Position": 122,
-    "Title": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
+    "Title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
     "Artist": "Bruce Springsteen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736a68798b2ac41fde44823eb5",
     "Album": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
@@ -3247,7 +3457,7 @@
     "SongID": 274,
     "Position": 125,
     "Title": "Numb",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27310b4bd659193bc34476e066f",
     "Album": "Meteora (Bonus Edition)",
     "Duration": "3:07",
@@ -3266,7 +3476,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 1274861132,
@@ -3371,8 +3587,8 @@
   {
     "SongID": 108652,
     "Position": 130,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -3391,7 +3607,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1227569,
@@ -3472,7 +3698,7 @@
     "SongID": 1238473,
     "Position": 134,
     "Title": "Africa",
-    "Artist": "Toto",
+    "Artist": "TOTO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a052b99c042dc15f933145b",
     "Album": "Toto IV",
     "Duration": "04:55",
@@ -3491,7 +3717,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TOTO",
+        "SpotifyURL": "https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF"
+      }
+    ]
   },
   {
     "SongID": 109570,
@@ -3522,7 +3754,7 @@
     "SongID": 1274857693,
     "Position": 136,
     "Title": "La Nocturne",
-    "Artist": "Tiakola & Theodora",
+    "Artist": "Tiakola, Theodora",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308dd0f71651c386f32d3e2d7",
     "Album": "La Nocturne",
     "Duration": "3:41",
@@ -3541,7 +3773,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 547029,
@@ -3622,7 +3864,7 @@
     "SongID": 1274814936,
     "Position": 140,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -3641,7 +3883,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 210,
@@ -3805,7 +4057,7 @@
     "SongID": 501288,
     "Position": 147,
     "Title": "The Emptiness Machine",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0db065619ed208515412917",
     "Album": "The Emptiness Machine",
     "Duration": "03:10",
@@ -3824,7 +4076,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 475,
@@ -3855,7 +4113,7 @@
     "SongID": 104417,
     "Position": 149,
     "Title": "Sexy Bitch (feat. Akon)",
-    "Artist": "David Guetta",
+    "Artist": "David Guetta, Akon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca77cb7e6f1951d5ab61a8e",
     "Album": "Le migliori canzoni per viaggiare",
     "Duration": "03:15",
@@ -3874,12 +4132,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Akon",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV"
+      }
+    ]
   },
   {
     "SongID": 1273949,
     "Position": 150,
-    "Title": "Every Breath You Take (Remastered 2003)",
+    "Title": "Every Breath You Take - Remastered 2003",
     "Artist": "The Police",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
     "Album": "Synchronicity (Remastered 2003)",
@@ -4205,7 +4473,7 @@
     "SongID": 340,
     "Position": 162,
     "Title": "Escapism.",
-    "Artist": "RAYE & 070 Shake",
+    "Artist": "RAYE, 070 Shake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27394e5237ce925531dbb38e75f",
     "Album": "My 21st Century Blues",
     "Duration": "04:32",
@@ -4224,7 +4492,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RAYE",
+        "SpotifyURL": "https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2"
+      },
+      {
+        "Artist": "070 Shake",
+        "SpotifyURL": "https://open.spotify.com/artist/12Zk1DFhCbHY6v3xep2ZjI"
+      }
+    ]
   },
   {
     "SongID": 804366,
@@ -4641,7 +4919,7 @@
     "SongID": 1274861119,
     "Position": 178,
     "Title": "PUZZLETEIL",
-    "Artist": "Sido & Montez",
+    "Artist": "Sido, Montez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308ec5f8540eba436917a1dc9",
     "Album": "PUZZLETEIL",
     "Duration": "2:47",
@@ -4660,7 +4938,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sido",
+        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
+      },
+      {
+        "Artist": "Montez",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc"
+      }
+    ]
   },
   {
     "SongID": 1228170,
@@ -4715,8 +5003,8 @@
   {
     "SongID": 1274820272,
     "Position": 181,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
-    "Artist": "Mac Miller",
+    "Title": "Cinderella",
+    "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
     "Album": "Make Me Feel - Throwback R&B",
     "Duration": "8:00",
@@ -4742,6 +5030,10 @@
       {
         "Artist": "Mac Miller",
         "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
       }
     ]
   },
@@ -4749,7 +5041,7 @@
     "SongID": 1229307,
     "Position": 182,
     "Title": "Titanium (feat. Sia)",
-    "Artist": "David Guetta",
+    "Artist": "David Guetta, Sia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739b48d0b9240935a6febc5d9b",
     "Album": "Wild One Two (feat. David Guetta, Nicky Romero & Sia) [Remixes]",
     "Duration": "05:27",
@@ -4768,7 +5060,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+      }
+    ]
   },
   {
     "SongID": 8930,
@@ -4910,8 +5212,8 @@
   {
     "SongID": 443,
     "Position": 188,
-    "Title": "Levitating",
-    "Artist": "Dua Lipa",
+    "Title": "Levitating (feat. DaBaby)",
+    "Artist": "Dua Lipa, DaBaby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4daf28d55fe4197ede848be",
     "Album": "Future Nostalgia",
     "Duration": "03:23",
@@ -4930,7 +5232,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+      },
+      {
+        "Artist": "DaBaby",
+        "SpotifyURL": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk"
+      }
+    ]
   },
   {
     "SongID": 211,
@@ -5013,7 +5325,7 @@
   {
     "SongID": 500,
     "Position": 192,
-    "Title": "Bring Me to Life",
+    "Title": "Bring Me To Life",
     "Artist": "Evanescence",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
     "Album": "Fallen",
@@ -5088,8 +5400,8 @@
   {
     "SongID": 22054,
     "Position": 195,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -5108,7 +5420,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 20771,
@@ -5197,7 +5519,7 @@
     "SongID": 1274799353,
     "Position": 199,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha & Faithless",
+    "Artist": "Bebe Rexha, Faithless",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b032b989cb6d28908bde1c6",
     "Album": "New Religion",
     "Duration": "2:54",
@@ -5216,12 +5538,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      },
+      {
+        "Artist": "Faithless",
+        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
+      }
+    ]
   },
   {
     "SongID": 1151,
     "Position": 200,
-    "Title": "Rolling In the Deep",
+    "Title": "Rolling in the Deep",
     "Artist": "Adele",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732118bf9b198b05a95ded6300",
     "Album": "21",

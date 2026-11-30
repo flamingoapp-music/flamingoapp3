@@ -134,7 +134,7 @@
   {
     "SongID": 1282823,
     "Position": 6,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -184,8 +184,8 @@
   {
     "SongID": 118758,
     "Position": 8,
-    "Title": "Santa, Can't You Hear Me",
-    "Artist": "Kelly Clarkson & Ariana Grande",
+    "Title": "Santa, Can’t You Hear Me",
+    "Artist": "Kelly Clarkson, Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fa667a7a53c7072fed91a17",
     "Album": "When Christmas Comes Around...",
     "Duration": "04:02",
@@ -204,7 +204,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kelly Clarkson",
+        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+      },
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -335,7 +345,7 @@
     "SongID": 1274814936,
     "Position": 14,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -354,7 +364,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -936,7 +956,7 @@
   {
     "SongID": 1273577,
     "Position": 37,
-    "Title": "Santa Claus Is Coming To Town",
+    "Title": "Santa Claus Is Coming to Town",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27395517befb15ad5d63af701ab",
     "Album": "Christmas",
@@ -1727,7 +1747,7 @@
     "SongID": 1274848083,
     "Position": 66,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -1746,7 +1766,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1274833156,
@@ -1970,7 +2004,7 @@
     "SongID": 123842,
     "Position": 75,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -1989,13 +2023,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 1274870533,
     "Position": 76,
     "Title": "PROPAGANDA",
-    "Artist": "Sido & Fler",
+    "Artist": "Sido, Fler",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380eeb681fd0dc42011ae60cc",
     "Album": "PROPAGANDA",
     "Duration": "2:38",
@@ -2014,7 +2058,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sido",
+        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
+      },
+      {
+        "Artist": "Fler",
+        "SpotifyURL": "https://open.spotify.com/artist/75ctWsRuGXmxMxnFPkuEwA"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2186,7 +2240,7 @@
     "SongID": 1274836725,
     "Position": 83,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -2205,7 +2259,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1274848762,
@@ -2628,8 +2692,8 @@
   {
     "SongID": 108652,
     "Position": 99,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -2648,7 +2712,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -2779,7 +2853,7 @@
     "SongID": 605514,
     "Position": 105,
     "Title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "Artist": "The Pogues",
+    "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3f8a1298a361d28304377c9",
     "Album": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
     "Duration": "04:35",
@@ -2798,7 +2872,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Pogues",
+        "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+      },
+      {
+        "Artist": "Kirsty MacColl",
+        "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2914,7 +2998,7 @@
   {
     "SongID": 1274867100,
     "Position": 110,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -3191,7 +3275,7 @@
     "SongID": 1274861119,
     "Position": 120,
     "Title": "PUZZLETEIL",
-    "Artist": "Sido & Montez",
+    "Artist": "Sido, Montez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308ec5f8540eba436917a1dc9",
     "Album": "PUZZLETEIL",
     "Duration": "2:47",
@@ -3210,7 +3294,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sido",
+        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
+      },
+      {
+        "Artist": "Montez",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc"
+      }
+    ]
   },
   {
     "SongID": 1284768,
@@ -3266,7 +3360,7 @@
     "SongID": 199,
     "Position": 123,
     "Title": "In the End",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
     "Album": "Hybrid Theory (Bonus Edition)",
     "Duration": "03:36",
@@ -3285,13 +3379,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": 5518,
     "Position": 124,
     "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
-    "Artist": "Gwen Stefani",
+    "Artist": "Gwen Stefani, Blake Shelton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
     "Album": "You Make It Feel Like Christmas",
     "Duration": "2:36",
@@ -3316,6 +3416,10 @@
       {
         "Artist": "Gwen Stefani",
         "SpotifyURL": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
+      },
+      {
+        "Artist": "Blake Shelton",
+        "SpotifyURL": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
       }
     ]
   },
@@ -3351,7 +3455,7 @@
     "SongID": 501288,
     "Position": 126,
     "Title": "The Emptiness Machine",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0db065619ed208515412917",
     "Album": "The Emptiness Machine",
     "Duration": "03:10",
@@ -3370,7 +3474,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3437,7 +3547,7 @@
     "SongID": 1274799353,
     "Position": 129,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha & Faithless",
+    "Artist": "Bebe Rexha, Faithless",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b032b989cb6d28908bde1c6",
     "Album": "New Religion",
     "Duration": "2:54",
@@ -3456,13 +3566,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      },
+      {
+        "Artist": "Faithless",
+        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
+      }
+    ]
   },
   {
     "SongID": 3043,
     "Position": 130,
-    "Title": "Deck the Hall",
-    "Artist": "Nat \"King\" Cole",
+    "Title": "Deck The Hall",
+    "Artist": "Nat King Cole",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
     "Album": "The Christmas Song (Expanded Edition)",
     "Duration": "01:08",
@@ -3481,7 +3601,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nat King Cole",
+        "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3514,7 +3640,7 @@
     "SongID": 607214,
     "Position": 132,
     "Title": "TRIPPIN",
-    "Artist": "BUNT. & Mapei",
+    "Artist": "BUNT., Mapei",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305493eba8a6ab34a72ebe034",
     "Album": "TRIPPIN",
     "Duration": "03:22",
@@ -3533,7 +3659,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BUNT.",
+        "SpotifyURL": "https://open.spotify.com/artist/2CpLIMBoE2ZzyY3ZBCRZ7j"
+      },
+      {
+        "Artist": "Mapei",
+        "SpotifyURL": "https://open.spotify.com/artist/6baWjwY7WiVPCZcW7pqqhz"
+      }
+    ]
   },
   {
     "SongID": 1274832671,
@@ -3663,8 +3799,8 @@
   {
     "SongID": 8099,
     "Position": 138,
-    "Title": "Ohne mein Team (feat. Maxwell)",
-    "Artist": "RAF Camora & Bonez MC",
+    "Title": "Ohne mein Team",
+    "Artist": "Bonez MC, RAF Camora, Maxwell",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dfc1c19dc32802c78eb0211",
     "Album": "Palmen aus Plastik",
     "Duration": "3:08",
@@ -3685,7 +3821,21 @@
     "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/05Mp2UJulSttxQ4E6hQPH3",
     "SpotifyTrackID": "05Mp2UJulSttxQ4E6hQPH3",
-    "ISRC": "DETX91500281"
+    "ISRC": "DETX91500281",
+    "ArtistLinks": [
+      {
+        "Artist": "Bonez MC",
+        "SpotifyURL": "https://open.spotify.com/artist/1aS5tqEs9ci5P9KD9tZWa6"
+      },
+      {
+        "Artist": "RAF Camora",
+        "SpotifyURL": "https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L"
+      },
+      {
+        "Artist": "Maxwell",
+        "SpotifyURL": "https://open.spotify.com/artist/0b62itBWBdLgiecXjXCqKC"
+      }
+    ]
   },
   {
     "SongID": 176180,
@@ -4083,7 +4233,7 @@
   {
     "SongID": 1273949,
     "Position": 154,
-    "Title": "Every Breath You Take (Remastered 2003)",
+    "Title": "Every Breath You Take - Remastered 2003",
     "Artist": "The Police",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
     "Album": "Synchronicity (Remastered 2003)",
@@ -4159,7 +4309,7 @@
     "SongID": 11607,
     "Position": 157,
     "Title": "Memories (feat. Kid Cudi)",
-    "Artist": "David Guetta",
+    "Artist": "David Guetta, Kid Cudi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f45c50e7cff5f2376c1e36ea",
     "Album": "One More Love",
     "Duration": "3:30",
@@ -4178,13 +4328,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Kid Cudi",
+        "SpotifyURL": "https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu"
+      }
+    ]
   },
   {
     "SongID": 274,
     "Position": 158,
     "Title": "Numb",
-    "Artist": "LINKIN PARK",
+    "Artist": "Linkin Park",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27310b4bd659193bc34476e066f",
     "Album": "Meteora (Bonus Edition)",
     "Duration": "3:07",
@@ -4203,7 +4363,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Linkin Park",
+        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4332,7 +4498,7 @@
     "SongID": 1274848090,
     "Position": 163,
     "Title": "Inundauswendig",
-    "Artist": "makko & The Chainsmokers",
+    "Artist": "makko, The Chainsmokers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bd9982d65b699012379d87ce",
     "Album": "Inundauswendig",
     "Duration": "2:41",
@@ -4351,7 +4517,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "makko",
+        "SpotifyURL": "https://open.spotify.com/artist/6ARKr2ZoLf9TDoQiZarJMt"
+      },
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      }
+    ]
   },
   {
     "SongID": 1274815516,
@@ -4407,7 +4583,7 @@
     "SongID": 1278665,
     "Position": 166,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL & SOLTO (FR)",
+    "Artist": "HUGEL, SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273121f28faa2fca034a4028a16",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "02:36",
@@ -4426,7 +4602,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 113593,
@@ -4641,7 +4827,7 @@
     "SongID": 1284108,
     "Position": 175,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -4823,7 +5009,7 @@
     "SongID": 29543,
     "Position": 181,
     "Title": "Lasst uns froh und munter sein",
-    "Artist": "Simone Sommerland, Karsten Glück & Die Kita-Frösche",
+    "Artist": "Simone Sommerland, Karsten Glück, Die Kita-Frösche",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e439b1b6997f36556b942bc9",
     "Album": "Die 30 besten Weihnachts- Und Winterlieder",
     "Duration": "01:41",
@@ -4842,7 +5028,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Simone Sommerland",
+        "SpotifyURL": "https://open.spotify.com/artist/04yr1h3maDSKvM08pgOezF"
+      },
+      {
+        "Artist": "Karsten Glück",
+        "SpotifyURL": "https://open.spotify.com/artist/5Asmk7uzCjVJN77MLDnvma"
+      },
+      {
+        "Artist": "Die Kita-Frösche",
+        "SpotifyURL": "https://open.spotify.com/artist/2yOGWPXuL8wG3F1q5FWmep"
+      }
+    ]
   },
   {
     "SongID": 1274861114,
@@ -4975,7 +5175,7 @@
     "SongID": 104417,
     "Position": 187,
     "Title": "Sexy Bitch (feat. Akon)",
-    "Artist": "David Guetta",
+    "Artist": "David Guetta, Akon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca77cb7e6f1951d5ab61a8e",
     "Album": "Le migliori canzoni per viaggiare",
     "Duration": "03:15",
@@ -4994,7 +5194,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "David Guetta",
+        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Akon",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV"
+      }
+    ]
   },
   {
     "SongID": 1228357,
@@ -5251,7 +5461,7 @@
   {
     "SongID": 606554,
     "Position": 198,
-    "Title": "All I Want For Christmas Is You",
+    "Title": "All I Want for Christmas Is You",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732ead7786631d8dd3b59be4f0",
     "Album": "Christmas (Deluxe Special Edition)",
@@ -5302,7 +5512,7 @@
     "SongID": 1274849519,
     "Position": 200,
     "Title": "Verschwommen",
-    "Artist": "Ski Aggu & Ericson",
+    "Artist": "Ski Aggu, Ericson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739566b6ebca02ac8b45614d63",
     "Album": "Verschwommen",
     "Duration": "2:08",
@@ -5321,6 +5531,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ski Aggu",
+        "SpotifyURL": "https://open.spotify.com/artist/6CP5wWvO8oIxedESJNCN4H"
+      },
+      {
+        "Artist": "Ericson",
+        "SpotifyURL": "https://open.spotify.com/artist/2mkCm5VNJTplOKJxcDYMpa"
+      }
+    ]
   }
 ]

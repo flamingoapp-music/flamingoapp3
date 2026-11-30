@@ -1413,7 +1413,7 @@
   {
     "SongID": 123842,
     "Position": 41,
-    "Title": "Just Give Me a Reason",
+    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
@@ -1873,7 +1873,7 @@
   {
     "SongID": 5518,
     "Position": 53,
-    "Title": "You Make It Feel Like Christmas",
+    "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
     "Artist": "Gwen Stefani, Blake Shelton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
     "Album": "You Make It Feel Like Christmas",
@@ -2440,7 +2440,7 @@
   {
     "SongID": 605514,
     "Position": 68,
-    "Title": "Fairytale of New York",
+    "Title": "Fairytale of New York (feat. Kirsty MacColl)",
     "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d78a4f4946cd9081bd6b57b5",
     "Album": "If I Should Fall from Grace with God (Expanded Edition)",
@@ -4583,7 +4583,7 @@
     "SongID": 1274819986,
     "Position": 129,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL",
+    "Artist": "HUGEL, SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450a730dd72f3bf49882ae9d",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "2:36",
@@ -4610,7 +4610,17 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 804332,
@@ -6165,7 +6175,7 @@
   {
     "SongID": 7050,
     "Position": 175,
-    "Title": "Shake up Christmas",
+    "Title": "Shake Up Christmas",
     "Artist": "Train",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736ff8bc258e3ebc835ffe14ca",
     "Album": "Save Me, San Francisco (Golden Gate Edition)",
@@ -6231,8 +6241,8 @@
   {
     "SongID": 1274802572,
     "Position": 177,
-    "Title": "Can't Hold Us",
-    "Artist": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Ray Dalton",
+    "Title": "Can't Hold Us (feat. Ray Dalton)",
+    "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
     "Album": "The Heist",
     "Duration": "4:18",
@@ -6259,7 +6269,25 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Macklemore",
+        "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+      },
+      {
+        "Artist": "Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
+      },
+      {
+        "Artist": "Macklemore & Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
+      },
+      {
+        "Artist": "Ray Dalton",
+        "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
+      }
+    ]
   },
   {
     "SongID": 216778,

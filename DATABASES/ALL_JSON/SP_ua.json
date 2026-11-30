@@ -327,7 +327,7 @@
     "SongID": 1274851136,
     "Position": 9,
     "Title": "ты в моих мыслях навсегда",
-    "Artist": "урал гайсин",
+    "Artist": "урал гайсин, снялцепи",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27339c71ec3aff8a313ce834c89",
     "Album": "ты в моих мыслях навсегда",
     "Duration": "1:57",
@@ -355,7 +355,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "урал гайсин",
+        "SpotifyURL": "https://open.spotify.com/artist/6CGetCSvhKrqmeKnsaI4Bm"
+      },
+      {
+        "Artist": "снялцепи",
+        "SpotifyURL": "https://open.spotify.com/artist/2U8WjSfWrXusGaZXinLUtl"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3397,7 +3407,7 @@
   {
     "SongID": 777969,
     "Position": 97,
-    "Title": "Снег идет",
+    "Title": "Снег идёт",
     "Artist": "Глюк'oZa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1e0ab6366c86225862963fe",
     "Album": "Глюк’oZa: Главные хиты",
@@ -3995,7 +4005,7 @@
     "SongID": 202145,
     "Position": 114,
     "Title": "Лиза",
-    "Artist": "FACE",
+    "Artist": "FACE, Squirrel Flower",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738e4a2c6c80174c3d47c4ae7a",
     "Album": "Hate Love",
     "Duration": "3:00",
@@ -4022,7 +4032,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "FACE",
+        "SpotifyURL": "https://open.spotify.com/artist/2z20q6EEfm6w6PiIKsgtb3"
+      },
+      {
+        "Artist": "Squirrel Flower",
+        "SpotifyURL": "https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni"
+      }
+    ]
   },
   {
     "SongID": 1291192,

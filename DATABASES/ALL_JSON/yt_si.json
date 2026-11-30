@@ -208,7 +208,7 @@
     "SongID": 1274836725,
     "Position": 8,
     "Title": "Dai Dai",
-    "Artist": "Shakira",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -228,7 +228,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -294,7 +304,7 @@
     "SongID": 1274862005,
     "Position": 11,
     "Title": "Barcelona",
-    "Artist": "Jala Brat",
+    "Artist": "Jala Brat, Buba Corelli",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734e8e89cca3353317c705a818",
     "Album": "Barcelona",
     "Duration": "2:06",
@@ -314,7 +324,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Jala Brat",
+        "SpotifyURL": "https://open.spotify.com/artist/6C1X5Uh3DPIkC2gaVq00BL"
+      },
+      {
+        "Artist": "Buba Corelli",
+        "SpotifyURL": "https://open.spotify.com/artist/3ekwV8Mt8DgZvmuK2futxG"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -483,7 +503,7 @@
     "SongID": 1274851056,
     "Position": 17,
     "Title": "Tam za vasjo",
-    "Artist": "Modrijani",
+    "Artist": "Modrijani, Ansambel Stil",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732940810ac45f570be1541fad",
     "Album": "Tam za vasjo",
     "Duration": "3:28",
@@ -503,13 +523,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Modrijani",
+        "SpotifyURL": "https://open.spotify.com/artist/28zi2otdxykdgK7slFvOm7"
+      },
+      {
+        "Artist": "Ansambel Stil",
+        "SpotifyURL": "https://open.spotify.com/artist/60DcoPcKfqoze7I4EwBmmG"
+      }
+    ]
   },
   {
     "SongID": 1274862009,
     "Position": 18,
     "Title": "Shalala",
-    "Artist": "Jala Brat",
+    "Artist": "Jala Brat, Buba Corelli, Elena",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273355fc59641a60a40e0976b78",
     "Album": "Shalala",
     "Duration": "3:25",
@@ -529,7 +559,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Jala Brat",
+        "SpotifyURL": "https://open.spotify.com/artist/6C1X5Uh3DPIkC2gaVq00BL"
+      },
+      {
+        "Artist": "Buba Corelli",
+        "SpotifyURL": "https://open.spotify.com/artist/3ekwV8Mt8DgZvmuK2futxG"
+      },
+      {
+        "Artist": "Elena",
+        "SpotifyURL": "https://open.spotify.com/artist/23EpL7Cr8OsOgkBvsEgk3v"
+      }
+    ]
   },
   {
     "SongID": 1274846640,

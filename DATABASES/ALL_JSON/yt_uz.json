@@ -353,7 +353,7 @@
     "SongID": 1291398,
     "Position": 14,
     "Title": "Маған ұнаған",
-    "Artist": "Adilet Zhaugashar",
+    "Artist": "Adilet Zhaugashar, Alisher Bayniyazov",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c84a98ef74713b27dbe28f85",
     "Album": "Маған ұнаған",
     "Duration": "03:27",
@@ -373,13 +373,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Adilet Zhaugashar",
+        "SpotifyURL": "https://open.spotify.com/artist/5OHj6FcuzfL8nz5hftlqEn"
+      },
+      {
+        "Artist": "Alisher Bayniyazov",
+        "SpotifyURL": "https://open.spotify.com/artist/6OyltKk5iAAFdz0LjBLRBp"
+      }
+    ]
   },
   {
     "SongID": 1274863147,
     "Position": 15,
-    "Title": "Shaytanat (feat. Sherali Jo'rayev)",
-    "Artist": "Shohjahon Jo'rayev",
+    "Title": "Shaytanat",
+    "Artist": "Shohjahon Jo'rayev, Sherali Jo'rayev",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a62def214e2bda96c5a72c2",
     "Album": "Shaytanat",
     "Duration": "4:41",
@@ -403,6 +413,10 @@
       {
         "Artist": "Shohjahon Jo'rayev",
         "SpotifyURL": "https://open.spotify.com/artist/39sEIX0C9ofZYC1vDESoCJ"
+      },
+      {
+        "Artist": "Sherali Jo'rayev",
+        "SpotifyURL": "https://open.spotify.com/artist/2pOSIxrrjV4Q4HOztcahof"
       }
     ],
     "SpotifyTrackID": "0zgVsID3y7L6F0WxlV8SbF",

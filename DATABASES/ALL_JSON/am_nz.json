@@ -858,7 +858,7 @@
   {
     "SongID": 1274867100,
     "Position": 34,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -1091,7 +1091,7 @@
   {
     "SongID": 15674,
     "Position": 42,
-    "Title": "Run Away with Me",
+    "Title": "Run Away With Me",
     "Artist": "Carly Rae Jepsen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735708b3925c13b1b8d6fac466",
     "Album": "Emotion (Deluxe Expanded Edition)",
@@ -1368,7 +1368,7 @@
     "SongID": 1274848083,
     "Position": 52,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -1387,13 +1387,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 108652,
     "Position": 53,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -1412,7 +1426,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 27,
@@ -1562,7 +1586,7 @@
   {
     "SongID": 672,
     "Position": 59,
-    "Title": "Sex On Fire",
+    "Title": "Sex on Fire",
     "Artist": "Kings of Leon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732519d01c0cca06f134eeadd8",
     "Album": "Only By The Night",
@@ -1588,7 +1612,7 @@
     "SongID": 1228578,
     "Position": 60,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -1607,7 +1631,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 109,
@@ -1687,7 +1721,7 @@
   {
     "SongID": 1282823,
     "Position": 64,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -1751,7 +1785,7 @@
     "SongID": 1238473,
     "Position": 66,
     "Title": "Africa",
-    "Artist": "Toto",
+    "Artist": "TOTO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a052b99c042dc15f933145b",
     "Album": "Toto IV",
     "Duration": "04:55",
@@ -1770,7 +1804,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TOTO",
+        "SpotifyURL": "https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF"
+      }
+    ]
   },
   {
     "SongID": 1272865,
@@ -1983,7 +2023,7 @@
     "SongID": 16236,
     "Position": 75,
     "Title": "In the Air",
-    "Artist": "L.A.B",
+    "Artist": "L.A.B.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea4c2e8372035c2758e95a3b",
     "Album": "L.A.B III",
     "Duration": "04:12",
@@ -2002,7 +2042,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "L.A.B.",
+        "SpotifyURL": "https://open.spotify.com/artist/3eAOH2az3fQIfX2UAw0FfC"
+      }
+    ]
   },
   {
     "SongID": 1272678,
@@ -2032,7 +2078,7 @@
   {
     "SongID": 115,
     "Position": 77,
-    "Title": "Locked Out of Heaven",
+    "Title": "Locked out of Heaven",
     "Artist": "Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
     "Album": "Unorthodox Jukebox",
@@ -2157,7 +2203,7 @@
     "SongID": 1274802572,
     "Position": 82,
     "Title": "Can't Hold Us (feat. Ray Dalton)",
-    "Artist": "Macklemore & Ryan Lewis",
+    "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
     "Album": "The Heist",
     "Duration": "4:18",
@@ -2176,13 +2222,31 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Macklemore",
+        "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
+      },
+      {
+        "Artist": "Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
+      },
+      {
+        "Artist": "Macklemore & Ryan Lewis",
+        "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
+      },
+      {
+        "Artist": "Ray Dalton",
+        "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
+      }
+    ]
   },
   {
     "SongID": 501300,
     "Position": 83,
-    "Title": "I Had Some Help (feat. Morgan Wallen)",
-    "Artist": "Post Malone",
+    "Title": "I Had Some Help (Feat. Morgan Wallen)",
+    "Artist": "Post Malone, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397306976e3eb8aad53b754eb",
     "Album": "I Had Some Help",
     "Duration": "02:58",
@@ -2201,7 +2265,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 1274849971,
@@ -2429,7 +2503,7 @@
     "SongID": 1284108,
     "Position": 92,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -2476,8 +2550,8 @@
   {
     "SongID": 1484,
     "Position": 93,
-    "Title": "Money Trees (feat. Jay Rock)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Money Trees",
+    "Artist": "Kendrick Lamar, Jay Rock",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732cd55246d935a8a77cb4859e",
     "Album": "good kid, m.A.A.d city",
     "Duration": "06:26",
@@ -2496,13 +2570,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Jay Rock",
+        "SpotifyURL": "https://open.spotify.com/artist/28ExwzUQsvgJooOI0X1mr3"
+      }
+    ]
   },
   {
     "SongID": 1295786,
     "Position": 94,
-    "Title": "Sunflower (Spider-Man: Into the Spider-Verse)",
-    "Artist": "Post Malone & Swae Lee",
+    "Title": "Sunflower - Spider-Man: Into the Spider-Verse",
+    "Artist": "Post Malone, Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739478c87599550dd73bfa7e02",
     "Album": "Hollywood's Bleeding",
     "Duration": "2:37",
@@ -2521,7 +2605,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Swae Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+      }
+    ]
   },
   {
     "SongID": 501330,
@@ -2677,7 +2771,7 @@
     "SongID": 5173,
     "Position": 101,
     "Title": "Slide (feat. Frank Ocean & Migos)",
-    "Artist": "Calvin Harris",
+    "Artist": "Calvin Harris, Frank Ocean, Migos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d3fa5ce7ba599f4fd7803ef",
     "Album": "Funk Wav Bounces Vol.1",
     "Duration": "03:50",
@@ -2696,7 +2790,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Calvin Harris",
+        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+      },
+      {
+        "Artist": "Frank Ocean",
+        "SpotifyURL": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM"
+      },
+      {
+        "Artist": "Migos",
+        "SpotifyURL": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
+      }
+    ]
   },
   {
     "SongID": 22688,
@@ -2987,8 +3095,8 @@
   {
     "SongID": 527,
     "Position": 113,
-    "Title": "We Found Love (feat. Calvin Harris)",
-    "Artist": "Rihanna",
+    "Title": "We Found Love",
+    "Artist": "Rihanna, Calvin Harris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273439c7d14cc7e91953b8ab9fd",
     "Album": "Talk That Talk (Explicit)",
     "Duration": "3:35",
@@ -3007,7 +3115,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Calvin Harris",
+        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+      }
+    ]
   },
   {
     "SongID": 2782,
@@ -3187,7 +3305,7 @@
   {
     "SongID": 1228160,
     "Position": 121,
-    "Title": "Have You Ever Seen the Rain?",
+    "Title": "Have You Ever Seen The Rain",
     "Artist": "Creedence Clearwater Revival",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351f311c2fb06ad2789e3ff91",
     "Album": "Pendulum (Expanded Edition)",
@@ -3237,7 +3355,7 @@
   {
     "SongID": 675,
     "Position": 123,
-    "Title": "Party In the U.S.A.",
+    "Title": "Party In The U.S.A.",
     "Artist": "Miley Cyrus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ea6653890e297d53e93e3e0",
     "Album": "The Time Of Our Lives (International Version)",
@@ -3288,7 +3406,7 @@
     "SongID": 1274870062,
     "Position": 125,
     "Title": "Draw You Out",
-    "Artist": "Noah Kahan & The Hunger Games",
+    "Artist": "Noah Kahan, The Hunger Games",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382e578144e25d53f95d2b145",
     "Album": "The Hunger Games: Sunrise on the Reaping - The Album",
     "Duration": "4:15",
@@ -3307,13 +3425,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Noah Kahan",
+        "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+      },
+      {
+        "Artist": "The Hunger Games",
+        "SpotifyURL": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+      }
+    ]
   },
   {
     "SongID": 131,
     "Position": 126,
-    "Title": "Everybody Wants to Rule the World",
-    "Artist": "Tears for Fears",
+    "Title": "Everybody Wants To Rule The World",
+    "Artist": "Tears For Fears",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27322463d6939fec9e17b2a6235",
     "Album": "Songs From The Big Chair (Super Deluxe Edition)",
     "Duration": "04:11",
@@ -3332,12 +3460,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tears For Fears",
+        "SpotifyURL": "https://open.spotify.com/artist/4bthk9UfsYUYdcFyqxmSUU"
+      }
+    ]
   },
   {
     "SongID": 1274844010,
     "Position": 127,
-    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
+    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
     "Album": "I Knew It, I Knew You",
@@ -3662,7 +3796,7 @@
     "SongID": 123842,
     "Position": 140,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -3681,13 +3815,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 916,
     "Position": 141,
     "Title": "Time of Our Lives",
-    "Artist": "Pitbull & Ne-Yo",
+    "Artist": "Pitbull, Ne-Yo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6efeff81a318670a292090f",
     "Album": "Globalization",
     "Duration": "3:49",
@@ -3706,7 +3850,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Pitbull",
+        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
+      },
+      {
+        "Artist": "Ne-Yo",
+        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj"
+      }
+    ]
   },
   {
     "SongID": 600128,
@@ -3761,8 +3915,8 @@
   {
     "SongID": 1882,
     "Position": 144,
-    "Title": "DJ Got Us Fallin' in Love (feat. Pitbull)",
-    "Artist": "USHER",
+    "Title": "DJ Got Us Fallin' In Love (feat. Pitbull)",
+    "Artist": "USHER, Pitbull",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386b0c9728ad3ed338eaeea79",
     "Album": "Raymond v Raymond (Expanded Edition)",
     "Duration": "03:40",
@@ -3781,7 +3935,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "USHER",
+        "SpotifyURL": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+      },
+      {
+        "Artist": "Pitbull",
+        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
+      }
+    ]
   },
   {
     "SongID": 17596,
@@ -3812,7 +3976,7 @@
     "SongID": 2092,
     "Position": 146,
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
-    "Artist": "DJ Khaled",
+    "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
     "Album": "Grateful",
     "Duration": "3:24",
@@ -3837,6 +4001,14 @@
       {
         "Artist": "DJ Khaled",
         "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Bryson Tiller",
+        "SpotifyURL": "https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs"
       }
     ]
   },
@@ -3894,7 +4066,7 @@
     "SongID": 600127,
     "Position": 149,
     "Title": "APT.",
-    "Artist": "ROSÉ & Bruno Mars",
+    "Artist": "ROSÉ, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a",
     "Album": "APT.",
     "Duration": "2:49",
@@ -3913,7 +4085,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1274815205,
@@ -3993,8 +4175,8 @@
   {
     "SongID": 1274809899,
     "Position": 153,
-    "Title": "Lean On (feat. DJ Snake & MØ)",
-    "Artist": "Major Lazer",
+    "Title": "Lean On",
+    "Artist": "Major Lazer, DJ Snake, MØ, Diplo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d6d24aee7b49a2db98a76856",
     "Album": "Peace Is The Mission",
     "Duration": "2:56",
@@ -4013,7 +4195,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Major Lazer",
+        "SpotifyURL": "https://open.spotify.com/artist/738wLrAtLtCtFOLvQBXOXp"
+      },
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4"
+      },
+      {
+        "Artist": "MØ",
+        "SpotifyURL": "https://open.spotify.com/artist/0bdfiayQAKewqEvaU6rXCv"
+      },
+      {
+        "Artist": "Diplo",
+        "SpotifyURL": "https://open.spotify.com/artist/5fMUXHkw8R8eOP2RNVYEZX"
+      }
+    ]
   },
   {
     "SongID": 1243660,
@@ -4068,8 +4268,8 @@
   {
     "SongID": 1144,
     "Position": 156,
-    "Title": "Just Dance (feat. Colby O'Donis)",
-    "Artist": "Lady Gaga",
+    "Title": "Just Dance",
+    "Artist": "Lady Gaga, Colby O'Donis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
     "Album": "The Fame",
     "Duration": "4:01",
@@ -4088,13 +4288,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Colby O'Donis",
+        "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
+      }
+    ]
   },
   {
     "SongID": 1274808890,
     "Position": 157,
-    "Title": "Cold Heart (PNAU Remix)",
-    "Artist": "Elton John & Dua Lipa",
+    "Title": "Cold Heart - PNAU Remix",
+    "Artist": "Elton John, Dua Lipa, PNAU",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f5cce8304c42d3a5463fd23",
     "Album": "Cold Heart (PNAU Remix)",
     "Duration": "3:22",
@@ -4114,7 +4324,21 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      },
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+      },
+      {
+        "Artist": "PNAU",
+        "SpotifyURL": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4250,7 +4474,7 @@
   {
     "SongID": 1274804259,
     "Position": 163,
-    "Title": "Too Good at Goodbyes",
+    "Title": "Too Good At Goodbyes",
     "Artist": "Sam Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005cd7d0ae87b081601f6cca",
     "Album": "The Thrill Of It All (Special Edition)",
@@ -4276,7 +4500,7 @@
     "SongID": 1274862445,
     "Position": 164,
     "Title": "Lies (feat. Lana Del Rey)",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -4295,12 +4519,22 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 905,
     "Position": 165,
-    "Title": "Feel So Close (Radio Edit)",
+    "Title": "Feel So Close - Radio Edit",
     "Artist": "Calvin Harris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dcef905cb144d4867119850b",
     "Album": "18 Months",
@@ -4326,8 +4560,8 @@
   {
     "SongID": 544587,
     "Position": 166,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -4346,7 +4580,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": 1274849287,
@@ -4376,7 +4620,7 @@
   {
     "SongID": 238253,
     "Position": 168,
-    "Title": "She's the One",
+    "Title": "She's The One",
     "Artist": "Robbie Williams",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ddd516e8d9114e683c69493d",
     "Album": "I've Been Expecting You",
@@ -4402,7 +4646,7 @@
     "SongID": 1274815425,
     "Position": 169,
     "Title": "Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",
-    "Artist": "Calvin Harris",
+    "Artist": "Calvin Harris, Pharrell Williams, Katy Perry, Big Sean, Funk Wav",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d3fa5ce7ba599f4fd7803ef",
     "Album": "Funk Wav Bounces Vol.1",
     "Duration": "3:43",
@@ -4421,7 +4665,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Calvin Harris",
+        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+      },
+      {
+        "Artist": "Pharrell Williams",
+        "SpotifyURL": "https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8"
+      },
+      {
+        "Artist": "Katy Perry",
+        "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+      },
+      {
+        "Artist": "Big Sean",
+        "SpotifyURL": "https://open.spotify.com/artist/0c173mlxpT3dSFRgMO8XPh"
+      },
+      {
+        "Artist": "Funk Wav",
+        "SpotifyURL": "https://open.spotify.com/artist/4A0TivfinfALCAMJqqjZIk"
+      }
+    ]
   },
   {
     "SongID": 876,
@@ -4510,7 +4776,7 @@
   {
     "SongID": 397,
     "Position": 173,
-    "Title": "Love on the Brain",
+    "Title": "Love On The Brain",
     "Artist": "Rihanna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736be9bac15995f089579074de",
     "Album": "ANTI (Deluxe)",
@@ -4536,7 +4802,7 @@
     "SongID": 679,
     "Position": 174,
     "Title": "Dog Days Are Over",
-    "Artist": "Florence + the Machine",
+    "Artist": "Florence + The Machine",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730672b0f8756ae2af86e8a5ce",
     "Album": "Lungs (Deluxe Edition)",
     "Duration": "4:11",
@@ -4555,7 +4821,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Florence + The Machine",
+        "SpotifyURL": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG"
+      }
+    ]
   },
   {
     "SongID": 157225,
@@ -4610,8 +4882,8 @@
   {
     "SongID": 1229249,
     "Position": 177,
-    "Title": "Closer (feat. Halsey)",
-    "Artist": "The Chainsmokers",
+    "Title": "Closer",
+    "Artist": "The Chainsmokers, Halsey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273495ce6da9aeb159e94eaa453",
     "Album": "Closer",
     "Duration": "4:04",
@@ -4630,13 +4902,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Halsey",
+        "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
+      }
+    ]
   },
   {
     "SongID": 1249892,
     "Position": 178,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -4655,13 +4937,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 322,
     "Position": 179,
-    "Title": "Promiscuous (feat. Timbaland)",
-    "Artist": "Nelly Furtado",
+    "Title": "Promiscuous",
+    "Artist": "Nelly Furtado, Timbaland",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6f439c8957170652f9410e2",
     "Album": "Loose",
     "Duration": "4:02",
@@ -4680,7 +4972,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nelly Furtado",
+        "SpotifyURL": "https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc"
+      },
+      {
+        "Artist": "Timbaland",
+        "SpotifyURL": "https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4837,8 +5139,8 @@
   {
     "SongID": 26192,
     "Position": 186,
-    "Title": "Catching Feelings (feat. Six60)",
-    "Artist": "Drax Project",
+    "Title": "Catching Feelings (feat. SIX60)",
+    "Artist": "Drax Project, SIX60",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732672773da634dcc54871eada",
     "Album": "Drax Project",
     "Duration": "3:38",
@@ -4863,6 +5165,10 @@
       {
         "Artist": "Drax Project",
         "SpotifyURL": "https://open.spotify.com/artist/6S0IvKlvPMX1RtAYtVpUV8"
+      },
+      {
+        "Artist": "SIX60",
+        "SpotifyURL": "https://open.spotify.com/artist/1caoBfXJrbKCwIaTzGkyHn"
       }
     ]
   },
@@ -4870,7 +5176,7 @@
     "SongID": 1274800313,
     "Position": 187,
     "Title": "Islands In the Stream",
-    "Artist": "Dolly Parton & Kenny Rogers",
+    "Artist": "Dolly Parton, Kenny Rogers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4b9ecd2ef53484ca3206f82",
     "Album": "Greatest Hits",
     "Duration": "04:11",
@@ -4889,13 +5195,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dolly Parton",
+        "SpotifyURL": "https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU"
+      },
+      {
+        "Artist": "Kenny Rogers",
+        "SpotifyURL": "https://open.spotify.com/artist/4tw2Lmn9tTPUv7Gy7mVPI4"
+      }
+    ]
   },
   {
     "SongID": 22054,
     "Position": 188,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -4914,12 +5230,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 1274800217,
     "Position": 189,
-    "Title": "Money For Nothing (Remastered 1996)",
+    "Title": "Money For Nothing - Remastered 1996",
     "Artist": "Dire Straits",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358c4e9c84ece7d31f51636f3",
     "Album": "Brothers In Arms (Remastered 1996)",
@@ -4969,8 +5295,8 @@
   {
     "SongID": 3387,
     "Position": 191,
-    "Title": "Roses (feat. ROZES)",
-    "Artist": "The Chainsmokers",
+    "Title": "Roses",
+    "Artist": "The Chainsmokers, ROZES",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738d2cfad007b9431f48aef135",
     "Album": "Roses",
     "Duration": "03:46",
@@ -4989,7 +5315,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "ROZES",
+        "SpotifyURL": "https://open.spotify.com/artist/6jsjhAEteAlY0vCiLvMLBA"
+      }
+    ]
   },
   {
     "SongID": 113506,

@@ -344,8 +344,8 @@
   {
     "SongID": 1274850934,
     "Position": 13,
-    "Title": "איך שהיא רוקדת (Live)",
-    "Artist": "Eden Hason",
+    "Title": "איך שהיא רוקדת - Live",
+    "Artist": "Eden Hason, Agam Buhbut",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273102e736dd625f6f66f7e57e7",
     "Album": "איך שהיא רוקדת (Live)",
     "Duration": "3:51",
@@ -366,13 +366,23 @@
     "VersionType": "live",
     "VersionText": "live",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Eden Hason",
+        "SpotifyURL": "https://open.spotify.com/artist/6uQl3gu1AIXyvqCAxnc2q4"
+      },
+      {
+        "Artist": "Agam Buhbut",
+        "SpotifyURL": "https://open.spotify.com/artist/3JPKPnzWJGjccn8SnjwA5i"
+      }
+    ]
   },
   {
     "SongID": 1274849670,
     "Position": 14,
     "Title": "כבר לא שמח",
-    "Artist": "נדב חנציס",
+    "Artist": "נדב חנציס, אופק אדנק",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ce8a1ca48a54236cb10f8fc7",
     "Album": "כבר לא שמח",
     "Duration": "2:38",
@@ -392,7 +402,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "נדב חנציס",
+        "SpotifyURL": "https://open.spotify.com/artist/4ZXLucEFePscKcgUlD0Sf9"
+      },
+      {
+        "Artist": "אופק אדנק",
+        "SpotifyURL": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+      }
+    ]
   },
   {
     "SongID": 1274803557,

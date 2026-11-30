@@ -3199,7 +3199,7 @@
   {
     "SongID": 1277731,
     "Position": 83,
-    "Title": "Lete Lete",
+    "Title": "LETE LETE",
     "Artist": "SNIK, Trannos, Fy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bf4495d5ffb77bd2d905ac9",
     "Album": "LETE LETE",
@@ -3805,7 +3805,7 @@
     "SongID": 1274861353,
     "Position": 100,
     "Title": "VIVA LA MUERTE",
-    "Artist": "DIFF, Roi 6/12, BAKV",
+    "Artist": "DIFF, Roi 6/12, BAKV, Spize",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e99bcccacfd1a7d086bd403e",
     "Album": "COUP DE GRACE",
     "Duration": "2:46",
@@ -3844,8 +3844,11 @@
       },
       {
         "Artist": "BAKV",
-        "SpotifyURL": "https://open.spotify.com/artist/7q4dxsrYuPcd0PgxBc1eQ4",
-        "ArtistID": 17984
+        "SpotifyURL": "https://open.spotify.com/artist/7q4dxsrYuPcd0PgxBc1eQ4"
+      },
+      {
+        "Artist": "Spize",
+        "SpotifyURL": "https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm"
       }
     ]
   },
@@ -5053,7 +5056,7 @@
     "SongID": 1274854930,
     "Position": 134,
     "Title": "ALL EYES ON ME",
-    "Artist": "Kidd",
+    "Artist": "Kidd, BLVD",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e20de9f4f5dae40af3091991",
     "Album": "ALL EYES ON ME",
     "Duration": "2:21",
@@ -5080,7 +5083,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kidd",
+        "SpotifyURL": "https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou"
+      },
+      {
+        "Artist": "BLVD",
+        "SpotifyURL": "https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR"
+      }
+    ]
   },
   {
     "SongID": 1291899,

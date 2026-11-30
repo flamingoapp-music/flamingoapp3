@@ -715,7 +715,7 @@
     "SongID": 1274861387,
     "Position": 21,
     "Title": "NEON",
-    "Artist": "A2O, A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -746,12 +746,12 @@
     "PlatformCode": "spotify",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -2097,7 +2097,7 @@
   {
     "SongID": 1274848313,
     "Position": 60,
-    "Title": "It's Ū",
+    "Title": "It’s Ū",
     "Artist": "陳卓賢 Ian",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731e525b8dc2d92674aa0179cd",
     "Album": "Halo",
@@ -6600,7 +6600,7 @@
     "SongID": 1284108,
     "Position": 194,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
     "Duration": "3:14",
@@ -6628,7 +6628,29 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUNTR/X",
+        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+      },
+      {
+        "Artist": "EJAE",
+        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+      },
+      {
+        "Artist": "AUDREY NUNA",
+        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
+      },
+      {
+        "Artist": "REI AMI",
+        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
+      },
+      {
+        "Artist": "KPop Demon Hunters Cast",
+        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+      }
+    ]
   },
   {
     "SongID": 223432,

@@ -51,7 +51,7 @@
   {
     "SongID": 1282823,
     "Position": 3,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -101,8 +101,8 @@
   {
     "SongID": 1285279,
     "Position": 5,
-    "Title": "Jul I Svingen",
-    "Artist": "Ingebjørg Bratland & Ina Svenningdal",
+    "Title": "Jul i svingen",
+    "Artist": "Ingebjørg Bratland, Ina Svenningdal",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27317636e951abf64c0fdc09f7f",
     "Album": "Klokkene kallar",
     "Duration": "03:36",
@@ -121,12 +121,22 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ingebjørg Bratland",
+        "SpotifyURL": "https://open.spotify.com/artist/2tmt0z174LRgAeAi9MHA9C"
+      },
+      {
+        "Artist": "Ina Svenningdal",
+        "SpotifyURL": "https://open.spotify.com/artist/5yIIaTNUpUuzW0eP4Rfjo3"
+      }
+    ]
   },
   {
     "SongID": 242687,
     "Position": 6,
-    "Title": "Når Snøen Smelter (fra Tre nøtter til Askepott)",
+    "Title": "Når Snøen Smelter - fra Tre nøtter til Askepott",
     "Artist": "Astrid S",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738013c53e72df272647066a5d",
     "Album": "Når Snøen Smelter (fra Tre nøtter til Askepott)",
@@ -227,7 +237,7 @@
   {
     "SongID": 601701,
     "Position": 10,
-    "Title": "Siste Dans (fra Snøsøsteren)",
+    "Title": "Siste Dans - fra Snøsøsteren",
     "Artist": "Delara",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27375bff4c8d23515e74af55b84",
     "Album": "Siste Dans (fra Snøsøsteren)",
@@ -362,7 +372,7 @@
     "SongID": 605514,
     "Position": 15,
     "Title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "Artist": "The Pogues",
+    "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3f8a1298a361d28304377c9",
     "Album": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
     "Duration": "04:35",
@@ -381,7 +391,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Pogues",
+        "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+      },
+      {
+        "Artist": "Kirsty MacColl",
+        "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+      }
+    ]
   },
   {
     "SongID": 6215,
@@ -487,7 +507,7 @@
   {
     "SongID": 175725,
     "Position": 20,
-    "Title": "Når Himmelen Faller Ned",
+    "Title": "Når himmelen faller ned",
     "Artist": "Anne Grete Preus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bd7f072503296aa511ae37e4",
     "Album": "Mosaikk (16 Biter)",
@@ -537,8 +557,8 @@
   {
     "SongID": 1285281,
     "Position": 22,
-    "Title": "En Stjerne Skinner I Natt",
-    "Artist": "Oslo Gospel Choir & Maria Haukaas Mittet",
+    "Title": "En stjerne skinner i natt",
+    "Artist": "Oslo Gospel Choir, Maria Haukaas Mittet",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273011c2fc2db2f0a5ce945aafd",
     "Album": "Lys imot mørketida",
     "Duration": "04:06",
@@ -557,7 +577,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Oslo Gospel Choir",
+        "SpotifyURL": "https://open.spotify.com/artist/4e2YUhdd1EKare0kqDSP8j"
+      },
+      {
+        "Artist": "Maria Haukaas Mittet",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gej6q6wCKccBidZF9lB5B"
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -662,8 +692,8 @@
   {
     "SongID": 1285282,
     "Position": 27,
-    "Title": "Nordnorsk Julesalme",
-    "Artist": "Oslo Gospel Choir & Maria Haukaas Mittet",
+    "Title": "Nordnorsk julesalme",
+    "Artist": "Oslo Gospel Choir, Maria Haukaas Mittet",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273011c2fc2db2f0a5ce945aafd",
     "Album": "Lys imot mørketida",
     "Duration": "04:23",
@@ -682,7 +712,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Oslo Gospel Choir",
+        "SpotifyURL": "https://open.spotify.com/artist/4e2YUhdd1EKare0kqDSP8j"
+      },
+      {
+        "Artist": "Maria Haukaas Mittet",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gej6q6wCKccBidZF9lB5B"
+      }
+    ]
   },
   {
     "SongID": 175779,
@@ -1050,7 +1090,7 @@
     "SongID": 612979,
     "Position": 41,
     "Title": "Jul Uten Deg",
-    "Artist": "Francesca & Thomas Kristoffersen",
+    "Artist": "Francesca, Thomas Kristoffersen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f0ed4c215242d6b451620134",
     "Album": "Jul Uten Deg",
     "Duration": "03:29",
@@ -1069,7 +1109,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Francesca",
+        "SpotifyURL": "https://open.spotify.com/artist/5nHVx5SDrlqwZ7e8H3uncQ"
+      },
+      {
+        "Artist": "Thomas Kristoffersen",
+        "SpotifyURL": "https://open.spotify.com/artist/6DM9EG7DW9WrhCbrKGwilN"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1266,7 +1316,7 @@
   {
     "SongID": 176117,
     "Position": 49,
-    "Title": "Händerna Mot Himlen",
+    "Title": "Händerna mot himlen",
     "Artist": "Petra Marklund",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7d0677a82379a373bc93d34",
     "Album": "Inferno",
@@ -1492,7 +1542,7 @@
     "SongID": 1274836725,
     "Position": 58,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -1511,7 +1561,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1938,7 +1998,7 @@
   {
     "SongID": 175717,
     "Position": 74,
-    "Title": "Under Treet",
+    "Title": "Under treet",
     "Artist": "Morgan Sulele",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732726cf6827762e9ce1946b74",
     "Album": "Under a tree",
@@ -2227,7 +2287,7 @@
     "SongID": 1274862445,
     "Position": 84,
     "Title": "Lies (feat. Lana Del Rey)",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -2246,7 +2306,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 1593,
@@ -2686,7 +2756,7 @@
     "SongID": 1274840089,
     "Position": 101,
     "Title": "SOS",
-    "Artist": "Makosir & Ari Bajgora",
+    "Artist": "Makosir, Ari Bajgora",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb3acc1bb9efc18baa6a511f",
     "Album": "Spill For Galleriet",
     "Duration": "3:14",
@@ -2705,7 +2775,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Makosir",
+        "SpotifyURL": "https://open.spotify.com/artist/0G7lEqLdSyAiUGMB1P9nsh"
+      },
+      {
+        "Artist": "Ari Bajgora",
+        "SpotifyURL": "https://open.spotify.com/artist/5N9d9BMxodykFktDttHERD"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2785,7 +2865,7 @@
     "SongID": 123842,
     "Position": 105,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -2804,7 +2884,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2867,7 +2957,7 @@
     "SongID": 1274859119,
     "Position": 108,
     "Title": "I takt med deg (feat. Bjørn Eidsvåg)",
-    "Artist": "Zimmermann",
+    "Artist": "Zimmermann, Bjørn Eidsvåg",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e8f31d2e24bfee9fc4e1520",
     "Album": "I takt med deg (feat. Bjørn Eidsvåg)",
     "Duration": "3:48",
@@ -2886,12 +2976,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zimmermann",
+        "SpotifyURL": "https://open.spotify.com/artist/624LRh2tnvHek6iQrWZcmB"
+      },
+      {
+        "Artist": "Bjørn Eidsvåg",
+        "SpotifyURL": "https://open.spotify.com/artist/11Vny8qHe4KR50ZIjhz7sz"
+      }
+    ]
   },
   {
     "SongID": 176712,
     "Position": 109,
-    "Title": "Home to You (This Christmas)",
+    "Title": "Home To You (This Christmas)",
     "Artist": "Sigrid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f0f98ac12a89aa2eb4d83a7",
     "Album": "Home To You",
@@ -3225,7 +3325,7 @@
     "SongID": 175773,
     "Position": 121,
     "Title": "Stjernestøv",
-    "Artist": "Aurora",
+    "Artist": "AURORA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332ba7dffeee5b934e0a49a32",
     "Album": "Stjernestøv",
     "Duration": "03:18",
@@ -3244,12 +3344,18 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "AURORA",
+        "SpotifyURL": "https://open.spotify.com/artist/1WgXqy2Dd70QQOU7Ay074N"
+      }
+    ]
   },
   {
     "SongID": 175743,
     "Position": 122,
-    "Title": "Engler I Sne",
+    "Title": "Engler i sne",
     "Artist": "emma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739946371fce2ff5110c229d34",
     "Album": "Engler i sne",
@@ -3373,7 +3479,7 @@
   {
     "SongID": 1274867100,
     "Position": 127,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -3463,7 +3569,7 @@
   {
     "SongID": 22929,
     "Position": 130,
-    "Title": "Here (For Christmas)",
+    "Title": "HERE (For Christmas)",
     "Artist": "Lukas Graham",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731394af02244a0a6e4c4c19c5",
     "Album": "HERE (For Christmas)",
@@ -3513,7 +3619,7 @@
   {
     "SongID": 175812,
     "Position": 132,
-    "Title": "O helga natt",
+    "Title": "O Helga Natt",
     "Artist": "Nils Bech",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eefbdd65ca59ef2a151d0e97",
     "Album": "O helga natt",
@@ -3868,7 +3974,7 @@
     "SongID": 1284108,
     "Position": 146,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -4141,7 +4247,7 @@
     "SongID": 1274814936,
     "Position": 155,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -4160,7 +4266,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 1274801100,
@@ -4313,7 +4429,7 @@
     "SongID": 1274799353,
     "Position": 162,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha & Faithless",
+    "Artist": "Bebe Rexha, Faithless",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b032b989cb6d28908bde1c6",
     "Album": "New Religion",
     "Duration": "2:54",
@@ -4332,7 +4448,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      },
+      {
+        "Artist": "Faithless",
+        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
+      }
+    ]
   },
   {
     "SongID": 1274870052,
@@ -4521,7 +4647,7 @@
   {
     "SongID": 1274844010,
     "Position": 170,
-    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
+    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
     "Album": "I Knew It, I Knew You",
@@ -4780,7 +4906,7 @@
   {
     "SongID": 1274800217,
     "Position": 180,
-    "Title": "Money For Nothing (Remastered 1996)",
+    "Title": "Money For Nothing - Remastered 1996",
     "Artist": "Dire Straits",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358c4e9c84ece7d31f51636f3",
     "Album": "Brothers In Arms (Remastered 1996)",
@@ -4856,7 +4982,7 @@
     "SongID": 1274829852,
     "Position": 183,
     "Title": "Håpløs",
-    "Artist": "Roc Boyz & Vinni",
+    "Artist": "Roc Boyz, vinni",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2adbc61b5831b2b78723fe1",
     "Album": "Håpløs",
     "Duration": "3:01",
@@ -4875,7 +5001,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Roc Boyz",
+        "SpotifyURL": "https://open.spotify.com/artist/09qHO1fFJ6iIeTuCjO7Bfa"
+      },
+      {
+        "Artist": "vinni",
+        "SpotifyURL": "https://open.spotify.com/artist/2rvUlmaAfN7eKSVAcaRj9t"
+      }
+    ]
   },
   {
     "SongID": 473,
@@ -4905,8 +5041,8 @@
   {
     "SongID": 108652,
     "Position": 185,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -4925,7 +5061,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5042,7 +5188,7 @@
     "SongID": 1274800551,
     "Position": 190,
     "Title": "Floden",
-    "Artist": "Emma Steinbakken & Hver gang vi møtes",
+    "Artist": "Emma Steinbakken, Hver gang vi møtes",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f3ac98144895ba475e5e854",
     "Album": "Hver Gang Vi Møtes 2023",
     "Duration": "03:32",
@@ -5061,13 +5207,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Emma Steinbakken",
+        "SpotifyURL": "https://open.spotify.com/artist/3GIadM69XShFZNB3gP67Td"
+      },
+      {
+        "Artist": "Hver gang vi møtes",
+        "SpotifyURL": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+      }
+    ]
   },
   {
     "SongID": 1274856135,
     "Position": 191,
     "Title": "SAVNER ET MENNESKE",
-    "Artist": "Marstein & Tobias Rahim",
+    "Artist": "Marstein, Tobias Rahim",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e8587e83790e372a2f6376c",
     "Album": "SAVNER ET MENNESKE",
     "Duration": "3:25",
@@ -5086,7 +5242,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marstein",
+        "SpotifyURL": "https://open.spotify.com/artist/7KjsjftPKKarTvZlawniPi"
+      },
+      {
+        "Artist": "Tobias Rahim",
+        "SpotifyURL": "https://open.spotify.com/artist/1w2fVGZN37TieWhlqS8UwB"
+      }
+    ]
   },
   {
     "SongID": 1274820501,

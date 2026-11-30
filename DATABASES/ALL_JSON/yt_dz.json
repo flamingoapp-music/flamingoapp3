@@ -200,7 +200,7 @@
     "SongID": 1274862885,
     "Position": 8,
     "Title": "Dori Dori",
-    "Artist": "Bilel Tacchini",
+    "Artist": "Bilel Tacchini, Houssem Magic",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273882bb5c410001825a63c286d",
     "Album": "Dori Dori",
     "Duration": "2:54",
@@ -220,7 +220,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Bilel Tacchini",
+        "SpotifyURL": "https://open.spotify.com/artist/2QtIVRuCdO2a4RWyoF4ayb"
+      },
+      {
+        "Artist": "Houssem Magic",
+        "SpotifyURL": "https://open.spotify.com/artist/7oCpFPHuAQYzg5UprpV7e7"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -294,7 +304,7 @@
     "SongID": 1274805964,
     "Position": 11,
     "Title": "Sahran lil",
-    "Artist": "Djalil Palermo",
+    "Artist": "Cheb Momo, Djalil Palermo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27388619eb2e403d871b69df35b",
     "Album": "Sahran lil",
     "Duration": "2:41",
@@ -314,7 +324,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Momo",
+        "SpotifyURL": "https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM"
+      },
+      {
+        "Artist": "Djalil Palermo",
+        "SpotifyURL": "https://open.spotify.com/artist/3SKKJMPgklOHgYeatf2YhX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -379,7 +399,7 @@
     "SongID": 1274857531,
     "Position": 14,
     "Title": "Ayul",
-    "Artist": "Amine Amirouche",
+    "Artist": "Amine Amirouche, Nassima Ait Ami",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eff3618301eb5498690049dd",
     "Album": "Ayul",
     "Duration": "3:25",
@@ -399,7 +419,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Amine Amirouche",
+        "SpotifyURL": "https://open.spotify.com/artist/02K61O9SmM6DI5pOirryVX"
+      },
+      {
+        "Artist": "Nassima Ait Ami",
+        "SpotifyURL": "https://open.spotify.com/artist/0iObwDPoV9Si3ZXVCkqC9E"
+      }
+    ]
   },
   {
     "SongID": 1274850098,
@@ -531,8 +561,8 @@
   {
     "SongID": 1274839858,
     "Position": 20,
-    "Title": "Fi Khatri Sekra Ta3 3am (feat. Dib El3ajib)",
-    "Artist": "Jilali Boumelah",
+    "Title": "Fi Khatri Sekra Ta3 3am",
+    "Artist": "jilali boumelah, Dib El3ajib",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27359fe37d55004b1e91e7c9980",
     "Album": "Fi Khatri Sekra Ta3 3am",
     "Duration": "4:31",
@@ -552,6 +582,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "jilali boumelah",
+        "SpotifyURL": "https://open.spotify.com/artist/6Iw0Ex7lNpa8j9kJmygfep"
+      },
+      {
+        "Artist": "Dib El3ajib",
+        "SpotifyURL": "https://open.spotify.com/artist/7fZSCYrsFIweKh63TtA5Oy"
+      }
+    ]
   }
 ]

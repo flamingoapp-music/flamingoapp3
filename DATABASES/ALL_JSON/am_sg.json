@@ -115,7 +115,7 @@
     "SongID": 1274861387,
     "Position": 5,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -137,12 +137,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ]
   },
@@ -474,7 +474,7 @@
     "SongID": 1284108,
     "Position": 19,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -547,7 +547,7 @@
     "SongID": 600127,
     "Position": 21,
     "Title": "APT.",
-    "Artist": "ROSÉ & Bruno Mars",
+    "Artist": "ROSÉ, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a",
     "Album": "APT.",
     "Duration": "2:49",
@@ -566,7 +566,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1261361,
@@ -596,8 +606,8 @@
   {
     "SongID": 108652,
     "Position": 23,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -616,13 +626,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1228578,
     "Position": 24,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga & Bruno Mars",
+    "Artist": "Lady Gaga, Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
     "Duration": "04:11",
@@ -641,13 +661,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1274848083,
     "Position": 25,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -666,7 +696,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1274808634,
@@ -869,8 +913,8 @@
   {
     "SongID": 22054,
     "Position": 34,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -889,7 +933,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -994,8 +1048,8 @@
   {
     "SongID": 1274844705,
     "Position": 39,
-    "Title": "Shouldn't Be (feat. a-mei)",
-    "Artist": "Jay Chou",
+    "Title": "Shouldn't Be",
+    "Artist": "Jay Chou, A-Mei Chang",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6836b7998a5f810ef950610",
     "Album": "Jay Chou's Bedtime Stories",
     "Duration": "4:51",
@@ -1014,7 +1068,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jay Chou",
+        "SpotifyURL": "https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql"
+      },
+      {
+        "Artist": "A-Mei Chang",
+        "SpotifyURL": "https://open.spotify.com/artist/6noxsCszBEEK04kCehugOp"
+      }
+    ]
   },
   {
     "SongID": 13005,
@@ -1219,7 +1283,7 @@
   {
     "SongID": 1282823,
     "Position": 48,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -1642,7 +1706,7 @@
   {
     "SongID": 15674,
     "Position": 65,
-    "Title": "Run Away with Me",
+    "Title": "Run Away With Me",
     "Artist": "Carly Rae Jepsen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735708b3925c13b1b8d6fac466",
     "Album": "Emotion (Deluxe Expanded Edition)",
@@ -1667,8 +1731,8 @@
   {
     "SongID": 1274844711,
     "Position": 66,
-    "Title": "Coral Sea (feat. Lara Veronin)",
-    "Artist": "Jay Chou",
+    "Title": "Coral Sea",
+    "Artist": "Jay Chou, Lara Liang",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733e61091a8c5082cdd4ce1e6c",
     "Album": "November's Chopin",
     "Duration": "4:16",
@@ -1687,7 +1751,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jay Chou",
+        "SpotifyURL": "https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql"
+      },
+      {
+        "Artist": "Lara Liang",
+        "SpotifyURL": "https://open.spotify.com/artist/4VgfrD5wuAoN428fBZNSyW"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1792,7 +1866,7 @@
     "SongID": 502085,
     "Position": 71,
     "Title": "Something Just Like This",
-    "Artist": "The Chainsmokers & Coldplay",
+    "Artist": "The Chainsmokers, Coldplay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c13d3d5a503c84fcc60ae94",
     "Album": "Memories...Do Not Open",
     "Duration": "4:07",
@@ -1811,7 +1885,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Coldplay",
+        "SpotifyURL": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
+      }
+    ]
   },
   {
     "SongID": 158903,
@@ -1841,8 +1925,8 @@
   {
     "SongID": 443,
     "Position": 73,
-    "Title": "Levitating",
-    "Artist": "Dua Lipa",
+    "Title": "Levitating (feat. DaBaby)",
+    "Artist": "Dua Lipa, DaBaby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4daf28d55fe4197ede848be",
     "Album": "Future Nostalgia",
     "Duration": "03:23",
@@ -1861,7 +1945,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+      },
+      {
+        "Artist": "DaBaby",
+        "SpotifyURL": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk"
+      }
+    ]
   },
   {
     "SongID": 1274848776,
@@ -1941,7 +2035,7 @@
   {
     "SongID": 1136907,
     "Position": 77,
-    "Title": "像晴天像雨天(电视剧《难哄》心动曲)",
+    "Title": "像晴天像雨天（电视剧《难哄》心动曲）",
     "Artist": "Silence Wang",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e315e968f364d79e460d8f62",
     "Album": "电视剧《难哄》影视原声带·只喜欢你Love Moments",
@@ -2116,8 +2210,8 @@
   {
     "SongID": 1295786,
     "Position": 84,
-    "Title": "Sunflower (Spider-Man: Into the Spider-Verse)",
-    "Artist": "Post Malone & Swae Lee",
+    "Title": "Sunflower - Spider-Man: Into the Spider-Verse",
+    "Artist": "Post Malone, Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739478c87599550dd73bfa7e02",
     "Album": "Hollywood's Bleeding",
     "Duration": "2:37",
@@ -2136,7 +2230,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Swae Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+      }
+    ]
   },
   {
     "SongID": 1228582,
@@ -2316,8 +2420,8 @@
   {
     "SongID": 1227592,
     "Position": 92,
-    "Title": "Timeless",
-    "Artist": "The Weeknd & Playboi Carti",
+    "Title": "Timeless (feat Playboi Carti)",
+    "Artist": "The Weeknd, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273982320da137d0de34410df61",
     "Album": "Hurry Up Tomorrow",
     "Duration": "04:16",
@@ -2336,7 +2440,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   },
   {
     "SongID": 113457,
@@ -2391,7 +2505,7 @@
   {
     "SongID": 1274844010,
     "Position": 95,
-    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
+    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
     "Album": "I Knew It, I Knew You",
@@ -2542,7 +2656,7 @@
     "SongID": 1274845597,
     "Position": 101,
     "Title": "ICONIC BY MISTAKE",
-    "Artist": "LE SSERAFIM, ILLIT & KATSEYE",
+    "Artist": "LE SSERAFIM, ILLIT, KATSEYE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355886e2f0784a2b7b62b7fe7",
     "Album": "ICONIC BY MISTAKE",
     "Duration": "2:57",
@@ -2561,7 +2675,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LE SSERAFIM",
+        "SpotifyURL": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
+      },
+      {
+        "Artist": "ILLIT",
+        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+      },
+      {
+        "Artist": "KATSEYE",
+        "SpotifyURL": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
+      }
+    ]
   },
   {
     "SongID": 13630,
@@ -2925,8 +3053,8 @@
   {
     "SongID": 1229249,
     "Position": 116,
-    "Title": "Closer (feat. Halsey)",
-    "Artist": "The Chainsmokers",
+    "Title": "Closer",
+    "Artist": "The Chainsmokers, Halsey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273495ce6da9aeb159e94eaa453",
     "Album": "Closer",
     "Duration": "4:04",
@@ -2945,7 +3073,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Chainsmokers",
+        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+      },
+      {
+        "Artist": "Halsey",
+        "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3130,7 +3268,7 @@
     "SongID": 123842,
     "Position": 124,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -3149,13 +3287,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 528,
     "Position": 125,
-    "Title": "Payphone (feat. Wiz Khalifa)",
-    "Artist": "Maroon 5",
+    "Title": "Payphone",
+    "Artist": "Maroon 5, Wiz Khalifa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733119f490f02fcee6514e8604",
     "Album": "Overexposed",
     "Duration": "3:51",
@@ -3174,12 +3322,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Maroon 5",
+        "SpotifyURL": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+      },
+      {
+        "Artist": "Wiz Khalifa",
+        "SpotifyURL": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
+      }
+    ]
   },
   {
     "SongID": 1274804259,
     "Position": 126,
-    "Title": "Too Good at Goodbyes",
+    "Title": "Too Good At Goodbyes",
     "Artist": "Sam Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005cd7d0ae87b081601f6cca",
     "Album": "The Thrill Of It All (Special Edition)",
@@ -3278,8 +3436,8 @@
   {
     "SongID": 544587,
     "Position": 130,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "03:34",
@@ -3298,7 +3456,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3957,8 +4125,8 @@
   {
     "SongID": 600502,
     "Position": 157,
-    "Title": "São Paulo",
-    "Artist": "The Weeknd & Anitta",
+    "Title": "São Paulo (feat. Anitta)",
+    "Artist": "The Weeknd, Anitta",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273935a1712f56a9ee9d51ffd6e",
     "Album": "São Paulo",
     "Duration": "05:01",
@@ -3977,7 +4145,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Anitta",
+        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
+      }
+    ]
   },
   {
     "SongID": 972657,
@@ -4032,8 +4210,8 @@
   {
     "SongID": 1274819634,
     "Position": 160,
-    "Title": "We Don’t Talk Anymore (feat. Selena Gomez)",
-    "Artist": "Charlie Puth",
+    "Title": "We Don’t Talk Anymore",
+    "Artist": "Charlie Puth, Selena Gomez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
     "Album": "Románticas en Inglés",
     "Duration": "3:37",
@@ -4052,7 +4230,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Charlie Puth",
+        "SpotifyURL": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
+      }
+    ]
   },
   {
     "SongID": 108662,
@@ -4540,8 +4728,8 @@
   {
     "SongID": 4498,
     "Position": 180,
-    "Title": "Intentions (feat. Quavo)",
-    "Artist": "Justin Bieber",
+    "Title": "Intentions",
+    "Artist": "Justin Bieber, Quavo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308e30ab6a058429303d75876",
     "Album": "Intentions",
     "Duration": "3:32",
@@ -4560,7 +4748,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Quavo",
+        "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+      }
+    ]
   },
   {
     "SongID": 1274839314,
@@ -4640,7 +4838,7 @@
   {
     "SongID": 1239394,
     "Position": 184,
-    "Title": "Thinking Out Loud",
+    "Title": "Thinking out Loud",
     "Artist": "Ed Sheeran",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
     "Album": "x (Deluxe Edition)",
@@ -4850,7 +5048,7 @@
     "SongID": 1274836725,
     "Position": 192,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -4869,7 +5067,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 224003,

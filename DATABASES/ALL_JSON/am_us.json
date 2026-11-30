@@ -187,7 +187,7 @@
     "SongID": 1274848083,
     "Position": 8,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -206,7 +206,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -462,7 +476,7 @@
   {
     "SongID": 1282823,
     "Position": 19,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -488,7 +502,7 @@
     "SongID": 449,
     "Position": 20,
     "Title": "WAIT FOR U (feat. Drake & Tems)",
-    "Artist": "Future",
+    "Artist": "Future, Drake, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386badd635b69aea887862214",
     "Album": "I NEVER LIKED YOU",
     "Duration": "03:09",
@@ -507,7 +521,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -537,7 +565,7 @@
     "SongID": 1274800846,
     "Position": 22,
     "Title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-    "Artist": "Future",
+    "Artist": "Future, 42 Dugg, Lil Baby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3886b1f21a75622d47c2031",
     "Album": "I NEVER LIKED YOU",
     "Duration": "02:12",
@@ -556,7 +584,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "42 Dugg",
+        "SpotifyURL": "https://open.spotify.com/artist/45gHcnDnMC15sgx3VL7ROG"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      }
+    ]
   },
   {
     "SongID": 804551,
@@ -611,8 +653,8 @@
   {
     "SongID": 1274863166,
     "Position": 25,
-    "Title": "Solar Eclipse",
-    "Artist": "Drake & Don Toliver",
+    "Title": "Solar Eclipse (feat. Don Toliver)",
+    "Artist": "Drake, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
     "Album": "HABIBTI (FOMO)",
     "Duration": "3:38",
@@ -673,7 +715,7 @@
     "SongID": 1274862445,
     "Position": 27,
     "Title": "Lies (feat. Lana Del Rey)",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -692,7 +734,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 67560,
@@ -748,7 +800,7 @@
     "SongID": 1274800351,
     "Position": 30,
     "Title": "Wants and Needs (feat. Lil Baby)",
-    "Artist": "Drake",
+    "Artist": "Drake, Lil Baby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b20e4631fa15d3953528bbc",
     "Album": "Scary Hours 2",
     "Duration": "3:12",
@@ -767,7 +819,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      }
+    ]
   },
   {
     "SongID": 2909,
@@ -898,7 +960,7 @@
     "SongID": 1274826329,
     "Position": 36,
     "Title": "I Can't Love You Anymore",
-    "Artist": "Ella Langley & Morgan Wallen",
+    "Artist": "Ella Langley, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c36bd5c2c1448ffc62ab546b",
     "Album": "I Can't Love You Anymore",
     "Duration": "3:48",
@@ -917,7 +979,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 1274832162,
@@ -1359,7 +1431,7 @@
     "SongID": 1274859312,
     "Position": 54,
     "Title": "So Good (feat. Kendrick Lamar)",
-    "Artist": "Jhené Aiko",
+    "Artist": "Jhené Aiko, Kendrick Lamar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349bd89da3bd906d2f8406875",
     "Album": "Westside Whimsy",
     "Duration": "3:57",
@@ -1378,7 +1450,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jhené Aiko",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk"
+      },
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 81,
@@ -1663,7 +1745,7 @@
   {
     "SongID": 1274802090,
     "Position": 66,
-    "Title": "No Flockin",
+    "Title": "No Flockin'",
     "Artist": "Kodak Black",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27318f77961dfb9d67895bd9ddb",
     "Album": "No Flockin'",
@@ -1787,8 +1869,8 @@
   {
     "SongID": 1274859331,
     "Position": 71,
-    "Title": "WTF GOIN",
-    "Artist": "Belly Gang Kushington & 21 Savage",
+    "Title": "WTF GOIN (feat. 21 Savage)",
+    "Artist": "Belly Gang Kushington, 21 Savage",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d3e3be06cf0c3a421f20f50a",
     "Album": "WTF GOIN (feat. 21 Savage)",
     "Duration": "3:04",
@@ -1807,7 +1889,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Belly Gang Kushington",
+        "SpotifyURL": "https://open.spotify.com/artist/7oHPIc7BYAIUhYFF6hSggI"
+      },
+      {
+        "Artist": "21 Savage",
+        "SpotifyURL": "https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft"
+      }
+    ]
   },
   {
     "SongID": 1605,
@@ -1888,7 +1980,7 @@
     "SongID": 1274804801,
     "Position": 75,
     "Title": "30 For 30 (with Kendrick Lamar)",
-    "Artist": "SZA",
+    "Artist": "SZA, Kendrick Lamar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27316fdde9f6b5606419ca9b7ca",
     "Album": "SOS Deluxe: LANA",
     "Duration": "04:38",
@@ -1907,7 +1999,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+      },
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 9145,
@@ -2079,7 +2181,7 @@
     "SongID": 14138,
     "Position": 82,
     "Title": "How It Feels",
-    "Artist": "Lil Baby & Lil Durk",
+    "Artist": "Lil Baby, Lil Durk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fa79040de02a72663f24323",
     "Album": "The Voice of the Heroes",
     "Duration": "02:46",
@@ -2098,13 +2200,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      },
+      {
+        "Artist": "Lil Durk",
+        "SpotifyURL": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+      }
+    ]
   },
   {
     "SongID": 1038,
     "Position": 83,
-    "Title": "Cowgirls (feat. ERNEST)",
-    "Artist": "Morgan Wallen",
+    "Title": "Cowgirls",
+    "Artist": "Morgan Wallen, ERNEST",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c37a94d92b0a874ba2419ed7",
     "Album": "One Thing At A Time",
     "Duration": "3:01",
@@ -2123,7 +2235,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      },
+      {
+        "Artist": "ERNEST",
+        "SpotifyURL": "https://open.spotify.com/artist/4GGfAshSkqoxpZdoaHm7ky"
+      }
+    ]
   },
   {
     "SongID": 1274833156,
@@ -2228,7 +2350,7 @@
     "SongID": 1274800847,
     "Position": 88,
     "Title": "Like That",
-    "Artist": "Future, Metro Boomin & Kendrick Lamar",
+    "Artist": "Future, Metro Boomin, Kendrick Lamar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cec3fc072352b5f4f637d9fa",
     "Album": "WE DON'T TRUST YOU",
     "Duration": "04:27",
@@ -2247,7 +2369,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      },
+      {
+        "Artist": "Metro Boomin",
+        "SpotifyURL": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
+      },
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2376,8 +2512,8 @@
   {
     "SongID": 501300,
     "Position": 94,
-    "Title": "I Had Some Help (feat. Morgan Wallen)",
-    "Artist": "Post Malone",
+    "Title": "I Had Some Help (Feat. Morgan Wallen)",
+    "Artist": "Post Malone, Morgan Wallen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397306976e3eb8aad53b754eb",
     "Album": "I Had Some Help",
     "Duration": "02:58",
@@ -2396,7 +2532,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Post Malone",
+        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+      },
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      }
+    ]
   },
   {
     "SongID": 605245,
@@ -2529,8 +2675,8 @@
   {
     "SongID": 1227558,
     "Position": 100,
-    "Title": "What I Want",
-    "Artist": "Morgan Wallen & Tate McRae",
+    "Title": "What I Want (feat. Tate McRae)",
+    "Artist": "Morgan Wallen, Tate McRae",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335ea219ce47813b5e2dc3745",
     "Album": "I’m The Problem",
     "Duration": "03:04",
@@ -2549,7 +2695,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Morgan Wallen",
+        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+      },
+      {
+        "Artist": "Tate McRae",
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+      }
+    ]
   },
   {
     "SongID": 619065,
@@ -2579,8 +2735,8 @@
   {
     "SongID": 1274837602,
     "Position": 102,
-    "Title": "I’m Spent",
-    "Artist": "Drake & Loe Shimmy",
+    "Title": "I'm Spent (feat. Loe Shimmy)",
+    "Artist": "Drake, Loe Shimmy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b92879e45761d711016476df",
     "Album": "HABIBTI",
     "Duration": "2:24",
@@ -2599,13 +2755,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Loe Shimmy",
+        "SpotifyURL": "https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax"
+      }
+    ]
   },
   {
     "SongID": 1274836940,
     "Position": 103,
-    "Title": "Leave You Alone (feat. Ne-Yo)",
-    "Artist": "Jeezy",
+    "Title": "Leave You Alone",
+    "Artist": "Jeezy, Ne-Yo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343c17e4cf83437c7892db001",
     "Album": "TM:103 Hustlerz Ambition (Deluxe)",
     "Duration": "5:29",
@@ -2623,7 +2789,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jeezy",
+        "SpotifyURL": "https://open.spotify.com/artist/4yBK75WVCQXej1p04GWqxH"
+      },
+      {
+        "Artist": "Ne-Yo",
+        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj"
+      }
+    ]
   },
   {
     "SongID": 789,
@@ -2679,7 +2855,7 @@
     "SongID": 1274870062,
     "Position": 106,
     "Title": "Draw You Out",
-    "Artist": "Noah Kahan & The Hunger Games",
+    "Artist": "Noah Kahan, The Hunger Games",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382e578144e25d53f95d2b145",
     "Album": "The Hunger Games: Sunrise on the Reaping - The Album",
     "Duration": "4:15",
@@ -2698,7 +2874,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Noah Kahan",
+        "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+      },
+      {
+        "Artist": "The Hunger Games",
+        "SpotifyURL": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+      }
+    ]
   },
   {
     "SongID": 276,
@@ -2871,8 +3057,8 @@
   {
     "SongID": 1274801963,
     "Position": 113,
-    "Title": "Poetic Justice (feat. Drake)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Poetic Justice",
+    "Artist": "Kendrick Lamar, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d58e537cea05c2156792c53d",
     "Album": "good kid, m.A.A.d city (Deluxe)",
     "Duration": "5:00",
@@ -2891,7 +3077,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1274805608,
@@ -3046,8 +3242,8 @@
   {
     "SongID": 1274820272,
     "Position": 120,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
-    "Artist": "Mac Miller",
+    "Title": "Cinderella",
+    "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
     "Album": "Make Me Feel - Throwback R&B",
     "Duration": "8:00",
@@ -3073,6 +3269,10 @@
       {
         "Artist": "Mac Miller",
         "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
       }
     ]
   },
@@ -3205,7 +3405,7 @@
     "SongID": 2092,
     "Position": 126,
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
-    "Artist": "DJ Khaled",
+    "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
     "Album": "Grateful",
     "Duration": "3:24",
@@ -3230,6 +3430,14 @@
       {
         "Artist": "DJ Khaled",
         "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Bryson Tiller",
+        "SpotifyURL": "https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs"
       }
     ]
   },
@@ -3237,7 +3445,7 @@
     "SongID": 1274803627,
     "Position": 127,
     "Title": "SOMEBODY LOVES ME",
-    "Artist": "PARTYNEXTDOOR & Drake",
+    "Artist": "PARTYNEXTDOOR, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5a28a256eae6dc0424fef59",
     "Album": "$ome $exy $ongs 4 U",
     "Duration": "3:02",
@@ -3256,7 +3464,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "PARTYNEXTDOOR",
+        "SpotifyURL": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -3286,8 +3504,8 @@
   {
     "SongID": 1484,
     "Position": 129,
-    "Title": "Money Trees (feat. Jay Rock)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Money Trees",
+    "Artist": "Kendrick Lamar, Jay Rock",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732cd55246d935a8a77cb4859e",
     "Album": "good kid, m.A.A.d city",
     "Duration": "06:26",
@@ -3306,7 +3524,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Jay Rock",
+        "SpotifyURL": "https://open.spotify.com/artist/28ExwzUQsvgJooOI0X1mr3"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3360,8 +3588,8 @@
   {
     "SongID": 605285,
     "Position": 132,
-    "Title": "Love Me (feat. Drake & Future)",
-    "Artist": "Lil Wayne",
+    "Title": "Love Me",
+    "Artist": "Lil Wayne, Drake, Future",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380c64a084164867806ea617a",
     "Album": "I Am Not A Human Being II (Deluxe)",
     "Duration": "4:15",
@@ -3380,7 +3608,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Wayne",
+        "SpotifyURL": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      }
+    ]
   },
   {
     "SongID": 2950,
@@ -3435,7 +3677,7 @@
     "SongID": 1274804802,
     "Position": 135,
     "Title": "Love Galore (feat. Travis Scott)",
-    "Artist": "SZA",
+    "Artist": "SZA, Travis Scott",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27306d56b057cce5797538a16d5",
     "Album": "Ctrl",
     "Duration": "4:35",
@@ -3454,7 +3696,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+      },
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      }
+    ]
   },
   {
     "SongID": 1274848653,
@@ -3764,7 +4016,7 @@
     "SongID": 1274801018,
     "Position": 148,
     "Title": "Sold Out Dates (feat. Lil Baby)",
-    "Artist": "Gunna",
+    "Artist": "Gunna, Lil Baby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273303d8eca4b1bdbe410d1b454",
     "Album": "Sold Out Dates (feat. Lil Baby)",
     "Duration": "2:46",
@@ -3783,13 +4035,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gunna",
+        "SpotifyURL": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      }
+    ]
   },
   {
     "SongID": 1274802398,
     "Position": 149,
-    "Title": "Lollipop (feat. Static Major)",
-    "Artist": "Lil Wayne",
+    "Title": "Lollipop",
+    "Artist": "Lil Wayne, Static Major",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27333ebdffaa447ff19ce9f24bb",
     "Album": "Tha Carter III",
     "Duration": "4:59",
@@ -3808,7 +4070,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Wayne",
+        "SpotifyURL": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+      },
+      {
+        "Artist": "Static Major",
+        "SpotifyURL": "https://open.spotify.com/artist/3pbi8H08p95NUZ7m6ybxUV"
+      }
+    ]
   },
   {
     "SongID": 1274848791,
@@ -3914,7 +4186,7 @@
     "SongID": 563457,
     "Position": 154,
     "Title": "3 Headed Goat (feat. Lil Baby & Polo G)",
-    "Artist": "Lil Durk",
+    "Artist": "Lil Durk, Lil Baby, Polo G",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8558e8b0ceb521977e4c5bf",
     "Album": "Just Cause Y'all Waited 2",
     "Duration": "02:49",
@@ -3933,7 +4205,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Durk",
+        "SpotifyURL": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      },
+      {
+        "Artist": "Polo G",
+        "SpotifyURL": "https://open.spotify.com/artist/6AgTAQt8XS6jRWi4sX7w49"
+      }
+    ]
   },
   {
     "SongID": 603538,
@@ -3988,7 +4274,7 @@
   {
     "SongID": 1274802367,
     "Position": 157,
-    "Title": "Pass the Water",
+    "Title": "Pass The Water",
     "Artist": "Lil Durk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fec5f282565cc61622be8e04",
     "Album": "Just Cause Y'all Waited 2 (Deluxe)",
@@ -4014,7 +4300,7 @@
     "SongID": 1274862580,
     "Position": 158,
     "Title": "Never Hating",
-    "Artist": "Lil Baby & Young Thug",
+    "Artist": "Lil Baby, Young Thug",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731558a853459f13511820b2a2",
     "Album": "Pre Game Hype",
     "Duration": "2:40",
@@ -4033,7 +4319,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+      },
+      {
+        "Artist": "Young Thug",
+        "SpotifyURL": "https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn"
+      }
+    ]
   },
   {
     "SongID": 734,
@@ -4088,8 +4384,8 @@
   {
     "SongID": 1274804072,
     "Position": 161,
-    "Title": "Loveeeeeee Song (feat. Future)",
-    "Artist": "Rihanna",
+    "Title": "Loveeeeeee Song",
+    "Artist": "Rihanna, Future",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e6cedee56e37a9a65f2164d",
     "Album": "Unapologetic (Deluxe)",
     "Duration": "4:16",
@@ -4108,7 +4404,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      }
+    ]
   },
   {
     "SongID": 85,
@@ -4346,8 +4652,8 @@
   {
     "SongID": 1274800353,
     "Position": 171,
-    "Title": "Hold On, We're Going Home (feat. Majid Jordan)",
-    "Artist": "Drake",
+    "Title": "Hold On, We're Going Home",
+    "Artist": "Drake, Majid Jordan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adfb5909ec66db5fbb4d06c8",
     "Album": "Nothing Was The Same (Deluxe)",
     "Duration": "3:47",
@@ -4366,7 +4672,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Majid Jordan",
+        "SpotifyURL": "https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk"
+      }
+    ]
   },
   {
     "SongID": 24797,
@@ -4397,7 +4713,7 @@
     "SongID": 15011,
     "Position": 173,
     "Title": "MIA (feat. Drake)",
-    "Artist": "Bad Bunny",
+    "Artist": "Bad Bunny, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a0e097d730df5d05e0d7dea",
     "Album": "MIA (feat. Drake)",
     "Duration": "03:30",
@@ -4416,7 +4732,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1292912,
@@ -4504,8 +4830,8 @@
   {
     "SongID": 118758,
     "Position": 177,
-    "Title": "Santa, Can't You Hear Me",
-    "Artist": "Kelly Clarkson & Ariana Grande",
+    "Title": "Santa, Can’t You Hear Me",
+    "Artist": "Kelly Clarkson, Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fa667a7a53c7072fed91a17",
     "Album": "When Christmas Comes Around...",
     "Duration": "04:02",
@@ -4524,7 +4850,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kelly Clarkson",
+        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+      },
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4629,7 +4965,7 @@
     "SongID": 1227695,
     "Position": 182,
     "Title": "ME JALO",
-    "Artist": "Fuerza Regida & Grupo Frontera",
+    "Artist": "Fuerza Regida, Grupo Frontera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4cef83f06fc615fe94aeaf5",
     "Album": "MALA MÍA",
     "Duration": "03:32",
@@ -4648,7 +4984,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      },
+      {
+        "Artist": "Grupo Frontera",
+        "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
+      }
+    ]
   },
   {
     "SongID": 14199,
@@ -4679,7 +5025,7 @@
     "SongID": 1274802447,
     "Position": 184,
     "Title": "3am",
-    "Artist": "Loe Shimmy & Don Toliver",
+    "Artist": "Loe Shimmy, Don Toliver",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e37fefc6b0f832ac0e0b7f97",
     "Album": "Rockstar Junkie",
     "Duration": "02:16",
@@ -4698,13 +5044,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Loe Shimmy",
+        "SpotifyURL": "https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax"
+      },
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      }
+    ]
   },
   {
     "SongID": 555073,
     "Position": 185,
     "Title": "Get You (feat. Kali Uchis)",
-    "Artist": "Daniel Caesar",
+    "Artist": "Daniel Caesar, Kali Uchis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733138f891f3075c9c5d944037",
     "Album": "Freudian",
     "Duration": "04:38",
@@ -4723,7 +5079,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Daniel Caesar",
+        "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      },
+      {
+        "Artist": "Kali Uchis",
+        "SpotifyURL": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+      }
+    ]
   },
   {
     "SongID": 1274839364,
@@ -4852,7 +5218,7 @@
     "SongID": 1274814936,
     "Position": 191,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -4871,7 +5237,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 902,
@@ -5010,7 +5386,7 @@
     "SongID": 1136834,
     "Position": 197,
     "Title": "She Will",
-    "Artist": "Lil Wayne & Drake",
+    "Artist": "Lil Wayne, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e521b35f461062a93d1a8d1a",
     "Album": "Tha Carter IV (Explicit Version)",
     "Duration": "05:05",
@@ -5029,7 +5405,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Wayne",
+        "SpotifyURL": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1274832168,
@@ -5083,7 +5469,7 @@
     "SongID": 1274804120,
     "Position": 200,
     "Title": "Already Won (feat. Lil Durk)",
-    "Artist": "Rod Wave",
+    "Artist": "Rod Wave, Lil Durk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731234ddd76451088911b0d79f",
     "Album": "SoulFly (Deluxe Version)",
     "Duration": "03:32",
@@ -5102,6 +5488,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rod Wave",
+        "SpotifyURL": "https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z"
+      },
+      {
+        "Artist": "Lil Durk",
+        "SpotifyURL": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
+      }
+    ]
   }
 ]

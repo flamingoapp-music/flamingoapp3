@@ -373,7 +373,7 @@
     "SongID": 1274850856,
     "Position": 11,
     "Title": "BL3ANAA بالعـنه",
-    "Artist": "SASY, Rocket, VIBEY",
+    "Artist": "SASY, Rocket, VIBEY, DDG'S",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f27747cb0e24b6d1ac1920f5",
     "Album": "BL3ANAA بالعـنه",
     "Duration": "2:50",
@@ -400,7 +400,25 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "SASY",
+        "SpotifyURL": "https://open.spotify.com/artist/7Mj5jdQZDXOiRU3ujl3MFY"
+      },
+      {
+        "Artist": "Rocket",
+        "SpotifyURL": "https://open.spotify.com/artist/11ok0LW3S07Yh7OGRCRHUZ"
+      },
+      {
+        "Artist": "VIBEY",
+        "SpotifyURL": "https://open.spotify.com/artist/1YtSCBYuZNVRZogUeFlFL6"
+      },
+      {
+        "Artist": "DDG'S",
+        "SpotifyURL": "https://open.spotify.com/artist/5pTsiQIOGMiQSLlpfkLmuj"
+      }
+    ]
   },
   {
     "SongID": 1162093,
@@ -4236,7 +4254,7 @@
     "SongID": 185443,
     "Position": 123,
     "Title": "TQBL Kol",
-    "Artist": "Hussain Ghazal",
+    "Artist": "Hussain Ghazal, حسين غزال",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321b1188088192e0cb437c648",
     "Album": "TQBL Kol",
     "Duration": "4:37",
@@ -4263,7 +4281,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Hussain Ghazal",
+        "SpotifyURL": "https://open.spotify.com/artist/1dbZLkKMOFCuCouMiGfXXF"
+      },
+      {
+        "Artist": "حسين غزال",
+        "SpotifyURL": "https://open.spotify.com/artist/16CvbDXsxiP6Id7K8HKHcO"
+      }
+    ]
   },
   {
     "SongID": 1278195,
@@ -5478,7 +5506,7 @@
   {
     "SongID": 547641,
     "Position": 159,
-    "Title": "Broken Angel",
+    "Title": "Broken Angel (feat. Helena)",
     "Artist": "Arash, Helena",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734708e46223895f8c18af0d28",
     "Album": "Arash - From Persia To Japan",

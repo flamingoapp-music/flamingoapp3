@@ -77,7 +77,7 @@
   {
     "SongID": 189320,
     "Position": 4,
-    "Title": "Tänd Ett Ljus",
+    "Title": "Tänd ett ljus",
     "Artist": "Triad",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e60c24ad1a05a173534f0e5",
     "Album": "Tänd ett ljus",
@@ -102,8 +102,8 @@
   {
     "SongID": 1285293,
     "Position": 5,
-    "Title": "Julen Är Här",
-    "Artist": "Tommy Körberg & Sissel",
+    "Title": "Julen är här",
+    "Artist": "Tommy Körberg, Sissel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ce8cb6ee5fa8459c9271e0b1",
     "Album": "Svensk Julmusik",
     "Duration": "03:18",
@@ -122,7 +122,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tommy Körberg",
+        "SpotifyURL": "https://open.spotify.com/artist/6R21HSNyo7HVac8pyqY3T2"
+      },
+      {
+        "Artist": "Sissel",
+        "SpotifyURL": "https://open.spotify.com/artist/2jaOpr7Go1avixlg1lfJOb"
+      }
+    ]
   },
   {
     "SongID": 1285218,
@@ -261,7 +271,7 @@
   {
     "SongID": 1282823,
     "Position": 11,
-    "Title": "It's Beginning To Look a Lot Like Christmas",
+    "Title": "It's Beginning to Look a Lot like Christmas",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
     "Album": "Christmas (Deluxe 10th Anniversary Edition)",
@@ -584,7 +594,7 @@
   {
     "SongID": 189345,
     "Position": 23,
-    "Title": "Välkommen Hem",
+    "Title": "Välkommen hem",
     "Artist": "E.M.D.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737bfb06efd784e5443a4fa868",
     "Album": "Välkommen hem",
@@ -776,7 +786,7 @@
     "SongID": 605514,
     "Position": 30,
     "Title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "Artist": "The Pogues",
+    "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3f8a1298a361d28304377c9",
     "Album": "Fairytale of New York (feat. Kirsty MacColl) [Edit]",
     "Duration": "04:35",
@@ -795,12 +805,22 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Pogues",
+        "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+      },
+      {
+        "Artist": "Kirsty MacColl",
+        "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+      }
+    ]
   },
   {
     "SongID": 27680,
     "Position": 31,
-    "Title": "Mer Jul",
+    "Title": "Mer jul",
     "Artist": "Adolphson & Falk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fa561cd707825a79b78b1585",
     "Album": "Mer jul",
@@ -1109,7 +1129,7 @@
   {
     "SongID": 618109,
     "Position": 43,
-    "Title": "God jul (Feliz Navidad)",
+    "Title": "God jul - Feliz Navidad",
     "Artist": "Lucianoz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a025f9f7eb4c5dd05a9df5fc",
     "Album": "God jul (Feliz Navidad)",
@@ -1352,7 +1372,7 @@
     "SongID": 1274814936,
     "Position": 52,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran & Elton John",
+    "Artist": "Ed Sheeran, Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
@@ -1371,7 +1391,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+      }
+    ]
   },
   {
     "SongID": 1272666,
@@ -1510,7 +1540,7 @@
     "SongID": 1274836725,
     "Position": 58,
     "Title": "Dai Dai",
-    "Artist": "Shakira & Burna Boy",
+    "Artist": "Shakira, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
@@ -1529,7 +1559,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Shakira",
+        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+      }
+    ]
   },
   {
     "SongID": 1593,
@@ -1585,7 +1625,7 @@
     "SongID": 1280265,
     "Position": 61,
     "Title": "Mössens julafton (Hejsan hoppsan)",
-    "Artist": "Barnens favoriter, Barnmusik & Svenska barnsånger",
+    "Artist": "Barnens favoriter, Barnmusik, Svenska barnsånger",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27388c271667052584ff8cc928d",
     "Album": "Julmusik för barn",
     "Duration": "01:27",
@@ -1604,7 +1644,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Barnens favoriter",
+        "SpotifyURL": "https://open.spotify.com/artist/7uFKjNp91YjtXbNQTdNQlW"
+      },
+      {
+        "Artist": "Barnmusik",
+        "SpotifyURL": "https://open.spotify.com/artist/02qYOFsU9H00j1hfxWxCNU"
+      },
+      {
+        "Artist": "Svenska barnsånger",
+        "SpotifyURL": "https://open.spotify.com/artist/4q0YUXFZsix1A9WACG7tfj"
+      }
+    ]
   },
   {
     "SongID": 1273311,
@@ -1691,7 +1745,7 @@
     "SongID": 1274862445,
     "Position": 65,
     "Title": "Lies (feat. Lana Del Rey)",
-    "Artist": "Zach Bryan & Lana Del Rey",
+    "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
@@ -1710,7 +1764,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zach Bryan",
+        "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 1274859099,
@@ -1741,7 +1805,7 @@
     "SongID": 1274848083,
     "Position": 67,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline & rusowsky",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -1760,7 +1824,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -1898,7 +1976,7 @@
   {
     "SongID": 22929,
     "Position": 73,
-    "Title": "Here (For Christmas)",
+    "Title": "HERE (For Christmas)",
     "Artist": "Lukas Graham",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731394af02244a0a6e4c4c19c5",
     "Album": "HERE (For Christmas)",
@@ -2296,7 +2374,7 @@
     "SongID": 123842,
     "Position": 88,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
+    "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
     "Album": "The Truth About Love",
     "Duration": "04:02",
@@ -2315,7 +2393,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "P!nk",
+        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+      }
+    ]
   },
   {
     "SongID": 189426,
@@ -2429,7 +2517,7 @@
   {
     "SongID": 13346,
     "Position": 93,
-    "Title": "Dancing on My Own",
+    "Title": "Dancing On My Own",
     "Artist": "Robyn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734689597708c1b0b3dcb9ecaf",
     "Album": "Body Talk",
@@ -2454,7 +2542,7 @@
   {
     "SongID": 1274867100,
     "Position": 94,
-    "Title": "Wonderwall (Remastered)",
+    "Title": "Wonderwall - Remastered",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
     "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
@@ -2594,7 +2682,7 @@
     "SongID": 5486,
     "Position": 99,
     "Title": "Djurens vaggvisa",
-    "Artist": "Humlan Djojj & Josefine Götestam",
+    "Artist": "Humlan Djojj, Josefine Götestam",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273976c6bead0b037097e8fd858",
     "Album": "Somna med Humlan Djojj",
     "Duration": "02:20",
@@ -2613,7 +2701,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Humlan Djojj",
+        "SpotifyURL": "https://open.spotify.com/artist/73nQT8Arf05XV666SlvrVQ"
+      },
+      {
+        "Artist": "Josefine Götestam",
+        "SpotifyURL": "https://open.spotify.com/artist/42OtrLDsfIE3pD915uvaju"
+      }
+    ]
   },
   {
     "SongID": 914,
@@ -2877,7 +2975,7 @@
     "SongID": 1284108,
     "Position": 110,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "Golden (from the Netflix film KPop Demon Hunters)",
     "Duration": "03:14",
@@ -2949,7 +3047,7 @@
   {
     "SongID": 176176,
     "Position": 112,
-    "Title": "Jag Kommer",
+    "Title": "Jag kommer",
     "Artist": "Veronica Maggio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de25b67688e3520e24612209",
     "Album": "Satan i gatan (Bonus Version)",
@@ -3048,8 +3146,8 @@
   {
     "SongID": 22054,
     "Position": 116,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -3068,7 +3166,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3273,8 +3381,8 @@
   {
     "SongID": 443,
     "Position": 124,
-    "Title": "Levitating",
-    "Artist": "Dua Lipa",
+    "Title": "Levitating (feat. DaBaby)",
+    "Artist": "Dua Lipa, DaBaby",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4daf28d55fe4197ede848be",
     "Album": "Future Nostalgia",
     "Duration": "03:23",
@@ -3293,7 +3401,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+      },
+      {
+        "Artist": "DaBaby",
+        "SpotifyURL": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3332,7 +3450,7 @@
     "SongID": 1274799353,
     "Position": 126,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha & Faithless",
+    "Artist": "Bebe Rexha, Faithless",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b032b989cb6d28908bde1c6",
     "Album": "New Religion",
     "Duration": "2:54",
@@ -3351,7 +3469,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      },
+      {
+        "Artist": "Faithless",
+        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3583,7 +3711,7 @@
     "SongID": 1274826419,
     "Position": 136,
     "Title": "STORM II",
-    "Artist": "GENER8ION & Yung Lean",
+    "Artist": "GENER8ION, Yung Lean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f5a3e8908f546883d245acc8",
     "Album": "STORM",
     "Duration": "2:53",
@@ -3602,13 +3730,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GENER8ION",
+        "SpotifyURL": "https://open.spotify.com/artist/5xXSrTidFvVRJmiam2Zh1o"
+      },
+      {
+        "Artist": "Yung Lean",
+        "SpotifyURL": "https://open.spotify.com/artist/67lytN32YpUxiSeWlKfHJ3"
+      }
+    ]
   },
   {
     "SongID": 1274870062,
     "Position": 137,
     "Title": "Draw You Out",
-    "Artist": "Noah Kahan & The Hunger Games",
+    "Artist": "Noah Kahan, The Hunger Games",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382e578144e25d53f95d2b145",
     "Album": "The Hunger Games: Sunrise on the Reaping - The Album",
     "Duration": "4:15",
@@ -3627,7 +3765,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Noah Kahan",
+        "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+      },
+      {
+        "Artist": "The Hunger Games",
+        "SpotifyURL": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+      }
+    ]
   },
   {
     "SongID": 7052,
@@ -3783,7 +3931,7 @@
     "SongID": 1274848589,
     "Position": 144,
     "Title": "Tänk om",
-    "Artist": "Victor Leksell & Molly Sandén",
+    "Artist": "Victor Leksell, Molly Sandén",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27309f40dc8396da4d379bad6a6",
     "Album": "Tänk om",
     "Duration": "2:50",
@@ -3802,7 +3950,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Victor Leksell",
+        "SpotifyURL": "https://open.spotify.com/artist/6RJXSfbIkEMoCJ8GAg2dVO"
+      },
+      {
+        "Artist": "Molly Sandén",
+        "SpotifyURL": "https://open.spotify.com/artist/0NRMzT05nsc8mTm4iUvuHY"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3967,7 +4125,7 @@
   {
     "SongID": 1274800217,
     "Position": 151,
-    "Title": "Money For Nothing (Remastered 1996)",
+    "Title": "Money For Nothing - Remastered 1996",
     "Artist": "Dire Straits",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358c4e9c84ece7d31f51636f3",
     "Album": "Brothers In Arms (Remastered 1996)",
@@ -3992,8 +4150,8 @@
   {
     "SongID": 108652,
     "Position": 152,
-    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
-    "Artist": "Justin Bieber",
+    "Title": "Beauty And A Beat",
+    "Artist": "Justin Bieber, Nicki Minaj",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
@@ -4012,13 +4170,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+      }
+    ]
   },
   {
     "SongID": 1249892,
     "Position": 153,
     "Title": "Raindance",
-    "Artist": "Dave & Tems",
+    "Artist": "Dave, Tems",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0ea9dc7335465a3f346a21f",
     "Album": "Été 2026 : Afrobeats",
     "Duration": "3:39",
@@ -4037,7 +4205,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      },
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      }
+    ]
   },
   {
     "SongID": 1239705,
@@ -4318,7 +4496,7 @@
     "SongID": 1274864701,
     "Position": 164,
     "Title": "Marbella",
-    "Artist": "RB & Nummeruno",
+    "Artist": "RB, Nummeruno",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a8e271fc73bca4131e48adc",
     "Album": "Marbella",
     "Duration": "3:17",
@@ -4337,7 +4515,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RB",
+        "SpotifyURL": "https://open.spotify.com/artist/1eKXAhxFdb1maqTQE8za3D"
+      },
+      {
+        "Artist": "Nummeruno",
+        "SpotifyURL": "https://open.spotify.com/artist/3fqyGN8369e3uhq4TjsSiJ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4401,7 +4589,7 @@
   {
     "SongID": 46863,
     "Position": 167,
-    "Title": "Välkommen In",
+    "Title": "Välkommen in",
     "Artist": "Veronica Maggio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de25b67688e3520e24612209",
     "Album": "Satan i gatan (Bonus Version)",
@@ -4543,8 +4731,8 @@
   {
     "SongID": 118758,
     "Position": 172,
-    "Title": "Santa, Can't You Hear Me",
-    "Artist": "Kelly Clarkson & Ariana Grande",
+    "Title": "Santa, Can’t You Hear Me",
+    "Artist": "Kelly Clarkson, Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fa667a7a53c7072fed91a17",
     "Album": "When Christmas Comes Around...",
     "Duration": "04:02",
@@ -4563,7 +4751,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kelly Clarkson",
+        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+      },
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4685,7 +4883,7 @@
   {
     "SongID": 1273577,
     "Position": 177,
-    "Title": "Santa Claus Is Coming To Town",
+    "Title": "Santa Claus Is Coming to Town",
     "Artist": "Michael Bublé",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27395517befb15ad5d63af701ab",
     "Album": "Christmas",
@@ -4761,7 +4959,7 @@
     "SongID": 189590,
     "Position": 180,
     "Title": "HAYATI",
-    "Artist": "Haval & Manny Flaco",
+    "Artist": "HAVAL, Manny Flaco",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27314479a702cace31ad9fb29fc",
     "Album": "HAYATI",
     "Duration": "03:16",
@@ -4780,7 +4978,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HAVAL",
+        "SpotifyURL": "https://open.spotify.com/artist/4XW87HXcsYTkdK7IhSy2Kt"
+      },
+      {
+        "Artist": "Manny Flaco",
+        "SpotifyURL": "https://open.spotify.com/artist/2vduakOON9BipyWkPSBo4S"
+      }
+    ]
   },
   {
     "SongID": 1509,
@@ -4885,8 +5093,8 @@
   {
     "SongID": 1144,
     "Position": 185,
-    "Title": "Just Dance (feat. Colby O'Donis)",
-    "Artist": "Lady Gaga",
+    "Title": "Just Dance",
+    "Artist": "Lady Gaga, Colby O'Donis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
     "Album": "The Fame",
     "Duration": "4:01",
@@ -4905,7 +5113,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Colby O'Donis",
+        "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
+      }
+    ]
   },
   {
     "SongID": 475,
@@ -4985,8 +5203,8 @@
   {
     "SongID": 200,
     "Position": 189,
-    "Title": "Flashing Lights (feat. Dwele)",
-    "Artist": "Kanye West",
+    "Title": "Flashing Lights",
+    "Artist": "Kanye West, Dwele",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
     "Album": "Graduation",
     "Duration": "3:57",
@@ -5005,7 +5223,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      },
+      {
+        "Artist": "Dwele",
+        "SpotifyURL": "https://open.spotify.com/artist/7u6LfVyYpEzMpHLL7jTyvU"
+      }
+    ]
   },
   {
     "SongID": 189323,
@@ -5036,7 +5264,7 @@
     "SongID": 1274848588,
     "Position": 191,
     "Title": "Happiness Is So Sad",
-    "Artist": "Swedish House Mafia & Lykke Li",
+    "Artist": "Swedish House Mafia, Lykke Li",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d62c835cd50b418a53a45c68",
     "Album": "Happiness Is So Sad",
     "Duration": "3:52",
@@ -5055,13 +5283,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Swedish House Mafia",
+        "SpotifyURL": "https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs"
+      },
+      {
+        "Artist": "Lykke Li",
+        "SpotifyURL": "https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in"
+      }
+    ]
   },
   {
     "SongID": 1274831286,
     "Position": 192,
     "Title": "Vila med mig",
-    "Artist": "Humlan Djojj & Josefine Götestam",
+    "Artist": "Humlan Djojj, Josefine Götestam",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733c2941cc5b200a0b17f9c6de",
     "Album": "Sov med Humlan Djojj",
     "Duration": "2:18",
@@ -5080,7 +5318,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Humlan Djojj",
+        "SpotifyURL": "https://open.spotify.com/artist/73nQT8Arf05XV666SlvrVQ"
+      },
+      {
+        "Artist": "Josefine Götestam",
+        "SpotifyURL": "https://open.spotify.com/artist/42OtrLDsfIE3pD915uvaju"
+      }
+    ]
   },
   {
     "SongID": 106890,
@@ -5110,8 +5358,8 @@
   {
     "SongID": 3043,
     "Position": 194,
-    "Title": "Deck the Hall",
-    "Artist": "Nat \"King\" Cole",
+    "Title": "Deck The Hall",
+    "Artist": "Nat King Cole",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
     "Album": "The Christmas Song (Expanded Edition)",
     "Duration": "01:08",
@@ -5130,7 +5378,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Nat King Cole",
+        "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+      }
+    ]
   },
   {
     "SongID": 108662,
@@ -5210,7 +5464,7 @@
   {
     "SongID": 3083,
     "Position": 198,
-    "Title": "Born to Die",
+    "Title": "Born To Die",
     "Artist": "Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
     "Album": "Born To Die – Paradise Edition (Special Version)",
