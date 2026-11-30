@@ -167,7 +167,16 @@ document.addEventListener("DOMContentLoaded", function () {
             if (id && better(byID.get(id))) byID.set(id, row);
             if (key && better(byName.get(key))) byName.set(key, row);
         }
-        return { byID, byName };
+        const byInitial = new Map();
+        for (const [key, row] of byName) {
+            if (!artistURL(row)) continue;
+            const name = String(row.Artist || row.Name || '').trim();
+            const initial = key[0];
+            if (!byInitial.has(initial)) byInitial.set(initial, []);
+            byInitial.get(initial).push({ row, name, key });
+        }
+        for (const group of byInitial.values()) group.sort((a,b) => b.name.length - a.name.length);
+        return { byID, byName, byInitial };
     }
 
     // Match known artist names before splitting punctuation. This preserves
@@ -178,25 +187,36 @@ document.addEventListener("DOMContentLoaded", function () {
         const ids = normalizeArtistIDs(rawIDs);
         const byID = index.byID, byName = index.byName;
         const norm = artistKey;
-        const isSep = (part) => /^(?:\s|,|&|\+|\/|\b(?:feat\.?|ft\.?|featuring|with|and|x)\b)+$/i.test(part);
-        const candidates = [...byName.values()]
-            .filter(a => artistURL(a))
-            .map(a => ({ row:a, name:String(a.Artist || a.Name || '').trim() }))
-            .filter(a => a.name)
-            .sort((a,b) => b.name.length - a.name.length);
-
+        if (Array.isArray(structuredLinks) && structuredLinks.length) {
+            const credits = structuredLinks.map(credit => ({
+                name: String(credit?.Artist || credit?.Name || credit?.name || '').trim(),
+                rawName: String(credit?.CreditName || credit?.Artist || credit?.Name || credit?.name || '').trim(),
+                url: artistURL(credit)
+            }));
+            if (credits.every(credit => credit.name && credit.rawName)) {
+                const tokens = credits.map(credit => norm(credit.rawName));
+                const pattern = tokens.join('(?:featuring|feat|ft|with|and|vs|x)?');
+                if (tokens.every(Boolean) && new RegExp(`^${pattern}$`, 'u').test(norm(text))) {
+                    return credits.map(credit => ({
+                        name: credit.name,
+                        url: credit.url || artistURL(byName.get(norm(credit.name)))
+                    }));
+                }
+            }
+        }
         function matchesAt(pos) {
             const rest = text.slice(pos);
             const matches = [];
+            const chars = Array.from(rest);
+            const candidates = index.byInitial.get(norm(rest)[0]) || [];
             for (const item of candidates) {
                 // A punctuation-insensitive comparison of a bounded prefix,
                 // while allowing spacing and accents to differ.
-                const chars = Array.from(rest);
                 const min = Math.max(1, item.name.length - 4);
                 const max = Math.min(chars.length, item.name.length + 8);
                 for (let len=min; len<=max; len++) {
                     const part = chars.slice(0,len).join('');
-                    if (norm(part) !== norm(item.name)) continue;
+                    if (norm(part) !== item.key) continue;
                     const next = rest.slice(part.length);
                     if (next && !/^[\s,&+\/]/.test(next)
                         && !/^X(?=[A-ZÀ-ÖØ-Þ])/u.test(next)
@@ -380,7 +400,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     CoverImage:
                         entry.CoverImage ||
                         ts.CoverImage ||
-                        "images/default_cover.jpg",
+                        "images/backgroundlogo.png",
                     SpotifyURL:
                         entry.Spotify_URL ||
                         entry.SpotifyURL ||
@@ -467,7 +487,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 document.createElement("img");
             img.src =
                 song.CoverImage ||
-                "images/default_cover.jpg";
+                "images/backgroundlogo.png";
             img.alt =
                 `${song.Title} Cover`;
 
@@ -475,7 +495,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "error",
                 () => {
                     img.src =
-                        "images/default_cover.jpg";
+                        "images/backgroundlogo.png";
                 },
                 { once: true }
             );

@@ -1005,7 +1005,20 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Miranda Lambert",
+        "CreditName": "Miranda Lambert",
+        "SpotifyURL": "https://open.spotify.com/artist/66lH4jAE7pqPlOlzUKbwA0"
+      },
+      {
+        "Artist": "Ella Langley",
+        "CreditName": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+      }
+    ],
+    "ISRC": "USUG12604865"
   },
   {
     "SongID": 1274848075,
@@ -2157,7 +2170,15 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Miley Cyrus",
+        "CreditName": "Miley",
+        "SpotifyURL": "https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6"
+      }
+    ],
+    "ISRC": "USAT22604406"
   },
   {
     "SongID": 1274849516,
@@ -2232,27 +2253,41 @@
     "PlatformCode": "billboard"
   },
   {
-    "SongID": null,
+    "SongID": 1274869966,
     "Position": 94,
     "Title": "BA",
     "Artist": "Quavo&Future",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739123c8e39e04e529d2013df9",
+    "Album": "QRÖMELIFE",
+    "Duration": "2:29",
+    "Popularity": 74,
+    "ReleaseDate": "2026-10-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4dcIixtgEW2bs2RapmQlQ3",
     "Platform": "billboard",
     "CountryName": "United States",
     "CountryCode": "us",
     "ChartDate": "2026-10-13",
     "WeekFolder": "2026-W42",
-    "SongIDSource": "not_found",
+    "SongIDSource": "master_verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "SpotifyTrackID": "4dcIixtgEW2bs2RapmQlQ3",
+    "ArtistLinks": [
+      {
+        "Artist": "Quavo",
+        "CreditName": "Quavo",
+        "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+      },
+      {
+        "Artist": "Future",
+        "CreditName": "Future",
+        "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+      }
+    ],
+    "ISRC": "USUG12600020"
   },
   {
     "SongID": 800105,
