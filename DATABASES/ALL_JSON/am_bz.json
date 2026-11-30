@@ -547,28 +547,35 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274861384,
     "Position": 23,
     "Title": "Suzuki",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380028ec6e7fb8f21fb3ba153",
+    "Album": "Suzuki (from GTAVI: The Album)",
+    "Duration": "1:51",
+    "Popularity": 94,
+    "ReleaseDate": "2026-10-08",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
+    "Spotify_URL": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
     "Platform": "apple_music",
     "CountryName": "Belize",
     "CountryCode": "bz",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+17",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "CoverSourceURL": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      }
+    ]
   },
   {
     "SongID": 15011,
@@ -675,7 +682,7 @@
     "Position": 28,
     "Title": "DÁKITI",
     "Artist": "Bad Bunny & JHAYCO",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334c8199b0b3b3fb42b8a98a8",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005ee342f4eef2cc6e8436ab",
     "Album": "EL ÚLTIMO TOUR DEL MUNDO",
     "Duration": "03:25",
     "Popularity": 80,
@@ -693,7 +700,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "CoverSourceURL": "https://open.spotify.com/track/4MzXwWMhyBbmu6hOcLVD49",
+    "ArtistLinks": [
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "JHAYCO",
+        "SpotifyURL": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
+      }
+    ]
   },
   {
     "SongID": 1274863166,
