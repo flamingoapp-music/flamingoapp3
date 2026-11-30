@@ -337,7 +337,7 @@
     "PlatformCode": "youtube"
   },
   {
-    "SongID": null,
+    "SongID": 123842,
     "Position": 14,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
     "Artist": "P!nk",
@@ -355,12 +355,11 @@
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
     "Streams": 4914,
-    "SongIDSource": "not_found",
+    "SongIDSource": "youtube_verified_local_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "youtube",
-    "TemporarySongID": "spotify:1mKXFLRA179hdOWQBwUk9e",
     "SpotifyTrackID": "1mKXFLRA179hdOWQBwUk9e"
   },
   {
@@ -368,13 +367,13 @@
     "Position": 15,
     "Title": "Favourite Colours",
     "Artist": "InDuna",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f03f324831742b65669f9f9",
+    "Album": "Favourite Colours",
+    "Duration": "3:06",
+    "Popularity": 31,
+    "ReleaseDate": "2026-09-25",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3WhU6Yfis4c5l9qcfBj7Lh",
     "Platform": "youtube",
     "CountryName": "New Zealand",
     "CountryCode": "nz",
@@ -386,7 +385,16 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "InDuna",
+        "SpotifyURL": "https://open.spotify.com/artist/0qwlATpxJXDhf74iqTkUn3"
+      }
+    ],
+    "TemporarySongID": "spotify:3WhU6Yfis4c5l9qcfBj7Lh",
+    "SpotifyTrackID": "3WhU6Yfis4c5l9qcfBj7Lh",
+    "ISRC": "NZRI12600365"
   },
   {
     "SongID": 27,
