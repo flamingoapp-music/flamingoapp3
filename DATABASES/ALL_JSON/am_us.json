@@ -600,28 +600,40 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274863166,
     "Position": 25,
     "Title": "Solar Eclipse",
     "Artist": "Drake & Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732685b70af798b4f272c00d8a",
+    "Album": "HABIBTI (FOMO)",
+    "Duration": "3:38",
+    "Popularity": 86,
+    "ReleaseDate": "2026-10-02",
+    "Genre": "rap",
+    "Spotify_URL": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
     "Platform": "apple_music",
     "CountryName": "United States",
     "CountryCode": "us",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "CoverSourceURL": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      }
+    ],
+    "AppleMusicReferenceURL": "https://music.apple.com/us/song/6818209989"
   },
   {
     "SongID": 1274845596,
@@ -903,13 +915,13 @@
     "Position": 37,
     "Title": "Please Come Home for Christmas",
     "Artist": "Eagles",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
+    "Album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
+    "Duration": "2:57",
+    "Popularity": 83,
+    "ReleaseDate": "1978-11-27",
+    "Genre": "classic rock, yacht rock, soft rock",
+    "Spotify_URL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
     "Platform": "apple_music",
     "CountryName": "United States",
     "CountryCode": "us",
@@ -920,7 +932,14 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+    "ArtistLinks": [
+      {
+        "Artist": "Eagles",
+        "SpotifyURL": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
+      }
+    ]
   },
   {
     "SongID": 13239,
@@ -1572,13 +1591,13 @@
     "Position": 64,
     "Title": "OUT OF MY MIND",
     "Artist": "Kanye West",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b34b17e7c2d6c517fa003fdf",
+    "Album": "OUT OF MY MIND",
+    "Duration": "1:46",
+    "Popularity": 73,
+    "ReleaseDate": "2026-11-27",
+    "Genre": "rap",
+    "Spotify_URL": "https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB",
     "Platform": "apple_music",
     "CountryName": "United States",
     "CountryCode": "us",
@@ -1589,7 +1608,14 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "CoverSourceURL": "https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      }
+    ]
   },
   {
     "SongID": 304,
@@ -1895,13 +1921,13 @@
     "Position": 77,
     "Title": "Last Christmas",
     "Artist": "Wham!",
-    "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/8c/a0/378ca010-e348-da02-946d-c6a089318ed0/196872430462.jpg/1200x630wp-60.jpg",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+    "Album": "LAST CHRISTMAS",
+    "Duration": "4:22",
+    "Popularity": 94,
+    "ReleaseDate": "1984-11-29",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
     "Platform": "apple_music",
     "CountryName": "United States",
     "CountryCode": "us",
@@ -1913,7 +1939,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://music.apple.com/us/album/last-christmas-single/1775741745"
+    "CoverSourceURL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "ArtistLinks": [
+      {
+        "Artist": "Wham!",
+        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+      }
+    ]
   },
   {
     "SongID": 461,
