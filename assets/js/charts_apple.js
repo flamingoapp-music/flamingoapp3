@@ -36,6 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const batchSize = 25;
     let isLoading = false;
     let loadVersion = 0;
+    let metadataRequest;
 
     // ============================================================
     // HELPERS
@@ -80,9 +81,9 @@ document.addEventListener("DOMContentLoaded", function () {
         return String(value).trim();
     }
 
-    async function fetchJSON(url) {
+    async function fetchJSON(url, cache = "no-store") {
         const response = await fetch(url, {
-            cache: "no-store"
+            cache
         });
 
         if (!response.ok) {
@@ -237,20 +238,18 @@ document.addEventListener("DOMContentLoaded", function () {
             // LOAD JSON FILES
             // ====================================================
 
-            const [
-                data,
-                siData,
-                tsData,
-                spData,
-                artistFeatures
-            ] = await Promise.all([
+            metadataRequest ??= Promise.all([
+                fetchJSON(si, "no-cache"),
+                fetchJSON(ts, "no-cache"),
+                fetchJSON(sp, "no-cache"),
+                fetchJSON("DATABASES/ALL_JSON/ARTIST_FEATURES.json", "no-cache")
+            ]).catch(error => {
+                metadataRequest = undefined;
+                throw error;
+            });
+            const [data, [siData, tsData, spData, artistFeatures]] = await Promise.all([
                 fetchJSON(dataFile),
-                fetchJSON(si),
-                fetchJSON(ts),
-                fetchJSON(sp),
-                fetchJSON(
-                    "DATABASES/ALL_JSON/ARTIST_FEATURES.json"
-                )
+                metadataRequest
             ]);
 
             if (currentVersion !== loadVersion) {

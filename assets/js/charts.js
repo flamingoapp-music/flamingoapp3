@@ -36,6 +36,8 @@ document.addEventListener("DOMContentLoaded", function () {
 	const batchSize = 25;
 
 	let isLoading = false;
+	let loadVersion = 0;
+	let metadataRequest;
 
 
 	// ============================================================
@@ -155,7 +157,19 @@ document.addEventListener("DOMContentLoaded", function () {
 	// LOAD COUNTRY
 	// ============================================================
 
+	async function fetchJSON(url, cache = "no-cache") {
+		const response = await fetch(url, { cache });
+		if (!response.ok) throw new Error("Could not load " + url + ": HTTP " + response.status);
+		return response.json();
+	}
+
 	function loadCountryData(countryCode) {
+		const currentVersion = ++loadVersion;
+		allSongs = [];
+		visibleCount = 0;
+		isLoading = false;
+		const list = document.getElementById("songList");
+		if (list) list.textContent = "Loading Spotify Weekly...";
 
 		const dataFile =
 			`${platformOptions[selectedPlatform]}${countryCode}.json`;
@@ -214,55 +228,21 @@ document.addEventListener("DOMContentLoaded", function () {
 		// LOAD JSON FILES
 		// --------------------------------------------------------
 
-		const fetches = [
+		const chartRequest = fetchJSON(dataFile, "no-store");
+		metadataRequest ??= Promise.all([
+			fetchJSON(si),
+			fetchJSON(ts),
+			fetchJSON(sp),
+			fetchJSON("DATABASES/ALL_JSON/ARTIST_FEATURES.json")
+		]).catch(error => {
+			metadataRequest = undefined;
+			throw error;
+		});
 
-			fetch(dataFile, {
-				cache: "no-store"
-			}).then(r => {
+		Promise.all([chartRequest, metadataRequest])
 
-				if (!r.ok) {
-					throw new Error(
-						`Could not load ${dataFile}: HTTP ${r.status}`
-					);
-				}
-
-				return r.json();
-			}),
-
-
-			fetch(si, {
-				cache: "no-store"
-			}).then(r => r.json()),
-
-
-			fetch(ts, {
-				cache: "no-store"
-			}).then(r => r.json()),
-
-
-			fetch(sp, {
-				cache: "no-store"
-			}).then(r => r.json()),
-
-
-			fetch(
-				"DATABASES/ALL_JSON/ARTIST_FEATURES.json",
-				{
-					cache: "no-store"
-				}
-			).then(r => r.json())
-		];
-
-
-		Promise.all(fetches)
-
-			.then(([
-				data,
-				siData,
-				tsData,
-				spData,
-				artistFeatures
-			]) => {
+			.then(([data, [siData, tsData, spData, artistFeatures]]) => {
+				if (currentVersion !== loadVersion) return;
 
 
 				// =================================================
@@ -566,6 +546,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 			.catch(err => {
+				if (currentVersion !== loadVersion) return;
+				if (list) list.textContent = "Could not load Spotify Weekly.";
 
 				console.error(
 					"[SPOTIFY WEEKLY ERROR]",
@@ -592,7 +574,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 		isLoading = true;
-
+		const currentVersion = loadVersion;
 
 		const nextBatch =
 			allSongs.slice(
@@ -615,12 +597,14 @@ document.addEventListener("DOMContentLoaded", function () {
 			const song of nextBatch
 		) {
 
+			if (currentVersion !== loadVersion) return;
 			appendSong(song);
 
 			await delay(5);
 		}
 
 
+		if (currentVersion !== loadVersion) return;
 		visibleCount +=
 			nextBatch.length;
 

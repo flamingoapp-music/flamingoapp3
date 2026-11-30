@@ -13,6 +13,15 @@
 
 	const _cache = new Map();
 
+	function safeExternalURL(value) {
+		try {
+			const url = new URL(value);
+			return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+		} catch {
+			return null;
+		}
+	}
+
 	function normalizeText(value) {
 		return String(value ?? "")
 			.normalize("NFD")
@@ -38,28 +47,18 @@
 	async function getJSON(url) {
 		if (_cache.has(url)) return _cache.get(url);
 
-		const bust = "cb=" + Date.now();
-		const urlWithBust = url + (url.includes("?") ? "&" : "?") + bust;
-
 		const p = (async () => {
 			try {
-				const res = await fetch(urlWithBust, {
-					cache: "no-store",
-					headers: {
-						"Cache-Control": "no-cache, no-store, must-revalidate",
-						"Pragma": "no-cache",
-						"Expires": "0",
-					},
-				});
+				const res = await fetch(url, { cache: "no-cache" });
 
 				if (!res.ok) {
-					console.warn(`[getJSON] ${urlWithBust} -> ${res.status}`);
+					console.warn(`[getJSON] ${url} -> ${res.status}`);
 					return [];
 				}
 
 				return await res.json();
 			} catch (err) {
-				console.error(`[getJSON] error para ${urlWithBust}:`, err);
+				console.error(`[getJSON] error para ${url}:`, err);
 				return [];
 			}
 		})();
@@ -355,9 +354,9 @@
 			img.decoding = "async";
 			img.onerror = () => { img.src = DEFAULT_COVER; };
 
-			if (song.spotifyURL) {
+			if (safeExternalURL(song.spotifyURL)) {
 				img.style.cursor = "pointer";
-				img.addEventListener("click", () => window.open(song.spotifyURL, "_blank"));
+				img.addEventListener("click", () => window.open(safeExternalURL(song.spotifyURL), "_blank", "noopener,noreferrer"));
 			}
 
 			const rank = document.createElement("div");
@@ -373,9 +372,10 @@
 
 			if (Array.isArray(song.artists) && song.artists.length > 0) {
 				song.artists.forEach((a, i) => {
-					const node = a.url
+					const url = safeExternalURL(a.url);
+					const node = url
 						? Object.assign(document.createElement("a"), {
-							href: a.url,
+							href: url,
 							target: "_blank",
 							rel: "noopener noreferrer",
 							textContent: a.name,
@@ -488,9 +488,9 @@
 			img.decoding = "async";
 			img.onerror = () => { img.src = DEFAULT_COVER; };
 
-			if (a.url) {
+			if (safeExternalURL(a.url)) {
 				img.style.cursor = "pointer";
-				img.addEventListener("click", () => window.open(a.url, "_blank"));
+				img.addEventListener("click", () => window.open(safeExternalURL(a.url), "_blank", "noopener,noreferrer"));
 			}
 
 			const rank = document.createElement("div");
@@ -570,8 +570,8 @@
 
 		const chartGroups = {
 			spotify:         [["us", "gb", "es", "mx", "kr"]],
-			apple_music:     [["us", "uk", "gb", "es", "mx", "kr"]],
-			youtubeInsights: [["us", "uk", "gb", "es", "mx", "kr"]],
+			apple_music:     [["us", "uk", "es", "mx", "kr"]],
+			youtubeInsights: [["us", "es", "mx", "kr"]],
 			billboard:       [["hot100", "global200"]],
 		};
 
@@ -600,8 +600,8 @@
 			if (platform === "billboard") {
 				if (code === "hot100") {
 					return [
-						"billboard_us.json",
 						"billboard_hot100.json",
+						"billboard_us.json",
 						"billboard_hot_100.json",
 						"billboard_hot-100.json",
 						"BILLBOARD_HOT100.json",
@@ -611,8 +611,8 @@
 
 				if (code === "global200") {
 					return [
-						"billboard_global.json",
 						"billboard_global200.json",
+						"billboard_global.json",
 						"billboard_global_200.json",
 						"billboard_global-200.json",
 						"BILLBOARD_GLOBAL200.json",
@@ -636,7 +636,7 @@
 
 			names.forEach((name, i) => {
 				const feature = getArtistFeatureByName(name);
-				const url = feature?.SpotifyURL || null;
+				const url = safeExternalURL(feature?.SpotifyURL);
 
 				const node = url
 					? Object.assign(document.createElement("a"), {
@@ -671,9 +671,9 @@
 			img.decoding = "async";
 			img.onerror = () => { img.src = DEFAULT_COVER; };
 
-			if (top.SpotifyURL) {
+			if (safeExternalURL(top.SpotifyURL)) {
 				img.style.cursor = "pointer";
-				img.addEventListener("click", () => window.open(top.SpotifyURL, "_blank"));
+				img.addEventListener("click", () => window.open(safeExternalURL(top.SpotifyURL), "_blank", "noopener,noreferrer"));
 			}
 
 			const rank = document.createElement("div");
@@ -704,11 +704,16 @@
 			for (const row of top5.slice(1, 5)) {
 				const button = document.createElement("button");
 				button.className = "stream-button-green";
-				button.innerHTML = `<strong>${row.Position}.</strong> <span style="color:#000000">${row.Title}</span>`;
+				const rank = document.createElement("strong");
+				rank.textContent = String(row.Position) + ".";
+				const title = document.createElement("span");
+				title.style.color = "#000000";
+				title.textContent = row.Title;
+				button.append(rank, " ", title);
 
-				if (row.SpotifyURL) {
+				if (safeExternalURL(row.SpotifyURL)) {
 					button.style.cursor = "pointer";
-					button.addEventListener("click", () => window.open(row.SpotifyURL, "_blank"));
+					button.addEventListener("click", () => window.open(safeExternalURL(row.SpotifyURL), "_blank", "noopener,noreferrer"));
 				}
 
 				buttonList.appendChild(button);

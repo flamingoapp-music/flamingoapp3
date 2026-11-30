@@ -37,9 +37,11 @@ document.addEventListener("DOMContentLoaded", function () {
 		});
 	}
 
+	let loadVersion = 0;
 	loadTopData(chartType);
 
 	function loadTopData(topType) {
+		const currentVersion = ++loadVersion;
 		const dataFile = `${platformOptions[selectedPlatform]}${topType}.json`;
 
 		document.getElementById("listName").textContent =
@@ -56,6 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 		Promise.all(fetches)
 			.then(([data, siData, tsData, spData, artistFeatures]) => {
+				if (currentVersion !== loadVersion) return;
 				const spMap = Object.fromEntries((Array.isArray(spData) ? spData : []).map(d => [d.SongID, d.Spotify_URL]));
 				const siMap = Object.fromEntries((Array.isArray(siData) ? siData : []).map(d => [d.SongID, d]));
 				const tsMap = Object.fromEntries((Array.isArray(tsData) ? tsData : []).map(d => [d.SongID, d]));
@@ -65,8 +68,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
 				const merged = (Array.isArray(data) ? data : []).map(entry => {
 					const id = entry.SongID;
+					const songInfo = siMap[id] || {};
 
-					const artistIDs = (siMap[id]?.ArtistID || "")
+					const artistIDs = String(songInfo.ArtistID ?? "")
 						.split(",")
 						.map(x => x.trim())
 						.filter(Boolean);
@@ -93,7 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {
 						SongID: id,
 						Position: entry.Position,
 						Title: siMap[id]?.Title || "Unknown Title",
-						ArtistNames: artistLinks,
+						ArtistNames: artistLinks.length ? artistLinks : [{ name: songInfo.Artist || entry.Artist || "Unknown Artist", url: null }],
 						CoverImage: finalCover,
 						SpotifyURL: spMap[id] || null
 					};
@@ -102,6 +106,7 @@ document.addEventListener("DOMContentLoaded", function () {
 				updateSongListUI(merged.sort((a, b) => a.Position - b.Position).slice(0, 100));
 			})
 			.catch(err => {
+				if (currentVersion !== loadVersion) return;
 				console.error("Error loading top data:", err);
 				document.getElementById("songList").innerHTML = `<li>Error loading top data.</li>`;
 			});
