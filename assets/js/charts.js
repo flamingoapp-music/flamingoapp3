@@ -113,8 +113,8 @@ document.addEventListener("DOMContentLoaded", function () {
 			const visible = artistKey(text);
 			if (parts.length && artistKey(parts.map(x => x.name).join('')) === visible) {
 				return parts.map(p => {
-					const row = byID[p.id] || lookup(p.name);
-					return {name: p.name, url: validArtistURL(row) || (/^https:\/\/open\.spotify\.com\/artist\//.test(p.url) ? p.url : null)};
+					const row = p.id ? byID[p.id] : null;
+					return {name: p.name, url: validArtistURL(row) || validArtistURL({SpotifyURL: p.url})};
 				});
 			}
 		}
@@ -133,16 +133,16 @@ document.addEventListener("DOMContentLoaded", function () {
 			for (const name of known) {
 				if (normalizeText(remaining.slice(0, name.length)) !== normalizeText(name)) continue;
 				const tail = remaining.slice(name.length);
-				if (tail && !/^(?:\s*,\s*|\s+&\s+|\s+and\s+|\s+feat\.?\s+|\s+ft\.?\s+)/i.test(tail)) continue;
+				if (tail && !/^(?:\s*,\s*|\s+feat\.?\s+|\s+ft\.?\s+)/i.test(tail)) continue;
 				match = {name: remaining.slice(0,name.length), tail};
 				break;
 			}
 			if (match) {
 				names.push(match.name);
-				remaining = match.tail.replace(/^(?:\s*,\s*|\s+&\s+|\s+and\s+|\s+feat\.?\s+|\s+ft\.?\s+)/i, '').trim();
+				remaining = match.tail.replace(/^(?:\s*,\s*|\s+feat\.?\s+|\s+ft\.?\s+)/i, '').trim();
 				continue;
 			}
-			const separator = remaining.match(/\s*,\s*|\s+&\s+|\s+and\s+/i);
+			const separator = remaining.match(/\s*,\s*/i);
 			if (!separator) {names.push(remaining); break;}
 			const part = remaining.slice(0,separator.index).trim();
 			if (part) names.push(part);
@@ -344,8 +344,10 @@ document.addEventListener("DOMContentLoaded", function () {
 					if (id) artistMapByID[id] = artist;
 					const name = firstNonEmpty(artist.Artist, artist.Name);
 					const key = artistKey(name);
-					if (key && (!artistMapByName[key] || (!validArtistURL(artistMapByName[key]) && validArtistURL(artist)))) {
+					if (key && !(key in artistMapByName)) {
 						artistMapByName[key] = artist;
+					} else if (key && artistMapByName[key]?.ArtistID !== artist.ArtistID) {
+						artistMapByName[key] = null;
 					}
 				}
 				// A verified alias; never treat unrelated lookalike names as aliases.
