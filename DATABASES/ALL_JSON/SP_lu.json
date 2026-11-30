@@ -9,7 +9,7 @@
     "Duration": "3:03",
     "Popularity": 83,
     "ReleaseDate": "2023-11-03",
-    "Genre": "k-pop",
+    "Genre": "k-pop, pop rap, trap",
     "Spotify_URL": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -70,14 +70,14 @@
   {
     "SongID": 605174,
     "Position": 3,
-    "Title": "3D (feat. Jack Harlow)",
+    "Title": "3D",
     "Artist": "Jung Kook, Jack Harlow",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399583bb32b47e87d55c6064b",
     "Album": "3D : The Remixes",
     "Duration": "3:21",
     "Popularity": 77,
     "ReleaseDate": "2023-10-02",
-    "Genre": "k-pop",
+    "Genre": "k-pop, english, hip hop, pop rap, rap",
     "Spotify_URL": "https://open.spotify.com/track/01qFKNWq73UfEslI0GvumE",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -132,34 +132,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 3433,
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "ArtistID": 94948,
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "ArtistID": 41,
-        "Artist": "SZA",
-        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-      },
-      {
-        "ArtistID": 101085,
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      },
-      {
-        "ArtistID": 69880,
-        "Artist": "King Gizzard & The Lizard Wizard",
-        "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1281434,
@@ -223,19 +196,11 @@
     "TotalStreams": 1034014,
     "KworbLink": "https://kworb.net/spotify/track/2FRnf9qhLbvw8fu4IBXx78.html",
     "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274857696,
@@ -304,7 +269,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870646,
     "Position": 9,
     "Title": "365",
     "Artist": "Sampagne",
@@ -330,20 +295,11 @@
     "TotalStreams": 8366,
     "KworbLink": "https://kworb.net/spotify/track/2puYoLAcArVFbFUceFYlYX.html",
     "SpotifyTrackID": "2puYoLAcArVFbFUceFYlYX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:2puYoLAcArVFbFUceFYlYX",
-    "ArtistLinks": [
-      {
-        "Artist": "Sampagne",
-        "SpotifyURL": "https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS",
-        "ArtistID": 7591
-      }
-    ],
-    "ISRC": "DECE72606532"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 13005,
@@ -355,7 +311,7 @@
     "Duration": "2:10",
     "Popularity": 90,
     "ReleaseDate": "1957-12-02",
-    "Genre": "christmas, villancicos",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -490,7 +446,7 @@
     "Duration": "3:45",
     "Popularity": 100,
     "ReleaseDate": "2026-08-07",
-    "Genre": "reggaeton, latin, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, neoperreo",
     "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -508,7 +464,7 @@
     "TotalStreams": 121990,
     "KworbLink": "https://kworb.net/spotify/track/3h5T5JypYU7huFiVYhv1dr.html",
     "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -524,7 +480,7 @@
     "Duration": "3:49",
     "Popularity": 88,
     "ReleaseDate": "2013-10-25",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -644,9 +600,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb",
-    "ISRC": "USAT22608418"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1282823,
@@ -692,7 +647,7 @@
     "Duration": "1:57",
     "Popularity": 90,
     "ReleaseDate": "1959-01-01",
-    "Genre": "adult standards, easy listening, lounge, vocal jazz",
+    "Genre": "christmas, adult standards, big band, swing music",
     "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -817,7 +772,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870658,
     "Position": 24,
     "Title": "Dedans",
     "Artist": "L2B",
@@ -843,19 +798,11 @@
     "TotalStreams": 14027,
     "KworbLink": "https://kworb.net/spotify/track/76afFB8dlUYFhW1INRfi01.html",
     "SpotifyTrackID": "76afFB8dlUYFhW1INRfi01",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:76afFB8dlUYFhW1INRfi01",
-    "ISRC": "FR9W12651215",
-    "ArtistLinks": [
-      {
-        "Artist": "L2B",
-        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274861111,
@@ -891,7 +838,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870967,
     "Position": 26,
     "Title": "Vida Loka",
     "Artist": "Plutonio",
@@ -917,19 +864,11 @@
     "TotalStreams": 11445,
     "KworbLink": "https://kworb.net/spotify/track/2J6QDCcopQ5MMTY3PVr4j4.html",
     "SpotifyTrackID": "2J6QDCcopQ5MMTY3PVr4j4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:2J6QDCcopQ5MMTY3PVr4j4",
-    "ISRC": "PT9EV2600018",
-    "ArtistLinks": [
-      {
-        "Artist": "Plutonio",
-        "SpotifyURL": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848095,
@@ -994,9 +933,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4",
-    "ISRC": "USAT22608297"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1290394,
@@ -1108,7 +1046,7 @@
     "Duration": "2:31",
     "Popularity": 61,
     "ReleaseDate": "1963",
-    "Genre": "k-pop",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1142,7 +1080,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, rock and indie",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1242,7 +1180,7 @@
     "Duration": "1:59",
     "Popularity": 82,
     "ReleaseDate": "2011-10-24",
-    "Genre": "adult standards, canadian pop, jazz pop, lounge",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1275,7 +1213,7 @@
     "Duration": "3:01",
     "Popularity": 79,
     "ReleaseDate": "2020-12-04",
-    "Genre": "brill building pop, classic girl group, motown, rock-and-roll",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1367,14 +1305,14 @@
   {
     "SongID": 123842,
     "Position": 40,
-    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+    "Title": "Just Give Me a Reason",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
     "Duration": "4:02",
     "Popularity": 94,
     "ReleaseDate": "2012-09-18",
-    "Genre": "dance pop, pop",
+    "Genre": "indie pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1500,7 +1438,7 @@
     "SongID": 1274819986,
     "Position": 44,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL, SOLTO (FR)",
+    "Artist": "HUGEL",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450a730dd72f3bf49882ae9d",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "2:36",
@@ -1526,17 +1464,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUGEL",
-        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-      },
-      {
-        "Artist": "SOLTO (FR)",
-        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274800683,
@@ -1678,7 +1606,7 @@
     "Duration": "3:40",
     "Popularity": 85,
     "ReleaseDate": "1991-11-25",
-    "Genre": "classic uk pop, rockabilly",
+    "Genre": "christmas, rockabilly",
     "Spotify_URL": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1807,7 +1735,7 @@
     "Duration": "3:34",
     "Popularity": 86,
     "ReleaseDate": "2010-10-05",
-    "Genre": "beatlesque, classic rock, rock",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
     "Platform": "spotify",
     "CountryName": "Luxembourg",
@@ -1828,18 +1756,6 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "John Lennon",
-        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
-        "ArtistID": 2314
-      },
-      {
-        "Artist": "Yoko Ono",
-        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
-        "ArtistID": 69075
-      }
-    ]
+    "PlatformCode": "spotify"
   }
 ]

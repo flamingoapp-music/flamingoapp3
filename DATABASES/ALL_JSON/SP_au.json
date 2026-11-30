@@ -31,34 +31,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 3433,
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "ArtistID": 94948,
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "ArtistID": 41,
-        "Artist": "SZA",
-        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-      },
-      {
-        "ArtistID": 101085,
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      },
-      {
-        "ArtistID": 69880,
-        "Artist": "King Gizzard & The Lizard Wizard",
-        "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274849432,
@@ -240,7 +213,7 @@
     "Duration": "5:39",
     "Popularity": 90,
     "ReleaseDate": "2025-12-05",
-    "Genre": "alternative, indie",
+    "Genre": "alternative rock, heartland rock, indie rock, pop soul",
     "Spotify_URL": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -475,7 +448,7 @@
     "Duration": "3:34",
     "Popularity": 91,
     "ReleaseDate": "1999-02-23",
-    "Genre": "atl hip hop, contemporary r&b, dance pop, girl group, hip pop, r&b, urban contemporary",
+    "Genre": "contemporary r&b, crunk, hip hop rnb and dance hall, new jack swing, pop, pop rap",
     "Spotify_URL": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -661,19 +634,11 @@
     "TotalStreams": 55922006,
     "KworbLink": "https://kworb.net/spotify/track/2FRnf9qhLbvw8fu4IBXx78.html",
     "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1239705,
@@ -752,7 +717,7 @@
     "Duration": "4:49",
     "Popularity": 95,
     "ReleaseDate": "1998",
-    "Genre": "neo mellow, permanent wave, pop rock, post-grunge",
+    "Genre": "', acoustic rock, alternative rock, classic pop and rock, electropop, hardcore punk, jangle pop, pop punk, pop rock, post-grunge, power pop, punk rock, rock, soft rock, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -846,14 +811,14 @@
   {
     "SongID": 123842,
     "Position": 25,
-    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+    "Title": "Just Give Me a Reason",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
     "Duration": "4:02",
     "Popularity": 94,
     "ReleaseDate": "2012-09-18",
-    "Genre": "dance pop, pop",
+    "Genre": "indie pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1040,9 +1005,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb",
-    "ISRC": "USAT22608418"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1226469,
@@ -1054,7 +1018,7 @@
     "Duration": "2:43",
     "Popularity": 90,
     "ReleaseDate": "2025-06-06",
-    "Genre": "stutter house",
+    "Genre": "stutter house, alternative r&b",
     "Spotify_URL": "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1254,7 +1218,7 @@
     "Duration": "3:00",
     "Popularity": 89,
     "ReleaseDate": "2024-04-05",
-    "Genre": "singer-songwriter pop",
+    "Genre": "opm, p-pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/3xkHsmpQCBMytMJNiDf3Ii",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1522,7 +1486,7 @@
     "Duration": "5:46",
     "Popularity": 89,
     "ReleaseDate": "2011-04-26",
-    "Genre": "red dirt, texas country, southern rock, outlaw country, country, country rock",
+    "Genre": "red dirt, texas country, southern rock, country, outlaw country, country rock",
     "Spotify_URL": "https://open.spotify.com/track/1VOSSXuWRcBj2rpfxNdX9v",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1681,14 +1645,14 @@
   {
     "SongID": 1274862445,
     "Position": 50,
-    "Title": "Lies (feat. Lana Del Rey)",
+    "Title": "Lies",
     "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
     "Popularity": 88,
     "ReleaseDate": "2026-10-15",
-    "Genre": "country, red dirt",
+    "Genre": "country, red dirt, +usa (new york:manhatten), 2010s, 2020s, alternative, alternative country, alternative pop, american, americana, art pop, ballad, chamber pop, dream pop, electronic, film soundtrack, hawaiian glam metal, indie pop, indie/dream-pop, karen, neo-psychedelia, next, pop, pop. alternative, question for the culture, remix, sad girl pop, sadcore, singer, singer-songwriter, trip hop, tumblr",
     "Spotify_URL": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1709,8 +1673,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ISRC": "USWB12604723"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 157225,
@@ -1823,7 +1786,7 @@
     "Duration": "2:10",
     "Popularity": 90,
     "ReleaseDate": "1957-12-02",
-    "Genre": "christmas, villancicos",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1890,7 +1853,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, rock and indie",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -1923,7 +1886,7 @@
     "Duration": "4:10",
     "Popularity": 89,
     "ReleaseDate": "1997-05-20",
-    "Genre": "alternative metal, alternative rock, modern rock, permanent wave, post-grunge, rock",
+    "Genre": "post-grunge, rock, alternative rock, grunge",
     "Spotify_URL": "https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2081,7 +2044,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870651,
     "Position": 62,
     "Title": "My Body Isn't Ready - Orchestral Version from Sound City",
     "Artist": "sombr",
@@ -2107,19 +2070,11 @@
     "TotalStreams": 925974,
     "KworbLink": "https://kworb.net/spotify/track/5wA2qmCu9hcu6KAqNE4FOC.html",
     "SpotifyTrackID": "5wA2qmCu9hcu6KAqNE4FOC",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5wA2qmCu9hcu6KAqNE4FOC",
-    "ISRC": "USWB12605377",
-    "ArtistLinks": [
-      {
-        "Artist": "sombr",
-        "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 12521,
@@ -2131,7 +2086,7 @@
     "Duration": "2:51",
     "Popularity": 82,
     "ReleaseDate": "2024-05-31",
-    "Genre": "pop rap",
+    "Genre": "girl group, k-pop, kpop",
     "Spotify_URL": "https://open.spotify.com/track/5fZJQrFKWQLb7FpJXZ1g7K",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2198,7 +2153,7 @@
     "Duration": "4:11",
     "Popularity": 1,
     "ReleaseDate": "2015-08-21",
-    "Genre": "canadian pop, dance pop, pop",
+    "Genre": "2010s, 2020s, chillwave, dance, dance-pop, disco, electropop, folk, pop, pop rock, synth-pop, synthpop, teen pop",
     "Spotify_URL": "https://open.spotify.com/track/5e0vgBWfwToyphURwynSXa",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2215,8 +2170,8 @@
     "TotalStreams": 616683,
     "KworbLink": "https://kworb.net/spotify/track/5e0vgBWfwToyphURwynSXa.html",
     "SpotifyTrackID": "5e0vgBWfwToyphURwynSXa",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -2298,7 +2253,7 @@
     "Duration": "3:49",
     "Popularity": 88,
     "ReleaseDate": "2013-10-25",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2324,14 +2279,14 @@
   {
     "SongID": 501331,
     "Position": 69,
-    "Title": "I Remember Everything (feat. Kacey Musgraves)",
+    "Title": "I Remember Everything",
     "Artist": "Zach Bryan, Kacey Musgraves",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733bd1de7368f5f1efd1d787b3",
     "Album": "Zach Bryan",
     "Duration": "3:47",
     "Popularity": 87,
     "ReleaseDate": "2023-08-25",
-    "Genre": "country, red dirt",
+    "Genre": "country, red dirt, alternative country, americana, contemporary country, country pop, easy listening",
     "Spotify_URL": "https://open.spotify.com/track/4KULAymBBJcPRpk1yO4dOG",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2364,7 +2319,7 @@
     "Duration": "3:48",
     "Popularity": 86,
     "ReleaseDate": "2022-04-22",
-    "Genre": "classic oklahoma country, modern country pop",
+    "Genre": "country, red dirt",
     "Spotify_URL": "https://open.spotify.com/track/3WMj8moIAXJhHsyLaqIIHI",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2685,9 +2640,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4",
-    "ISRC": "USAT22608297"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274843745,
@@ -2799,7 +2753,7 @@
     "Duration": "4:18",
     "Popularity": 85,
     "ReleaseDate": "1995-10-02",
-    "Genre": "beatlesque, britpop, madchester, permanent wave, rock",
+    "Genre": "britpop",
     "Spotify_URL": "https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -2894,7 +2848,7 @@
     "SongID": 1284108,
     "Position": 86,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
     "Duration": "3:14",
@@ -2918,33 +2872,11 @@
     "TotalStreams": 84649510,
     "KworbLink": "https://kworb.net/spotify/track/1CPZ5BxNNd0n0nF4Orb9JS.html",
     "SpotifyTrackID": "1CPZ5BxNNd0n0nF4Orb9JS",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUNTR/X",
-        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
-      },
-      {
-        "Artist": "EJAE",
-        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
-      },
-      {
-        "Artist": "AUDREY NUNA",
-        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
-      },
-      {
-        "Artist": "REI AMI",
-        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
-      },
-      {
-        "Artist": "KPop Demon Hunters Cast",
-        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1724,
@@ -2989,7 +2921,7 @@
     "Duration": "4:19",
     "Popularity": 86,
     "ReleaseDate": "2001-03-27",
-    "Genre": "dance pop, neo mellow, pop, pop rock",
+    "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/2hKdd3qO7cWr2Jo0Bcs0MA",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3255,7 +3187,7 @@
     "Duration": "3:47",
     "Popularity": 42,
     "ReleaseDate": "1987",
-    "Genre": "album rock, classic rock, rock, soft rock, yacht rock",
+    "Genre": "yacht rock, classic rock, soft rock",
     "Spotify_URL": "https://open.spotify.com/track/38iKuyifRL4mQ36F2hIxmF",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3305,7 +3237,7 @@
     "TotalStreams": 83597476,
     "KworbLink": "https://kworb.net/spotify/track/2gam98EZKrF9XuOkU13ApN.html",
     "SpotifyTrackID": "2gam98EZKrF9XuOkU13ApN",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -3354,7 +3286,7 @@
     "Duration": "4:18",
     "Popularity": 83,
     "ReleaseDate": "2023-09-21",
-    "Genre": "indie pop, pov: indie",
+    "Genre": "alternative pop, dance-pop, electropop, gay pop, indie pop, pop, pop rock, queer, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6393yGahSJ9slVdOwSxOVR",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3455,7 +3387,7 @@
     "Duration": "3:35",
     "Popularity": 65,
     "ReleaseDate": "2011-01-01",
-    "Genre": "edm",
+    "Genre": "barbade, barbadian, barbadien, barbados, contemporary r b, contemporary r&b, dance, dance-pop, dancehall, electro house, electropop, female vocal, hip hop, icon, influential pop star, pop, pop and chart, pop culture, pop soul, pop star, r&b, reggae, rehab, rihanna, rnb, edm",
     "Spotify_URL": "https://open.spotify.com/track/1zv3WFUbZ5vPxFq9I2jAU1",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3588,7 +3520,7 @@
     "Duration": "3:13",
     "Popularity": 87,
     "ReleaseDate": "2024-11-01",
-    "Genre": "modern country pop",
+    "Genre": "country",
     "Spotify_URL": "https://open.spotify.com/track/2A22iI0x4EYAVXNpKPhNEM",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3614,14 +3546,14 @@
   {
     "SongID": 11272,
     "Position": 107,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
+    "Title": "Cinderella",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e92f776279eaf45d14a33fd",
     "Album": "The Divine Feminine",
     "Duration": "8:00",
     "Popularity": 92,
     "ReleaseDate": "2016-09-16",
-    "Genre": "hip hop, pittsburgh rap, rap",
+    "Genre": "accordion, french, jazz, trap soul",
     "Spotify_URL": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3753,7 +3685,7 @@
     "Duration": "4:01",
     "Popularity": 87,
     "ReleaseDate": "1999-02-15",
-    "Genre": "pop rock",
+    "Genre": "alternative rock, pop and chart, pop rock, power pop, rock",
     "Spotify_URL": "https://open.spotify.com/track/25FTMokYEbEWHEdss5JLZS",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3786,7 +3718,7 @@
     "Duration": "4:52",
     "Popularity": 89,
     "ReleaseDate": "2014-12-09",
-    "Genre": "conscious hip hop, hip hop, north carolina hip hop, rap",
+    "Genre": "rap",
     "Spotify_URL": "https://open.spotify.com/track/68Dni7IE4VyPkTOH9mRWHr",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3812,14 +3744,14 @@
   {
     "SongID": 3226,
     "Position": 113,
-    "Title": "I'm On Fire",
+    "Title": "I'm on Fire",
     "Artist": "Bruce Springsteen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a43a6482e327d623bb0c0f77",
     "Album": "Born In The U.S.A.",
     "Duration": "2:39",
     "Popularity": 84,
     "ReleaseDate": "1984-06-04",
-    "Genre": "heartland rock, mellow gold, permanent wave, rock, singer-songwriter",
+    "Genre": "alternative folk, american, americana, américain, aor, big music, classic pop and rock, classic rock, contemporary folk, cotm, englisch, english, estados unidos, folk, folk rock, grammy winner, heartland rock, messiah of rock and roll, pop rock, pop/rock, rock, rock and roll, singer-songwriter, singer/songwriter, soft rock, swinger-songwriter, usa",
     "Spotify_URL": "https://open.spotify.com/track/3PzsbWSQdLCKDLxn7YZfkM",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -3873,8 +3805,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ISRC": "GBAYE0000267"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1295946,
@@ -4052,7 +3983,7 @@
     "Duration": "4:09",
     "Popularity": 81,
     "ReleaseDate": "2004-03-15",
-    "Genre": "dance pop, r&b, southern hip hop, urban contemporary",
+    "Genre": "r&b",
     "Spotify_URL": "https://open.spotify.com/track/7GaFYUqP2WdR4KTPk7cXoP",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4085,7 +4016,7 @@
     "Duration": "4:56",
     "Popularity": 85,
     "ReleaseDate": "1988-04-05",
-    "Genre": "folk, lilith, singer-songwriter, women's music",
+    "Genre": "acoustic, american, américain, androgynous vocals, blues rock, classic pop and rock, contemporary folk, folk, folk pop, folk rock, pop, rock, singer-songwriter, singer/songwriter, usa",
     "Spotify_URL": "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4219,7 +4150,7 @@
     "Duration": "3:56",
     "Popularity": 86,
     "ReleaseDate": "1986-01-01",
-    "Genre": "australian rock, permanent wave",
+    "Genre": "alternative rock, australia, indie rock, jangle pop, pop, pop rock, rock, rock and indie, soft rock",
     "Spotify_URL": "https://open.spotify.com/track/7G7tgVYORlDuVprcYHuFJh",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4236,7 +4167,7 @@
     "TotalStreams": 57329124,
     "KworbLink": "https://kworb.net/spotify/track/7G7tgVYORlDuVprcYHuFJh.html",
     "SpotifyTrackID": "7G7tgVYORlDuVprcYHuFJh",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4320,7 +4251,7 @@
     "Duration": "3:36",
     "Popularity": 92,
     "ReleaseDate": "2000-10-24",
-    "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
+    "Genre": "nu metal, rap metal, rock, alternative metal",
     "Spotify_URL": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4452,7 +4383,7 @@
     "Duration": "5:31",
     "Popularity": 87,
     "ReleaseDate": "2021-09-10",
-    "Genre": "hard rock, metal, old school thrash, rock, thrash metal",
+    "Genre": "metal, thrash metal, rock, heavy metal, hard rock",
     "Spotify_URL": "https://open.spotify.com/track/3DwQ7AH3xGD9h65ezslm6q",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4586,7 +4517,7 @@
     "Duration": "5:56",
     "Popularity": 91,
     "ReleaseDate": "1987-07-21",
-    "Genre": "rock, glam metal, hard rock",
+    "Genre": "rock, glam metal, hard rock, classic rock",
     "Spotify_URL": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4619,7 +4550,7 @@
     "Duration": "4:27",
     "Popularity": 88,
     "ReleaseDate": "2006-01-01",
-    "Genre": "irish rock, modern rock, neo mellow, permanent wave, pop rock",
+    "Genre": "alternative rock, british, britpop, indie pop, indie rock, lo-fi indie, noise pop, northern irish, pop and chart, pop rock, post-britpop, power pop, scottish, uk",
     "Spotify_URL": "https://open.spotify.com/track/5hnyJvgoWiQUYZttV4wXy6",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4652,7 +4583,7 @@
     "Duration": "2:58",
     "Popularity": 82,
     "ReleaseDate": "2024-08-15",
-    "Genre": "country",
+    "Genre": "2010s, 2020s, contemporary r&b, country, english, hip hop, pop rap, trap",
     "Spotify_URL": "https://open.spotify.com/track/5IZXB5IKAD2qlvTPJYDCFB",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -4670,7 +4601,7 @@
     "TotalStreams": 121067080,
     "KworbLink": "https://kworb.net/spotify/track/5IZXB5IKAD2qlvTPJYDCFB.html",
     "SpotifyTrackID": "5IZXB5IKAD2qlvTPJYDCFB",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4808,8 +4739,8 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0TQJyNIPt63T7QyFRArf8I"
+    "ProvisionalSongID": "spotify:0TQJyNIPt63T7QyFRArf8I",
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274804073,
@@ -4920,7 +4851,7 @@
     "Duration": "2:52",
     "Popularity": 81,
     "ReleaseDate": "2024-05-10",
-    "Genre": "singer-songwriter pop",
+    "Genre": "acoustic rock, american, américain, death by knife, death by suicide, folk rock, indie, indie folk, indie pop, indie rock, lo-fi indie, rock, rock and indie, sadcore, singer-songwriter, singer/songwriter, usa",
     "Spotify_URL": "https://open.spotify.com/track/3Vr3zh0r7ALn8VLqCiRR10",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5019,7 +4950,7 @@
     "Duration": "4:11",
     "Popularity": 91,
     "ReleaseDate": "2025-03-07",
-    "Genre": "art pop, pop",
+    "Genre": "art pop, pop, 2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
     "Spotify_URL": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5086,7 +5017,7 @@
     "Duration": "2:59",
     "Popularity": 88,
     "ReleaseDate": "2007-01-01",
-    "Genre": "dance pop, pop, pop rap",
+    "Genre": "contemporary r&b, dance-pop, electropop, hip hop, hip hop rnb and dance hall, pop, pop rap, pop rock, anti vax, electro, r&b",
     "Spotify_URL": "https://open.spotify.com/track/2bLqfJjuC5syrsgDsZfGmn",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5107,22 +5038,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Timbaland",
-        "SpotifyURL": "https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ"
-      },
-      {
-        "Artist": "Keri Hilson",
-        "SpotifyURL": "https://open.spotify.com/artist/63wjoROpeh5f11Qm93UiJ1"
-      },
-      {
-        "Artist": "D.O.E.",
-        "SpotifyURL": "https://open.spotify.com/artist/4TLCPR1sMYoNU1jA7O4uww",
-        "ArtistID": 103687
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274801103,
@@ -5166,7 +5082,7 @@
     "Duration": "4:45",
     "Popularity": 81,
     "ReleaseDate": "2010-01-01",
-    "Genre": "dance pop, electropop, neo-synthpop, scandipop, swedish electropop, swedish pop",
+    "Genre": "swedish pop",
     "Spotify_URL": "https://open.spotify.com/track/6aqNCrRA7vs7v6QvRpI50t",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5299,7 +5215,7 @@
     "Duration": "4:05",
     "Popularity": 85,
     "ReleaseDate": "1984-06-04",
-    "Genre": "heartland rock, mellow gold, permanent wave, rock, singer-songwriter",
+    "Genre": "alternative folk, american, americana, américain, aor, big music, classic pop and rock, classic rock, contemporary folk, cotm, englisch, english, estados unidos, folk, folk rock, grammy winner, heartland rock, messiah of rock and roll, pop rock, pop/rock, rock, rock and roll, singer-songwriter, singer/songwriter, soft rock, swinger-songwriter, usa",
     "Spotify_URL": "https://open.spotify.com/track/7FwBtcecmlpc1sLySPXeGE",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5325,14 +5241,14 @@
   {
     "SongID": 1119,
     "Position": 158,
-    "Title": "Give Me Everything (feat. Nayer)",
-    "Artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
+    "Title": "Give Me Everything",
+    "Artist": "Pitbull, Ne-Yo, AFROJACK, Nayer",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dc7483a9fcfce54822a2f19",
     "Album": "Planet Pit (Deluxe Version)",
     "Duration": "4:12",
     "Popularity": 90,
     "ReleaseDate": "2011-06-17",
-    "Genre": "dance pop, miami hip hop, pop",
+    "Genre": "2000s, 2010s, dance, dance-pop, electro house, electropop, eurodance, global warming meltdown, hip hop, hip house, hiphop, latin, latin pop, maltido, pitbull, pop rap, southern hip hop, edm, big room, rap, west coast hip hop, cloud rap, latin dance",
     "Spotify_URL": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5353,34 +5269,12 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Pitbull",
-        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg",
-        "ArtistID": 315
-      },
-      {
-        "Artist": "AFROJACK",
-        "SpotifyURL": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz",
-        "ArtistID": 65060
-      },
-      {
-        "Artist": "Ne-Yo",
-        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj",
-        "ArtistID": 94265
-      },
-      {
-        "Artist": "Nayer",
-        "SpotifyURL": "https://open.spotify.com/artist/1ruutHJcECI7cos2n5TqpO",
-        "ArtistID": 318
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274805204,
     "Position": 159,
-    "Title": "Yeah! (feat. Lil Jon & Ludacris)",
+    "Title": "Yeah!",
     "Artist": "USHER, Lil Jon, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273365b3fb800c19f7ff72602da",
     "Album": "Confessions (Expanded Edition)",
@@ -5519,7 +5413,7 @@
     "Duration": "3:04",
     "Popularity": 90,
     "ReleaseDate": "2025-10-10",
-    "Genre": "bedroom pop",
+    "Genre": "bedroom pop, alternative pop, contemporary r&b, dance-pop, electropop, pop, roblox, soul, synth-pop, uk bass",
     "Spotify_URL": "https://open.spotify.com/track/1DwscornXpj8fmOmYVlqZt",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5537,7 +5431,7 @@
     "TotalStreams": 35393346,
     "KworbLink": "https://kworb.net/spotify/track/1DwscornXpj8fmOmYVlqZt.html",
     "SpotifyTrackID": "1DwscornXpj8fmOmYVlqZt",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -5652,7 +5546,7 @@
     "Duration": "4:30",
     "Popularity": 87,
     "ReleaseDate": "2000-10-31",
-    "Genre": "atl hip hop, dirty south rap, hip hop, old school atlanta hip hop, rap, southern hip hop",
+    "Genre": "southern hip hop, hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0I3q5fE6wg7LIfHGngUTnV",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5685,7 +5579,7 @@
     "Duration": "3:55",
     "Popularity": 87,
     "ReleaseDate": "2003",
-    "Genre": "atl hip hop, dirty south rap, hip hop, old school atlanta hip hop, rap, southern hip hop",
+    "Genre": "southern hip hop, hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2PpruBYCo4H7WOBJ7Q2EwM",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5718,7 +5612,7 @@
     "Duration": "3:39",
     "Popularity": 84,
     "ReleaseDate": "2007-04-16",
-    "Genre": "pop soul",
+    "Genre": "alternative rock, dance, dance-pop, electropop, english, funk, hip hop, hip-hop, jazz pop, nu disco, pop, pop and chart, pop soul, rock, soul, synth funk, synth-pop, united kingdom, 27 club, blues, british, contemporary r&b, crossover jazz, death by drug overdose, death by overdose, easy listening, frank, i heard love is blind, jazz, jazz and blues, neo soul, neo-soul, r&b, rhythm & blues, uk, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/6kopmMZiyLmw7h66uXcXR7",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5751,7 +5645,7 @@
     "Duration": "3:58",
     "Popularity": 85,
     "ReleaseDate": "2014-09-24",
-    "Genre": "metropopolis, pop, swedish electropop, swedish pop, swedish synthpop",
+    "Genre": "alternative pop, contemporary r&b, dance-pop, electronic, electropop, female vocals, indie pop, pop, top 40",
     "Spotify_URL": "https://open.spotify.com/track/7cgu4JBW3hq1GwTM1ilkKQ",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5951,7 +5845,7 @@
     "Duration": "3:19",
     "Popularity": 88,
     "ReleaseDate": "2014-12-02",
-    "Genre": "dance rock, modern alternative rock, modern rock, neo mellow, pop rock",
+    "Genre": "dance-rock, indie rock, pop rock, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/4kbj5MwxO1bq9wjT5g9HaA",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -5977,14 +5871,14 @@
   {
     "SongID": 501,
     "Position": 177,
-    "Title": "Feel Good Inc.",
-    "Artist": "Gorillaz, De La Soul",
+    "Title": "Feel Good Inc",
+    "Artist": "Gorillaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",
     "Duration": "3:42",
     "Popularity": 91,
     "ReleaseDate": "2005-05-23",
-    "Genre": "alternative hip hop, modern rock, rock",
+    "Genre": "alternative dance, alternative hip-hop, alternative rock, art pop, art rock, british, electronic, electronica, electropop, english, fabloo, fictional, fictitious artist, fictitious-artist, gorillaz, hip hop, hip-hop, leftfield, parlophone, producer, producteur, rock, rock and indie, synth-pop, trip hop, trip rock, trip-hop, uk, uk garage, virtual band, jazz rap, east coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6005,31 +5899,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Gorillaz",
-        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
-        "ArtistID": 313
-      },
-      {
-        "Artist": "De La Soul",
-        "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6",
-        "ArtistID": 12996
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 619631,
     "Position": 178,
-    "Title": "Indigo (feat. Avery Anna)",
+    "Title": "Indigo",
     "Artist": "Sam Barber, Avery Anna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273294c76aa576e98529e4a3bb2",
     "Album": "Restless Mind",
     "Duration": "4:46",
     "Popularity": 83,
     "ReleaseDate": "2024-11-01",
-    "Genre": "country",
+    "Genre": "country, ballad, europop, greek, laiko, modern laiko, pop",
     "Spotify_URL": "https://open.spotify.com/track/1KZG1H1OCugGqIRmk1wF9m",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6055,8 +5937,8 @@
   {
     "SongID": 1274802572,
     "Position": 179,
-    "Title": "Can't Hold Us (feat. Ray Dalton)",
-    "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
+    "Title": "Can't Hold Us",
+    "Artist": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Ray Dalton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
     "Album": "The Heist",
     "Duration": "4:18",
@@ -6083,25 +5965,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Macklemore",
-        "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-      },
-      {
-        "Artist": "Ryan Lewis",
-        "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
-      },
-      {
-        "Artist": "Macklemore & Ryan Lewis",
-        "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
-      },
-      {
-        "Artist": "Ray Dalton",
-        "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274800369,
@@ -6179,7 +6043,7 @@
     "Duration": "2:49",
     "Popularity": 84,
     "ReleaseDate": "2024-12-06",
-    "Genre": "k-pop",
+    "Genre": "k-pop, 2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
     "Spotify_URL": "https://open.spotify.com/track/4wJ5Qq0jBN4ajy7ouZIV1c",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6212,7 +6076,7 @@
     "Duration": "4:28",
     "Popularity": 48,
     "ReleaseDate": "2002",
-    "Genre": "alternative r&b, neo soul",
+    "Genre": "funk rock, alternative rock, rock",
     "Spotify_URL": "https://open.spotify.com/track/6ojiTSzyv2qPMWqyhUKAqz",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6278,7 +6142,7 @@
     "Duration": "4:03",
     "Popularity": 89,
     "ReleaseDate": "2010-01-01",
-    "Genre": "barbadian pop, pop, urban contemporary",
+    "Genre": "barbade, barbadian, barbadien, barbados, contemporary r b, contemporary r&b, dance, dance-pop, dancehall, electro house, electropop, female vocal, hip hop, icon, influential pop star, pop, pop and chart, pop culture, pop soul, pop star, r&b, reggae, rehab, rihanna, rnb",
     "Spotify_URL": "https://open.spotify.com/track/7ySUcLPVX7KudhnmNcgY2D",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6343,7 +6207,7 @@
     "Duration": "3:53",
     "Popularity": 90,
     "ReleaseDate": "2017-07-14",
-    "Genre": "hip hop, pop rap, rap, southern hip hop, trap",
+    "Genre": "german, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6377,7 +6241,7 @@
     "Duration": "3:26",
     "Popularity": 86,
     "ReleaseDate": "2005",
-    "Genre": "detroit hip hop, gangster rap, hip hop, pop rap, rap, southern hip hop, trap",
+    "Genre": "west coast hip hop, old school hip hop, gangster rap, hip hop, east coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2wGSgTmgSF3xjRrHkTc25R",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6442,7 +6306,7 @@
     "Duration": "3:19",
     "Popularity": 87,
     "ReleaseDate": "1975-07-11",
-    "Genre": "album rock, classic rock, rock, soft rock, yacht rock",
+    "Genre": "yacht rock, classic rock, soft rock",
     "Spotify_URL": "https://open.spotify.com/track/5ihS6UUlyQAfmp48eSkxuQ",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6475,7 +6339,7 @@
     "Duration": "2:37",
     "Popularity": 82,
     "ReleaseDate": "2016-10-17",
-    "Genre": "etherpop, metropopolis",
+    "Genre": "alternative rock, britannique, british, indie pop, indietronica, piano pop rock, producer, producteur, synth-pop, uk",
     "Spotify_URL": "https://open.spotify.com/track/6snoOAATGyud5oaIT9gwws",
     "Platform": "spotify",
     "CountryName": "Australia",
@@ -6539,7 +6403,7 @@
     "Duration": "4:11",
     "Popularity": 86,
     "ReleaseDate": "1985-02-25",
-    "Genre": "new romantic, new wave, new wave pop, permanent wave, rock, sophisti-pop, synthpop",
+    "Genre": "new wave, synthpop",
     "Spotify_URL": "https://open.spotify.com/track/4RvWPyQ5RL0ao9LPZeSouE",
     "Platform": "spotify",
     "CountryName": "Australia",

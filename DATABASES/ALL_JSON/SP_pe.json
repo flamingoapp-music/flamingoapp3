@@ -65,19 +65,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
-        "ArtistID": 92734
-      },
-      {
-        "Artist": "Haze",
-        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE",
-        "ArtistID": 105573
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -110,9 +98,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0quNm8c3QIzX86qnIXp5in",
-    "ISRC": "QMFMG2676818"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848083,
@@ -124,7 +111,7 @@
     "Duration": "3:45",
     "Popularity": 100,
     "ReleaseDate": "2026-08-07",
-    "Genre": "reggaeton, latin, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, neoperreo",
     "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -142,14 +129,14 @@
     "TotalStreams": 17975158,
     "KworbLink": "https://kworb.net/spotify/track/3h5T5JypYU7huFiVYhv1dr.html",
     "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871225,
     "Position": 5,
     "Title": "Los Diablos",
     "Artist": "Anuel AA, Cosculluela, Chris Jedi",
@@ -178,9 +165,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5uEAwz0xd8qsvVmWs5O5nQ",
-    "ISRC": "QMFMG2676784"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -212,9 +197,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3DaqQ9fD4CAWrGCN3pWiso",
-    "ISRC": "QMFMG2676800"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274845607,
@@ -277,7 +261,7 @@
     "TotalStreams": 40989253,
     "KworbLink": "https://kworb.net/spotify/track/1PREzVLuDT6PSE9sej4wnV.html",
     "SpotifyTrackID": "1PREzVLuDT6PSE9sej4wnV",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -319,7 +303,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870632,
     "Position": 10,
     "Title": "Se Toco El T#tito Con Mi Gl*ck",
     "Artist": "Anuel AA",
@@ -345,19 +329,11 @@
     "TotalStreams": 297794,
     "KworbLink": "https://kworb.net/spotify/track/48m48t4jXHpMbo805OOaj1.html",
     "SpotifyTrackID": "48m48t4jXHpMbo805OOaj1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:48m48t4jXHpMbo805OOaj1",
-    "ISRC": "QMFMG2615826",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274861384,
@@ -386,14 +362,14 @@
     "TotalStreams": 1203478,
     "KworbLink": "https://kworb.net/spotify/track/6VDw2mGBIa4csypjOhS6JT.html",
     "SpotifyTrackID": "6VDw2mGBIa4csypjOhS6JT",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870633,
     "Position": 12,
     "Title": "Bichote",
     "Artist": "Anuel AA",
@@ -418,19 +394,11 @@
     "TotalStreams": 71755,
     "KworbLink": "https://kworb.net/spotify/track/6S1w1u1J8fldyPXuje4AGw.html",
     "SpotifyTrackID": "6S1w1u1J8fldyPXuje4AGw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:6S1w1u1J8fldyPXuje4AGw",
-    "ISRC": "QMFMG2676791",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274797588,
@@ -467,7 +435,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870634,
     "Position": 14,
     "Title": "Drogas y Depresion",
     "Artist": "Anuel AA",
@@ -492,19 +460,11 @@
     "TotalStreams": 67374,
     "KworbLink": "https://kworb.net/spotify/track/0wzp82UN0YQMpEvgAXIGvX.html",
     "SpotifyTrackID": "0wzp82UN0YQMpEvgAXIGvX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0wzp82UN0YQMpEvgAXIGvX",
-    "ISRC": "QMFMG2676849",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -536,24 +496,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0Sm5KZ72No0IxfzkRj9myP",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Blessd",
-        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX",
-        "ArtistID": 642
-      },
-      {
-        "Artist": "Wisin",
-        "SpotifyURL": "https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz"
-      }
-    ],
-    "ISRC": "QMFMG2676899"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1294003,
@@ -624,7 +568,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871043,
     "Position": 18,
     "Title": "Vuelve a mí",
     "Artist": "Corazón Serrano",
@@ -650,19 +594,11 @@
     "TotalStreams": 486913,
     "KworbLink": "https://kworb.net/spotify/track/15TgsEFER2NOuaiAGPZD4g.html",
     "SpotifyTrackID": "15TgsEFER2NOuaiAGPZD4g",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:15TgsEFER2NOuaiAGPZD4g",
-    "ISRC": "QMFMG2650152",
-    "ArtistLinks": [
-      {
-        "Artist": "Corazón Serrano",
-        "SpotifyURL": "https://open.spotify.com/artist/4UuICMmKQKNyCJfBg6lFFD"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274813555,
@@ -727,9 +663,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3rU1WJzA8NNQjwZJGGVfsC",
-    "ISRC": "QMFMG2676912"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 999486,
@@ -775,7 +710,7 @@
     "Duration": "3:12",
     "Popularity": 85,
     "ReleaseDate": "2010-07-20",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/3KZCP2StVGdWkOKyRZNWA4",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -841,7 +776,7 @@
     "Duration": "5:21",
     "Popularity": 87,
     "ReleaseDate": "2021-04-01",
-    "Genre": "spanish pop",
+    "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/4OwhwvKESFtuu06dTgct7i",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -900,7 +835,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870635,
     "Position": 26,
     "Title": "Odio Cuando Te Vas",
     "Artist": "Anuel AA",
@@ -925,19 +860,11 @@
     "TotalStreams": 55440,
     "KworbLink": "https://kworb.net/spotify/track/47MXyoq9LJivP6rZ3grgDQ.html",
     "SpotifyTrackID": "47MXyoq9LJivP6rZ3grgDQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:47MXyoq9LJivP6rZ3grgDQ",
-    "ISRC": "QMFMG2676862",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1295619,
@@ -1084,7 +1011,7 @@
     "Duration": "3:14",
     "Popularity": 7,
     "ReleaseDate": "2023-08-25",
-    "Genre": "musica chihuahuense",
+    "Genre": "cumbia norteña, banda, norteño, música mexicana, corrido, corridos tumbados, grupera, tejano, reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2yzshFeBIwH8tWIqHEFLeD",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1152,7 +1079,7 @@
     "Duration": "3:27",
     "Popularity": 4,
     "ReleaseDate": "2014-08-25",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/2ctjDCCg1wHoQSjIJ8p6U4",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1185,7 +1112,7 @@
     "Duration": "4:02",
     "Popularity": 88,
     "ReleaseDate": "2019-06-28",
-    "Genre": "reggaeton, reggaeton colombiano, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0fea68AdmYNygeTGI4RC18",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1243,7 +1170,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870636,
     "Position": 36,
     "Title": "Dile",
     "Artist": "Anuel AA",
@@ -1268,22 +1195,14 @@
     "TotalStreams": 47835,
     "KworbLink": "https://kworb.net/spotify/track/4WcOIflQdFMDAsjiq0r0Ji.html",
     "SpotifyTrackID": "4WcOIflQdFMDAsjiq0r0Ji",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4WcOIflQdFMDAsjiq0r0Ji",
-    "ISRC": "QMFMG2676872",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870638,
     "Position": 37,
     "Title": "El Nene 2",
     "Artist": "Anuel AA",
@@ -1308,24 +1227,16 @@
     "TotalStreams": 47501,
     "KworbLink": "https://kworb.net/spotify/track/4LiHOjh4VqTiImpJXHGomi.html",
     "SpotifyTrackID": "4LiHOjh4VqTiImpJXHGomi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4LiHOjh4VqTiImpJXHGomi",
-    "ISRC": "QMFMG2676939",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 123544,
     "Position": 38,
-    "Title": "El Teléfono",
+    "Title": "El Telefono",
     "Artist": "Héctor \"El Father\", Wisin & Yandel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d48062765f4871ca6a2917e1",
     "Album": "The Bad Boy",
@@ -1365,7 +1276,7 @@
     "Duration": "3:11",
     "Popularity": 84,
     "ReleaseDate": "2000",
-    "Genre": "latin alternative, latin rock, rock en espanol, ska argentino",
+    "Genre": "rock en español, latin rock, argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/19CmuECYssqkPWANF4nLWM",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1466,7 +1377,7 @@
     "Duration": "4:31",
     "Popularity": 0,
     "ReleaseDate": "2002-05-07",
-    "Genre": "salsa, salsa venezolana, tropical",
+    "Genre": "salsa, merengue",
     "Spotify_URL": "https://open.spotify.com/track/6srBp90EwADKAF7PorGiUC",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1490,7 +1401,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870637,
     "Position": 43,
     "Title": "Y Que?",
     "Artist": "Anuel AA",
@@ -1515,19 +1426,11 @@
     "TotalStreams": 44861,
     "KworbLink": "https://kworb.net/spotify/track/4Uyjx4Vnjx6Mqd4QyZnX7T.html",
     "SpotifyTrackID": "4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "ISRC": "QMFMG2676884",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 136709,
@@ -1539,7 +1442,7 @@
     "Duration": "3:43",
     "Popularity": 85,
     "ReleaseDate": "2010",
-    "Genre": "bachata, latin hip hop, latin pop, urbano latino",
+    "Genre": "bachata, latin",
     "Spotify_URL": "https://open.spotify.com/track/07p0kLnvfQQ2bLujHyzSGK",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1766,7 +1669,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870640,
     "Position": 51,
     "Title": "Marc Anthony",
     "Artist": "Anuel AA",
@@ -1791,19 +1694,11 @@
     "TotalStreams": 42715,
     "KworbLink": "https://kworb.net/spotify/track/4MKYJVjJekjrQqiptLeD8F.html",
     "SpotifyTrackID": "4MKYJVjJekjrQqiptLeD8F",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4MKYJVjJekjrQqiptLeD8F",
-    "ISRC": "QMFMG2676944",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848088,
@@ -1868,18 +1763,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "La La Love You",
-        "SpotifyURL": "https://open.spotify.com/artist/5Q30fhTc0Sl0Q4C5dOjhhQ"
-      },
-      {
-        "Artist": "Axolotes Mexicanos",
-        "SpotifyURL": "https://open.spotify.com/artist/31IVfzTQ5bAPL8XMrO6dVx",
-        "ArtistID": 102530
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274857733,
@@ -1915,7 +1799,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870639,
     "Position": 55,
     "Title": "Perdio La Fe",
     "Artist": "Anuel AA",
@@ -1940,31 +1824,23 @@
     "TotalStreams": 41707,
     "KworbLink": "https://kworb.net/spotify/track/5AXlq2dSwp0KEOg3oEQYiD.html",
     "SpotifyTrackID": "5AXlq2dSwp0KEOg3oEQYiD",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5AXlq2dSwp0KEOg3oEQYiD",
-    "ISRC": "QMFMG2676888",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1252424,
     "Position": 56,
-    "Title": "YOGURCITO REMIX (feat. Kris R., ROA)",
+    "Title": "YOGURCITO REMIX",
     "Artist": "Blessd, Anuel AA, Yan Block, Luar La L, Kris R., ROA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c0a3b32051a3ca160de361a",
     "Album": "YOGURCITO REMIX (feat. Kris R., ROA)",
     "Duration": "6:15",
     "Popularity": 78,
     "ReleaseDate": "2025-08-26",
-    "Genre": "reggaeton, urbano latino, trap latino",
+    "Genre": "reggaeton, urbano latino, trap latino, folk, blues, country blues, audiobook, has german audiobooks",
     "Spotify_URL": "https://open.spotify.com/track/7nrd0eIftH3NQLfgk20Qp9",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -1987,34 +1863,7 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Blessd",
-        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX",
-        "ArtistID": 642
-      },
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Yan Block",
-        "SpotifyURL": "https://open.spotify.com/artist/6TKygPpVT29oGUogu4J9Ec"
-      },
-      {
-        "Artist": "Luar La L",
-        "SpotifyURL": "https://open.spotify.com/artist/4axKuDPr6WKcDCyh8vueTY"
-      },
-      {
-        "Artist": "Kris R.",
-        "SpotifyURL": "https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK"
-      },
-      {
-        "Artist": "ROA",
-        "SpotifyURL": "https://open.spotify.com/artist/4cYbf45YbZptNISnhay0xH"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 551388,
@@ -2059,7 +1908,7 @@
     "Duration": "4:30",
     "Popularity": 82,
     "ReleaseDate": "2019-08-22",
-    "Genre": "pop reggaeton, reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, urbano latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/3jbT1Y5MoPwEIpZndDDwVq",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2160,7 +2009,7 @@
     "Duration": "2:46",
     "Popularity": 84,
     "ReleaseDate": "2024-08-23",
-    "Genre": "latin r&b, latin indie",
+    "Genre": "neoperreo, latin r&b, latin indie",
     "Spotify_URL": "https://open.spotify.com/track/7zoVtzzASRtacCvgQKLFaS",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2177,7 +2026,7 @@
     "TotalStreams": 4500950,
     "KworbLink": "https://kworb.net/spotify/track/7zoVtzzASRtacCvgQKLFaS.html",
     "SpotifyTrackID": "7zoVtzzASRtacCvgQKLFaS",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -2210,7 +2059,7 @@
     "TotalStreams": 5346923,
     "KworbLink": "https://kworb.net/spotify/track/5B579RUazOpBcuxjTZWnMs.html",
     "SpotifyTrackID": "5B579RUazOpBcuxjTZWnMs",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -2226,7 +2075,7 @@
     "Duration": "3:41",
     "Popularity": 0,
     "ReleaseDate": "2019-06-14",
-    "Genre": "cumbia, cumbia sonidera, latin pop, banda",
+    "Genre": "cumbia, cumbia sonidera, latin pop, latin, reggaeton, banda",
     "Spotify_URL": "https://open.spotify.com/track/1E7RHPXA9sZ30qfms18J7J",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2259,7 +2108,7 @@
     "Duration": "6:07",
     "Popularity": 84,
     "ReleaseDate": "2018-06-01",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "trap latino, reggaeton, urbano latino, latin, argentine trap, turreo",
     "Spotify_URL": "https://open.spotify.com/track/6RRnUWV7wemVRFZjPRQo66",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2293,7 +2142,7 @@
     "Duration": "3:32",
     "Popularity": 87,
     "ReleaseDate": "2024-12-19",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos, cumbia norteña, norteño, grupera, tejano",
     "Spotify_URL": "https://open.spotify.com/track/3D24ErT1MMmUfXWotSj2A2",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2391,7 +2240,7 @@
     "Duration": "3:46",
     "Popularity": 70,
     "ReleaseDate": "2018-09-14",
-    "Genre": "reggaeton, reggaeton colombiano, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, trap latino",
     "Spotify_URL": "https://open.spotify.com/track/6q8Lb50EtqNeeJXXe8mMAH",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2408,8 +2257,8 @@
     "TotalStreams": 19488526,
     "KworbLink": "https://kworb.net/spotify/track/6q8Lb50EtqNeeJXXe8mMAH.html",
     "SpotifyTrackID": "6q8Lb50EtqNeeJXXe8mMAH",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -2441,17 +2290,11 @@
     "TotalStreams": 952934,
     "KworbLink": "https://kworb.net/spotify/track/2a0l8BH7TWGzWI0o0HzMFG.html",
     "SpotifyTrackID": "2a0l8BH7TWGzWI0o0HzMFG",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Los Vaguens",
-        "SpotifyURL": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 2543,
@@ -2616,9 +2459,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0ZFqgyfEmewzCT1Bjs9WUZ",
-    "ISRC": "QMFMG2676949"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274857132,
@@ -2684,15 +2526,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:2ouyMGnaKxz6t4vhxrgzvQ",
-    "ISRC": "MXF151900129",
-    "ArtistLinks": [
-      {
-        "Artist": "Maná",
-        "SpotifyURL": "https://open.spotify.com/artist/7okwEbXzyT2VffBmyQBWLz"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274862413,
@@ -2737,7 +2572,7 @@
     "Duration": "3:46",
     "Popularity": 0,
     "ReleaseDate": "2016-10-31",
-    "Genre": "puerto rican pop, reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/7eWjKYlhZyM8kPz6JJ35aN",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2869,7 +2704,7 @@
     "Duration": "3:55",
     "Popularity": 87,
     "ReleaseDate": "2025-01-05",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/7d6yK8v8J484SWH5prIQiE",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -2894,7 +2729,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871234,
     "Position": 83,
     "Title": "Tremendo Desastre",
     "Artist": "Myke Towers, Rauw Alejandro",
@@ -2924,9 +2759,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:55iSVA6k6fDtFMK98XKy7w",
-    "ISRC": "USWL12605650"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 533134,
@@ -3058,15 +2891,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:20HKLXeXWZKd3hflDcmxn6",
-    "ISRC": "QZNJX2633007",
-    "ArtistLinks": [
-      {
-        "Artist": "Grupo 5",
-        "SpotifyURL": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274808210,
@@ -3205,14 +3031,14 @@
   {
     "SongID": 3587,
     "Position": 92,
-    "Title": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
+    "Title": "Cuatro Babys",
     "Artist": "Maluma, Trap Capos, Noriel, Bryant Myers, Juhn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aaa796c11497e3e61bdcff0",
     "Album": "Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
     "Duration": "4:38",
     "Popularity": 79,
     "ReleaseDate": "2016-10-07",
-    "Genre": "latin pop, reggaeton, reggaeton colombiano, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, trap latino, trap, dembow",
     "Spotify_URL": "https://open.spotify.com/track/0JoHqmlqE0W0i9prt6kcHR",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3311,7 +3137,7 @@
     "Duration": "4:40",
     "Popularity": 82,
     "ReleaseDate": "2011-01-01",
-    "Genre": "latin alternative, latin rock, mexican rock, morelos indie, rock en espanol",
+    "Genre": "rock en español, mexican rock, mexican indie, latin alternative, latin indie, latin rock",
     "Spotify_URL": "https://open.spotify.com/track/7b3k8I1fncAzbk9PHnLkbX",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3345,7 +3171,7 @@
     "Duration": "3:08",
     "Popularity": 85,
     "ReleaseDate": "2017-08-25",
-    "Genre": "puerto rican pop, reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1m69ELEgE6k5ZWsap40ozt",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3479,7 +3305,7 @@
     "Duration": "3:42",
     "Popularity": 84,
     "ReleaseDate": "1994-01-01",
-    "Genre": "argentine rock, latin alternative, latin pop, latin rock, mexican pop, rock en espanol, ska argentino",
+    "Genre": "rock en español, latin rock, argentine rock, mexican rock, latin alternative",
     "Spotify_URL": "https://open.spotify.com/track/6Pur3hWy6Nzc27ilmsp5HA",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3512,7 +3338,7 @@
     "Duration": "4:14",
     "Popularity": 65,
     "ReleaseDate": "2026-11-26",
-    "Genre": "trap latino, reggaeton, urbano latino",
+    "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5aDW4FwPP5loE5IB3N5oX9",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3645,7 +3471,7 @@
     "Duration": "4:10",
     "Popularity": 83,
     "ReleaseDate": "2002-01-01",
-    "Genre": "colombian pop, latin pop, mexican pop, rock en espanol",
+    "Genre": "latin pop, colombian pop, rock en español",
     "Spotify_URL": "https://open.spotify.com/track/3b1IQflSLrgzYQPGFzI9cl",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3778,7 +3604,7 @@
     "Duration": "3:58",
     "Popularity": 82,
     "ReleaseDate": "2017-02-24",
-    "Genre": "bachata, latin hip hop, latin pop, urbano latino",
+    "Genre": "bachata, latin",
     "Spotify_URL": "https://open.spotify.com/track/2yvjjJrWzVzA2zg4VsoEmo",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -3878,7 +3704,7 @@
     "Duration": "3:19",
     "Popularity": 83,
     "ReleaseDate": "2020-08-21",
-    "Genre": "latin pop, reggaeton, reggaeton colombiano, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1yoMvmasuxZfqHEipJhRbp",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4073,13 +3899,13 @@
     "SongID": 358,
     "Position": 118,
     "Title": "Rara Vez",
-    "Artist": "Milo j, Taiu",
+    "Artist": "Taiu, Milo j",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273591c9792502c7e80778de64b",
     "Album": "Rara Vez",
     "Duration": "2:08",
     "Popularity": 81,
     "ReleaseDate": "2023-02-08",
-    "Genre": "trap argentino",
+    "Genre": "argentine trap",
     "Spotify_URL": "https://open.spotify.com/track/7MVIfkyzuUmQ716j8U7yGR",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4101,17 +3927,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Milo j",
-        "SpotifyURL": "https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3"
-      },
-      {
-        "Artist": "Taiu",
-        "SpotifyURL": "https://open.spotify.com/artist/5szJHKg5xeUlQ9pTqzdpic"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 800002,
@@ -4173,7 +3989,7 @@
     "TotalStreams": 54782102,
     "KworbLink": "https://kworb.net/spotify/track/25ZAibhr3bdlMCLmubZDVt.html",
     "SpotifyTrackID": "25ZAibhr3bdlMCLmubZDVt",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4215,14 +4031,14 @@
   {
     "SongID": 90635,
     "Position": 122,
-    "Title": "Salió El Sol",
+    "Title": "Salio El Sol",
     "Artist": "Don Omar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cca40647f8b57382231a94e",
     "Album": "King Of Kings",
     "Duration": "5:15",
     "Popularity": 85,
     "ReleaseDate": "2006-01-01",
-    "Genre": "latin hip hop, puerto rican pop, reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/48NXpYRuvv9izul4oXhqS9",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4255,7 +4071,7 @@
     "Duration": "5:13",
     "Popularity": 81,
     "ReleaseDate": "1989-06-27",
-    "Genre": "argentine rock, latin rock, ska, rock en español, murga, latin alternative",
+    "Genre": "argentine rock, latin rock, rock en español, latin alternative",
     "Spotify_URL": "https://open.spotify.com/track/3ydweVPwq9PCEVJ8WwqT6u",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4288,7 +4104,7 @@
     "Duration": "4:26",
     "Popularity": 71,
     "ReleaseDate": "2019-05-10",
-    "Genre": "reggaeton, reggaeton flow, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1c0hsvHLELX6y8qymnpLKL",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4357,7 +4173,7 @@
     "Duration": "3:14",
     "Popularity": 82,
     "ReleaseDate": "1985",
-    "Genre": "latin alternative, latin pop, mexican pop, rock en espanol, spanish rock",
+    "Genre": "rock en español, latin rock, mexican rock",
     "Spotify_URL": "https://open.spotify.com/track/1Wrzhfa5bNlqvsnCztz190",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4390,7 +4206,7 @@
     "Duration": "2:57",
     "Popularity": 88,
     "ReleaseDate": "2025-05-02",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/6eLQXa6uk2EW8drsiKbABZ",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4523,7 +4339,7 @@
     "Duration": "4:11",
     "Popularity": 91,
     "ReleaseDate": "2025-03-07",
-    "Genre": "art pop, pop",
+    "Genre": "art pop, pop, 2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
     "Spotify_URL": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4585,13 +4401,13 @@
     "SongID": 601570,
     "Position": 133,
     "Title": "DEPORTIVO",
-    "Artist": "Blessd, Anuel AA, Ovy On The Drums",
+    "Artist": "Blessd, Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fc4d086e44711d271d75d45",
     "Album": "DEPORTIVO",
     "Duration": "3:38",
     "Popularity": 77,
     "ReleaseDate": "2024-11-14",
-    "Genre": "reggaeton, urbano latino",
+    "Genre": "reggaeton, urbano latino, trap latino",
     "Spotify_URL": "https://open.spotify.com/track/0fKK51bU6lcCCwdNnv64t3",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4611,21 +4427,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Blessd",
-        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX"
-      },
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Ovy On The Drums",
-        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274820531,
@@ -4670,7 +4472,7 @@
     "Duration": "5:01",
     "Popularity": 75,
     "ReleaseDate": "2019-07-19",
-    "Genre": "reggaeton, reggaeton flow, trap boricua, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, urbano latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/2ksOAxtIxY8yElEWw8RhgK",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4695,7 +4497,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871044,
     "Position": 136,
     "Title": "Haciendo el Amor",
     "Artist": "Claveles de la Cumbia",
@@ -4721,19 +4523,11 @@
     "TotalStreams": 797530,
     "KworbLink": "https://kworb.net/spotify/track/6Y7yGCJaYlDZmDujOhxLU9.html",
     "SpotifyTrackID": "6Y7yGCJaYlDZmDujOhxLU9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:6Y7yGCJaYlDZmDujOhxLU9",
-    "ISRC": "QMFMF2670372",
-    "ArtistLinks": [
-      {
-        "Artist": "Claveles de la Cumbia",
-        "SpotifyURL": "https://open.spotify.com/artist/6xONmQbNz6KhUEabbxPb6S"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1136,
@@ -4762,7 +4556,7 @@
     "TotalStreams": 25703934,
     "KworbLink": "https://kworb.net/spotify/track/6G4U9avyBNEfP0fAIduev3.html",
     "SpotifyTrackID": "6G4U9avyBNEfP0fAIduev3",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4796,7 +4590,7 @@
     "TotalStreams": 87107391,
     "KworbLink": "https://kworb.net/spotify/track/3k3NWokhRRkEPhCzPmV8TW.html",
     "SpotifyTrackID": "3k3NWokhRRkEPhCzPmV8TW",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4867,9 +4661,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:5W83ErFkO3aKAIS1WMi6u0",
-    "ISRC": "USXDR1900020"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848514,
@@ -4915,7 +4708,7 @@
     "Duration": "3:47",
     "Popularity": 80,
     "ReleaseDate": "2019-05-23",
-    "Genre": "argentine hip hop, trap argentino, trap latino, urbano latino",
+    "Genre": "argentine trap, trap latino, reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/77dMSg2VHi2wwXjXNrmcrZ",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4948,7 +4741,7 @@
     "Duration": "4:19",
     "Popularity": 81,
     "ReleaseDate": "2012-04-27",
-    "Genre": "rock uruguayo",
+    "Genre": "cuarteto, argentine rock, latin rock, rock en español",
     "Spotify_URL": "https://open.spotify.com/track/35LdDKNMwvKftENaj1WIwF",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -4974,7 +4767,7 @@
   {
     "SongID": 2617,
     "Position": 144,
-    "Title": "Solos (feat. Plan B)",
+    "Title": "Solos",
     "Artist": "Tony Dize, Plan B",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386f54c23950987a4bd0eba02",
     "Album": "La Melodia de la Calle (Remastered)",
@@ -5047,7 +4840,7 @@
     "Duration": "5:44",
     "Popularity": 63,
     "ReleaseDate": "2019-01-22",
-    "Genre": "cumbia peruana",
+    "Genre": "cumbia, chicha, huayno, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/5LynHpyyaUj5xh8lFg1I0s",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5214,7 +5007,7 @@
     "Duration": "2:38",
     "Popularity": 84,
     "ReleaseDate": "2025-05-15",
-    "Genre": "latin afrobeats, pop urbano, reggaeton",
+    "Genre": "latin afrobeats, reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/1HEwEN64NjgTaHmo7LfkX8",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5248,7 +5041,7 @@
     "Duration": "3:15",
     "Popularity": 72,
     "ReleaseDate": "2021-04-16",
-    "Genre": "colombian pop, latin pop, reggaeton, reggaeton colombiano, urbano latino",
+    "Genre": "colombian pop, reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2rCbl9naJYhaxjLsfx88uM",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5275,14 +5068,14 @@
   {
     "SongID": 2571,
     "Position": 153,
-    "Title": "Di Que Si",
+    "Title": "Di Que Sí",
     "Artist": "Grupo Marca Registrada, Grupo Frontera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bae22025cf282ad72b167e79",
     "Album": "Don't Stop The Magic",
     "Duration": "3:10",
     "Popularity": 1,
     "ReleaseDate": "2023-05-12",
-    "Genre": "corrido, norteno, sad sierreno",
+    "Genre": "corrido, corridos bélicos, corridos tumbados, electro corridos, música mexicana, norteño, banda, sad sierreño, sierreño, dembow belico, cumbia norteña, grupera, tejano",
     "Spotify_URL": "https://open.spotify.com/track/0pliiCOWPN0IId8sXAqNJr",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5348,7 +5141,7 @@
     "Duration": "2:53",
     "Popularity": 78,
     "ReleaseDate": "2006-01-01",
-    "Genre": "latin hip hop, reggaeton, urbano latino",
+    "Genre": "reggaeton, urbano latino, dancehall, ragga, reggae, soca, riddim",
     "Spotify_URL": "https://open.spotify.com/track/2oeyvFG0mFFDHUxhPVObNk",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5381,7 +5174,7 @@
     "Duration": "4:26",
     "Popularity": 82,
     "ReleaseDate": "2002",
-    "Genre": "colombian pop, latin alternative, latin pop, rock en espanol",
+    "Genre": "colombian pop, latin pop",
     "Spotify_URL": "https://open.spotify.com/track/7DhYjNLksXZhbRQeheAums",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5446,7 +5239,7 @@
     "Duration": "3:11",
     "Popularity": 79,
     "ReleaseDate": "2023-08-30",
-    "Genre": "corrido, corridos tumbados, sad sierreno, sierreno",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, sad sierreño, electro corridos, música mexicana, sierreño, banda",
     "Spotify_URL": "https://open.spotify.com/track/6uIIdjYTxxpWOyWuVXrKQO",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5563,7 +5356,7 @@
     "TotalStreams": 46722877,
     "KworbLink": "https://kworb.net/spotify/track/0l0vcZMU7AOeQmUIREoI2U.html",
     "SpotifyTrackID": "0l0vcZMU7AOeQmUIREoI2U",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -5579,7 +5372,7 @@
     "Duration": "2:48",
     "Popularity": 0,
     "ReleaseDate": "1999-01-01",
-    "Genre": "argentine rock, post-punk argentina, ska argentino",
+    "Genre": "argentine rock, rock en español, latin rock",
     "Spotify_URL": "https://open.spotify.com/track/6ySWtyMprBb1YX8WAAuFBs",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5811,7 +5604,7 @@
     "Duration": "5:03",
     "Popularity": 71,
     "ReleaseDate": "2007-01-01",
-    "Genre": "reggaeton",
+    "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1wYFvhxzKJ8W3B8TM0Ag2k",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5844,7 +5637,7 @@
     "Duration": "3:51",
     "Popularity": 81,
     "ReleaseDate": "2018-12-14",
-    "Genre": "reggaeton, colombian pop, pop urbano",
+    "Genre": "reggaeton, colombian pop, pop urbano, hip hop, r&b, soul, trap",
     "Spotify_URL": "https://open.spotify.com/track/059bcIhyc2SBwm6sw2AZzd",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -5866,18 +5659,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Piso 21",
-        "SpotifyURL": "https://open.spotify.com/artist/4bw2Am3p9ji3mYsXNXtQcd"
-      },
-      {
-        "Artist": "Micro TDH",
-        "SpotifyURL": "https://open.spotify.com/artist/1aWJsBQa67l72j1VT3D6Ow",
-        "ArtistID": 3161
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 241922,
@@ -5889,7 +5671,7 @@
     "Duration": "6:03",
     "Popularity": 78,
     "ReleaseDate": "2004-01-01",
-    "Genre": "argentine heavy metal, argentine rock, latin alternative, latin rock, rock en espanol, rock urbano mexicano",
+    "Genre": "rock en español, argentine rock, latin rock, mexican rock",
     "Spotify_URL": "https://open.spotify.com/track/4eCrF1FgVL4se3AkHOnLDL",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6088,7 +5870,7 @@
     "Duration": "6:03",
     "Popularity": 0,
     "ReleaseDate": "2018-03-18",
-    "Genre": "cumbia peruana",
+    "Genre": "chicha, cumbia, huayno",
     "Spotify_URL": "https://open.spotify.com/track/5kImZ6Ls8doBPUrCEcrDFz",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6138,7 +5920,7 @@
     "TotalStreams": 443699,
     "KworbLink": "https://kworb.net/spotify/track/5Otq7hczby9xJIplVweLBI.html",
     "SpotifyTrackID": "5Otq7hczby9xJIplVweLBI",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6254,7 +6036,7 @@
     "Duration": "3:16",
     "Popularity": 63,
     "ReleaseDate": "2005-01-31",
-    "Genre": "cumbia peruana",
+    "Genre": "cumbia, chicha, cumbia norteña, huayno",
     "Spotify_URL": "https://open.spotify.com/track/2yjHvbMtfyoXXJYpsR3rYP",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6312,14 +6094,14 @@
   {
     "SongID": 7919,
     "Position": 184,
-    "Title": "Parce (feat. Justin Quiles)",
+    "Title": "Parce",
     "Artist": "Maluma, Lenny Tavárez, Justin Quiles",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273079fb6c5ba37dc11d66ce1e2",
     "Album": "PAPI JUANCHO",
     "Duration": "4:08",
     "Popularity": 79,
     "ReleaseDate": "2020-08-21",
-    "Genre": "latin pop, reggaeton, reggaeton colombiano, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, trap latino, argentine trap",
     "Spotify_URL": "https://open.spotify.com/track/4RJz8NfIe09gpKMiRUWKhJ",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6437,7 +6219,7 @@
     "TotalStreams": 429025,
     "KworbLink": "https://kworb.net/spotify/track/1FXksRH3lFxHPlBauolc3C.html",
     "SpotifyTrackID": "1FXksRH3lFxHPlBauolc3C",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6453,7 +6235,7 @@
     "Duration": "4:10",
     "Popularity": 74,
     "ReleaseDate": "2019-05-31",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2TH65lNHgvLxCKXM3apjxI",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6471,8 +6253,8 @@
     "TotalStreams": 63156584,
     "KworbLink": "https://kworb.net/spotify/track/2TH65lNHgvLxCKXM3apjxI.html",
     "SpotifyTrackID": "2TH65lNHgvLxCKXM3apjxI",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -6513,14 +6295,14 @@
   {
     "SongID": 501,
     "Position": 190,
-    "Title": "Feel Good Inc.",
-    "Artist": "Gorillaz, De La Soul",
+    "Title": "Feel Good Inc",
+    "Artist": "Gorillaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",
     "Duration": "3:42",
     "Popularity": 91,
     "ReleaseDate": "2005-05-23",
-    "Genre": "alternative hip hop, modern rock, rock",
+    "Genre": "alternative dance, alternative hip-hop, alternative rock, art pop, art rock, british, electronic, electronica, electropop, english, fabloo, fictional, fictitious artist, fictitious-artist, gorillaz, hip hop, hip-hop, leftfield, parlophone, producer, producteur, rock, rock and indie, synth-pop, trip hop, trip rock, trip-hop, uk, uk garage, virtual band, jazz rap, east coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6541,19 +6323,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Gorillaz",
-        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
-        "ArtistID": 313
-      },
-      {
-        "Artist": "De La Soul",
-        "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6",
-        "ArtistID": 12996
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1290009,
@@ -6598,7 +6368,7 @@
     "Duration": "3:12",
     "Popularity": 81,
     "ReleaseDate": "2025-10-23",
-    "Genre": "reggaeton",
+    "Genre": "reggaeton, latin afrobeats",
     "Spotify_URL": "https://open.spotify.com/track/2ZyrAym0sRLwt4PhGotHuI",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6625,14 +6395,14 @@
   {
     "SongID": 5746,
     "Position": 193,
-    "Title": "De las 2 (feat. Bad Bunny & Arcángel)",
+    "Title": "De las 2",
     "Artist": "Trap Capos, Noriel, Bad Bunny, Arcángel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c7e9d7b58aaad136d862686",
     "Album": "Trap Capos II",
     "Duration": "4:20",
     "Popularity": 81,
     "ReleaseDate": "2018-04-13",
-    "Genre": "reggaeton, reggaeton flow, trap latino, urbano latino",
+    "Genre": "trap latino, trap, dembow, reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4DS7HoqrKq1dDjeYOKBlu9",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6658,14 +6428,14 @@
   {
     "SongID": 135590,
     "Position": 194,
-    "Title": "Odio (feat. Drake)",
+    "Title": "Odio",
     "Artist": "Romeo Santos, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
     "Album": "Fórmula, Vol. 2 (Deluxe Edition)",
     "Duration": "3:45",
     "Popularity": 82,
     "ReleaseDate": "2014-02-25",
-    "Genre": "bachata, latin hip hop, latin pop, urbano latino",
+    "Genre": "bachata, latin, rap",
     "Spotify_URL": "https://open.spotify.com/track/1iLv1ieT9BZ3qsti9yTCnG",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6698,7 +6468,7 @@
     "Duration": "3:49",
     "Popularity": 83,
     "ReleaseDate": "2009-06-09",
-    "Genre": "bachata, bachata dominicana, latin hip hop, latin pop, tropical, urbano latino",
+    "Genre": "bachata",
     "Spotify_URL": "https://open.spotify.com/track/2Bhmj4XK33InfhqKPxcJ1v",
     "Platform": "spotify",
     "CountryName": "Peru",
@@ -6757,7 +6527,7 @@
     "SongID": 1274819986,
     "Position": 197,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL, SOLTO (FR)",
+    "Artist": "HUGEL",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450a730dd72f3bf49882ae9d",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "2:36",
@@ -6784,17 +6554,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUGEL",
-        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-      },
-      {
-        "Artist": "SOLTO (FR)",
-        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274799553,

@@ -27,7 +27,7 @@
     "TotalStreams": 2803121,
     "KworbLink": "https://kworb.net/spotify/track/6VDw2mGBIa4csypjOhS6JT.html",
     "SpotifyTrackID": "6VDw2mGBIa4csypjOhS6JT",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -61,7 +61,7 @@
     "TotalStreams": 1911289,
     "KworbLink": "https://kworb.net/spotify/track/0vGKL7wzfkhzGEJScbYt7N.html",
     "SpotifyTrackID": "0vGKL7wzfkhzGEJScbYt7N",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -77,7 +77,7 @@
     "Duration": "3:45",
     "Popularity": 100,
     "ReleaseDate": "2026-08-07",
-    "Genre": "reggaeton, latin, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, neoperreo",
     "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -95,7 +95,7 @@
     "TotalStreams": 9450952,
     "KworbLink": "https://kworb.net/spotify/track/3h5T5JypYU7huFiVYhv1dr.html",
     "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -166,9 +166,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0quNm8c3QIzX86qnIXp5in",
-    "ISRC": "QMFMG2676818"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274222,
@@ -234,19 +233,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
-        "ArtistID": 92734
-      },
-      {
-        "Artist": "Haze",
-        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE",
-        "ArtistID": 105573
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274809866,
@@ -316,7 +303,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871225,
     "Position": 10,
     "Title": "Los Diablos",
     "Artist": "Anuel AA, Cosculluela, Chris Jedi",
@@ -345,9 +332,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5uEAwz0xd8qsvVmWs5O5nQ",
-    "ISRC": "QMFMG2676784"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274813555,
@@ -447,9 +432,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3DaqQ9fD4CAWrGCN3pWiso",
-    "ISRC": "QMFMG2676800"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1227664,
@@ -461,7 +445,7 @@
     "Duration": "2:57",
     "Popularity": 88,
     "ReleaseDate": "2025-05-02",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/6eLQXa6uk2EW8drsiKbABZ",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -513,7 +497,7 @@
     "TotalStreams": 28362735,
     "KworbLink": "https://kworb.net/spotify/track/1PREzVLuDT6PSE9sej4wnV.html",
     "SpotifyTrackID": "1PREzVLuDT6PSE9sej4wnV",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -562,7 +546,7 @@
     "Duration": "3:04",
     "Popularity": 88,
     "ReleaseDate": "2025-05-02",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/3hpm0fTeSqlhJbnqAgaLZs",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -596,7 +580,7 @@
     "Duration": "3:17",
     "Popularity": 87,
     "ReleaseDate": "2025-12-25",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, sierreño, banda",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, banda, electro corridos, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/136BeIIoBGrrU9fI1jbcDR",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -621,7 +605,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870632,
     "Position": 19,
     "Title": "Se Toco El T#tito Con Mi Gl*ck",
     "Artist": "Anuel AA",
@@ -647,19 +631,11 @@
     "TotalStreams": 133915,
     "KworbLink": "https://kworb.net/spotify/track/48m48t4jXHpMbo805OOaj1.html",
     "SpotifyTrackID": "48m48t4jXHpMbo805OOaj1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:48m48t4jXHpMbo805OOaj1",
-    "ISRC": "QMFMG2615826",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274845607,
@@ -763,7 +739,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870633,
     "Position": 23,
     "Title": "Bichote",
     "Artist": "Anuel AA",
@@ -788,19 +764,11 @@
     "TotalStreams": 38296,
     "KworbLink": "https://kworb.net/spotify/track/6S1w1u1J8fldyPXuje4AGw.html",
     "SpotifyTrackID": "6S1w1u1J8fldyPXuje4AGw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:6S1w1u1J8fldyPXuje4AGw",
-    "ISRC": "QMFMG2676791",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1227678,
@@ -812,7 +780,7 @@
     "Duration": "2:31",
     "Popularity": 85,
     "ReleaseDate": "2025-05-02",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/1a7onn7lPqqRWul5ogyMyX",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -879,7 +847,7 @@
     "Duration": "3:12",
     "Popularity": 87,
     "ReleaseDate": "2024-05-24",
-    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, sad sierreño, corridos tumbados",
+    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, corridos tumbados, sad sierreño",
     "Spotify_URL": "https://open.spotify.com/track/0Sa8aRfGckW0qUGLrBwoBG",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -904,7 +872,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870634,
     "Position": 27,
     "Title": "Drogas y Depresion",
     "Artist": "Anuel AA",
@@ -929,19 +897,11 @@
     "TotalStreams": 35632,
     "KworbLink": "https://kworb.net/spotify/track/0wzp82UN0YQMpEvgAXIGvX.html",
     "SpotifyTrackID": "0wzp82UN0YQMpEvgAXIGvX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0wzp82UN0YQMpEvgAXIGvX",
-    "ISRC": "QMFMG2676849",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -973,24 +933,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0Sm5KZ72No0IxfzkRj9myP",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Blessd",
-        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX",
-        "ArtistID": 642
-      },
-      {
-        "Artist": "Wisin",
-        "SpotifyURL": "https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz"
-      }
-    ],
-    "ISRC": "QMFMG2676899"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1294855,
@@ -1023,21 +967,10 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Junior H",
-        "SpotifyURL": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
-      },
-      {
-        "Artist": "Gael Valenzuela",
-        "SpotifyURL": "https://open.spotify.com/artist/5mo9Z7aGxbLG7gVYajpCar",
-        "ArtistID": 104657
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870829,
     "Position": 30,
     "Title": "Volvere A Amar",
     "Artist": "Valentín Elizalde",
@@ -1063,19 +996,11 @@
     "TotalStreams": 222648,
     "KworbLink": "https://kworb.net/spotify/track/5QFuPzUEkWsTszwYyswsbB.html",
     "SpotifyTrackID": "5QFuPzUEkWsTszwYyswsbB",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5QFuPzUEkWsTszwYyswsbB",
-    "ISRC": "MXF110400068",
-    "ArtistLinks": [
-      {
-        "Artist": "Valentín Elizalde",
-        "SpotifyURL": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274096,
@@ -1145,7 +1070,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870635,
     "Position": 33,
     "Title": "Odio Cuando Te Vas",
     "Artist": "Anuel AA",
@@ -1170,19 +1095,11 @@
     "TotalStreams": 31582,
     "KworbLink": "https://kworb.net/spotify/track/47MXyoq9LJivP6rZ3grgDQ.html",
     "SpotifyTrackID": "47MXyoq9LJivP6rZ3grgDQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:47MXyoq9LJivP6rZ3grgDQ",
-    "ISRC": "QMFMG2676862",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 126192,
@@ -1294,7 +1211,7 @@
     "Duration": "3:13",
     "Popularity": 83,
     "ReleaseDate": "2025-02-14",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, música mexicana, sad sierreño, banda",
     "Spotify_URL": "https://open.spotify.com/track/4oB8Xd7gMlUEtWoD8bmCXW",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1420,7 +1337,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870830,
     "Position": 41,
     "Title": "MAÑA",
     "Artist": "Clave Especial",
@@ -1446,19 +1363,11 @@
     "TotalStreams": 552869,
     "KworbLink": "https://kworb.net/spotify/track/1Cu21QoqwsiM1l8Z8cvFVA.html",
     "SpotifyTrackID": "1Cu21QoqwsiM1l8Z8cvFVA",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:1Cu21QoqwsiM1l8Z8cvFVA",
-    "ISRC": "USA2P2680430",
-    "ArtistLinks": [
-      {
-        "Artist": "Clave Especial",
-        "SpotifyURL": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -1490,9 +1399,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3rU1WJzA8NNQjwZJGGVfsC",
-    "ISRC": "QMFMG2676912"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 19074,
@@ -1504,7 +1412,7 @@
     "Duration": "4:02",
     "Popularity": 88,
     "ReleaseDate": "2019-06-28",
-    "Genre": "reggaeton, reggaeton colombiano, trap latino, urbano latino",
+    "Genre": "reggaeton, latin, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0fea68AdmYNygeTGI4RC18",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1538,7 +1446,7 @@
     "Duration": "2:32",
     "Popularity": 81,
     "ReleaseDate": "2024-02-09",
-    "Genre": "corrido, corridos tumbados, sad sierreno, sierreno",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/3FqUPvubYeRCMsdJ02QyZR",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1571,7 +1479,7 @@
     "Duration": "3:41",
     "Popularity": 0,
     "ReleaseDate": "2019-06-14",
-    "Genre": "cumbia, cumbia sonidera, latin pop, banda",
+    "Genre": "cumbia, cumbia sonidera, latin pop, latin, reggaeton, banda",
     "Spotify_URL": "https://open.spotify.com/track/1E7RHPXA9sZ30qfms18J7J",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1661,7 +1569,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871234,
     "Position": 48,
     "Title": "Tremendo Desastre",
     "Artist": "Myke Towers, Rauw Alejandro",
@@ -1691,9 +1599,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:55iSVA6k6fDtFMK98XKy7w",
-    "ISRC": "USWL12605650"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274846577,
@@ -1738,7 +1644,7 @@
     "Duration": "3:07",
     "Popularity": 80,
     "ReleaseDate": "2013-01-01",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "banda, norteño, grupera",
     "Spotify_URL": "https://open.spotify.com/track/6Z7f0BXDLI8k4CHR9KJdAD",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1771,7 +1677,7 @@
     "Duration": "3:11",
     "Popularity": 79,
     "ReleaseDate": "2023-08-30",
-    "Genre": "corrido, corridos tumbados, sad sierreno, sierreno",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, sad sierreño, electro corridos, música mexicana, sierreño, banda",
     "Spotify_URL": "https://open.spotify.com/track/6uIIdjYTxxpWOyWuVXrKQO",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1805,7 +1711,7 @@
     "Duration": "2:39",
     "Popularity": 84,
     "ReleaseDate": "2024-05-24",
-    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, sad sierreño, corridos tumbados",
+    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, corridos tumbados, sad sierreño",
     "Spotify_URL": "https://open.spotify.com/track/5ahJTs5f6GAAFOYhK3ojP8",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1905,7 +1811,7 @@
     "Duration": "3:17",
     "Popularity": 79,
     "ReleaseDate": "2009-06-01",
-    "Genre": "banda, musica mexicana, norteno, ranchera",
+    "Genre": "banda, ranchera, norteño, musica popular colombiana, grupera, mariachi",
     "Spotify_URL": "https://open.spotify.com/track/2vj3BAmA5hHlqLwofWN0aV",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -1929,7 +1835,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870636,
     "Position": 56,
     "Title": "Dile",
     "Artist": "Anuel AA",
@@ -1954,19 +1860,11 @@
     "TotalStreams": 26763,
     "KworbLink": "https://kworb.net/spotify/track/4WcOIflQdFMDAsjiq0r0Ji.html",
     "SpotifyTrackID": "4WcOIflQdFMDAsjiq0r0Ji",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4WcOIflQdFMDAsjiq0r0Ji",
-    "ISRC": "QMFMG2676872",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 638,
@@ -1978,7 +1876,7 @@
     "Duration": "3:12",
     "Popularity": 85,
     "ReleaseDate": "2010-07-20",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/3KZCP2StVGdWkOKyRZNWA4",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2030,14 +1928,14 @@
     "TotalStreams": 4127573,
     "KworbLink": "https://kworb.net/spotify/track/5B579RUazOpBcuxjTZWnMs.html",
     "SpotifyTrackID": "5B579RUazOpBcuxjTZWnMs",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870637,
     "Position": 59,
     "Title": "Y Que?",
     "Artist": "Anuel AA",
@@ -2062,19 +1960,11 @@
     "TotalStreams": 25630,
     "KworbLink": "https://kworb.net/spotify/track/4Uyjx4Vnjx6Mqd4QyZnX7T.html",
     "SpotifyTrackID": "4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "ISRC": "QMFMG2676884",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1227695,
@@ -2086,7 +1976,7 @@
     "Duration": "3:32",
     "Popularity": 87,
     "ReleaseDate": "2024-12-19",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos, cumbia norteña, norteño, grupera, tejano",
     "Spotify_URL": "https://open.spotify.com/track/3D24ErT1MMmUfXWotSj2A2",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2111,7 +2001,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870638,
     "Position": 61,
     "Title": "El Nene 2",
     "Artist": "Anuel AA",
@@ -2136,19 +2026,11 @@
     "TotalStreams": 25375,
     "KworbLink": "https://kworb.net/spotify/track/4LiHOjh4VqTiImpJXHGomi.html",
     "SpotifyTrackID": "4LiHOjh4VqTiImpJXHGomi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4LiHOjh4VqTiImpJXHGomi",
-    "ISRC": "QMFMG2676939",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274860610,
@@ -2420,13 +2302,13 @@
     "SongID": 552779,
     "Position": 70,
     "Title": "Todo a Su Tiempo",
-    "Artist": "Neton Vega, JR",
+    "Artist": "Neton Vega",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273693b59436e283c3ca2d8b248",
     "Album": "Todo a Su Tiempo",
     "Duration": "3:58",
     "Popularity": 81,
     "ReleaseDate": "2024-09-27",
-    "Genre": "corrido",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/4JLZyyWuvvse6xKiZqRdau",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2447,17 +2329,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Neton Vega",
-        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
-      },
-      {
-        "Artist": "JR",
-        "SpotifyURL": "https://open.spotify.com/artist/5lVrLnOGxIY3q8TTqDd5m2"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 3976,
@@ -2493,7 +2365,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870639,
     "Position": 72,
     "Title": "Perdio La Fe",
     "Artist": "Anuel AA",
@@ -2518,19 +2390,11 @@
     "TotalStreams": 24398,
     "KworbLink": "https://kworb.net/spotify/track/5AXlq2dSwp0KEOg3oEQYiD.html",
     "SpotifyTrackID": "5AXlq2dSwp0KEOg3oEQYiD",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5AXlq2dSwp0KEOg3oEQYiD",
-    "ISRC": "QMFMG2676888",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274857733,
@@ -2575,7 +2439,7 @@
     "Duration": "5:21",
     "Popularity": 87,
     "ReleaseDate": "2021-04-01",
-    "Genre": "spanish pop",
+    "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/4OwhwvKESFtuu06dTgct7i",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2642,7 +2506,7 @@
     "Duration": "3:14",
     "Popularity": 7,
     "ReleaseDate": "2023-08-25",
-    "Genre": "musica chihuahuense",
+    "Genre": "cumbia norteña, banda, norteño, música mexicana, corrido, corridos tumbados, grupera, tejano, reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2yzshFeBIwH8tWIqHEFLeD",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2743,7 +2607,7 @@
     "Duration": "3:08",
     "Popularity": 81,
     "ReleaseDate": "2025-05-02",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/77pDO4WZPIdkwFve0iHWnb",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2877,7 +2741,7 @@
     "Duration": "4:10",
     "Popularity": 78,
     "ReleaseDate": "2008-03-18",
-    "Genre": "banda, musica mexicana, norteno, ranchera",
+    "Genre": "banda, ranchera, norteño, musica popular colombiana, grupera, mariachi",
     "Spotify_URL": "https://open.spotify.com/track/70F4EfjFcXuqdf2nN51P0P",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -2901,7 +2765,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870640,
     "Position": 84,
     "Title": "Marc Anthony",
     "Artist": "Anuel AA",
@@ -2926,19 +2790,11 @@
     "TotalStreams": 23090,
     "KworbLink": "https://kworb.net/spotify/track/4MKYJVjJekjrQqiptLeD8F.html",
     "SpotifyTrackID": "4MKYJVjJekjrQqiptLeD8F",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4MKYJVjJekjrQqiptLeD8F",
-    "ISRC": "QMFMG2676944",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -2970,9 +2826,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0ZFqgyfEmewzCT1Bjs9WUZ",
-    "ISRC": "QMFMG2676949"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1284896,
@@ -3050,7 +2905,7 @@
     "Duration": "4:25",
     "Popularity": 78,
     "ReleaseDate": "2013-01-01",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "banda, norteño, grupera",
     "Spotify_URL": "https://open.spotify.com/track/3VhupipSGvOXrNrNvUwhs1",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3117,7 +2972,7 @@
     "Duration": "3:05",
     "Popularity": 84,
     "ReleaseDate": "2023-11-17",
-    "Genre": "banda, musica mexicana, norteno, sad sierreno, sierreno",
+    "Genre": "banda, norteño, grupera, corrido, ranchera",
     "Spotify_URL": "https://open.spotify.com/track/51qYdMBxt9mFbtZBzq1Yfi",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3151,7 +3006,7 @@
     "Duration": "2:33",
     "Popularity": 82,
     "ReleaseDate": "2024-08-22",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, música mexicana",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, música mexicana, sad sierreño, banda",
     "Spotify_URL": "https://open.spotify.com/track/5lKFO0PrOC9jmOlPEdjHsL",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3217,7 +3072,7 @@
     "Duration": "3:03",
     "Popularity": 80,
     "ReleaseDate": "2002-01-01",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "norteño, banda, cumbia norteña, grupera, ranchera, corrido",
     "Spotify_URL": "https://open.spotify.com/track/4ZplewvZRLFcfBa5uyBbhd",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3250,7 +3105,7 @@
     "Duration": "3:19",
     "Popularity": 67,
     "ReleaseDate": "2007-01-01",
-    "Genre": "duranguense, musica mexicana",
+    "Genre": "duranguense, banda, música mexicana",
     "Spotify_URL": "https://open.spotify.com/track/1jBYN6IEVkExTE3R4O9trC",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3283,7 +3138,7 @@
     "Duration": "3:45",
     "Popularity": 65,
     "ReleaseDate": "2002-01-01",
-    "Genre": "banda, musica chihuahuense, musica mexicana, norteno",
+    "Genre": "norteño, grupera, norteño sax, banda, ranchera, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/7cmdmDyKZDgK92uPlTBg6m",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3443,7 +3298,7 @@
   {
     "SongID": 123544,
     "Position": 100,
-    "Title": "El Teléfono",
+    "Title": "El Telefono",
     "Artist": "Héctor \"El Father\", Wisin & Yandel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d48062765f4871ca6a2917e1",
     "Album": "The Bad Boy",
@@ -3507,7 +3362,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871319,
     "Position": 102,
     "Title": "ATRAVESAO",
     "Artist": "Rey Quinto, Peso Pluma",
@@ -3537,9 +3392,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:6U7pLc5fR5ksO2Ljl7Bgjo",
-    "ISRC": "USWL12605493"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 127149,
@@ -3551,7 +3404,7 @@
     "Duration": "3:19",
     "Popularity": 79,
     "ReleaseDate": "2000-04-05",
-    "Genre": "banda, grupera, musica mexicana, norteno, ranchera",
+    "Genre": "ranchera, banda, mariachi, grupera, norteño, música mexicana",
     "Spotify_URL": "https://open.spotify.com/track/5susfx6SX1tebTCLSxe74K",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3584,7 +3437,7 @@
     "Duration": "3:27",
     "Popularity": 4,
     "ReleaseDate": "2014-08-25",
-    "Genre": "reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/2ctjDCCg1wHoQSjIJ8p6U4",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3617,7 +3470,7 @@
     "Duration": "2:38",
     "Popularity": 77,
     "ReleaseDate": "2024-08-22",
-    "Genre": "corrido, corridos tumbados, musica sinaloense, sierreno",
+    "Genre": "corrido, corridos bélicos, música mexicana, corridos tumbados",
     "Spotify_URL": "https://open.spotify.com/track/7oJ3N7oVSwoa5sdpg6NCE6",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3717,7 +3570,7 @@
     "Duration": "2:43",
     "Popularity": 79,
     "ReleaseDate": "2013-01-01",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "banda, norteño, corrido, música mexicana",
     "Spotify_URL": "https://open.spotify.com/track/01ksPzu3Bw8Lsf9o6xIk8C",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3741,7 +3594,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870831,
     "Position": 109,
     "Title": "FRANCIA",
     "Artist": "Tito Double P",
@@ -3767,31 +3620,23 @@
     "TotalStreams": 288221,
     "KworbLink": "https://kworb.net/spotify/track/0oPun2a1Vi1QWJRiQC6Ass.html",
     "SpotifyTrackID": "0oPun2a1Vi1QWJRiQC6Ass",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0oPun2a1Vi1QWJRiQC6Ass",
-    "ISRC": "QMFMG2610800",
-    "ArtistLinks": [
-      {
-        "Artist": "Tito Double P",
-        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 135590,
     "Position": 110,
-    "Title": "Odio (feat. Drake)",
+    "Title": "Odio",
     "Artist": "Romeo Santos, Drake",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
     "Album": "Fórmula, Vol. 2 (Deluxe Edition)",
     "Duration": "3:45",
     "Popularity": 82,
     "ReleaseDate": "2014-02-25",
-    "Genre": "bachata, latin hip hop, latin pop, urbano latino",
+    "Genre": "bachata, latin, rap",
     "Spotify_URL": "https://open.spotify.com/track/1iLv1ieT9BZ3qsti9yTCnG",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3858,7 +3703,7 @@
     "Duration": "3:06",
     "Popularity": 68,
     "ReleaseDate": "1996-01-01",
-    "Genre": "banda, grupera, musica mexicana, norteno, tejano",
+    "Genre": "tejano, grupera, norteño, cumbia norteña, banda",
     "Spotify_URL": "https://open.spotify.com/track/5iuGn3RXvfvHIyIe8fyxBE",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -3891,7 +3736,7 @@
     "Duration": "4:30",
     "Popularity": 82,
     "ReleaseDate": "2019-08-22",
-    "Genre": "pop reggaeton, reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, trap latino, urbano latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/3jbT1Y5MoPwEIpZndDDwVq",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4024,7 +3869,7 @@
     "Duration": "3:44",
     "Popularity": 78,
     "ReleaseDate": "1998-03-17",
-    "Genre": "banda, musica chihuahuense, musica mexicana, norteno",
+    "Genre": "norteño, grupera, norteño sax, banda, ranchera, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/7A2q0QaLWjnH3ufI4WFzM9",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4078,15 +3923,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:2ouyMGnaKxz6t4vhxrgzvQ",
-    "ISRC": "MXF151900129",
-    "ArtistLinks": [
-      {
-        "Artist": "Maná",
-        "SpotifyURL": "https://open.spotify.com/artist/7okwEbXzyT2VffBmyQBWLz"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 551388,
@@ -4131,7 +3969,7 @@
     "Duration": "3:30",
     "Popularity": 74,
     "ReleaseDate": "2008-01-01",
-    "Genre": "banda, duranguense, grupera, musica mexicana, norteno",
+    "Genre": "duranguense, banda, grupera, norteño, música mexicana",
     "Spotify_URL": "https://open.spotify.com/track/2C2AkoaM0KvKuZ2OTTMmNp",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4331,7 +4169,7 @@
     "Duration": "4:46",
     "Popularity": 72,
     "ReleaseDate": "1987-01-01",
-    "Genre": "grupera, gruperas inmortales, musica mexicana",
+    "Genre": "grupera, ranchera",
     "Spotify_URL": "https://open.spotify.com/track/3MoQ3YG2Vy3bg9m4RRWvVD",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4414,7 +4252,7 @@
     "TotalStreams": 1058127,
     "KworbLink": "https://kworb.net/spotify/track/1SD7wVmPtpXuBIRxtvn34V.html",
     "SpotifyTrackID": "1SD7wVmPtpXuBIRxtvn34V",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4531,7 +4369,7 @@
     "Duration": "3:10",
     "Popularity": 82,
     "ReleaseDate": "2025-06-05",
-    "Genre": "corrido, corridos bélicos, corridos tumbados, sierreño, electro corridos, dembow belico, banda, música mexicana",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, sierreño, electro corridos, dembow belico, banda, música mexicana",
     "Spotify_URL": "https://open.spotify.com/track/56bPsRfOKla3bGGmVz1uk4",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4565,7 +4403,7 @@
     "Duration": "3:57",
     "Popularity": 78,
     "ReleaseDate": "2001-01-01",
-    "Genre": "cumbia sonidera, musica mexicana, norteno, ranchera",
+    "Genre": "cumbia, cumbia sonidera, grupera",
     "Spotify_URL": "https://open.spotify.com/track/7256yGEwDkqs39TKHTeXik",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4715,29 +4553,11 @@
     "TotalStreams": 384487,
     "KworbLink": "https://kworb.net/spotify/track/2TCy4SdgjE8SEdP0UQfPGs.html",
     "SpotifyTrackID": "2TCy4SdgjE8SEdP0UQfPGs",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "EON",
-        "SpotifyURL": "https://open.spotify.com/artist/1Bt6FvbEO0j0bYOqZTabUd"
-      },
-      {
-        "Artist": "Neton Vega",
-        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
-      },
-      {
-        "Artist": "De La Rose",
-        "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
-      },
-      {
-        "Artist": "L Prince",
-        "SpotifyURL": "https://open.spotify.com/artist/2ErRPnVLCqRTx7hJE4a7gg"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1227689,
@@ -4815,7 +4635,7 @@
     "Duration": "3:29",
     "Popularity": 79,
     "ReleaseDate": "2015-06-30",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "banda, norteño",
     "Spotify_URL": "https://open.spotify.com/track/5R9lPFnoJGppR1MsI7vHxy",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4881,7 +4701,7 @@
     "Duration": "2:45",
     "Popularity": 81,
     "ReleaseDate": "2025-12-25",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, sierreño, banda",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, banda, electro corridos, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/2A2x5MZB5OrnnKkVOxx5dp",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4940,14 +4760,14 @@
   {
     "SongID": 90635,
     "Position": 144,
-    "Title": "Salió El Sol",
+    "Title": "Salio El Sol",
     "Artist": "Don Omar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cca40647f8b57382231a94e",
     "Album": "King Of Kings",
     "Duration": "5:15",
     "Popularity": 85,
     "ReleaseDate": "2006-01-01",
-    "Genre": "latin hip hop, puerto rican pop, reggaeton, trap latino, urbano latino",
+    "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/48NXpYRuvv9izul4oXhqS9",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -4980,7 +4800,7 @@
     "Duration": "2:52",
     "Popularity": 81,
     "ReleaseDate": "2025-10-09",
-    "Genre": "banda, sierreño, corrido, norteño, sad sierreño, corridos bélicos",
+    "Genre": "banda, sierreño, corrido, sad sierreño, norteño, corridos bélicos",
     "Spotify_URL": "https://open.spotify.com/track/30ECWSoejTkHDqo0yMpf6y",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5031,19 +4851,11 @@
     "TotalStreams": 3148385,
     "KworbLink": "https://kworb.net/spotify/track/2FRnf9qhLbvw8fu4IBXx78.html",
     "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1251208,
@@ -5055,7 +4867,7 @@
     "Duration": "4:40",
     "Popularity": 83,
     "ReleaseDate": "2025-04-10",
-    "Genre": "banda",
+    "Genre": "banda, norteño",
     "Spotify_URL": "https://open.spotify.com/track/6znjONJrY5EFnn8TsIsPwx",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5076,21 +4888,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Moy Bobadilla",
-        "SpotifyURL": "https://open.spotify.com/artist/6H8yLg2ml8H94LRjriezMR"
-      },
-      {
-        "Artist": "Grupo Firme",
-        "SpotifyURL": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
-      },
-      {
-        "Artist": "Max Peraza",
-        "SpotifyURL": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 3996,
@@ -5251,8 +5049,8 @@
     "TotalStreams": 2219737,
     "KworbLink": "https://kworb.net/spotify/track/7ARRCcCMXLzdda2w5jxSY4.html",
     "SpotifyTrackID": "7ARRCcCMXLzdda2w5jxSY4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -5300,7 +5098,7 @@
     "Duration": "3:00",
     "Popularity": 78,
     "ReleaseDate": "2025-05-23",
-    "Genre": "corridos tumbados, corrido, corridos bélicos, música mexicana, sad sierreño, electro corridos, banda",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, electro corridos, banda, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/6X3h549Z7LJk881NPI5kTa",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5354,18 +5152,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "La La Love You",
-        "SpotifyURL": "https://open.spotify.com/artist/5Q30fhTc0Sl0Q4C5dOjhhQ"
-      },
-      {
-        "Artist": "Axolotes Mexicanos",
-        "SpotifyURL": "https://open.spotify.com/artist/31IVfzTQ5bAPL8XMrO6dVx",
-        "ArtistID": 102530
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1136831,
@@ -5411,7 +5198,7 @@
     "Duration": "3:18",
     "Popularity": 24,
     "ReleaseDate": "2025-06-23",
-    "Genre": "electro corridos, dembow belico, corrido, corridos tumbados",
+    "Genre": "electro corridos, corrido, corridos tumbados, dembow belico, corridos bélicos",
     "Spotify_URL": "https://open.spotify.com/track/2GP6UzoA55p6yYiPCGyEhg",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5428,8 +5215,8 @@
     "TotalStreams": 15315707,
     "KworbLink": "https://kworb.net/spotify/track/2GP6UzoA55p6yYiPCGyEhg.html",
     "SpotifyTrackID": "2GP6UzoA55p6yYiPCGyEhg",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -5444,7 +5231,7 @@
     "Duration": "3:49",
     "Popularity": 83,
     "ReleaseDate": "2009-06-09",
-    "Genre": "bachata, bachata dominicana, latin hip hop, latin pop, tropical, urbano latino",
+    "Genre": "bachata",
     "Spotify_URL": "https://open.spotify.com/track/2Bhmj4XK33InfhqKPxcJ1v",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5477,7 +5264,7 @@
     "Duration": "1:54",
     "Popularity": 82,
     "ReleaseDate": "2024-12-12",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, sad sierreño",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/7585wxMp2e3IhBq3tJAXgw",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5511,7 +5298,7 @@
     "Duration": "2:46",
     "Popularity": 84,
     "ReleaseDate": "2024-08-23",
-    "Genre": "latin r&b, latin indie",
+    "Genre": "neoperreo, latin r&b, latin indie",
     "Spotify_URL": "https://open.spotify.com/track/7zoVtzzASRtacCvgQKLFaS",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5528,7 +5315,7 @@
     "TotalStreams": 2220434,
     "KworbLink": "https://kworb.net/spotify/track/7zoVtzzASRtacCvgQKLFaS.html",
     "SpotifyTrackID": "7zoVtzzASRtacCvgQKLFaS",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -5611,7 +5398,7 @@
     "Duration": "2:21",
     "Popularity": 72,
     "ReleaseDate": "2025-07-04",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, sierreño",
+    "Genre": "corrido, corridos tumbados, corridos bélicos",
     "Spotify_URL": "https://open.spotify.com/track/0PA6wI9DZ0bWMaSpXyTrAW",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5744,7 +5531,7 @@
     "Duration": "4:40",
     "Popularity": 82,
     "ReleaseDate": "2011-01-01",
-    "Genre": "latin alternative, latin rock, mexican rock, morelos indie, rock en espanol",
+    "Genre": "rock en español, mexican rock, mexican indie, latin alternative, latin indie, latin rock",
     "Spotify_URL": "https://open.spotify.com/track/7b3k8I1fncAzbk9PHnLkbX",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -5795,8 +5582,8 @@
     "TotalStreams": 21313926,
     "KworbLink": "https://kworb.net/spotify/track/3IEvQ1CzszUJtTRLmmMJ2X.html",
     "SpotifyTrackID": "3IEvQ1CzszUJtTRLmmMJ2X",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -5935,7 +5722,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870832,
     "Position": 173,
     "Title": "Lo Legal",
     "Artist": "El Bebeto",
@@ -5961,20 +5748,11 @@
     "TotalStreams": 33601,
     "KworbLink": "https://kworb.net/spotify/track/2f42t2ofY9VdZo1rgWSGwO.html",
     "SpotifyTrackID": "2f42t2ofY9VdZo1rgWSGwO",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:2f42t2ofY9VdZo1rgWSGwO",
-    "ArtistLinks": [
-      {
-        "Artist": "El Bebeto",
-        "SpotifyURL": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W",
-        "ArtistID": 52321
-      }
-    ],
-    "ISRC": "MX1881200068"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 127491,
@@ -5986,7 +5764,7 @@
     "Duration": "3:06",
     "Popularity": 76,
     "ReleaseDate": "2012",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "banda, norteño, grupera",
     "Spotify_URL": "https://open.spotify.com/track/4CV3GcAHLsYhWCQAoooQZW",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6036,7 +5814,7 @@
     "TotalStreams": 19910741,
     "KworbLink": "https://kworb.net/spotify/track/6G4U9avyBNEfP0fAIduev3.html",
     "SpotifyTrackID": "6G4U9avyBNEfP0fAIduev3",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6052,7 +5830,7 @@
     "Duration": "4:53",
     "Popularity": 77,
     "ReleaseDate": "2001-09-14",
-    "Genre": "tropical",
+    "Genre": "merengue, salsa",
     "Spotify_URL": "https://open.spotify.com/track/1jD48pmiHMSVHHPzKLi4P3",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6085,7 +5863,7 @@
     "Duration": "2:38",
     "Popularity": 78,
     "ReleaseDate": "2001-01-01",
-    "Genre": "banda, musica mexicana, norteno, ranchera",
+    "Genre": "norteño, ranchera, corrido, banda, grupera, música mexicana, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/2ANeBRTHe6N0dq7dz7CaVJ",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6117,7 +5895,7 @@
     "Duration": "3:46",
     "Popularity": 76,
     "ReleaseDate": "1995-01-01",
-    "Genre": "banda, grupera, musica mexicana, norteno",
+    "Genre": "grupera, cumbia, cumbia sonidera",
     "Spotify_URL": "https://open.spotify.com/track/43Z6YxVTYyr5ewyo2uepdy",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6168,7 +5946,7 @@
     "TotalStreams": 43636958,
     "KworbLink": "https://kworb.net/spotify/track/3k3NWokhRRkEPhCzPmV8TW.html",
     "SpotifyTrackID": "3k3NWokhRRkEPhCzPmV8TW",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6201,7 +5979,7 @@
     "TotalStreams": 9916730,
     "KworbLink": "https://kworb.net/spotify/track/7xLfNI4gRNTu6FyXJlzBW5.html",
     "SpotifyTrackID": "7xLfNI4gRNTu6FyXJlzBW5",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6235,7 +6013,7 @@
     "TotalStreams": 16844110,
     "KworbLink": "https://kworb.net/spotify/track/2JPctdUgvkQSpnUdfROxvY.html",
     "SpotifyTrackID": "2JPctdUgvkQSpnUdfROxvY",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6317,7 +6095,7 @@
     "Duration": "4:13",
     "Popularity": 77,
     "ReleaseDate": "2024-07-19",
-    "Genre": "sad sierreño, corridos tumbados, corrido, música mexicana, sierreño",
+    "Genre": "sad sierreño, corridos tumbados, música mexicana, corrido, sierreño",
     "Spotify_URL": "https://open.spotify.com/track/51sN3VDJBVmKJVgp0trc7M",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6350,7 +6128,7 @@
     "Duration": "3:24",
     "Popularity": 86,
     "ReleaseDate": "2025-06-20",
-    "Genre": "reggaeton, latin, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, grupera, ranchera, mariachi, latin pop",
     "Spotify_URL": "https://open.spotify.com/track/3ddJ8Vbc5tYPxq5zKRVke6",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6383,7 +6161,7 @@
     "Duration": "4:48",
     "Popularity": 22,
     "ReleaseDate": "2026-01-16",
-    "Genre": "electro corridos, dembow belico, corrido, corridos tumbados",
+    "Genre": "electro corridos, corrido, corridos tumbados, dembow belico, corridos bélicos",
     "Spotify_URL": "https://open.spotify.com/track/1nkrOMcNi5TAwYWDQAOaB3",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6404,26 +6182,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Omar Camacho",
-        "SpotifyURL": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
-      },
-      {
-        "Artist": "Victor Mendivil",
-        "SpotifyURL": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
-      },
-      {
-        "Artist": "Angel Almaguer",
-        "SpotifyURL": "https://open.spotify.com/artist/2jF8vkWrLA8GPPwMcnvhSr",
-        "ArtistID": 66261
-      },
-      {
-        "Artist": "$HUPE",
-        "SpotifyURL": "https://open.spotify.com/artist/4fxkIFo9v2qqrrPCkXjNG3"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274803681,
@@ -6468,7 +6227,7 @@
     "Duration": "3:28",
     "Popularity": 76,
     "ReleaseDate": "1989-01-01",
-    "Genre": "grupera, gruperas inmortales, musica mexicana",
+    "Genre": "grupera, ranchera",
     "Spotify_URL": "https://open.spotify.com/track/3yb8pakJMZzfiK7siLZLUM",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6501,7 +6260,7 @@
     "Duration": "4:14",
     "Popularity": 73,
     "ReleaseDate": "1993-01-01",
-    "Genre": "grupera, gruperas inmortales",
+    "Genre": "grupera",
     "Spotify_URL": "https://open.spotify.com/track/7mpz4Drmu692aPo4qsaHTC",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6584,7 +6343,7 @@
     "TotalStreams": 2259236,
     "KworbLink": "https://kworb.net/spotify/track/2zylpNFyb4YzbppEdzGqv6.html",
     "SpotifyTrackID": "2zylpNFyb4YzbppEdzGqv6",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6698,7 +6457,7 @@
     "Duration": "2:47",
     "Popularity": 77,
     "ReleaseDate": "2014-02-05",
-    "Genre": "banda, musica mexicana, norteno",
+    "Genre": "banda, norteño, ranchera, grupera, duranguense",
     "Spotify_URL": "https://open.spotify.com/track/1SwY9YgXVgRbZM6uzxS4vU",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6731,7 +6490,7 @@
     "Duration": "4:14",
     "Popularity": 65,
     "ReleaseDate": "2026-11-26",
-    "Genre": "trap latino, reggaeton, urbano latino",
+    "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5aDW4FwPP5loE5IB3N5oX9",
     "Platform": "spotify",
     "CountryName": "Guatemala",
@@ -6754,7 +6513,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870833,
     "Position": 197,
     "Title": "Cielo De Estrellas",
     "Artist": "El Trono de Mexico",
@@ -6779,19 +6538,11 @@
     "TotalStreams": 16216,
     "KworbLink": "https://kworb.net/spotify/track/0czuy6siVgRPjgN2HRSLfb.html",
     "SpotifyTrackID": "0czuy6siVgRPjgN2HRSLfb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0czuy6siVgRPjgN2HRSLfb",
-    "ISRC": "MXUM71000095",
-    "ArtistLinks": [
-      {
-        "Artist": "El Trono de Mexico",
-        "SpotifyURL": "https://open.spotify.com/artist/5L6QAKAkdJIPLsNbItZ2KF"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1281434,
@@ -6829,14 +6580,14 @@
   {
     "SongID": 2571,
     "Position": 199,
-    "Title": "Di Que Si",
+    "Title": "Di Que Sí",
     "Artist": "Grupo Marca Registrada, Grupo Frontera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bae22025cf282ad72b167e79",
     "Album": "Don't Stop The Magic",
     "Duration": "3:10",
     "Popularity": 1,
     "ReleaseDate": "2023-05-12",
-    "Genre": "corrido, norteno, sad sierreno",
+    "Genre": "corrido, corridos bélicos, corridos tumbados, electro corridos, música mexicana, norteño, banda, sad sierreño, sierreño, dembow belico, cumbia norteña, grupera, tejano",
     "Spotify_URL": "https://open.spotify.com/track/0pliiCOWPN0IId8sXAqNJr",
     "Platform": "spotify",
     "CountryName": "Guatemala",

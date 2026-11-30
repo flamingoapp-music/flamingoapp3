@@ -1,6 +1,6 @@
 [
   {
-    "SongID": null,
+    "SongID": 1274871285,
     "Position": 1,
     "Title": "TANGO",
     "Artist": "Ben Cristovao & Separ",
@@ -9,29 +9,26 @@
     "Duration": "3:49",
     "Popularity": 58,
     "ReleaseDate": "2026-11-20",
-    "Genre": "",
+    "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/3KOAcLxIHkFfF5u9maJ3xJ",
+    "SpotifyTrackID": "3KOAcLxIHkFfF5u9maJ3xJ",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3KOAcLxIHkFfF5u9maJ3xJ",
-    "SpotifyTrackID": "3KOAcLxIHkFfF5u9maJ3xJ",
-    "TemporarySongID": "spotify:3KOAcLxIHkFfF5u9maJ3xJ",
-    "ISRC": "CZCG22600011"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274859103,
     "Position": 2,
     "Title": "SuperStar (feat. Dollar Prync)",
-    "Artist": "Calin, Dollar Prync",
+    "Artist": "Calin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357c283d6ab94a1f048b0fff4",
     "Album": "Toxic Love",
     "Duration": "1:45",
@@ -50,17 +47,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Dollar Prync",
-        "SpotifyURL": "https://open.spotify.com/artist/3qoxj1cR3W3crV51Wg38Ux"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861930,
@@ -74,6 +61,7 @@
     "ReleaseDate": "2026-10-15",
     "Genre": "french house, new rave, neo-psychedelic, indie, r&b, psychedelic rock, acid rock",
     "Spotify_URL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+    "SpotifyTrackID": "4HCOHRCSQelz2GPX8iTamO",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -84,9 +72,8 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-    "AppleMusicReferenceURL": "https://music.apple.com/us/song/6819802968"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1281434,
@@ -95,8 +82,8 @@
     "Artist": "Mariah Carey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
     "Album": "Merry Christmas",
-    "Duration": "04:01",
-    "Popularity": 98,
+    "Duration": "4:01",
+    "Popularity": 95,
     "ReleaseDate": "1994-10-28",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
@@ -121,7 +108,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
     "Album": "Ain't In LA",
     "Duration": "3:04",
-    "Popularity": 93,
+    "Popularity": 91,
     "ReleaseDate": "2026-07-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj",
@@ -146,7 +133,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
     "Album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
     "Duration": "2:10",
-    "Popularity": 71,
+    "Popularity": 90,
     "ReleaseDate": "1957-12-02",
     "Genre": "christmas, villancicos",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
@@ -170,8 +157,8 @@
     "Artist": "Dean Martin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
     "Album": "A Winter Romance",
-    "Duration": "01:57",
-    "Popularity": 85,
+    "Duration": "1:57",
+    "Popularity": 90,
     "ReleaseDate": "1959-01-01",
     "Genre": "adult standards, easy listening, lounge, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
@@ -193,11 +180,11 @@
     "Position": 8,
     "Title": "Sleigh Ride",
     "Artist": "The Ronettes",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adad4220d51bd720481d4be4",
-    "Album": "A Christmas Gift For You From Phil Spector",
-    "Duration": "03:01",
-    "Popularity": 59,
-    "ReleaseDate": "1963",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f0d5a8ff630fd5944c3936d",
+    "Album": "Sleigh Ride",
+    "Duration": "3:01",
+    "Popularity": 79,
+    "ReleaseDate": "2020-12-04",
     "Genre": "brill building pop, classic girl group, motown, rock-and-roll",
     "Spotify_URL": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "SpotifyTrackID": "7fUYUcWy853HS8YJn0b3Sr",
@@ -221,7 +208,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
     "Album": "PRIMA",
     "Duration": "3:01",
-    "Popularity": 52,
+    "Popularity": 98,
     "ReleaseDate": "2026-09-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
@@ -243,11 +230,11 @@
     "Position": 10,
     "Title": "Underneath the Tree",
     "Artist": "Kelly Clarkson",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fd0d700bdf33c9ebc42f429",
-    "Album": "Wrapped In Red",
-    "Duration": "03:49",
-    "Popularity": 82,
-    "ReleaseDate": "2013-10-25",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+    "Album": "Wrapped In Red (Deluxe Version)",
+    "Duration": "3:49",
+    "Popularity": 56,
+    "ReleaseDate": "2013-10-29",
     "Genre": "dance pop, pop, talent show",
     "Spotify_URL": "https://open.spotify.com/track/2mQeI6pqrBgBvBvqyOgXcN",
     "SpotifyTrackID": "2mQeI6pqrBgBvBvqyOgXcN",
@@ -267,7 +254,7 @@
     "SongID": 1274849782,
     "Position": 11,
     "Title": "Piráti na jachtách",
-    "Artist": "Separ, Raphael, Grimaso",
+    "Artist": "Separ, GRIMASO & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:10",
@@ -286,30 +273,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "Grimaso",
-        "SpotifyURL": "https://open.spotify.com/artist/3xipichqzgEr9gx0zmvP3P"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 12,
     "Title": "Last Christmas (Single Version)",
     "Artist": "Wham!",
-    "CoverImage": "",
+    "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/600x600bb.jpg",
     "Album": "",
-    "Duration": "",
+    "Duration": "4:22",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
@@ -324,6 +297,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
+    "CoverSourceURL": "https://music.apple.com/kr/album/last-christmas-single-version/202117886?i=202117984",
     "PlatformCode": "apple_music"
   },
   {
@@ -331,10 +305,10 @@
     "Position": 13,
     "Title": "Housewife",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c6236a76fbcee4f1b8ace08",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
     "Album": "Housewife",
     "Duration": "3:28",
-    "Popularity": 86,
+    "Popularity": 99,
     "ReleaseDate": "2026-10-15",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
@@ -352,7 +326,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871132,
     "Position": 14,
     "Title": "SEBA MILOVAŤ VIAC",
     "Artist": "Sima",
@@ -363,40 +337,31 @@
     "ReleaseDate": "2026-11-14",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3S0ugmEiHXZypJXkFNdGZN",
+    "SpotifyTrackID": "3S0ugmEiHXZypJXkFNdGZN",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3S0ugmEiHXZypJXkFNdGZN",
-    "SpotifyTrackID": "3S0ugmEiHXZypJXkFNdGZN",
-    "TemporarySongID": "spotify:3S0ugmEiHXZypJXkFNdGZN",
-    "ISRC": "CZA232601863",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 15,
     "Title": "The Christmas Song (Merry Christmas to You)",
     "Artist": "Nat \"King\" Cole",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
-    "Album": "The Christmas Song (Expanded Edition)",
-    "Duration": "3:12",
-    "Popularity": 86,
-    "ReleaseDate": "2018-09-21",
-    "Genre": "christmas, adult standards, vocal jazz",
-    "Spotify_URL": "https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -407,20 +372,12 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON",
     "SpotifyTrackID": "4PS1e8f2LvuTFgUs1Cn3ON",
     "TemporarySongID": "spotify:4PS1e8f2LvuTFgUs1Cn3ON",
-    "ISRC": "USCA29900551",
-    "ArtistLinks": [
-      {
-        "Artist": "Nat \"King\" Cole",
-        "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871361,
     "Position": 16,
     "Title": "KEBY SI VEDELA",
     "Artist": "Luca Brassi10x, Shimmi & guapanova",
@@ -429,26 +386,23 @@
     "Duration": "3:09",
     "Popularity": 58,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/4jZkRgsAnlJNSDs50DZPJZ",
+    "SpotifyTrackID": "4jZkRgsAnlJNSDs50DZPJZ",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4jZkRgsAnlJNSDs50DZPJZ",
-    "SpotifyTrackID": "4jZkRgsAnlJNSDs50DZPJZ",
-    "TemporarySongID": "spotify:4jZkRgsAnlJNSDs50DZPJZ",
-    "ISRC": "QZZ662631041"
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871136,
     "Position": 17,
     "Title": "ASI CHCEM LÚBIŤ ŽENU",
     "Artist": "Sima",
@@ -459,38 +413,29 @@
     "ReleaseDate": "2026-11-14",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2jSPjDtJVXKZOKRjmm6opL",
+    "SpotifyTrackID": "2jSPjDtJVXKZOKRjmm6opL",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2jSPjDtJVXKZOKRjmm6opL",
-    "SpotifyTrackID": "2jSPjDtJVXKZOKRjmm6opL",
-    "TemporarySongID": "spotify:2jSPjDtJVXKZOKRjmm6opL",
-    "ISRC": "CZA232601862",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1282823,
     "Position": 18,
-    "Title": "It's Beginning to Look a Lot like Christmas",
+    "Title": "It's Beginning To Look a Lot Like Christmas",
     "Artist": "Michael Bublé",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
-    "Album": "Christmas (Deluxe 10th Anniversary Edition)",
-    "Duration": "03:27",
-    "Popularity": 91,
-    "ReleaseDate": "2024-12-05",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+    "Album": "Christmas",
+    "Duration": "3:26",
+    "Popularity": 83,
+    "ReleaseDate": "2011-10-24",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/0lLdorYw7lVrJydTINhWdI",
     "SpotifyTrackID": "0lLdorYw7lVrJydTINhWdI",
@@ -514,7 +459,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
     "Album": "Santa Tell Me",
     "Duration": "3:24",
-    "Popularity": 74,
+    "Popularity": 91,
     "ReleaseDate": "2014-11-24",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
@@ -543,26 +488,25 @@
     "ReleaseDate": "1984-11-29",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+13",
-    "SongIDSource": "master_verified_recording_identifier",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
     "ArtistLinks": [
       {
         "Artist": "Wham!",
         "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
       }
     ],
-    "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "ISRC": "GBBBM8400019"
+    "CoverSourceURL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1277459,
@@ -571,9 +515,9 @@
     "Artist": "Andy Williams",
     "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
     "Album": "The Andy Williams Christmas Album",
-    "Duration": "2:32",
-    "Popularity": 84,
-    "ReleaseDate": "1963-10-14",
+    "Duration": "2:31",
+    "Popularity": 61,
+    "ReleaseDate": "1963",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
     "SpotifyTrackID": "1IcR6RlgvDczfvoWJSSY2A",
@@ -587,18 +531,18 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://music.apple.com/us/song/171434594"
+    "CoverSourceURL": "https://music.apple.com/us/song/171434594",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 722604,
     "Position": 22,
     "Title": "Pistácie (feat. Sofian Medjmedj)",
-    "Artist": "Calin, Sofian Medjmedj",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8708b8bd19b830f30ac6516",
+    "Artist": "Calin",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334decaa12d2f70bd4ba21cf7",
     "Album": "Bieber Fever Tour Life",
-    "Duration": "02:54",
-    "Popularity": 68,
+    "Duration": "2:54",
+    "Popularity": 65,
     "ReleaseDate": "2024-12-06",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5LG6E6hwx6u84X7hMVkpKp",
@@ -613,17 +557,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Sofian Medjmedj",
-        "SpotifyURL": "https://open.spotify.com/artist/2ZHJEckf6HJXMSuD2icSSW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274832162,
@@ -631,12 +565,12 @@
     "Title": "Please Come Home for Christmas",
     "Artist": "Eagles",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
-    "Album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
-    "Duration": "2:57",
-    "Popularity": 83,
-    "ReleaseDate": "1978-11-27",
-    "Genre": "classic rock, yacht rock, soft rock",
-    "Spotify_URL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -647,25 +581,25 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
     "ArtistLinks": [
       {
         "Artist": "Eagles",
         "SpotifyURL": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
       }
-    ]
+    ],
+    "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 4221,
     "Position": 24,
     "Title": "Santa Baby",
     "Artist": "Eartha Kitt",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c78b57a88c7c109176bc999",
-    "Album": "The Essential Eartha Kitt",
-    "Duration": "03:26",
-    "Popularity": 76,
-    "ReleaseDate": "2011-03-15",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cfbcba7cc35a40e08e5aff67",
+    "Album": "Heavenly Eartha",
+    "Duration": "3:26",
+    "Popularity": 73,
+    "ReleaseDate": "2002",
     "Genre": "torch song, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/1foCxQtxBweJtZmdxhEHVO",
     "SpotifyTrackID": "1foCxQtxBweJtZmdxhEHVO",
@@ -682,7 +616,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871362,
     "Position": 25,
     "Title": "SEBAVEDOMA",
     "Artist": "Luca Brassi10x & Nina Janova",
@@ -691,33 +625,30 @@
     "Duration": "2:41",
     "Popularity": 58,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter, american, blues, classic pop and rock, death by breast cancer, folk, gospel, jazz, piano blues, pop soul, r&b, rhythm & blues, rnb, soul, soul jazz, standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/0mbzf3yIaUkgKufHYOsWZm",
+    "SpotifyTrackID": "0mbzf3yIaUkgKufHYOsWZm",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0mbzf3yIaUkgKufHYOsWZm",
-    "SpotifyTrackID": "0mbzf3yIaUkgKufHYOsWZm",
-    "TemporarySongID": "spotify:0mbzf3yIaUkgKufHYOsWZm",
-    "ISRC": "QZZ662631039"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274864369,
     "Position": 26,
     "Title": "UKA MI",
-    "Artist": "Annet X, Sara Rikas",
+    "Artist": "Annet X & Sara Rikas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d420a4468f704442354264c1",
     "Album": "UKA MI",
     "Duration": "2:52",
-    "Popularity": 51,
+    "Popularity": 64,
     "ReleaseDate": "2026-10-22",
     "Genre": "1 10 188043 183 17153 34783 54830 72970 97673 116825 128263 157073 171433, ambient, bing crosby fank sinatra louis armstorng nat king cole doris day, black metal, bogus, bogus artist, british, classical, cleanup, composer, cotm, death metal, don't rate the [unknown] artist, dumping ground, easy listening soundtracks and musicals, fix, fix tags, fixme, fixme [spa] mess, fixme or cleanup, fixme-probably not a real artist, has german audiobooks, johny johny yes papa, kids hut, kids songs, lazy asses, merge, merge all the unrighteous fellows are all unpardonable!, merge into [anonymous] or [traditional], merge me, mergeme, meta artist, nursery rhymes, nursery rhymes collection, nursery rhymes playlist, pop and chart, relaxation, rhymes, software company as artist, soundtrack, spamess, special purpose, special purpose artist, stop merging crap so my tags get fucked up, test merging tags test, traditional, uk, unknown, wheels on the bus",
     "Spotify_URL": "https://open.spotify.com/track/6rq30zIdhNNFiBEB1x5zEO",
@@ -732,20 +663,10 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Annet X",
-        "SpotifyURL": "https://open.spotify.com/artist/3wTmekbMox022tiwirdy6F"
-      },
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871363,
     "Position": 27,
     "Title": "PAMATAM",
     "Artist": "Luca Brassi10x & Samey",
@@ -754,23 +675,20 @@
     "Duration": "3:41",
     "Popularity": 57,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/4cVxaz6zw6xSwaAXb6GRie",
+    "SpotifyTrackID": "4cVxaz6zw6xSwaAXb6GRie",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4cVxaz6zw6xSwaAXb6GRie",
-    "SpotifyTrackID": "4cVxaz6zw6xSwaAXb6GRie",
-    "TemporarySongID": "spotify:4cVxaz6zw6xSwaAXb6GRie",
-    "ISRC": "QZZ662631036"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274804551,
@@ -779,8 +697,8 @@
     "Artist": "Sia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
     "Album": "Everyday Is Christmas (Deluxe Edition)",
-    "Duration": "02:45",
-    "Popularity": 79,
+    "Duration": "2:45",
+    "Popularity": 92,
     "ReleaseDate": "2018-11-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
@@ -798,7 +716,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871139,
     "Position": 29,
     "Title": "SHOW MUST GO ON",
     "Artist": "Sima",
@@ -809,27 +727,18 @@
     "ReleaseDate": "2026-11-14",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/73MIMW1HVwlMrHUPKv9viX",
+    "SpotifyTrackID": "73MIMW1HVwlMrHUPKv9viX",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/73MIMW1HVwlMrHUPKv9viX",
-    "SpotifyTrackID": "73MIMW1HVwlMrHUPKv9viX",
-    "TemporarySongID": "spotify:73MIMW1HVwlMrHUPKv9viX",
-    "ISRC": "CZA232601861",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 804551,
@@ -838,8 +747,8 @@
     "Artist": "Jonas Brothers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e393950ed26cf61970d1e798",
     "Album": "Like It's Christmas",
-    "Duration": "03:20",
-    "Popularity": 59,
+    "Duration": "3:20",
+    "Popularity": 80,
     "ReleaseDate": "2019-11-08",
     "Genre": "emo-pop, pop and chart, pop rock, post-emo, teen pop",
     "Spotify_URL": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv",
@@ -861,11 +770,11 @@
     "Position": 31,
     "Title": "Feliz Navidad",
     "Artist": "José Feliciano",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ddf52275ffabcc1151c65cae",
-    "Album": "Feliz Navidad",
-    "Duration": "03:01",
-    "Popularity": 88,
-    "ReleaseDate": "2002-09-24",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
+    "Album": "My Name Is José Feliciano",
+    "Duration": "3:02",
+    "Popularity": 68,
+    "ReleaseDate": "2001",
     "Genre": "christmas, bolero, villancicos",
     "Spotify_URL": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
     "SpotifyTrackID": "3qCeq0rWK67SoBDgFd2sId",
@@ -913,7 +822,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357c283d6ab94a1f048b0fff4",
     "Album": "Toxic Love",
     "Duration": "2:41",
-    "Popularity": 63,
+    "Popularity": 65,
     "ReleaseDate": "2026-07-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4CxXpegBmsRoBoH0BcRrvk",
@@ -931,7 +840,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871138,
     "Position": 34,
     "Title": "PRVÉ MIESTO (onanana)",
     "Artist": "Sima",
@@ -942,27 +851,18 @@
     "ReleaseDate": "2026-11-14",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5eUNXTGdNjQCPWCgoEtbpm",
+    "SpotifyTrackID": "5eUNXTGdNjQCPWCgoEtbpm",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-12",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/5eUNXTGdNjQCPWCgoEtbpm",
-    "SpotifyTrackID": "5eUNXTGdNjQCPWCgoEtbpm",
-    "TemporarySongID": "spotify:5eUNXTGdNjQCPWCgoEtbpm",
-    "ISRC": "CZA232601867",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274838900,
@@ -993,7 +893,7 @@
     "SongID": 1274849783,
     "Position": 36,
     "Title": "Celu noc",
-    "Artist": "Separ, Raphael",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:38",
@@ -1012,27 +912,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 12514,
     "Position": 37,
     "Title": "Safír",
-    "Artist": "Calin, Viktor Sheen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3fd85521903a2238c2923a0",
+    "Artist": "Calin & Viktor Sheen",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273981c07ca807e70eeb49b1b37",
     "Album": "ROADTRIP",
-    "Duration": "02:29",
-    "Popularity": 67,
+    "Duration": "2:29",
+    "Popularity": 64,
     "ReleaseDate": "2023-02-03",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/1tpWtFdAuY9chjl5YhzsTP",
@@ -1047,20 +937,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871364,
     "Position": 38,
     "Title": "MAMY PLACU",
     "Artist": "Luca Brassi10x & Separ",
@@ -1069,26 +949,23 @@
     "Duration": "4:00",
     "Popularity": 56,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter, hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/4AopKkyhmaqGx8boAbdcBA",
+    "SpotifyTrackID": "4AopKkyhmaqGx8boAbdcBA",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-11",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4AopKkyhmaqGx8boAbdcBA",
-    "SpotifyTrackID": "4AopKkyhmaqGx8boAbdcBA",
-    "TemporarySongID": "spotify:4AopKkyhmaqGx8boAbdcBA",
-    "ISRC": "QZZ662631037"
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871284,
     "Position": 39,
     "Title": "teď nebo nikdy",
     "Artist": "P T K & Viktor Sheen",
@@ -1099,21 +976,18 @@
     "ReleaseDate": "2026-11-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0ySASfIHtl663vyHARh74j",
+    "SpotifyTrackID": "0ySASfIHtl663vyHARh74j",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-15",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0ySASfIHtl663vyHARh74j",
-    "SpotifyTrackID": "0ySASfIHtl663vyHARh74j",
-    "TemporarySongID": "spotify:0ySASfIHtl663vyHARh74j",
-    "ISRC": "DGA052662789"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -1142,12 +1016,12 @@
   {
     "SongID": 21968,
     "Position": 41,
-    "Title": "Až na měsíc",
-    "Artist": "Viktor Sheen, Calin, Hasan, Nik Tendo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303310ef7cd4d98431fd58243",
+    "Title": "Až na měsíc (feat. Calin, Hasan & Nik Tendo)",
+    "Artist": "Viktor Sheen",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f72e1fbdc2123307fdfb6e5",
     "Album": "Černobílej svět",
-    "Duration": "03:28",
-    "Popularity": 60,
+    "Duration": "3:28",
+    "Popularity": 62,
     "ReleaseDate": "2019-05-16",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/3rxHQ7HeJCpiei1d6ANDPW",
@@ -1162,38 +1036,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      },
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Hasan",
-        "SpotifyURL": "https://open.spotify.com/artist/2AHugDX8XYbm2SNxbvptQW"
-      },
-      {
-        "Artist": "Nik Tendo",
-        "SpotifyURL": "https://open.spotify.com/artist/6gvVFtkTV4OCyQSCzGgU1h"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 42,
     "Title": "NECHCEM ŽIŤ BEZ TEBA (feat. Caris)",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b17a75fb5964b15e32eb6ec4",
-    "Album": "Dirty",
-    "Duration": "2:51",
-    "Popularity": 51,
-    "ReleaseDate": "2026-11-14",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/4Cvax6gBelNMXAMS4zkKLF",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -1204,29 +1060,20 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:4Cvax6gBelNMXAMS4zkKLF",
-    "SpotifyTrackID": "4Cvax6gBelNMXAMS4zkKLF",
-    "ISRC": "CZA232601869",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 43,
     "Title": "CHANEL (feat. Yael)",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b17a75fb5964b15e32eb6ec4",
-    "Album": "Dirty",
-    "Duration": "2:28",
-    "Popularity": 52,
-    "ReleaseDate": "2026-11-14",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/3YKsNSvvTQRivRjsXw6OeA",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -1237,16 +1084,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:3YKsNSvvTQRivRjsXw6OeA",
-    "SpotifyTrackID": "3YKsNSvvTQRivRjsXw6OeA",
-    "ISRC": "CZA232601864",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861111,
@@ -1298,7 +1136,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871365,
     "Position": 46,
     "Title": "NEZACHRANIA NAS",
     "Artist": "Luca Brassi10x, Raphael & Zayo",
@@ -1307,33 +1145,30 @@
     "Duration": "2:37",
     "Popularity": 55,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/2WxEaN6jKuQGbJ32Cf3726",
+    "SpotifyTrackID": "2WxEaN6jKuQGbJ32Cf3726",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-15",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2WxEaN6jKuQGbJ32Cf3726",
-    "SpotifyTrackID": "2WxEaN6jKuQGbJ32Cf3726",
-    "TemporarySongID": "spotify:2WxEaN6jKuQGbJ32Cf3726",
-    "ISRC": "QZZ662631038"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848946,
     "Position": 47,
     "Title": "KURVY V POZORU",
-    "Artist": "P T K, Eclipse",
+    "Artist": "P T K & Eclipse",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739b984ae66034d41264ddc29a",
     "Album": "KURVY V POZORU",
     "Duration": "1:43",
-    "Popularity": 74,
+    "Popularity": 71,
     "ReleaseDate": "2026-09-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5sNrjyTnypj1YrPiDos8wr",
@@ -1348,27 +1183,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      },
-      {
-        "Artist": "Eclipse",
-        "SpotifyURL": "https://open.spotify.com/artist/2to5J7dbaGiiSCeRGoEHLb"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 66075,
     "Position": 48,
     "Title": "Hannah Montana",
     "Artist": "Calin",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ffd3838805bce3b8e76e6b51",
-    "Album": "POPSTAR*",
-    "Duration": "02:38",
-    "Popularity": 35,
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273599e13fd46522e3dc368b2eb",
+    "Album": "POPSTAR",
+    "Duration": "2:38",
+    "Popularity": 61,
     "ReleaseDate": "2022-03-11",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2sXnat46y10FtAbW2A0ira",
@@ -1393,7 +1218,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273989f7854d10c0798bfb4abc4",
     "Album": "PUNO PARA PUNO PROBLEMA",
     "Duration": "2:41",
-    "Popularity": 56,
+    "Popularity": 51,
     "ReleaseDate": "2026-09-04",
     "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/20Vm5xcdfdHQ9VjIYrD5iH",
@@ -1413,12 +1238,12 @@
   {
     "SongID": 1274849785,
     "Position": 50,
-    "Title": "Aura",
-    "Artist": "Separ, Raphael, KgirgaG",
+    "Title": "Aura (feat. KgirgaG)",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "3:38",
-    "Popularity": 60,
+    "Popularity": 55,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/6hvuuliWPr9lRxbdo1i1m0",
@@ -1433,34 +1258,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "KgirgaG",
-        "SpotifyURL": "https://open.spotify.com/artist/7eGAZ980D3fjENR4VzAz2K"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 51,
     "Title": "Officially Christmas",
     "Artist": "Dan + Shay",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361b897df4787ebe3a8fbca46",
-    "Album": "It's Officially Christmas: The Double Album",
-    "Duration": "2:58",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/7Kr4PZ2XFbaQ28sA1ZeIKa",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -1471,26 +1282,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:7Kr4PZ2XFbaQ28sA1ZeIKa",
-    "SpotifyTrackID": "7Kr4PZ2XFbaQ28sA1ZeIKa",
-    "ISRC": "USWB12103887",
-    "ArtistLinks": [
-      {
-        "Artist": "Dan + Shay",
-        "SpotifyURL": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845707,
     "Position": 52,
     "Title": "french tip nails",
-    "Artist": "Yzomandias, Calin, Luca Brassi10x, Raphael, NobodyListen",
+    "Artist": "Yzomandias, Calin, Luca Brassi10x & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b45257149b0523dae2939820",
     "Album": "EXIT U PALICE",
     "Duration": "2:38",
-    "Popularity": 65,
+    "Popularity": 64,
     "ReleaseDate": "2026-06-17",
     "Genre": "drill, hip hop, trap, pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/0Y3KRjSVxpIDz77eRsWbGi",
@@ -1505,32 +1307,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      },
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "NobodyListen",
-        "SpotifyURL": "https://open.spotify.com/artist/1q8KEO90fysZqvIlqYcp5C"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870694,
     "Position": 53,
     "Title": "Anjeli a démoni",
     "Artist": "Sara Rikas",
@@ -1541,27 +1321,18 @@
     "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/21Fk5jy1cV9ABAKHW3Ed2H",
+    "SpotifyTrackID": "21Fk5jy1cV9ABAKHW3Ed2H",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/21Fk5jy1cV9ABAKHW3Ed2H",
-    "SpotifyTrackID": "21Fk5jy1cV9ABAKHW3Ed2H",
-    "TemporarySongID": "spotify:21Fk5jy1cV9ABAKHW3Ed2H",
-    "ISRC": "CZUM72601445",
-    "ArtistLinks": [
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -1594,8 +1365,8 @@
     "Artist": "Darlene Love",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
     "Album": "Christmas (Baby, Please Come Home)",
-    "Duration": "02:46",
-    "Popularity": 52,
+    "Duration": "2:46",
+    "Popularity": 83,
     "ReleaseDate": "2020-12-04",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
@@ -1620,7 +1391,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
     "Album": "Stop The Wedding!",
     "Duration": "3:18",
-    "Popularity": 85,
+    "Popularity": 94,
     "ReleaseDate": "2026-08-07",
     "Genre": "indie folk, pop",
     "Spotify_URL": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T",
@@ -1641,7 +1412,7 @@
     "SongID": 1274845702,
     "Position": 57,
     "Title": "COUPÉ",
-    "Artist": "Yzomandias, Sara Rikas",
+    "Artist": "Yzomandias & Sara Rikas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b45257149b0523dae2939820",
     "Album": "EXIT U PALICE",
     "Duration": "2:50",
@@ -1660,27 +1431,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      },
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274799666,
     "Position": 58,
     "Title": "Dívej",
-    "Artist": "Calin, Viktor Sheen",
+    "Artist": "Calin & Viktor Sheen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273981c07ca807e70eeb49b1b37",
     "Album": "ROADTRIP",
     "Duration": "2:35",
-    "Popularity": 57,
+    "Popularity": 59,
     "ReleaseDate": "2023-02-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Pl0foFNy1vuVgx1NHVjSE",
@@ -1695,29 +1456,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274833156,
     "Position": 59,
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "Cozy Little Christmas",
-    "Duration": "3:02",
-    "Popularity": 75,
-    "ReleaseDate": "2018-11-15",
-    "Genre": "pop",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
     "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
@@ -1729,19 +1480,18 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1227036,
     "Position": 60,
-    "Title": "SORRY",
+    "Title": "Sorry",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4d088a561dac5efffb98ef9",
-    "Album": "XL",
-    "Duration": "03:28",
-    "Popularity": 37,
-    "ReleaseDate": "2021-07-30",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b121869026ab100b093f373",
+    "Album": "SORRY",
+    "Duration": "2:54",
+    "Popularity": 46,
+    "ReleaseDate": "2025-06-06",
     "Genre": "punjabi pop",
     "Spotify_URL": "https://open.spotify.com/track/4O0dlJnPKQNRzh1J1pGpKg",
     "SpotifyTrackID": "4O0dlJnPKQNRzh1J1pGpKg",
@@ -1762,11 +1512,11 @@
     "Position": 61,
     "Title": "Christmas Tree Farm",
     "Artist": "Taylor Swift",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738538f5677d3ffe87257ac6c2",
-    "Album": "Christmas Tree Farm (Old Timey Version)",
-    "Duration": "03:52",
-    "Popularity": 44,
-    "ReleaseDate": "2021-11-22",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b550071a3fa8e03f6a83f313",
+    "Album": "Christmas Tree Farm",
+    "Duration": "3:48",
+    "Popularity": 80,
+    "ReleaseDate": "2019-12-06",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek",
     "SpotifyTrackID": "2mvabkN1i2gLnGAPUVdwek",
@@ -1783,7 +1533,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871140,
     "Position": 62,
     "Title": "KING IS BACK",
     "Artist": "Luca Brassi10x",
@@ -1792,40 +1542,31 @@
     "Duration": "2:29",
     "Popularity": 56,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/7k6U4jChRFyCTjZuAm6v9L",
+    "SpotifyTrackID": "7k6U4jChRFyCTjZuAm6v9L",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7k6U4jChRFyCTjZuAm6v9L",
-    "SpotifyTrackID": "7k6U4jChRFyCTjZuAm6v9L",
-    "TemporarySongID": "spotify:7k6U4jChRFyCTjZuAm6v9L",
-    "ISRC": "QZZ662631035",
-    "ArtistLinks": [
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1162001,
     "Position": 63,
     "Title": "Talk2me",
-    "Artist": "Sara Rikas, Yzomandias",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cb717c91b17230ea9f570712",
-    "Album": "Talk2me",
-    "Duration": "02:43",
-    "Popularity": 63,
-    "ReleaseDate": "2025-04-16",
+    "Artist": "Sara Rikas & Yzomandias",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303ccd9623130ad06aeca8e71",
+    "Album": "Ja, Sára",
+    "Duration": "2:43",
+    "Popularity": 61,
+    "ReleaseDate": "2025-04-23",
     "Genre": "drill, hip hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/1x1gDfbVvPYm8gaRVhDhIl",
     "SpotifyTrackID": "1x1gDfbVvPYm8gaRVhDhIl",
@@ -1839,27 +1580,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      },
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1273451,
     "Position": 64,
     "Title": "Body to body",
-    "Artist": "Separ, French Montana, Peter Pann",
+    "Artist": "Separ, French Montana & Peter Pann",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef9224157bd0ec52bf961405",
     "Album": "NEVIEM",
-    "Duration": "03:12",
-    "Popularity": 60,
+    "Duration": "3:12",
+    "Popularity": 58,
     "ReleaseDate": "2025-03-30",
     "Genre": "hip hop, rap, german, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/58Kx48jdexHfT7reFY1TVE",
@@ -1874,31 +1605,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "French Montana",
-        "SpotifyURL": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
-      },
-      {
-        "Artist": "Peter Pann",
-        "SpotifyURL": "https://open.spotify.com/artist/5RWzjEjUW2NWpSm00Ieo5X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274840848,
     "Position": 65,
     "Title": "Ruže",
-    "Artist": "WEN, Nuri, Luca Brassi10x, Samey",
+    "Artist": "WEN, Nuri, Luca Brassi10x & Samey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f239913ff57a5e469acf1077",
     "Album": "Ruže",
     "Duration": "3:03",
-    "Popularity": 22,
+    "Popularity": 60,
     "ReleaseDate": "2026-05-29",
     "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/3rrviuiB1FruypU8Cc7yQv",
@@ -1913,28 +1630,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "WEN",
-        "SpotifyURL": "https://open.spotify.com/artist/4521qGQWk4pQU8lvGgjNUx"
-      },
-      {
-        "Artist": "Nuri",
-        "SpotifyURL": "https://open.spotify.com/artist/3dzcCOztEhWYgB5msEXMKC"
-      },
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      },
-      {
-        "Artist": "Samey",
-        "SpotifyURL": "https://open.spotify.com/artist/0p0V7LW8i3S22J7xErqdmt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871141,
     "Position": 66,
     "Title": "SNEZNA VILA",
     "Artist": "Luca Brassi10x",
@@ -1943,39 +1642,30 @@
     "Duration": "2:14",
     "Popularity": 53,
     "ReleaseDate": "2026-11-06",
-    "Genre": "",
+    "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/2DnyW1APhFhyeuRZ8YbwUR",
+    "SpotifyTrackID": "2DnyW1APhFhyeuRZ8YbwUR",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2DnyW1APhFhyeuRZ8YbwUR",
-    "SpotifyTrackID": "2DnyW1APhFhyeuRZ8YbwUR",
-    "TemporarySongID": "spotify:2DnyW1APhFhyeuRZ8YbwUR",
-    "ISRC": "QZZ662631043",
-    "ArtistLinks": [
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1162654,
     "Position": 67,
     "Title": "Tempo za 2",
-    "Artist": "Sara Rikas, Raphael",
+    "Artist": "Sara Rikas & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303ccd9623130ad06aeca8e71",
     "Album": "Ja, Sára",
-    "Duration": "03:07",
-    "Popularity": 53,
+    "Duration": "3:07",
+    "Popularity": 59,
     "ReleaseDate": "2025-04-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2C7sayl5uG8XAuTfA05WYU",
@@ -1990,30 +1680,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 68,
     "Title": "BADDIES DNA (feat. ALYA)",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b17a75fb5964b15e32eb6ec4",
-    "Album": "Dirty",
-    "Duration": "2:34",
-    "Popularity": 52,
-    "ReleaseDate": "2026-11-14",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/6rdl7WgCMPbaxdVzHD5KkF",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -2024,22 +1704,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:6rdl7WgCMPbaxdVzHD5KkF",
-    "SpotifyTrackID": "6rdl7WgCMPbaxdVzHD5KkF",
-    "ISRC": "CZA232601860",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274849784,
     "Position": 69,
     "Title": "Hovorili mi že",
-    "Artist": "Separ, Raphael",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:42",
@@ -2058,27 +1729,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861671,
     "Position": 70,
     "Title": "ROZDIELNE",
     "Artist": "Luca Brassi10x",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cd945265e5a42da83fc8d29",
-    "Album": "Rozdielne",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a2df8657baa679cd4666136",
+    "Album": "ROZDIELNE",
     "Duration": "2:11",
-    "Popularity": 45,
+    "Popularity": 49,
     "ReleaseDate": "2026-10-16",
     "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/2K29vBjCbxEBpFlQ0Xtku4",
@@ -2101,12 +1762,12 @@
     "Title": "Go Easy",
     "Artist": "Dua Lipa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8b29eb380509bdaee35e15c",
-    "Album": "Go Easy (from GTAVI: The Album)",
-    "Duration": "3:11",
-    "Popularity": 80,
-    "ReleaseDate": "2026-11-19",
-    "Genre": "pop",
-    "Spotify_URL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -2117,17 +1778,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
     "ArtistLinks": [
       {
         "Artist": "Dua Lipa",
         "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
       }
-    ]
+    ],
+    "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871143,
     "Position": 72,
     "Title": "POPCORN",
     "Artist": "Sima",
@@ -2138,27 +1799,18 @@
     "ReleaseDate": "2026-11-14",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1Znua5xDERUTkJ0BHtjEpN",
+    "SpotifyTrackID": "1Znua5xDERUTkJ0BHtjEpN",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-26",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1Znua5xDERUTkJ0BHtjEpN",
-    "SpotifyTrackID": "1Znua5xDERUTkJ0BHtjEpN",
-    "TemporarySongID": "spotify:1Znua5xDERUTkJ0BHtjEpN",
-    "ISRC": "CZA232601868",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 804366,
@@ -2167,8 +1819,8 @@
     "Artist": "Donny Hathaway",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315b4801ea97bec74170e35b0",
     "Album": "Donny Hathaway",
-    "Duration": "03:51",
-    "Popularity": 49,
+    "Duration": "3:51",
+    "Popularity": 70,
     "ReleaseDate": "1971",
     "Genre": "soul, classic soul",
     "Spotify_URL": "https://open.spotify.com/track/7MSYSOobsombc1mbDWFxtD",
@@ -2189,11 +1841,11 @@
     "SongID": 1274864372,
     "Position": 74,
     "Title": "BACKSEAT",
-    "Artist": "Lboy Bsc, Dorian",
+    "Artist": "Lboy Bsc & Dorian",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738d3a30d577b7aff999dbfcaa",
     "Album": "CHECKPOINT",
     "Duration": "2:51",
-    "Popularity": 39,
+    "Popularity": 61,
     "ReleaseDate": "2026-10-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/01w3dcqYpyB6wibYEjUjhE",
@@ -2208,17 +1860,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lboy Bsc",
-        "SpotifyURL": "https://open.spotify.com/artist/7HjHXYRxGom5mjP1lHKHW2"
-      },
-      {
-        "Artist": "Dorian",
-        "SpotifyURL": "https://open.spotify.com/artist/2vMxLcwqHKxvVdBtKRpyUY"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845604,
@@ -2228,7 +1870,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355615e9242bd96706c68a743",
     "Album": "My Body Isn't Ready",
     "Duration": "3:37",
-    "Popularity": 89,
+    "Popularity": 90,
     "ReleaseDate": "2026-06-25",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
@@ -2249,7 +1891,7 @@
     "SongID": 1274848083,
     "Position": 76,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline, rusowsky",
+    "Artist": "KAROL G, Judeline & rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -2268,30 +1910,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "KAROL G",
-        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-      },
-      {
-        "Artist": "Judeline",
-        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
-      },
-      {
-        "Artist": "rusowsky",
-        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1273461,
     "Position": 77,
     "Title": "Zub za zub",
-    "Artist": "Raphael, Separ, Die For",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331dbdaa06f1302c656c92a28",
+    "Artist": "Separ & Raphael",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738cae32489d82d87384988d15",
     "Album": "Zub za zub",
-    "Duration": "04:00",
+    "Duration": "4:00",
     "Popularity": 62,
     "ReleaseDate": "2025-06-05",
     "Genre": "hip hop, rap",
@@ -2307,34 +1935,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Die For",
-        "SpotifyURL": "https://open.spotify.com/artist/6QKN1h8qbajwsrm2XHZldC"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 78,
     "Title": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
     "Artist": "John Legend",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738f948a5ae6aff8fd9f800d70",
-    "Album": "A Legendary Christmas",
-    "Duration": "3:38",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/0cBCE4fJztY5LcB6P7P2io",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -2345,16 +1959,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:0cBCE4fJztY5LcB6P7P2io",
-    "SpotifyTrackID": "0cBCE4fJztY5LcB6P7P2io",
-    "ISRC": "USSM11907242",
-    "ArtistLinks": [
-      {
-        "Artist": "John Legend",
-        "SpotifyURL": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 804332,
@@ -2363,8 +1968,8 @@
     "Artist": "Burl Ives",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273efe2a536761d4f8e8401ae62",
     "Album": "Have A Holly Jolly Christmas",
-    "Duration": "02:38",
-    "Popularity": 18,
+    "Duration": "2:15",
+    "Popularity": 81,
     "ReleaseDate": "1965-10-01",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/77khP2fIVhSW23NwxrRluh",
@@ -2385,11 +1990,11 @@
     "SongID": 1274814936,
     "Position": 80,
     "Title": "Merry Christmas",
-    "Artist": "Ed Sheeran, Elton John",
+    "Artist": "Ed Sheeran & Elton John",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
     "Album": "Merry Christmas",
     "Duration": "3:28",
-    "Popularity": 65,
+    "Popularity": 83,
     "ReleaseDate": "2021-12-03",
     "Genre": "soft pop, 2008 universal fire victim, adult contemporary, barcode:0602507159085, british, classic pop and rock, classic rock, elton-john, english, glam rock, piano rock, pop, pop rock, pop/rock, rock, rock and roll, singer-songwriter, singer/songwriter, soft rock, uk",
     "Spotify_URL": "https://open.spotify.com/track/3bH2Eu9A9ymI4UnGHRmoXg",
@@ -2404,27 +2009,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Ed Sheeran",
-        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
-      },
-      {
-        "Artist": "Elton John",
-        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274857085,
     "Position": 81,
     "Title": "Naběhnu na Byt",
-    "Artist": "Sanchez22, NAUME",
+    "Artist": "Sanchez22 & NAUME",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733b8a7a1b0c668ed6c2a15bfb",
     "Album": "Naběhnu na Byt",
     "Duration": "2:23",
-    "Popularity": 62,
+    "Popularity": 65,
     "ReleaseDate": "2026-09-09",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4ECKui3qnFOaqqSkqTbtyq",
@@ -2439,27 +2034,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Sanchez22",
-        "SpotifyURL": "https://open.spotify.com/artist/4Mkunnaj0EsmtwYR1BypXO"
-      },
-      {
-        "Artist": "NAUME",
-        "SpotifyURL": "https://open.spotify.com/artist/4nN9KPvDyJUChakaoY9AXv"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274836725,
     "Position": 82,
     "Title": "Dai Dai",
-    "Artist": "Shakira, Burna Boy",
+    "Artist": "Shakira & Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
-    "Popularity": 95,
+    "Popularity": 93,
     "ReleaseDate": "2026-05-14",
     "Genre": "latin pop, afrobeats, afrobeat, afropop, dancehall, afroswing, afropiano",
     "Spotify_URL": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
@@ -2474,17 +2059,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Shakira",
-        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-      },
-      {
-        "Artist": "Burna Boy",
-        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 7052,
@@ -2493,8 +2068,8 @@
     "Artist": "Judy Garland",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4455634c11f5b75d6e2999",
     "Album": "Meet Me In St. Louis",
-    "Duration": "02:42",
-    "Popularity": 72,
+    "Duration": "2:42",
+    "Popularity": 73,
     "ReleaseDate": "1944-01-01",
     "Genre": "adult standards, torch song, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/030mot3ZKR3oskfMsqDB2R",
@@ -2512,7 +2087,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871133,
     "Position": 84,
     "Title": "emma watson",
     "Artist": "Shimmi",
@@ -2523,27 +2098,18 @@
     "ReleaseDate": "2026-11-12",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4fcoTRbANWKBjn5i1COi3e",
+    "SpotifyTrackID": "4fcoTRbANWKBjn5i1COi3e",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-21",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4fcoTRbANWKBjn5i1COi3e",
-    "SpotifyTrackID": "4fcoTRbANWKBjn5i1COi3e",
-    "TemporarySongID": "spotify:4fcoTRbANWKBjn5i1COi3e",
-    "ISRC": "CZUM72601378",
-    "ArtistLinks": [
-      {
-        "Artist": "Shimmi",
-        "SpotifyURL": "https://open.spotify.com/artist/5QLfxY8Phcamadzx1r79ck"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 43771,
@@ -2552,8 +2118,8 @@
     "Artist": "Yzomandias",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c135efd6d61f6a9f4160db64",
     "Album": "Jedna Dva",
-    "Duration": "03:18",
-    "Popularity": 47,
+    "Duration": "3:18",
+    "Popularity": 49,
     "ReleaseDate": "2021-11-25",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/1OhoBH61cFascRCK9pWTaT",
@@ -2574,11 +2140,11 @@
     "SongID": 1162866,
     "Position": 86,
     "Title": "Cigarety",
-    "Artist": "Sara Rikas, Matej Turcer",
+    "Artist": "Sara Rikas & Matej Turcer",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303ccd9623130ad06aeca8e71",
     "Album": "Ja, Sára",
-    "Duration": "04:41",
-    "Popularity": 50,
+    "Duration": "4:41",
+    "Popularity": 61,
     "ReleaseDate": "2025-04-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1XIbDyk2cYuhmPa0cO0zqN",
@@ -2593,28 +2159,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      },
-      {
-        "Artist": "Matej Turcer",
-        "SpotifyURL": "https://open.spotify.com/artist/1P1NFb4HKvz4xpSPlkgLlF"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 618714,
     "Position": 87,
     "Title": "Painkillers",
-    "Artist": "Yzomandias, P T K, Luca Brassi10x, Le Winter",
+    "Artist": "Yzomandias, P T K & Luca Brassi10x",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a0b35724fb8436637671263",
     "Album": "Painkillers",
-    "Duration": "03:36",
-    "Popularity": 56,
-    "ReleaseDate": "2024-11-22",
+    "Duration": "3:36",
+    "Popularity": 65,
+    "ReleaseDate": "2024-11-21",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/3QCRSIRZyCM2JjR4DTiwzF",
     "SpotifyTrackID": "3QCRSIRZyCM2JjR4DTiwzF",
@@ -2628,38 +2184,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      },
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      },
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      },
-      {
-        "Artist": "Le Winter",
-        "SpotifyURL": "https://open.spotify.com/artist/3dtPDEZGp9vvPpe8reKHUR"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 88,
     "Title": "PRETTYBOY (feat. Dalyb)",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b17a75fb5964b15e32eb6ec4",
-    "Album": "Dirty",
-    "Duration": "3:19",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/6B5R26VQEBXRuzoBlkgD0o",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -2670,26 +2208,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:6B5R26VQEBXRuzoBlkgD0o",
-    "SpotifyTrackID": "6B5R26VQEBXRuzoBlkgD0o",
-    "ISRC": "CZA232601865",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 118758,
     "Position": 89,
-    "Title": "Santa, Can’t You Hear Me",
-    "Artist": "Kelly Clarkson, Ariana Grande",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fa667a7a53c7072fed91a17",
+    "Title": "Santa, Can't You Hear Me",
+    "Artist": "Kelly Clarkson & Ariana Grande",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357f2f787970d13c57dfc7f4b",
     "Album": "When Christmas Comes Around...",
-    "Duration": "04:02",
-    "Popularity": 50,
+    "Duration": "4:02",
+    "Popularity": 83,
     "ReleaseDate": "2021-10-15",
     "Genre": "dance pop, pop, talent show",
     "Spotify_URL": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
@@ -2704,27 +2233,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Kelly Clarkson",
-        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-      },
-      {
-        "Artist": "Ariana Grande",
-        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1249956,
     "Position": 90,
     "Title": "PROBLEMA",
-    "Artist": "Raphael, Luca Brassi10x",
+    "Artist": "Raphael & Luca Brassi10x",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273698460d8aa8d6f23328e3b00",
     "Album": "PROBLEMA",
-    "Duration": "02:33",
-    "Popularity": 53,
+    "Duration": "2:33",
+    "Popularity": 54,
     "ReleaseDate": "2025-10-24",
     "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/7z3S0D5k9yJ3xTCbbg6icz",
@@ -2739,30 +2258,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 91,
     "Title": "PROTOTYP",
     "Artist": "Luca Brassi10x",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c983430b4687626ee8a6c4ac",
-    "Album": "BRASSISLAVA",
-    "Duration": "3:20",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/2DMop5UmWqz7X9xH3jCd9L",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -2773,26 +2282,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:2DMop5UmWqz7X9xH3jCd9L",
-    "SpotifyTrackID": "2DMop5UmWqz7X9xH3jCd9L",
-    "ISRC": "QZZ662631040",
-    "ArtistLinks": [
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 618564,
     "Position": 92,
     "Title": "1 Wish",
     "Artist": "Ava Max",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f1964419f19b8270c09aa82",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe8e3661299f5cc9963c5383",
     "Album": "1 Wish",
-    "Duration": "02:47",
-    "Popularity": 64,
+    "Duration": "2:47",
+    "Popularity": 68,
     "ReleaseDate": "2024-10-31",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/1knrvScmRb6ZCPPsBzDHcy",
@@ -2817,7 +2317,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
     "Album": "Under The Mistletoe (Deluxe Edition)",
     "Duration": "3:02",
-    "Popularity": 70,
+    "Popularity": 87,
     "ReleaseDate": "2011-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
@@ -2838,11 +2338,11 @@
     "SongID": 23534,
     "Position": 94,
     "Title": "Sunset",
-    "Artist": "Separ, Jerry Lee, P T K",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cdf2d6835295d9c9ad983b39",
+    "Artist": "Separ, Jerry Lee & P T K",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733ffb4f4ede9c524c943f0bf3",
     "Album": "FLOWDEMORT",
-    "Duration": "02:35",
-    "Popularity": 59,
+    "Duration": "2:35",
+    "Popularity": 62,
     "ReleaseDate": "2023-03-31",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/4WXX611x1aCtwcqVJgA3xb",
@@ -2857,31 +2357,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Jerry Lee",
-        "SpotifyURL": "https://open.spotify.com/artist/5TUkb2q1sX3DiWtwBPHErg"
-      },
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 176180,
     "Position": 95,
     "Title": "Believe",
     "Artist": "Josh Groban",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c5072db0b9da93a2f01d02f5",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f064685b75d45714d0dea7f5",
     "Album": "The Polar Express (Original Motion Picture Soundtrack) [Special Edition]",
-    "Duration": "04:18",
-    "Popularity": 38,
+    "Duration": "4:18",
+    "Popularity": 70,
     "ReleaseDate": "2004-11-02",
     "Genre": "operatic pop",
     "Spotify_URL": "https://open.spotify.com/track/2vJAjPkVMPKkR3xd2wacZa",
@@ -2903,11 +2389,11 @@
     "Position": 96,
     "Title": "Santa Claus Is Coming To Town",
     "Artist": "Jackson 5",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308a0fe33e91b991d2c9c9cde",
-    "Album": "Christmas Album",
-    "Duration": "02:24",
-    "Popularity": 77,
-    "ReleaseDate": "1970-10-15",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dd221971daf25e034de40f8",
+    "Album": "Merry Christmas",
+    "Duration": "2:23",
+    "Popularity": 0,
+    "ReleaseDate": "1970-01-01",
     "Genre": "motown, soul",
     "Spotify_URL": "https://open.spotify.com/track/6a1hzBiTkgqTsDA0Xgfh9z",
     "SpotifyTrackID": "6a1hzBiTkgqTsDA0Xgfh9z",
@@ -2955,8 +2441,8 @@
     "Artist": "Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3c09835c6bcbe46974bed08",
     "Album": "OG",
-    "Duration": "02:14",
-    "Popularity": 45,
+    "Duration": "2:14",
+    "Popularity": 44,
     "ReleaseDate": "2020-05-03",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/7uEdPEFKLpOUphykDprH7T",
@@ -2976,12 +2462,12 @@
   {
     "SongID": 186024,
     "Position": 99,
-    "Title": "Pinokio",
-    "Artist": "Separ, Dano Kapitán",
+    "Title": "Pinokio (feat. Dano Kapitán)",
+    "Artist": "Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3c09835c6bcbe46974bed08",
     "Album": "OG",
-    "Duration": "03:37",
-    "Popularity": 49,
+    "Duration": "3:37",
+    "Popularity": 55,
     "ReleaseDate": "2020-05-03",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0kN7F9Hc6sjJ5WPuuyJJNi",
@@ -2996,27 +2482,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Dano Kapitán",
-        "SpotifyURL": "https://open.spotify.com/artist/4eWCc0DOwhdz3GHxlSnYE1"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274849787,
     "Position": 100,
     "Title": "Raz dva",
-    "Artist": "Separ, Raphael",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "3:24",
-    "Popularity": 54,
+    "Popularity": 52,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/4MpTLCblBzOtZswwPBpWJu",
@@ -3031,27 +2507,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1286845,
     "Position": 101,
     "Title": "Vodka není voda",
-    "Artist": "Lboy Bsc, Dorian, Freez247",
+    "Artist": "Lboy Bsc, Dorian & Freez247",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27359ea06af85cc3d3ec799013a",
     "Album": "Napoleon",
-    "Duration": "03:26",
-    "Popularity": 50,
+    "Duration": "3:26",
+    "Popularity": 63,
     "ReleaseDate": "2025-10-24",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/33l3BKJazySRMviJXQVTBJ",
@@ -3066,32 +2532,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lboy Bsc",
-        "SpotifyURL": "https://open.spotify.com/artist/7HjHXYRxGom5mjP1lHKHW2"
-      },
-      {
-        "Artist": "Dorian",
-        "SpotifyURL": "https://open.spotify.com/artist/2vMxLcwqHKxvVdBtKRpyUY"
-      },
-      {
-        "Artist": "Freez247",
-        "SpotifyURL": "https://open.spotify.com/artist/0zML9ujTOJ6CtwzpX0uGCA"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1284699,
     "Position": 102,
     "Title": "Blue Christmas",
     "Artist": "Elvis Presley & Kane Brown",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d786025f2de787735adb7cc",
-    "Album": "The Classic Christmas Album",
-    "Duration": "02:08",
-    "Popularity": 59,
-    "ReleaseDate": "2012-10-15",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2a6d54759001ebdfe9a37a1",
+    "Album": "Elvis' Christmas Album",
+    "Duration": "2:10",
+    "Popularity": 82,
+    "ReleaseDate": "1957-10-15",
     "Genre": "rockabilly, rock and roll",
     "Spotify_URL": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ",
     "SpotifyTrackID": "3QiAAp20rPC3dcAtKtMaqQ",
@@ -3114,8 +2566,8 @@
     "Artist": "Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3c09835c6bcbe46974bed08",
     "Album": "OG",
-    "Duration": "02:15",
-    "Popularity": 39,
+    "Duration": "2:15",
+    "Popularity": 43,
     "ReleaseDate": "2020-05-03",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2iAhzdLzdlF0e9ulTq0hRq",
@@ -3137,11 +2589,11 @@
     "Position": 104,
     "Title": "What Christmas Means To Me",
     "Artist": "Stevie Wonder",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4f396e8c04c487a735ccabe",
-    "Album": "20th Century Masters - The Best of Stevie Wonder: The Christmas Collection",
-    "Duration": "02:27",
-    "Popularity": 71,
-    "ReleaseDate": "2004-09-21",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eebf685888d59949f405b0d8",
+    "Album": "Mono Singles",
+    "Duration": "2:28",
+    "Popularity": 59,
+    "ReleaseDate": "2019-10-25",
     "Genre": "motown, soul",
     "Spotify_URL": "https://open.spotify.com/track/1V0qqWBbIWt8hlAjxTZedR",
     "SpotifyTrackID": "1V0qqWBbIWt8hlAjxTZedR",
@@ -3165,7 +2617,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273599e13fd46522e3dc368b2eb",
     "Album": "POPSTAR",
     "Duration": "2:42",
-    "Popularity": 55,
+    "Popularity": 59,
     "ReleaseDate": "2022-03-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/163UXyyrFlAIQapVN3DqIp",
@@ -3183,7 +2635,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870689,
     "Position": 106,
     "Title": "Nádech",
     "Artist": "P T K",
@@ -3194,37 +2646,28 @@
     "ReleaseDate": "2026-11-05",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2Vsci1GxM2V4YlTZoeqS5J",
+    "SpotifyTrackID": "2Vsci1GxM2V4YlTZoeqS5J",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-21",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2Vsci1GxM2V4YlTZoeqS5J",
-    "SpotifyTrackID": "2Vsci1GxM2V4YlTZoeqS5J",
-    "TemporarySongID": "spotify:2Vsci1GxM2V4YlTZoeqS5J",
-    "ISRC": "DGA052649994",
-    "ArtistLinks": [
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848605,
     "Position": 107,
     "Title": "Brotha",
-    "Artist": "Separ, Raphael",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:46",
-    "Popularity": 54,
+    "Popularity": 51,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/1TXIg1JgDc3zntk8aICoSl",
@@ -3239,30 +2682,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 108,
     "Title": "DIRTY (feat. Stevie)",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b17a75fb5964b15e32eb6ec4",
-    "Album": "Dirty",
-    "Duration": "2:34",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/4oOJfWzWjHtVJ8qmcINcLT",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -3273,16 +2706,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:4oOJfWzWjHtVJ8qmcINcLT",
-    "SpotifyTrackID": "4oOJfWzWjHtVJ8qmcINcLT",
-    "ISRC": "CZA232601866",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -3340,8 +2764,8 @@
     "Artist": "Sara Rikas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303ccd9623130ad06aeca8e71",
     "Album": "Ja, Sára",
-    "Duration": "02:15",
-    "Popularity": 61,
+    "Duration": "2:15",
+    "Popularity": 60,
     "ReleaseDate": "2025-04-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2n9P4AL6xPVnoE1deBxHat",
@@ -3361,12 +2785,12 @@
   {
     "SongID": 58589,
     "Position": 112,
-    "Title": "RBMK",
-    "Artist": "Pil C, Viktor Sheen",
+    "Title": "RBMK (feat. Viktor Sheen)",
+    "Artist": "Pil C",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f8f7c6960c100ccd4f76b11",
     "Album": "2086",
-    "Duration": "03:40",
-    "Popularity": 39,
+    "Duration": "3:40",
+    "Popularity": 44,
     "ReleaseDate": "2019-11-19",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0L9JouheO8yxX3X8auSxnc",
@@ -3381,27 +2805,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Pil C",
-        "SpotifyURL": "https://open.spotify.com/artist/2U1l35agymGrBDFeMIxVLG"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1278665,
     "Position": 113,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL, SOLTO (FR)",
+    "Artist": "HUGEL & SOLTO (FR)",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273121f28faa2fca034a4028a16",
     "Album": "Jamaican (Bam Bam)",
-    "Duration": "02:36",
-    "Popularity": 91,
+    "Duration": "2:36",
+    "Popularity": 17,
     "ReleaseDate": "2025-11-07",
     "Genre": "latin house, afro house, techengue",
     "Spotify_URL": "https://open.spotify.com/track/1ExjoMeJQxAYtHFke6eW31",
@@ -3416,27 +2830,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "HUGEL",
-        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-      },
-      {
-        "Artist": "SOLTO (FR)",
-        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274802104,
     "Position": 114,
-    "Title": "Neviditelnej",
-    "Artist": "Kontrafakt, Viktor Sheen, Calin",
+    "Title": "Neviditelnej (feat. Viktor Sheen & Calin)",
+    "Artist": "Kontrafakt",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dd60851e5ded8b0e94b2065",
     "Album": "Real Newz",
-    "Duration": "03:51",
-    "Popularity": 49,
+    "Duration": "3:51",
+    "Popularity": 54,
     "ReleaseDate": "2019-06-25",
     "Genre": "hip hop, slovak",
     "Spotify_URL": "https://open.spotify.com/track/0Go6DtzfaXoIqd7qeBhIqX",
@@ -3451,21 +2855,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Kontrafakt",
-        "SpotifyURL": "https://open.spotify.com/artist/3inzIBtXMSkZTGEfC0a1kT"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      },
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274859099,
@@ -3497,12 +2887,12 @@
     "Position": 116,
     "Title": "Run Rudolph Run",
     "Artist": "Chuck Berry",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27339807cff601735a3dec9e24c",
-    "Album": "Rock 'N' Roll Rarities",
-    "Duration": "2:45",
-    "Popularity": 77,
-    "ReleaseDate": "1986-01-01",
-    "Genre": "rockabilly, rock and roll",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
     "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
@@ -3514,8 +2904,7 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 208587,
@@ -3525,7 +2914,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313313a62df25d37de42e2136",
     "Album": "Příběhy a sny",
     "Duration": "2:52",
-    "Popularity": 60,
+    "Popularity": 61,
     "ReleaseDate": "2021-11-17",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0J3SIAOndpL1MS2Vq2RMQ9",
@@ -3547,13 +2936,13 @@
     "Position": 118,
     "Title": "dVAdSAť6",
     "Artist": "Čistychov, Dame & Johny Melicher",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6c940e04637ea8337e8e1fb",
-    "Album": "CD",
-    "Duration": "2:09",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/7vzkeMs0zII1JRBVYqn51V",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -3564,10 +2953,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:7vzkeMs0zII1JRBVYqn51V",
-    "SpotifyTrackID": "7vzkeMs0zII1JRBVYqn51V",
-    "ISRC": "SKI472600017"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -3598,13 +2984,13 @@
     "Position": 120,
     "Title": "NOCNA BRATISLAVA",
     "Artist": "Luca Brassi10x & Čis T",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c983430b4687626ee8a6c4ac",
-    "Album": "BRASSISLAVA",
-    "Duration": "2:48",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/0RYROMAQOyLIcOpzwTWPvO",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -3615,10 +3001,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:0RYROMAQOyLIcOpzwTWPvO",
-    "SpotifyTrackID": "0RYROMAQOyLIcOpzwTWPvO",
-    "ISRC": "QZZ662631042"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 802525,
@@ -3627,8 +3010,8 @@
     "Artist": "Temper City",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d6c26d2ae723f7ab553d64cc",
     "Album": "Self Aware",
-    "Duration": "03:00",
-    "Popularity": 77,
+    "Duration": "3:00",
+    "Popularity": 95,
     "ReleaseDate": "2026-02-15",
     "Genre": "pop rock, hard rock, city, german, deutschrock, progressive rock, rock",
     "Spotify_URL": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
@@ -3646,7 +3029,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871134,
     "Position": 122,
     "Title": "Najkrajšie vianoce",
     "Artist": "I.M.T. Smile",
@@ -3655,40 +3038,31 @@
     "Duration": "3:03",
     "Popularity": 43,
     "ReleaseDate": "2016-10-14",
-    "Genre": "",
+    "Genre": "pop rock, slovak",
     "Spotify_URL": "https://open.spotify.com/track/6FNtYbye5zc3u15hex7H5V",
+    "SpotifyTrackID": "6FNtYbye5zc3u15hex7H5V",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/6FNtYbye5zc3u15hex7H5V",
-    "SpotifyTrackID": "6FNtYbye5zc3u15hex7H5V",
-    "TemporarySongID": "spotify:6FNtYbye5zc3u15hex7H5V",
-    "ISRC": "SKA011000112",
-    "ArtistLinks": [
-      {
-        "Artist": "I.M.T. Smile",
-        "SpotifyURL": "https://open.spotify.com/artist/5RWHGrgwCmIrv1EJlYGIIl"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1285439,
     "Position": 123,
     "Title": "Iné Plemená",
-    "Artist": "Sara Rikas, Viktor Sheen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303ccd9623130ad06aeca8e71",
-    "Album": "Ja, Sára",
-    "Duration": "03:07",
-    "Popularity": 60,
-    "ReleaseDate": "2025-04-23",
+    "Artist": "Sara Rikas & Viktor Sheen",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c1ad75699c5c626d6e6f48e",
+    "Album": "Iné Plemená",
+    "Duration": "3:08",
+    "Popularity": 44,
+    "ReleaseDate": "2024-12-12",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Bb5TRJzYDMOswry6GKDSr",
     "SpotifyTrackID": "0Bb5TRJzYDMOswry6GKDSr",
@@ -3702,27 +3076,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Sara Rikas",
-        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274849788,
     "Position": 124,
     "Title": "Král a princ",
-    "Artist": "Separ, Raphael, Matej Straka",
+    "Artist": "Separ, Matej Straka & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "3:36",
-    "Popularity": 53,
+    "Popularity": 51,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/4lbmSXYmm2ZAMkoFOdMHQN",
@@ -3737,31 +3101,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "Matej Straka",
-        "SpotifyURL": "https://open.spotify.com/artist/4WB1NUL01OyTTuhNkdyljG"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 49316,
     "Position": 125,
-    "Title": "Origami",
-    "Artist": "Separ, Ben Cristovao",
+    "Title": "Origami (feat. Ben Cristovao)",
+    "Artist": "Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3c09835c6bcbe46974bed08",
     "Album": "OG",
-    "Duration": "03:50",
-    "Popularity": 44,
+    "Duration": "3:50",
+    "Popularity": 46,
     "ReleaseDate": "2020-05-03",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2uHIV1L98tHyoqjOQ67QCx",
@@ -3776,28 +3126,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Ben Cristovao",
-        "SpotifyURL": "https://open.spotify.com/artist/1bpca6RQE5kp92pIwPMBE8"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274805643,
     "Position": 126,
     "Title": "No Sleep Gang",
-    "Artist": "Yzomandias, P T K",
+    "Artist": "Yzomandias & P T K",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a0b35724fb8436637671263",
     "Album": "Painkillers",
-    "Duration": "02:44",
-    "Popularity": 52,
-    "ReleaseDate": "2024-11-22",
+    "Duration": "2:44",
+    "Popularity": 57,
+    "ReleaseDate": "2024-11-21",
     "Genre": "drill, hip hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/4cCt6sgcIfKUtCwjzFmWTE",
     "SpotifyTrackID": "4cCt6sgcIfKUtCwjzFmWTE",
@@ -3811,27 +3151,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      },
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274834460,
     "Position": 127,
     "Title": "Шадэ",
-    "Artist": "By Индия, Xcho, МОТ",
+    "Artist": "By Индия, Xcho & МОТ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c2467ff30230a7e7307aaca",
     "Album": "Шадэ",
     "Duration": "2:48",
-    "Popularity": 59,
+    "Popularity": 67,
     "ReleaseDate": "2026-05-08",
     "Genre": "alternative rock, american, garage rock, indie pop, indie rock, lo-fi, lo-fi indie, neo-psychedelia, psychedelic pop, rock, rock and indie, slacker rock",
     "Spotify_URL": "https://open.spotify.com/track/6GiiGC1f90eZdYwyg0NEJl",
@@ -3846,31 +3176,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "By Индия",
-        "SpotifyURL": "https://open.spotify.com/artist/0BPOpRKw4vLwPFp4LsFRpO"
-      },
-      {
-        "Artist": "Xcho",
-        "SpotifyURL": "https://open.spotify.com/artist/774od4b04zDMQMGxrJDeuB"
-      },
-      {
-        "Artist": "МОТ",
-        "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848608,
     "Position": 128,
     "Title": "Nechaj to na nás",
-    "Artist": "Separ, Raphael, Peter Pann",
+    "Artist": "Separ, Peter Pann & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:33",
-    "Popularity": 54,
+    "Popularity": 51,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/7wIx3L6MoHVHkS17oK48U3",
@@ -3885,31 +3201,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "Peter Pann",
-        "SpotifyURL": "https://open.spotify.com/artist/5RWzjEjUW2NWpSm00Ieo5X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274799667,
     "Position": 129,
     "Title": "Bounce (feat. Yzomandias)",
-    "Artist": "Calin, Yzomandias",
+    "Artist": "Calin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736aa0b1b01a15a45cad8dbe3a",
     "Album": "Svědomí",
-    "Duration": "02:40",
-    "Popularity": 51,
+    "Duration": "2:40",
+    "Popularity": 53,
     "ReleaseDate": "2020-11-20",
     "Genre": "drill, hip hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/6E5SjolY6r9OxIecxuQicY",
@@ -3924,28 +3226,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 605245,
     "Position": 130,
     "Title": "White Christmas",
     "Artist": "Bing Crosby",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273930efe7d0a16e2a5983257bd",
-    "Album": "Bing's Gold Records - The Original Decca Recordings",
-    "Duration": "03:03",
-    "Popularity": 73,
-    "ReleaseDate": "1997-11-04",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e8ed9b5848e7139dc087c48",
+    "Album": "Holiday Inn (Original Motion Picture Soundtrack)",
+    "Duration": "2:57",
+    "Popularity": 4,
+    "ReleaseDate": "1942-01-01",
     "Genre": "adult standards, easy listening, lounge, swing",
     "Spotify_URL": "https://open.spotify.com/track/4so0Wek9Ig1p6CRCHuINwW",
     "SpotifyTrackID": "4so0Wek9Ig1p6CRCHuINwW",
@@ -3990,11 +3282,11 @@
     "Position": 132,
     "Title": "22",
     "Artist": "Raphael",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e22494a38c9557c9c42c73e",
-    "Album": "Meditation Einschlafen und Selbstliebe (Entdecke die Heilkraft der Selbstliebe und finde Ruhe in der Nacht)",
-    "Duration": "03:10",
-    "Popularity": 10,
-    "ReleaseDate": "2024-07-14",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351137e4dfb2fc02fbcb23417",
+    "Album": "Young Italo",
+    "Duration": "2:22",
+    "Popularity": 53,
+    "ReleaseDate": "2024-04-12",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0R3eeOQZuJG9661NAlMIrT",
     "SpotifyTrackID": "0R3eeOQZuJG9661NAlMIrT",
@@ -4015,10 +3307,10 @@
     "Position": 133,
     "Title": "Driving Home for Christmas",
     "Artist": "Chris Rea",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c8d257b1af6187595e7c087",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d07faee12aa7e1f801a74264",
     "Album": "The Works",
-    "Duration": "04:00",
-    "Popularity": 73,
+    "Duration": "4:00",
+    "Popularity": 78,
     "ReleaseDate": "2007-11-10",
     "Genre": "soft rock, sophisti-pop",
     "Spotify_URL": "https://open.spotify.com/track/3Z3QhZAZpqwZa1phsbQ3JZ",
@@ -4038,12 +3330,12 @@
   {
     "SongID": 47485,
     "Position": 134,
-    "Title": "CARA MIA",
-    "Artist": "Pil C, Alan Murin",
+    "Title": "CARA MIA (feat. Alan Murin)",
+    "Artist": "Pil C",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca866b06ae86a47b87822b16",
     "Album": "ODSÚDENÍ NA ÚSPECH",
-    "Duration": "03:10",
-    "Popularity": 45,
+    "Duration": "3:10",
+    "Popularity": 42,
     "ReleaseDate": "2021-12-14",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/7vChidrSd5frTCwEHtsEck",
@@ -4058,30 +3350,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Pil C",
-        "SpotifyURL": "https://open.spotify.com/artist/2U1l35agymGrBDFeMIxVLG"
-      },
-      {
-        "Artist": "Alan Murin",
-        "SpotifyURL": "https://open.spotify.com/artist/6pNpb0Hcy98NRr1e8Vhxss"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 135,
     "Title": "WE BACK (Intro)",
     "Artist": "Sima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b17a75fb5964b15e32eb6ec4",
-    "Album": "Dirty",
-    "Duration": "0:48",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/5ZVZmmBZ1PC3xvjf1BzjkN",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -4092,27 +3374,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:5ZVZmmBZ1PC3xvjf1BzjkN",
-    "SpotifyTrackID": "5ZVZmmBZ1PC3xvjf1BzjkN",
-    "ISRC": "CZA232601859",
-    "ArtistLinks": [
-      {
-        "Artist": "Sima",
-        "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 104417,
     "Position": 136,
     "Title": "Sexy Bitch (feat. Akon)",
-    "Artist": "David Guetta, Akon",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca77cb7e6f1951d5ab61a8e",
-    "Album": "Le migliori canzoni per viaggiare",
-    "Duration": "03:15",
-    "Popularity": 83,
-    "ReleaseDate": "2023-09-29",
+    "Artist": "David Guetta",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a88108df1b8b9bda877bf6c",
+    "Album": "One Love (New Version)",
+    "Duration": "3:15",
+    "Popularity": 44,
+    "ReleaseDate": "2009",
     "Genre": "big room, dance pop, edm, pop, pop dance",
     "Spotify_URL": "https://open.spotify.com/track/77V0TWycxV4wuhcip5LF3X",
     "SpotifyTrackID": "77V0TWycxV4wuhcip5LF3X",
@@ -4126,17 +3399,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "David Guetta",
-        "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
-      },
-      {
-        "Artist": "Akon",
-        "SpotifyURL": "https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 43789,
@@ -4145,8 +3408,8 @@
     "Artist": "Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3c09835c6bcbe46974bed08",
     "Album": "OG",
-    "Duration": "03:22",
-    "Popularity": 47,
+    "Duration": "3:22",
+    "Popularity": 48,
     "ReleaseDate": "2020-05-03",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2ijloBiuZP94dkVULrdf92",
@@ -4170,8 +3433,8 @@
     "Artist": "Sara Rikas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303ccd9623130ad06aeca8e71",
     "Album": "Ja, Sára",
-    "Duration": "02:38",
-    "Popularity": 54,
+    "Duration": "2:38",
+    "Popularity": 58,
     "ReleaseDate": "2025-04-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7JeVRhvdsU2s6HpuUPdEuA",
@@ -4191,12 +3454,12 @@
   {
     "SongID": 108652,
     "Position": 139,
-    "Title": "Beauty And A Beat",
-    "Artist": "Justin Bieber, Nicki Minaj",
+    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
+    "Artist": "Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
-    "Popularity": 91,
+    "Popularity": 88,
     "ReleaseDate": "2012-06-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/190jyVPHYjAqEaOGmMzdyk",
@@ -4211,27 +3474,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      },
-      {
-        "Artist": "Nicki Minaj",
-        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 20414,
     "Position": 140,
     "Title": "Cikády",
-    "Artist": "Calin, Viktor Sheen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3fd85521903a2238c2923a0",
+    "Artist": "Calin & Viktor Sheen",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273981c07ca807e70eeb49b1b37",
     "Album": "ROADTRIP",
-    "Duration": "02:48",
-    "Popularity": 61,
+    "Duration": "2:48",
+    "Popularity": 62,
     "ReleaseDate": "2023-02-03",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/4enbO9cZhJLSZ6Tf21LRnv",
@@ -4246,28 +3499,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 3043,
     "Position": 141,
-    "Title": "Deck The Hall",
-    "Artist": "Nat King Cole",
+    "Title": "Deck the Hall",
+    "Artist": "Nat \"King\" Cole",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
     "Album": "The Christmas Song (Expanded Edition)",
-    "Duration": "01:08",
-    "Popularity": 78,
-    "ReleaseDate": "1962",
+    "Duration": "1:08",
+    "Popularity": 81,
+    "ReleaseDate": "2018-09-21",
     "Genre": "adult standards, lounge, soul, swing, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/0rHToGels2lt8Y0mCYoF90",
     "SpotifyTrackID": "0rHToGels2lt8Y0mCYoF90",
@@ -4281,23 +3524,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Nat King Cole",
-        "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 972375,
     "Position": 142,
     "Title": "Na Očiach Vyryté",
-    "Artist": "Saul, Viktor Sheen",
+    "Artist": "Saul & Viktor Sheen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b16c8ceb302ed17b6f28629a",
     "Album": "S.A.M.O.",
-    "Duration": "03:40",
-    "Popularity": 46,
+    "Duration": "3:40",
+    "Popularity": 57,
     "ReleaseDate": "2025-01-17",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1Qzgt6gOMrwhMlmiBl3jbc",
@@ -4312,17 +3549,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Saul",
-        "SpotifyURL": "https://open.spotify.com/artist/6xg3PSVEwviVyfnx3mtsPL"
-      },
-      {
-        "Artist": "Viktor Sheen",
-        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274805432,
@@ -4332,7 +3559,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ebf9c8e4d238fae9fd03ce27",
     "Album": "White Noise 90 Minutes",
     "Duration": "90:15",
-    "Popularity": 30,
+    "Popularity": 35,
     "ReleaseDate": "2016-12-05",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5XoAaqNCD4NH71U1xHmbVQ",
@@ -4354,13 +3581,13 @@
     "Position": 144,
     "Title": "NIKDY NEVIEŠ",
     "Artist": "Čistychov, Dame & SMART",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6c940e04637ea8337e8e1fb",
-    "Album": "CD",
-    "Duration": "3:05",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/4pvK7TYJfMAoNeBcMo3CYG",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -4371,13 +3598,10 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:4pvK7TYJfMAoNeBcMo3CYG",
-    "SpotifyTrackID": "4pvK7TYJfMAoNeBcMo3CYG",
-    "ISRC": "SKI472600002"
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870690,
     "Position": 145,
     "Title": "lhát sám sobě",
     "Artist": "P T K",
@@ -4388,27 +3612,18 @@
     "ReleaseDate": "2026-11-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0G9WvgEvNCjn3xHVoBNn70",
+    "SpotifyTrackID": "0G9WvgEvNCjn3xHVoBNn70",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-35",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0G9WvgEvNCjn3xHVoBNn70",
-    "SpotifyTrackID": "0G9WvgEvNCjn3xHVoBNn70",
-    "TemporarySongID": "spotify:0G9WvgEvNCjn3xHVoBNn70",
-    "ISRC": "DGA052662788",
-    "ArtistLinks": [
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 185961,
@@ -4417,8 +3632,8 @@
     "Artist": "Nerieš",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27336af36077bfe47cb9da3f5e5",
     "Album": "OK",
-    "Duration": "02:52",
-    "Popularity": 46,
+    "Duration": "2:52",
+    "Popularity": 52,
     "ReleaseDate": "2020-03-05",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/32X1PwQVeATkp4soNcu5BW",
@@ -4439,11 +3654,11 @@
     "SongID": 722605,
     "Position": 147,
     "Title": "Vítej mezi náma (feat. STEIN27)",
-    "Artist": "Calin, STEIN27",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8708b8bd19b830f30ac6516",
+    "Artist": "Calin",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334decaa12d2f70bd4ba21cf7",
     "Album": "Bieber Fever Tour Life",
-    "Duration": "03:13",
-    "Popularity": 64,
+    "Duration": "3:13",
+    "Popularity": 63,
     "ReleaseDate": "2024-12-06",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4oLJGn19J4OWAPC7fV5b5E",
@@ -4458,17 +3673,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calin",
-        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
-      },
-      {
-        "Artist": "STEIN27",
-        "SpotifyURL": "https://open.spotify.com/artist/2A3rmRL2kja5NoroAGdZPb"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 10073,
@@ -4477,8 +3682,8 @@
     "Artist": "Miyagi & Эндшпиль",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cd857649cf2ce0ed3745102",
     "Album": "I Got Love",
-    "Duration": "04:36",
-    "Popularity": 69,
+    "Duration": "4:36",
+    "Popularity": 81,
     "ReleaseDate": "2016-09-09",
     "Genre": "estonian hip hop, russian hip hop, russian trap, uzbek pop",
     "Spotify_URL": "https://open.spotify.com/track/43wgyQXc2M9KmTDUqVzugM",
@@ -4499,11 +3704,11 @@
     "SongID": 123842,
     "Position": 149,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk, Nate Ruess",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
+    "Artist": "P!nk",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
-    "Duration": "04:02",
-    "Popularity": 84,
+    "Duration": "4:02",
+    "Popularity": 94,
     "ReleaseDate": "2012-09-18",
     "Genre": "dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
@@ -4518,27 +3723,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "P!nk",
-        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
-      },
-      {
-        "Artist": "Nate Ruess",
-        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1285451,
     "Position": 150,
     "Title": "Nemáme",
-    "Artist": "Raphael, RICO",
+    "Artist": "Raphael & RICO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351137e4dfb2fc02fbcb23417",
     "Album": "Young Italo",
-    "Duration": "03:41",
-    "Popularity": 54,
+    "Duration": "3:41",
+    "Popularity": 52,
     "ReleaseDate": "2024-04-12",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7k7FJqta8D0oq9vmMytl3p",
@@ -4553,27 +3748,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "RICO",
-        "SpotifyURL": "https://open.spotify.com/artist/4Vmja4orT3sZ2F3x3DanBZ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 501680,
     "Position": 151,
     "Title": "NENI STRE$S",
-    "Artist": "Pil C, Luca Brassi10x, Separ",
+    "Artist": "Pil C, Luca Brassi10x & Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f535b05f2eb229ddf6b9c42",
     "Album": "VOJNA",
-    "Duration": "02:49",
-    "Popularity": 66,
+    "Duration": "2:49",
+    "Popularity": 58,
     "ReleaseDate": "2024-06-07",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/1P8o6bOTyh1kEqe72JFzzO",
@@ -4588,24 +3773,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Pil C",
-        "SpotifyURL": "https://open.spotify.com/artist/2U1l35agymGrBDFeMIxVLG"
-      },
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      },
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870692,
     "Position": 152,
     "Title": "čím víc toho mám tím dál od domova jsem",
     "Artist": "P T K",
@@ -4616,37 +3787,28 @@
     "ReleaseDate": "2026-11-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/113Xy1rZp6F78tWsY3xnr0",
+    "SpotifyTrackID": "113Xy1rZp6F78tWsY3xnr0",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-30",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/113Xy1rZp6F78tWsY3xnr0",
-    "SpotifyTrackID": "113Xy1rZp6F78tWsY3xnr0",
-    "TemporarySongID": "spotify:113Xy1rZp6F78tWsY3xnr0",
-    "ISRC": "DGA052662787",
-    "ArtistLinks": [
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274849789,
     "Position": 153,
     "Title": "Cigan G",
-    "Artist": "Danior, Tunisino, Pokracuj, Rytmus",
+    "Artist": "Danior, Tunisino, Pokracuj & Rytmus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8c9011bbaef77a45c6a429d",
     "Album": "New Kids On The Block",
     "Duration": "3:23",
-    "Popularity": 52,
+    "Popularity": 54,
     "ReleaseDate": "2026-07-24",
     "Genre": "hip hop",
     "Spotify_URL": "https://open.spotify.com/track/06mP3Lam9C69IC8HaHMZr7",
@@ -4661,38 +3823,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Danior",
-        "SpotifyURL": "https://open.spotify.com/artist/24h0R60ekkrC3dDH3J7R5H"
-      },
-      {
-        "Artist": "Tunisino",
-        "SpotifyURL": "https://open.spotify.com/artist/4esVZA9CifXSS49Yzy5FUO"
-      },
-      {
-        "Artist": "Pokracuj",
-        "SpotifyURL": "https://open.spotify.com/artist/1wNW271PIczkdyom6UOX3B"
-      },
-      {
-        "Artist": "Rytmus",
-        "SpotifyURL": "https://open.spotify.com/artist/1gRr6moof50L1b7XsbClvI"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 154,
     "Title": "TOTO NENI PREMŇA",
     "Artist": "Čistychov & Dame",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6c940e04637ea8337e8e1fb",
-    "Album": "CD",
-    "Duration": "3:15",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/5U2BuMf4IuTPSwFroQmIdG",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -4703,20 +3847,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:5U2BuMf4IuTPSwFroQmIdG",
-    "SpotifyTrackID": "5U2BuMf4IuTPSwFroQmIdG",
-    "ISRC": "SKI472600003"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845712,
     "Position": 155,
     "Title": "SPHYNX",
-    "Artist": "Yzomandias, Saul",
+    "Artist": "Yzomandias & Saul",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b45257149b0523dae2939820",
     "Album": "EXIT U PALICE",
     "Duration": "3:11",
-    "Popularity": 59,
+    "Popularity": 58,
     "ReleaseDate": "2026-06-17",
     "Genre": "drill, hip hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/0LS2nBuG4NoBGf0NG5sahJ",
@@ -4731,27 +3872,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      },
-      {
-        "Artist": "Saul",
-        "SpotifyURL": "https://open.spotify.com/artist/6xg3PSVEwviVyfnx3mtsPL"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1285445,
     "Position": 156,
     "Title": "Ready či ne!?",
-    "Artist": "Raphael, Zayo",
+    "Artist": "Raphael & Zayo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733c7181cc22f48adbb2a1b273",
     "Album": "Ready či ne!?",
-    "Duration": "02:37",
-    "Popularity": 55,
+    "Duration": "2:37",
+    "Popularity": 56,
     "ReleaseDate": "2024-11-29",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7BYzdtr7IDLBxe81Wwat8n",
@@ -4766,27 +3897,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      },
-      {
-        "Artist": "Zayo",
-        "SpotifyURL": "https://open.spotify.com/artist/0lf8LVkrjg9GudchoppC5q"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274799979,
     "Position": 157,
-    "Title": "Pozri Sa Teraz",
-    "Artist": "Dame, Separ, Lvcas Dope",
+    "Title": "Pozri Sa Teraz (feat. Separ & Lvcas Dope)",
+    "Artist": "Dame",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733ecca5b603fc8b799985bfd0",
     "Album": "Selfmade",
-    "Duration": "03:25",
-    "Popularity": 36,
+    "Duration": "3:25",
+    "Popularity": 35,
     "ReleaseDate": "2017-11-27",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/20WCns6UfibEZ8skU3qUrL",
@@ -4801,31 +3922,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Dame",
-        "SpotifyURL": "https://open.spotify.com/artist/3AK5bCDWwrpsweYJq3mjNs"
-      },
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Lvcas Dope",
-        "SpotifyURL": "https://open.spotify.com/artist/6dbukYIMlZY2TahietvLDa"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 208531,
     "Position": 158,
     "Title": "Sérum",
     "Artist": "Viktor Sheen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737394595592c1e3afeb784afc",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313313a62df25d37de42e2136",
     "Album": "Příběhy a sny",
-    "Duration": "03:01",
-    "Popularity": 50,
+    "Duration": "3:01",
+    "Popularity": 56,
     "ReleaseDate": "2021-11-17",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/3AExPJ7KcjzpJWY2k8UAZO",
@@ -4846,11 +3953,11 @@
     "SongID": 1274845701,
     "Position": 159,
     "Title": "thank you based god",
-    "Artist": "Yzomandias, Nik Tendo",
+    "Artist": "Yzomandias & Nik Tendo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b45257149b0523dae2939820",
     "Album": "EXIT U PALICE",
     "Duration": "2:25",
-    "Popularity": 67,
+    "Popularity": 66,
     "ReleaseDate": "2026-06-17",
     "Genre": "drill, hip hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/6xBhTofgers7RYLwzyZM7e",
@@ -4865,17 +3972,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      },
-      {
-        "Artist": "Nik Tendo",
-        "SpotifyURL": "https://open.spotify.com/artist/6gvVFtkTV4OCyQSCzGgU1h"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1143,
@@ -4885,7 +3982,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f9f27162ab1ed45b8d7a7e98",
     "Album": "Good Girl Gone Bad: Reloaded",
     "Duration": "4:27",
-    "Popularity": 88,
+    "Popularity": 89,
     "ReleaseDate": "2008-06-02",
     "Genre": "barbade, barbadian, barbadien, barbados, contemporary r b, contemporary r&b, dance, dance-pop, dancehall, electro house, electropop, female vocal, hip hop, icon, influential pop star, pop, pop and chart, pop culture, pop soul, pop star, r&b, reggae, rehab, rihanna, rnb",
     "Spotify_URL": "https://open.spotify.com/track/0ByMNEPAPpOR5H69DVrTNy",
@@ -4906,11 +4003,11 @@
     "SongID": 1274848606,
     "Position": 161,
     "Title": "Alibaba",
-    "Artist": "Separ, Raphael",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:24",
-    "Popularity": 53,
+    "Popularity": 52,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/4FcA0rWOI5RRXIifH5LDRe",
@@ -4925,17 +4022,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274870052,
@@ -4945,7 +4032,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730fe676a1c4dec35eb9b84dca",
     "Album": "Grand Theft Auto VI: The Album",
     "Duration": "3:00",
-    "Popularity": 75,
+    "Popularity": 76,
     "ReleaseDate": "2026-11-20",
     "Genre": "rap",
     "Spotify_URL": "https://open.spotify.com/track/2NliF6CtlWolNA0Jzkw4ba",
@@ -4956,8 +4043,8 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-25",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -4970,7 +4057,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735966dfc026a261d899bc9d54",
     "Album": "Dua Lipa (Deluxe)",
     "Duration": "3:29",
-    "Popularity": 80,
+    "Popularity": 78,
     "ReleaseDate": "2017-06-02",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2ekn2ttSfGqwhhate0LSR0",
@@ -4990,12 +4077,12 @@
   {
     "SongID": 208780,
     "Position": 164,
-    "Title": "VIDÍM JAK SA NA MŇA POZERÁŠ",
-    "Artist": "Pil C, Ego",
+    "Title": "VIDÍM JAK SA NA MŇA POZERÁŠ (feat. Ego)",
+    "Artist": "Pil C",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca866b06ae86a47b87822b16",
     "Album": "ODSÚDENÍ NA ÚSPECH",
-    "Duration": "03:01",
-    "Popularity": 44,
+    "Duration": "3:01",
+    "Popularity": 49,
     "ReleaseDate": "2021-12-14",
     "Genre": "czsk emo rap, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/07FyKVdi7YUlJry42sqFKm",
@@ -5010,27 +4097,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Pil C",
-        "SpotifyURL": "https://open.spotify.com/artist/2U1l35agymGrBDFeMIxVLG"
-      },
-      {
-        "Artist": "Ego",
-        "SpotifyURL": "https://open.spotify.com/artist/2L3W8TmknCpxsOCiZQixyl"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1227620,
     "Position": 165,
     "Title": "back to friends",
     "Artist": "sombr",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d24f74c1e2d8a12b1e591ec",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fd4049ad3b037358cf809ef",
     "Album": "back to friends",
-    "Duration": "03:19",
-    "Popularity": 92,
+    "Duration": "3:19",
+    "Popularity": 88,
     "ReleaseDate": "2024-12-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6",
@@ -5052,10 +4129,10 @@
     "Position": 166,
     "Title": "Rozdělený světy",
     "Artist": "Viktor Sheen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738defd5ac9f64ecd0f593f188",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f60fff76d54893024f44f8d",
     "Album": "Barvy",
-    "Duration": "03:31",
-    "Popularity": 53,
+    "Duration": "3:31",
+    "Popularity": 62,
     "ReleaseDate": "2020-10-17",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/65sTVVVMDnczku5Gt2PTmt",
@@ -5080,7 +4157,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
     "Album": "you seem pretty sad for a girl so in love",
     "Duration": "3:29",
-    "Popularity": 96,
+    "Popularity": 90,
     "ReleaseDate": "2026-06-12",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4",
@@ -5101,11 +4178,11 @@
     "SongID": 1274864707,
     "Position": 168,
     "Title": "ZPRAVA ZLAVA",
-    "Artist": "Čistychov, Dame, SMART",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732beab350ff3cad90674acef2",
+    "Artist": "Čistychov, Dame & SMART",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b0c5be59f3918f7fcb23e66",
     "Album": "ZPRAVA ZLAVA",
     "Duration": "3:04",
-    "Popularity": 42,
+    "Popularity": 41,
     "ReleaseDate": "2026-10-21",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3t5bl91Ta23J13vjDN0u62",
@@ -5120,21 +4197,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Čistychov",
-        "SpotifyURL": "https://open.spotify.com/artist/678vUNwKLyNQInUedKKWeq"
-      },
-      {
-        "Artist": "Dame",
-        "SpotifyURL": "https://open.spotify.com/artist/3AK5bCDWwrpsweYJq3mjNs"
-      },
-      {
-        "Artist": "SMART",
-        "SpotifyURL": "https://open.spotify.com/artist/1gS0tZhuMXgCvYdvZGErWf"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274800369,
@@ -5144,7 +4207,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f8790ed72296c2614607575",
     "Album": "Radical Optimism",
     "Duration": "3:29",
-    "Popularity": 91,
+    "Popularity": 90,
     "ReleaseDate": "2024-05-03",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
@@ -5162,7 +4225,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871223,
     "Position": 170,
     "Title": "Не виновен",
     "Artist": "Icegergert & A-THIS 52",
@@ -5173,18 +4236,17 @@
     "ReleaseDate": "2026-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
+    "SpotifyTrackID": "2WeDu0QB8FlNel61v1VnoG",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-25",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
     "ArtistLinks": [
       {
         "Artist": "Icegergert",
@@ -5195,19 +4257,18 @@
         "SpotifyURL": "https://open.spotify.com/artist/0UHqSfz7HUzhSAi1aq1euQ"
       }
     ],
-    "SpotifyTrackID": "2WeDu0QB8FlNel61v1VnoG",
-    "TemporarySongID": "spotify:2WeDu0QB8FlNel61v1VnoG",
-    "ISRC": "QT9WL2696109"
+    "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 33222,
     "Position": 171,
     "Title": "Baby a Benzo",
-    "Artist": "P T K, Yzomandias",
+    "Artist": "P T K & Yzomandias",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f360baed8c43a46b61db4a8f",
     "Album": "TRAPPIN LONELY",
-    "Duration": "04:08",
-    "Popularity": 53,
+    "Duration": "4:08",
+    "Popularity": 56,
     "ReleaseDate": "2022-06-03",
     "Genre": "czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2wPph50bF6qHnXgruVKHm8",
@@ -5222,27 +4283,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      },
-      {
-        "Artist": "Yzomandias",
-        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1293747,
     "Position": 172,
     "Title": "SWAROWSKI",
-    "Artist": "Luca Brassi10x, Tristan. Hoodrich",
+    "Artist": "Luca Brassi10x & Tristan. Hoodrich",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f83f22fe17f0fe5c55becc5",
     "Album": "Horcrux",
-    "Duration": "02:16",
-    "Popularity": 42,
+    "Duration": "2:16",
+    "Popularity": 40,
     "ReleaseDate": "2020-12-10",
     "Genre": "pop rock, rock, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/5t64SKTEutJGuS6nBlnZuO",
@@ -5257,17 +4308,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      },
-      {
-        "Artist": "Tristan. Hoodrich",
-        "SpotifyURL": "https://open.spotify.com/artist/4r2hba3erBi40QxuwX0sKv"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 186029,
@@ -5276,8 +4317,8 @@
     "Artist": "Rytmus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323826a7af1a8527d1fabb50f",
     "Album": "Král",
-    "Duration": "03:30",
-    "Popularity": 47,
+    "Duration": "3:30",
+    "Popularity": 0,
     "ReleaseDate": "2009-11-30",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/4ihQqO9S7pxO4yWqnXrnfL",
@@ -5295,46 +4336,38 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": 611815,
+    "SongID": null,
     "Position": 174,
     "Title": "Půlnoční",
     "Artist": "Václav Neckář",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e561ba4ce332636f21b1d30",
-    "Album": "Dobrý Časy",
-    "Duration": "5:03",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/5Thza83zbkoIupxDHf9kmq",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
-    "SongIDSource": "master_verified_spotify_recording",
+    "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "5Thza83zbkoIupxDHf9kmq",
-    "ISRC": "CZA161103322",
-    "ArtistLinks": [
-      {
-        "Artist": "Václav Neckář",
-        "SpotifyURL": "https://open.spotify.com/artist/2pexGBYCYZadfQvlrmvjGt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848611,
     "Position": 175,
     "Title": "Keď si baller",
-    "Artist": "Separ, Raphael",
+    "Artist": "Separ & Raphael",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302b51ee9fd9777c8da8e5800",
     "Album": "MONARCHIA",
     "Duration": "2:20",
-    "Popularity": 52,
+    "Popularity": 49,
     "ReleaseDate": "2026-07-03",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/2bpASbHirkhzekOMMipSSx",
@@ -5349,17 +4382,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      },
-      {
-        "Artist": "Raphael",
-        "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274857252,
@@ -5369,7 +4392,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734847364229759ded2e392207",
     "Album": "Last Thing You Need",
     "Duration": "3:14",
-    "Popularity": 24,
+    "Popularity": 36,
     "ReleaseDate": "2026-09-22",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3kc4vpMOOofPK1C3xrou2S",
@@ -5391,13 +4414,13 @@
     "Position": 177,
     "Title": "DOLE VODOU",
     "Artist": "Čistychov, Dame & Peter Pann",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6c940e04637ea8337e8e1fb",
-    "Album": "CD",
-    "Duration": "3:44",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/25GP90hSjh7LCbsVj8Tryf",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -5408,21 +4431,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:25GP90hSjh7LCbsVj8Tryf",
-    "SpotifyTrackID": "25GP90hSjh7LCbsVj8Tryf",
-    "ISRC": "SKI472600005"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272627,
     "Position": 178,
     "Title": "Ordinary",
     "Artist": "Alex Warren",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342fe69c0e7e5c92f01ece8ce",
-    "Album": "You'll Be Alright, Kid (Chapter 1)",
-    "Duration": "03:06",
-    "Popularity": 91,
-    "ReleaseDate": "2024-09-26",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273457cfd5a54720ab3b0820064",
+    "Album": "Ordinary",
+    "Duration": "3:06",
+    "Popularity": 87,
+    "ReleaseDate": "2025-02-07",
     "Genre": "film composer, composer",
     "Spotify_URL": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe",
     "SpotifyTrackID": "6qqrTXSdwiJaq8SO0X2lSe",
@@ -5439,7 +4459,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871135,
     "Position": 179,
     "Title": "Každý deň budú vraj Vianoce",
     "Artist": "Lojzo",
@@ -5450,33 +4470,24 @@
     "ReleaseDate": "1991-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6dlkr04x93THYt2Cklv91b",
+    "SpotifyTrackID": "6dlkr04x93THYt2Cklv91b",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/6dlkr04x93THYt2Cklv91b",
-    "SpotifyTrackID": "6dlkr04x93THYt2Cklv91b",
-    "TemporarySongID": "spotify:6dlkr04x93THYt2Cklv91b",
-    "ISRC": "SKA129135311",
-    "ArtistLinks": [
-      {
-        "Artist": "Lojzo",
-        "SpotifyURL": "https://open.spotify.com/artist/0F2Rp11bhMEtedfjoMh90L"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274802103,
     "Position": 180,
-    "Title": "J Lo",
-    "Artist": "Kontrafakt, Mirez, Dokkeytino, Dalyb, Zayo",
+    "Title": "J Lo (feat. Mirez, Dokkeytino, Dalyb & Zayo)",
+    "Artist": "Kontrafakt",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d5c59efc2f7f391941c47c7e",
     "Album": "Real Newz",
     "Duration": "3:32",
@@ -5495,42 +4506,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Kontrafakt",
-        "SpotifyURL": "https://open.spotify.com/artist/3inzIBtXMSkZTGEfC0a1kT"
-      },
-      {
-        "Artist": "Mirez",
-        "SpotifyURL": "https://open.spotify.com/artist/7pJ7dO22c2HBQRo2GgqqBM"
-      },
-      {
-        "Artist": "Dokkeytino",
-        "SpotifyURL": "https://open.spotify.com/artist/2LGzzsimaBumgXL5eRCEvE"
-      },
-      {
-        "Artist": "Dalyb",
-        "SpotifyURL": "https://open.spotify.com/artist/0GZP8QBchHTcjn9jFtLDtK"
-      },
-      {
-        "Artist": "Zayo",
-        "SpotifyURL": "https://open.spotify.com/artist/0lf8LVkrjg9GudchoppC5q"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 181,
     "Title": "O Holy Night",
     "Artist": "Luke Bryan",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e37364bad317df80e863cce6",
-    "Album": "O Holy Night",
-    "Duration": "3:17",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/4dpAGy4kRq0x2lfJgrg8Tt",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -5541,16 +4530,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:4dpAGy4kRq0x2lfJgrg8Tt",
-    "SpotifyTrackID": "4dpAGy4kRq0x2lfJgrg8Tt",
-    "ISRC": "USUM71710299",
-    "ArtistLinks": [
-      {
-        "Artist": "Luke Bryan",
-        "SpotifyURL": "https://open.spotify.com/artist/0BvkDsjIUla7X0k6CSWh1I"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272662,
@@ -5560,7 +4540,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
     "Album": "I Barely Know Her",
     "Duration": "4:02",
-    "Popularity": 92,
+    "Popularity": 90,
     "ReleaseDate": "2025-08-22",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
@@ -5582,13 +4562,13 @@
     "Position": 183,
     "Title": "Zlý Príklad (feat. Separ & Matej Straka)",
     "Artist": "Kali",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a8233d7f91d4f4c74da2f0df",
-    "Album": "NELLY",
-    "Duration": "4:42",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/7xnCUh5eKbguCudzCFmeBa",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -5599,16 +4579,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:7xnCUh5eKbguCudzCFmeBa",
-    "SpotifyTrackID": "7xnCUh5eKbguCudzCFmeBa",
-    "ISRC": "SKE531600113",
-    "ArtistLinks": [
-      {
-        "Artist": "Kali",
-        "SpotifyURL": "https://open.spotify.com/artist/7GtwhLS4bvGc7mkyWjPmpC"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -5642,7 +4613,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b45257149b0523dae2939820",
     "Album": "EXIT U PALICE",
     "Duration": "3:13",
-    "Popularity": 64,
+    "Popularity": 63,
     "ReleaseDate": "2026-06-17",
     "Genre": "drill, hip hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/23gaprHz5HF1T4ImWwTxpF",
@@ -5712,10 +4683,10 @@
     "Position": 188,
     "Title": "Just Keep Watching",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27396e4cfdd4c3aa8088685b262",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a23d1b3449fb415346735a08",
     "Album": "Just Keep Watching (From F1® The Movie)",
-    "Duration": "02:22",
-    "Popularity": 87,
+    "Duration": "2:22",
+    "Popularity": 88,
     "ReleaseDate": "2025-05-30",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/2yWlGEgEfPot0lv3OAjuG3",
@@ -5733,50 +4704,38 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": 5518,
+    "SongID": null,
     "Position": 189,
     "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
-    "Artist": "Gwen Stefani, Blake Shelton",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
-    "Album": "You Make It Feel Like Christmas",
-    "Duration": "2:36",
-    "Popularity": 81,
-    "ReleaseDate": "2017-10-06",
+    "Artist": "Gwen Stefani",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
-    "SongIDSource": "master_verified_spotify_recording",
+    "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "2OQ6a4CfUeYskpTTgyawyJ",
-    "ISRC": "USUM71708114",
-    "ArtistLinks": [
-      {
-        "Artist": "Gwen Stefani",
-        "SpotifyURL": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
-      },
-      {
-        "Artist": "Blake Shelton",
-        "SpotifyURL": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 208691,
     "Position": 190,
     "Title": "Viac",
-    "Artist": "Nerieš, Separ",
+    "Artist": "Nerieš & Separ",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27336af36077bfe47cb9da3f5e5",
     "Album": "OK",
-    "Duration": "03:32",
-    "Popularity": 49,
+    "Duration": "3:32",
+    "Popularity": 52,
     "ReleaseDate": "2020-03-05",
     "Genre": "czsk hip hop, slovak hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2zCkru42FlOYnguzb9Z4aT",
@@ -5791,20 +4750,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Nerieš",
-        "SpotifyURL": "https://open.spotify.com/artist/4qla74GaFZkhFIUQvGZAEN"
-      },
-      {
-        "Artist": "Separ",
-        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870691,
     "Position": 191,
     "Title": "stavy jak ...",
     "Artist": "P T K",
@@ -5815,37 +4764,28 @@
     "ReleaseDate": "2026-11-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0dMxb8RPzYrTD27d9wSoYM",
+    "SpotifyTrackID": "0dMxb8RPzYrTD27d9wSoYM",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-42",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0dMxb8RPzYrTD27d9wSoYM",
-    "SpotifyTrackID": "0dMxb8RPzYrTD27d9wSoYM",
-    "TemporarySongID": "spotify:0dMxb8RPzYrTD27d9wSoYM",
-    "ISRC": "DGA052662790",
-    "ArtistLinks": [
-      {
-        "Artist": "P T K",
-        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 47588,
     "Position": 192,
-    "Title": "Peniaze",
-    "Artist": "Luca Brassi10x, Crosso, Tisci",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733825a769067cd49d5b43ce40",
+    "Title": "Peniaze (feat. C.Rosso & Tisci)",
+    "Artist": "Luca Brassi10x",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b7d679bffa951c51d71b2d5d",
     "Album": "Ghettoven",
-    "Duration": "03:37",
-    "Popularity": 46,
+    "Duration": "3:37",
+    "Popularity": 48,
     "ReleaseDate": "2024-04-19",
     "Genre": "czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/51wzXdbSUBQt0bcjBpLqXR",
@@ -5860,21 +4800,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Luca Brassi10x",
-        "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
-      },
-      {
-        "Artist": "Crosso",
-        "SpotifyURL": "https://open.spotify.com/artist/2UhQit3wwPVwOBt41vMu94"
-      },
-      {
-        "Artist": "Tisci",
-        "SpotifyURL": "https://open.spotify.com/artist/7vdksiaT0UGPpZgCCPCKrU"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 64,
@@ -5930,10 +4856,10 @@
     "Position": 195,
     "Title": "Dopamin",
     "Artist": "Viktor Sheen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c91b872e57d5bb5caa24b3c9",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273661a66199e6046a8df991a38",
     "Album": "Planeta opic",
-    "Duration": "02:44",
-    "Popularity": 66,
+    "Duration": "2:44",
+    "Popularity": 59,
     "ReleaseDate": "2023-10-13",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/6AMZm12a1B2kpgN7qOA7Cy",
@@ -5953,11 +4879,11 @@
   {
     "SongID": 443,
     "Position": 196,
-    "Title": "Levitating (feat. DaBaby)",
-    "Artist": "Dua Lipa, DaBaby",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4daf28d55fe4197ede848be",
+    "Title": "Levitating",
+    "Artist": "Dua Lipa",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734aa538a481e67131c214135a",
     "Album": "Future Nostalgia",
-    "Duration": "03:23",
+    "Duration": "3:23",
     "Popularity": 84,
     "ReleaseDate": "2020-03-27",
     "Genre": "dance pop, pop, uk pop",
@@ -5973,30 +4899,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Dua Lipa",
-        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
-      },
-      {
-        "Artist": "DaBaby",
-        "SpotifyURL": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 197,
     "Title": "ZASTAVAM SA",
     "Artist": "Čistychov, Dame & Hajtkovič",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6c940e04637ea8337e8e1fb",
-    "Album": "CD",
-    "Duration": "3:51",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/2rWdJhviIeJs3dRAVafTf4",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Slovakia",
     "CountryCode": "sk",
@@ -6007,21 +4923,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:2rWdJhviIeJs3dRAVafTf4",
-    "SpotifyTrackID": "2rWdJhviIeJs3dRAVafTf4",
-    "ISRC": "SKI472600007"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 9931,
     "Position": 198,
     "Title": "Someday At Christmas",
     "Artist": "Stevie Wonder",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4f396e8c04c487a735ccabe",
-    "Album": "20th Century Masters - The Best of Stevie Wonder: The Christmas Collection",
-    "Duration": "02:48",
-    "Popularity": 69,
-    "ReleaseDate": "2004-09-21",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eebf685888d59949f405b0d8",
+    "Album": "Mono Singles",
+    "Duration": "2:48",
+    "Popularity": 47,
+    "ReleaseDate": "2019-10-25",
     "Genre": "motown, soul",
     "Spotify_URL": "https://open.spotify.com/track/2X5noCM9Klrm4zXfyyPdRN",
     "SpotifyTrackID": "2X5noCM9Klrm4zXfyyPdRN",
@@ -6044,8 +4957,8 @@
     "Artist": "Separ, SMART & DMS",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef9224157bd0ec52bf961405",
     "Album": "NEVIEM",
-    "Duration": "04:55",
-    "Popularity": 58,
+    "Duration": "4:55",
+    "Popularity": 56,
     "ReleaseDate": "2025-03-30",
     "Genre": "hip hop, rap",
     "Spotify_URL": "https://open.spotify.com/track/0TavlW2wgiYIFucM8n5XEu",
@@ -6065,12 +4978,12 @@
   {
     "SongID": 186208,
     "Position": 200,
-    "Title": "Ludia nie su zli",
+    "Title": "Ludia Nie Su Zli",
     "Artist": "I.M.T. Smile",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f87f415d273aea02df2ca65",
     "Album": "Valec Extra",
-    "Duration": "02:57",
-    "Popularity": 42,
+    "Duration": "2:57",
+    "Popularity": 49,
     "ReleaseDate": "2002-01-01",
     "Genre": "slovak pop, slovak rock",
     "Spotify_URL": "https://open.spotify.com/track/337p5pJFHaEprWk9KZeNkI",

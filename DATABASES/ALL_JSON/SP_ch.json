@@ -31,34 +31,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 3433,
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "ArtistID": 94948,
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "ArtistID": 41,
-        "Artist": "SZA",
-        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-      },
-      {
-        "ArtistID": 101085,
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      },
-      {
-        "ArtistID": 69880,
-        "Artist": "King Gizzard & The Lizard Wizard",
-        "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1277608,
@@ -88,19 +61,11 @@
     "TotalStreams": 19617926,
     "KworbLink": "https://kworb.net/spotify/track/2FRnf9qhLbvw8fu4IBXx78.html",
     "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1281434,
@@ -180,7 +145,7 @@
     "Duration": "2:10",
     "Popularity": 90,
     "ReleaseDate": "1957-12-02",
-    "Genre": "christmas, villancicos",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -282,7 +247,7 @@
     "Duration": "3:49",
     "Popularity": 88,
     "ReleaseDate": "2013-10-25",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -306,7 +271,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870646,
     "Position": 9,
     "Title": "365",
     "Artist": "Sampagne",
@@ -332,20 +297,11 @@
     "TotalStreams": 149720,
     "KworbLink": "https://kworb.net/spotify/track/2puYoLAcArVFbFUceFYlYX.html",
     "SpotifyTrackID": "2puYoLAcArVFbFUceFYlYX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:2puYoLAcArVFbFUceFYlYX",
-    "ArtistLinks": [
-      {
-        "Artist": "Sampagne",
-        "SpotifyURL": "https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS",
-        "ArtistID": 7591
-      }
-    ],
-    "ISRC": "DECE72606532"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1285218,
@@ -458,7 +414,7 @@
     "Duration": "3:45",
     "Popularity": 100,
     "ReleaseDate": "2026-08-07",
-    "Genre": "reggaeton, latin, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, neoperreo",
     "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -476,7 +432,7 @@
     "TotalStreams": 2070583,
     "KworbLink": "https://kworb.net/spotify/track/3h5T5JypYU7huFiVYhv1dr.html",
     "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -492,7 +448,7 @@
     "Duration": "3:40",
     "Popularity": 85,
     "ReleaseDate": "1991-11-25",
-    "Genre": "classic uk pop, rockabilly",
+    "Genre": "christmas, rockabilly",
     "Spotify_URL": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -525,7 +481,7 @@
     "Duration": "1:57",
     "Popularity": 90,
     "ReleaseDate": "1959-01-01",
-    "Genre": "adult standards, easy listening, lounge, vocal jazz",
+    "Genre": "christmas, adult standards, big band, swing music",
     "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -580,9 +536,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb",
-    "ISRC": "USAT22608418"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848095,
@@ -618,7 +573,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871235,
     "Position": 18,
     "Title": "NARBEN",
     "Artist": "Sido, Kontra K",
@@ -647,12 +602,10 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:7vgAsquMoxfYzyEhMgGwb1",
-    "ISRC": "DEUM72604714"
+    "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870647,
     "Position": 19,
     "Title": "FLÜGEL",
     "Artist": "Sido",
@@ -678,19 +631,11 @@
     "TotalStreams": 116293,
     "KworbLink": "https://kworb.net/spotify/track/5LkjTiiR368ZNlIZbCe7yV.html",
     "SpotifyTrackID": "5LkjTiiR368ZNlIZbCe7yV",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5LkjTiiR368ZNlIZbCe7yV",
-    "ISRC": "DEUM72604712",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274861111,
@@ -770,7 +715,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, rock and indie",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -795,7 +740,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871237,
     "Position": 23,
     "Title": "NICHTS",
     "Artist": "Sido, SANTOS",
@@ -824,19 +769,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:2LNlDZOgKiGSgevcCdO6sw",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      },
-      {
-        "Artist": "SANTOS",
-        "SpotifyURL": "https://open.spotify.com/artist/4hK7sEnm0se5bqoI3Yb5o1"
-      }
-    ],
-    "ISRC": "DEUM72604717"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 802525,
@@ -882,7 +815,7 @@
     "Duration": "2:31",
     "Popularity": 61,
     "ReleaseDate": "1963",
-    "Genre": "k-pop",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -908,14 +841,14 @@
   {
     "SongID": 123842,
     "Position": 26,
-    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+    "Title": "Just Give Me a Reason",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
     "Duration": "4:02",
     "Popularity": 94,
     "ReleaseDate": "2012-09-18",
-    "Genre": "dance pop, pop",
+    "Genre": "indie pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -969,24 +902,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3xPOquWgHD18JehY5HzO5D",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      },
-      {
-        "Artist": "Gzuz",
-        "SpotifyURL": "https://open.spotify.com/artist/5eioJDe26lOqkAMbuhzZYs"
-      },
-      {
-        "Artist": "Estikay",
-        "SpotifyURL": "https://open.spotify.com/artist/4DMzvwya65eu1LsYZ3BLV6",
-        "ArtistID": 38338
-      }
-    ],
-    "ISRC": "DEUM72604713"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274849432,
@@ -1064,7 +981,7 @@
     "Duration": "3:01",
     "Popularity": 79,
     "ReleaseDate": "2020-12-04",
-    "Genre": "brill building pop, classic girl group, motown, rock-and-roll",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -1088,7 +1005,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871236,
     "Position": 31,
     "Title": "RESPEKT",
     "Artist": "Sido, Shindy",
@@ -1117,9 +1034,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:1TMMOR6zWVWkj0cuzC4ymW",
-    "ISRC": "DEUM72604719"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -1153,43 +1068,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4zd9RlMM0M43UE0ZoRFH6h",
-    "ArtistLinks": [
-      {
-        "Artist": "Bantu Nation",
-        "SpotifyURL": "https://open.spotify.com/artist/0gue1dxQtQ28unbf9Z0x2f"
-      },
-      {
-        "Artist": "Nu51",
-        "SpotifyURL": "https://open.spotify.com/artist/1lAMEytqWfuvgQ8jyz8TWH"
-      },
-      {
-        "Artist": "G-Mac",
-        "SpotifyURL": "https://open.spotify.com/artist/3anm80VRRBU2mYBKvGQfoL"
-      },
-      {
-        "Artist": "Des",
-        "SpotifyURL": "https://open.spotify.com/artist/74rrdc9h8enZI0681hjxeJ"
-      },
-      {
-        "Artist": "Jazeek",
-        "SpotifyURL": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
-      },
-      {
-        "Artist": "Luciano",
-        "SpotifyURL": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg"
-      },
-      {
-        "Artist": "reezy",
-        "SpotifyURL": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q"
-      },
-      {
-        "Artist": "THIZZY52",
-        "SpotifyURL": "https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3"
-      }
-    ],
-    "ISRC": "DECE72606557"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274870533,
@@ -1218,22 +1098,11 @@
     "TotalStreams": 200675,
     "KworbLink": "https://kworb.net/spotify/track/7pfA9nAEhwQVM3c1Veke1z.html",
     "SpotifyTrackID": "7pfA9nAEhwQVM3c1Veke1z",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      },
-      {
-        "Artist": "Fler",
-        "SpotifyURL": "https://open.spotify.com/artist/75ctWsRuGXmxMxnFPkuEwA",
-        "ArtistID": 22414
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 124014,
@@ -1245,7 +1114,7 @@
     "Duration": "4:01",
     "Popularity": 77,
     "ReleaseDate": "1987-08-02",
-    "Genre": "soft rock, sophisti-pop",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -1380,7 +1249,7 @@
     "Duration": "1:59",
     "Popularity": 82,
     "ReleaseDate": "2011-10-24",
-    "Genre": "adult standards, canadian pop, jazz pop, lounge",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -1479,7 +1348,7 @@
     "Duration": "3:34",
     "Popularity": 86,
     "ReleaseDate": "2010-10-05",
-    "Genre": "beatlesque, classic rock, rock",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -1501,25 +1370,13 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "John Lennon",
-        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
-        "ArtistID": 2314
-      },
-      {
-        "Artist": "Yoko Ono",
-        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
-        "ArtistID": 69075
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274819986,
     "Position": 42,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL, SOLTO (FR)",
+    "Artist": "HUGEL",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450a730dd72f3bf49882ae9d",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "2:36",
@@ -1546,17 +1403,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUGEL",
-        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-      },
-      {
-        "Artist": "SOLTO (FR)",
-        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -1589,9 +1436,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4",
-    "ISRC": "USAT22608297"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 64,
@@ -1703,7 +1549,7 @@
     "Duration": "3:34",
     "Popularity": 91,
     "ReleaseDate": "1999-02-23",
-    "Genre": "atl hip hop, contemporary r&b, dance pop, girl group, hip pop, r&b, urban contemporary",
+    "Genre": "contemporary r&b, crunk, hip hop rnb and dance hall, new jack swing, pop, pop rap",
     "Spotify_URL": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -1727,7 +1573,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870658,
     "Position": 48,
     "Title": "Dedans",
     "Artist": "L2B",
@@ -1753,19 +1599,11 @@
     "TotalStreams": 147153,
     "KworbLink": "https://kworb.net/spotify/track/76afFB8dlUYFhW1INRfi01.html",
     "SpotifyTrackID": "76afFB8dlUYFhW1INRfi01",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:76afFB8dlUYFhW1INRfi01",
-    "ISRC": "FR9W12651215",
-    "ArtistLinks": [
-      {
-        "Artist": "L2B",
-        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 12606,
@@ -1802,7 +1640,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871270,
     "Position": 50,
     "Title": "Ferrari F8",
     "Artist": "Capital Bra, Samra",
@@ -1831,9 +1669,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0uB6bmzfptbDaqbrBvm4rr",
-    "ISRC": "DECE72602967"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 97,
@@ -1964,9 +1800,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:39g1VpeVOHFxlmO2x556QF",
-    "ISRC": "DEUM72604722"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 108650,
@@ -2077,7 +1912,7 @@
     "Duration": "3:47",
     "Popularity": 85,
     "ReleaseDate": "1980-05-16",
-    "Genre": "classic rock, mellow gold, rock, soft rock",
+    "Genre": "00s, 60s, 70s, 80s, 90s, british, classic pop and rock, classical, composer, english, folk, grammy winner, male vocalists, pop, pop rock, pop soul, pop/rock, rock, rock & roll, rock and roll, singer-songwriter, singer/songwriter, soft rock, standards, synthpop, the beatles, uk, united kingdom, western classical music",
     "Spotify_URL": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -2202,7 +2037,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870655,
     "Position": 62,
     "Title": "KNOTEN",
     "Artist": "Sido",
@@ -2227,19 +2062,11 @@
     "TotalStreams": 13322,
     "KworbLink": "https://kworb.net/spotify/track/5AKOk3mbmKghYObw6I7RSE.html",
     "SpotifyTrackID": "5AKOk3mbmKghYObw6I7RSE",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5AKOk3mbmKghYObw6I7RSE",
-    "ISRC": "DEUM72604716",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848079,
@@ -2585,7 +2412,7 @@
     "Duration": "4:28",
     "Popularity": 74,
     "ReleaseDate": "2016-10-21",
-    "Genre": "a cappella, viral pop",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -2618,7 +2445,7 @@
     "Duration": "1:25",
     "Popularity": 85,
     "ReleaseDate": "1990",
-    "Genre": "post-romantic era, ukrainian classical",
+    "Genre": "soundtrack, score",
     "Spotify_URL": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -2639,19 +2466,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Mykola Dmytrovych Leontovych",
-        "ArtistID": 49639,
-        "SpotifyURL": "https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF"
-      },
-      {
-        "Artist": "John Williams",
-        "SpotifyURL": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb",
-        "ArtistID": 856
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1249892,
@@ -2697,7 +2512,7 @@
     "Duration": "3:36",
     "Popularity": 92,
     "ReleaseDate": "2000-10-24",
-    "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
+    "Genre": "nu metal, rap metal, rock, alternative metal",
     "Spotify_URL": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -2764,7 +2579,7 @@
     "Duration": "4:49",
     "Popularity": 95,
     "ReleaseDate": "1998",
-    "Genre": "neo mellow, permanent wave, pop rock, post-grunge",
+    "Genre": "', acoustic rock, alternative rock, classic pop and rock, electropop, hardcore punk, jangle pop, pop punk, pop rock, post-grunge, power pop, punk rock, rock, soft rock, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -2830,7 +2645,7 @@
     "Duration": "3:53",
     "Popularity": 90,
     "ReleaseDate": "2017-07-14",
-    "Genre": "hip hop, pop rap, rap, southern hip hop, trap",
+    "Genre": "german, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -2884,9 +2699,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4MXFcXnEb4JzG6h4vpiUWB",
-    "ISRC": "QZQAY2697061"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848762,
@@ -2922,7 +2736,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871238,
     "Position": 83,
     "Title": "REISE",
     "Artist": "Sido, Sarah Connor",
@@ -2951,9 +2765,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:7fNL1hxRTzQ3V9cfhcjAU6",
-    "ISRC": "DEUM72604718"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274826419,
@@ -2991,8 +2803,8 @@
   {
     "SongID": 1274802572,
     "Position": 85,
-    "Title": "Can't Hold Us (feat. Ray Dalton)",
-    "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
+    "Title": "Can't Hold Us",
+    "Artist": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Ray Dalton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
     "Album": "The Heist",
     "Duration": "4:18",
@@ -3019,25 +2831,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Macklemore",
-        "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-      },
-      {
-        "Artist": "Ryan Lewis",
-        "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
-      },
-      {
-        "Artist": "Macklemore & Ryan Lewis",
-        "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
-      },
-      {
-        "Artist": "Ray Dalton",
-        "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274861119,
@@ -3072,7 +2866,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870653,
     "Position": 87,
     "Title": "Mein Song",
     "Artist": "Souly",
@@ -3097,19 +2891,11 @@
     "TotalStreams": 11589,
     "KworbLink": "https://kworb.net/spotify/track/5nVTpAh53tpyXrrkmBoj0g.html",
     "SpotifyTrackID": "5nVTpAh53tpyXrrkmBoj0g",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5nVTpAh53tpyXrrkmBoj0g",
-    "ISRC": "DGA052674049",
-    "ArtistLinks": [
-      {
-        "Artist": "Souly",
-        "SpotifyURL": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848799,
@@ -3154,7 +2940,7 @@
     "Duration": "3:00",
     "Popularity": 89,
     "ReleaseDate": "2024-04-05",
-    "Genre": "singer-songwriter pop",
+    "Genre": "opm, p-pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/3xkHsmpQCBMytMJNiDf3Ii",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3249,14 +3035,14 @@
   {
     "SongID": 11272,
     "Position": 92,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
+    "Title": "Cinderella",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e92f776279eaf45d14a33fd",
     "Album": "The Divine Feminine",
     "Duration": "8:00",
     "Popularity": 92,
     "ReleaseDate": "2016-09-16",
-    "Genre": "hip hop, pittsburgh rap, rap",
+    "Genre": "accordion, french, jazz, trap soul",
     "Spotify_URL": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3280,7 +3066,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870683,
     "Position": 93,
     "Title": "KÖNIG",
     "Artist": "Sido",
@@ -3305,19 +3091,11 @@
     "TotalStreams": 11380,
     "KworbLink": "https://kworb.net/spotify/track/3ZeJlmgkZjuv2g2LfyVRTx.html",
     "SpotifyTrackID": "3ZeJlmgkZjuv2g2LfyVRTx",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3ZeJlmgkZjuv2g2LfyVRTx",
-    "ISRC": "DEUM72604721",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1238473,
@@ -3387,7 +3165,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870684,
     "Position": 96,
     "Title": "DACH",
     "Artist": "Sido",
@@ -3412,19 +3190,11 @@
     "TotalStreams": 10982,
     "KworbLink": "https://kworb.net/spotify/track/4S3iEuLPtnUUK7VpxcseVh.html",
     "SpotifyTrackID": "4S3iEuLPtnUUK7VpxcseVh",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4S3iEuLPtnUUK7VpxcseVh",
-    "ISRC": "DEUM72604720",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274857103,
@@ -3470,7 +3240,7 @@
     "Duration": "3:42",
     "Popularity": 82,
     "ReleaseDate": "1984-11-25",
-    "Genre": "musical advocacy",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3503,7 +3273,7 @@
     "Duration": "4:02",
     "Popularity": 83,
     "ReleaseDate": "2021-10-15",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas, pop",
     "Spotify_URL": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3520,8 +3290,8 @@
     "TotalStreams": 2612179,
     "KworbLink": "https://kworb.net/spotify/track/2O3MQ6H3gjrIWDcpeTrikT.html",
     "SpotifyTrackID": "2O3MQ6H3gjrIWDcpeTrikT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -3636,7 +3406,7 @@
     "Duration": "4:18",
     "Popularity": 85,
     "ReleaseDate": "1995-10-02",
-    "Genre": "beatlesque, britpop, madchester, permanent wave, rock",
+    "Genre": "britpop",
     "Spotify_URL": "https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3691,9 +3461,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4h3tY2zV4easaHEAbHVmgj",
-    "ISRC": "USAT22608006"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1277608,
@@ -3718,15 +3487,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1238335,
@@ -3772,7 +3533,7 @@
     "Duration": "4:03",
     "Popularity": 89,
     "ReleaseDate": "2010-01-01",
-    "Genre": "barbadian pop, pop, urban contemporary",
+    "Genre": "barbade, barbadian, barbadien, barbados, contemporary r b, contemporary r&b, dance, dance-pop, dancehall, electro house, electropop, female vocal, hip hop, icon, influential pop star, pop, pop and chart, pop culture, pop soul, pop star, r&b, reggae, rehab, rihanna, rnb",
     "Spotify_URL": "https://open.spotify.com/track/7ySUcLPVX7KudhnmNcgY2D",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3805,7 +3566,7 @@
     "Duration": "2:43",
     "Popularity": 90,
     "ReleaseDate": "2025-06-06",
-    "Genre": "stutter house",
+    "Genre": "stutter house, alternative r&b",
     "Spotify_URL": "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3839,7 +3600,7 @@
     "Duration": "3:10",
     "Popularity": 85,
     "ReleaseDate": "2024-11-15",
-    "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
+    "Genre": "nu metal, rap metal, rock, alternative metal",
     "Spotify_URL": "https://open.spotify.com/track/1EDPVGbyPKJPeGqATwXZvN",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -3864,7 +3625,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871248,
     "Position": 110,
     "Title": "Kiffeuse",
     "Artist": "Leto, Aya Nakamura",
@@ -3893,9 +3654,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0QVfFkcxiojAtGqG7U2Lwg",
-    "ISRC": "DGA052603330"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274826976,
@@ -4034,14 +3793,14 @@
   {
     "SongID": 1274815354,
     "Position": 115,
-    "Title": "Hips Don't Lie (feat. Wyclef Jean)",
+    "Title": "Hips Don't Lie",
     "Artist": "Shakira, Wyclef Jean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27385432abc16fd92be0d435cb9",
     "Album": "Oral Fixation, Vol. 2 (Expanded Edition)",
     "Duration": "3:40",
     "Popularity": 90,
     "ReleaseDate": "2005-11-28",
-    "Genre": "latin pop",
+    "Genre": "latin pop, classic pop and rock, hip hop, hip hop rnb and dance hall, hip-hop, r&b, reggae",
     "Spotify_URL": "https://open.spotify.com/track/3d0WouFnFmr0K3kjeza3fF",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -4227,23 +3986,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:1akuT1qSIAoOhpPhUxGpyR",
-    "ArtistLinks": [
-      {
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "Artist": "Michael McDonald",
-        "SpotifyURL": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy",
-        "ArtistID": 97377
-      },
-      {
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1272666,
@@ -4354,7 +4098,7 @@
     "Duration": "3:11",
     "Popularity": 82,
     "ReleaseDate": "2026-06-12",
-    "Genre": "house, tech house",
+    "Genre": "house, retro soul",
     "Spotify_URL": "https://open.spotify.com/track/0eUP3XYOCAj7lGoz4LOhyQ",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -4375,18 +4119,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "ANOTR",
-        "SpotifyURL": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
-      },
-      {
-        "Artist": "54 Ultra",
-        "SpotifyURL": "https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ",
-        "ArtistID": 67014
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1287748,
@@ -4488,7 +4221,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870651,
     "Position": 128,
     "Title": "My Body Isn't Ready - Orchestral Version from Sound City",
     "Artist": "sombr",
@@ -4514,19 +4247,11 @@
     "TotalStreams": 105451,
     "KworbLink": "https://kworb.net/spotify/track/5wA2qmCu9hcu6KAqNE4FOC.html",
     "SpotifyTrackID": "5wA2qmCu9hcu6KAqNE4FOC",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5wA2qmCu9hcu6KAqNE4FOC",
-    "ISRC": "USWB12605377",
-    "ArtistLinks": [
-      {
-        "Artist": "sombr",
-        "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274861117,
@@ -4565,7 +4290,7 @@
     "SongID": 1274799353,
     "Position": 130,
     "Title": "New Religion",
-    "Artist": "Bebe Rexha, Faithless",
+    "Artist": "Bebe Rexha",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273855eca6b0b66944a7682c3b9",
     "Album": "DIRTY BLONDE",
     "Duration": "2:54",
@@ -4592,17 +4317,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Bebe Rexha",
-        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
-      },
-      {
-        "Artist": "Faithless",
-        "SpotifyURL": "https://open.spotify.com/artist/5T4UKHhr4HGIC0VzdZQtAE"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274863190,
@@ -4713,7 +4428,7 @@
     "Duration": "4:30",
     "Popularity": 87,
     "ReleaseDate": "2000-10-31",
-    "Genre": "atl hip hop, dirty south rap, hip hop, old school atlanta hip hop, rap, southern hip hop",
+    "Genre": "southern hip hop, hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0I3q5fE6wg7LIfHGngUTnV",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -4767,11 +4482,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ISRC": "GBAYE0000267"
+    "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871239,
     "Position": 136,
     "Title": "GENUG",
     "Artist": "Sido, Menowin",
@@ -4800,19 +4514,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5vWkg0yyd4dTWbof6Y0Xw1",
-    "ArtistLinks": [
-      {
-        "Artist": "Sido",
-        "SpotifyURL": "https://open.spotify.com/artist/4Yttlv9ndGjCDCVLqM7ACq"
-      },
-      {
-        "Artist": "Menowin",
-        "SpotifyURL": "https://open.spotify.com/artist/5CuLMr1FbKl6awYxnIaYmG"
-      }
-    ],
-    "ISRC": "DEUM72604723"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274864317,
@@ -4917,14 +4619,14 @@
   {
     "SongID": 1269405,
     "Position": 140,
-    "Title": "I Adore You (feat. Daecolm)",
+    "Title": "I Adore You",
     "Artist": "HUGEL, Topic, Arash, Daecolm",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305005dc483e9f8a73ccc6d3d",
     "Album": "I Adore You (feat. Daecolm)",
     "Duration": "3:34",
     "Popularity": 86,
     "ReleaseDate": "2024-07-19",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, dance, edm",
     "Spotify_URL": "https://open.spotify.com/track/5nPbKG04fhLkIAjcPFaZq7",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5018,14 +4720,14 @@
   {
     "SongID": 1119,
     "Position": 143,
-    "Title": "Give Me Everything (feat. Nayer)",
-    "Artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
+    "Title": "Give Me Everything",
+    "Artist": "Pitbull, Ne-Yo, AFROJACK, Nayer",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dc7483a9fcfce54822a2f19",
     "Album": "Planet Pit (Deluxe Version)",
     "Duration": "4:12",
     "Popularity": 90,
     "ReleaseDate": "2011-06-17",
-    "Genre": "dance pop, miami hip hop, pop",
+    "Genre": "2000s, 2010s, dance, dance-pop, electro house, electropop, eurodance, global warming meltdown, hip hop, hip house, hiphop, latin, latin pop, maltido, pitbull, pop rap, southern hip hop, edm, big room, rap, west coast hip hop, cloud rap, latin dance",
     "Spotify_URL": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5046,29 +4748,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Pitbull",
-        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg",
-        "ArtistID": 315
-      },
-      {
-        "Artist": "AFROJACK",
-        "SpotifyURL": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz",
-        "ArtistID": 65060
-      },
-      {
-        "Artist": "Ne-Yo",
-        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj",
-        "ArtistID": 94265
-      },
-      {
-        "Artist": "Nayer",
-        "SpotifyURL": "https://open.spotify.com/artist/1ruutHJcECI7cos2n5TqpO",
-        "ArtistID": 318
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -5100,9 +4780,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:1pTJbkfmL8TLVJoClM9vHB",
-    "ISRC": "DEKF22602914"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1272662,
@@ -5138,7 +4817,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870652,
     "Position": 146,
     "Title": "My Moon My Man",
     "Artist": "FINNEAS",
@@ -5164,20 +4843,11 @@
     "TotalStreams": 17032,
     "KworbLink": "https://kworb.net/spotify/track/3VYSKGBdjbGC4owpHULCPe.html",
     "SpotifyTrackID": "3VYSKGBdjbGC4owpHULCPe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe",
-    "ArtistLinks": [
-      {
-        "Artist": "FINNEAS",
-        "SpotifyURL": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
-        "ArtistID": 6492
-      }
-    ],
-    "ISRC": "USUG12609412"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 552814,
@@ -5189,7 +4859,7 @@
     "Duration": "3:28",
     "Popularity": 17,
     "ReleaseDate": "2015-04-06",
-    "Genre": "indie folk, stomp and holler",
+    "Genre": "indie folk, indie rock, nuno",
     "Spotify_URL": "https://open.spotify.com/track/3hRV0jL3vUpRrcy398teAU",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5256,7 +4926,7 @@
     "Duration": "4:22",
     "Popularity": 79,
     "ReleaseDate": "1984-02-27",
-    "Genre": "classic rock, glam rock, rock",
+    "Genre": "classic rock, rock, glam rock",
     "Spotify_URL": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5348,7 +5018,7 @@
   {
     "SongID": 1291149,
     "Position": 152,
-    "Title": "Secondhand (feat. Rema)",
+    "Title": "Secondhand",
     "Artist": "Don Toliver, Rema",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
     "Album": "OCTANE",
@@ -5388,7 +5058,7 @@
     "Duration": "2:05",
     "Popularity": 89,
     "ReleaseDate": "2026-06-26",
-    "Genre": "deep house, slap house, brazilian pop, piseiro",
+    "Genre": "deep house, slap house, pop, rap, hip-hop, hip hop, hiphop, pop rap, rapper, us, mashup, hip hop rnb and dance hall, united states, grammy winner, boom bap, east coast hip hop, hardcore hip hop, new york hip hop, luxury rap, relic inn, chipmunk soul, brazilian pop, piseiro",
     "Spotify_URL": "https://open.spotify.com/track/6c2ZcdXHkEFdsNArdJXrHX",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5405,7 +5075,7 @@
     "TotalStreams": 1658497,
     "KworbLink": "https://kworb.net/spotify/track/6c2ZcdXHkEFdsNArdJXrHX.html",
     "SpotifyTrackID": "6c2ZcdXHkEFdsNArdJXrHX",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -5520,7 +5190,7 @@
     "Duration": "2:06",
     "Popularity": 81,
     "ReleaseDate": "1991",
-    "Genre": "adult standards, lounge, rockabilly",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/09OojFvtrM9YRzRjnXqJjA",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5604,7 +5274,7 @@
     "TotalStreams": 17165983,
     "KworbLink": "https://kworb.net/spotify/track/1DIXPcTDzTj8ZMHt3PDt8p.html",
     "SpotifyTrackID": "1DIXPcTDzTj8ZMHt3PDt8p",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -5620,7 +5290,7 @@
     "Duration": "5:22",
     "Popularity": 83,
     "ReleaseDate": "2004-01-01",
-    "Genre": "detroit hip hop, hip hop, rap",
+    "Genre": "rap, hip hop",
     "Spotify_URL": "https://open.spotify.com/track/1v7L65Lzy0j0vdpRjJewt1",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -5704,8 +5374,8 @@
     "TotalStreams": 40140,
     "KworbLink": "https://kworb.net/spotify/track/5ljCWsDlSyJ41kwqym2ORw.html",
     "SpotifyTrackID": "5ljCWsDlSyJ41kwqym2ORw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -5713,7 +5383,7 @@
   {
     "SongID": 1274860227,
     "Position": 163,
-    "Title": "Titanium (feat. Sia)",
+    "Title": "Titanium",
     "Artist": "David Guetta, Sia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387e2f8346625bb6fd20d52be",
     "Album": "Nothing but the Beat 2.0",
@@ -5744,7 +5414,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871245,
     "Position": 164,
     "Title": "BANTU MENTALITÉ",
     "Artist": "SDM, Ninho",
@@ -5774,9 +5444,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0Acl8fJa73xQ1nmEdIuKGx",
-    "ISRC": "FRX452678285"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274870534,
@@ -5809,13 +5477,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "CEDDO",
-        "SpotifyURL": "https://open.spotify.com/artist/42trS2y9sQiZ14tTr2ghvG"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274804073,
@@ -5917,7 +5579,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870685,
     "Position": 169,
     "Title": "Akuza",
     "Artist": "Kidda",
@@ -5943,20 +5605,11 @@
     "TotalStreams": 75930,
     "KworbLink": "https://kworb.net/spotify/track/4Bow2NCTtGeo7PsTnOiWMS.html",
     "SpotifyTrackID": "4Bow2NCTtGeo7PsTnOiWMS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4Bow2NCTtGeo7PsTnOiWMS",
-    "ArtistLinks": [
-      {
-        "Artist": "Kidda",
-        "SpotifyURL": "https://open.spotify.com/artist/4OtcoXGM3abQUnErfCczaj",
-        "ArtistID": 9215
-      }
-    ],
-    "ISRC": "SE6JF2601301"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 856,
@@ -6054,24 +5707,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0k5H6gJht25u2tKYGrz8q1",
-    "ArtistLinks": [
-      {
-        "Artist": "Pajel",
-        "SpotifyURL": "https://open.spotify.com/artist/1bpI6QDUqmfKmV0Tlhj0Jm",
-        "ArtistID": 12222
-      },
-      {
-        "Artist": "BendoCD",
-        "SpotifyURL": "https://open.spotify.com/artist/4Vz7Hg7LAjcDxQv0bpElgl"
-      },
-      {
-        "Artist": "Shmoney112",
-        "SpotifyURL": "https://open.spotify.com/artist/6rmcsfJBP9ksco76Pnmjk2"
-      }
-    ],
-    "ISRC": "DECE72606594"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1272713,
@@ -6136,20 +5773,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:15aZzz29xWvydeWD0gcWaZ",
-    "ArtistLinks": [
-      {
-        "Artist": "PaulK",
-        "SpotifyURL": "https://open.spotify.com/artist/721tVsXwxU1C96H1BQM5P6",
-        "ArtistID": 12366
-      },
-      {
-        "Artist": "reezy",
-        "SpotifyURL": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q"
-      }
-    ],
-    "ISRC": "DEQ322600246"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274849519,
@@ -6178,14 +5803,14 @@
     "TotalStreams": 628961,
     "KworbLink": "https://kworb.net/spotify/track/1km0nSYg3uFU7ezuRbbwyL.html",
     "SpotifyTrackID": "1km0nSYg3uFU7ezuRbbwyL",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870660,
     "Position": 176,
     "Title": "ÇA CHAUFFE",
     "Artist": "SDM",
@@ -6211,19 +5836,11 @@
     "TotalStreams": 83917,
     "KworbLink": "https://kworb.net/spotify/track/5zj2b4dFoGXkpsxV2BkN5x.html",
     "SpotifyTrackID": "5zj2b4dFoGXkpsxV2BkN5x",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5zj2b4dFoGXkpsxV2BkN5x",
-    "ISRC": "FRX452678282",
-    "ArtistLinks": [
-      {
-        "Artist": "SDM",
-        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 800020,
@@ -6269,7 +5886,7 @@
     "Duration": "2:59",
     "Popularity": 88,
     "ReleaseDate": "2007-01-01",
-    "Genre": "dance pop, pop, pop rap",
+    "Genre": "contemporary r&b, dance-pop, electropop, hip hop, hip hop rnb and dance hall, pop, pop rap, pop rock, anti vax, electro, r&b",
     "Spotify_URL": "https://open.spotify.com/track/2bLqfJjuC5syrsgDsZfGmn",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6290,22 +5907,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Timbaland",
-        "SpotifyURL": "https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ"
-      },
-      {
-        "Artist": "Keri Hilson",
-        "SpotifyURL": "https://open.spotify.com/artist/63wjoROpeh5f11Qm93UiJ1"
-      },
-      {
-        "Artist": "D.O.E.",
-        "SpotifyURL": "https://open.spotify.com/artist/4TLCPR1sMYoNU1jA7O4uww",
-        "ArtistID": 103687
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 2101,
@@ -6317,7 +5919,7 @@
     "Duration": "2:35",
     "Popularity": 84,
     "ReleaseDate": "1999-08-23",
-    "Genre": "adult standards, easy listening, lounge",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6338,24 +5940,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Perry Como",
-        "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
-        "ArtistID": 959
-      },
-      {
-        "Artist": "The Fontane Sisters",
-        "SpotifyURL": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15",
-        "ArtistID": 13539
-      },
-      {
-        "Artist": "Mitchell Ayres & His Orchestra",
-        "SpotifyURL": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5",
-        "ArtistID": 10586
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 130782,
@@ -6401,7 +5986,7 @@
     "Duration": "3:43",
     "Popularity": 85,
     "ReleaseDate": "2010",
-    "Genre": "bachata, latin hip hop, latin pop, urbano latino",
+    "Genre": "bachata, latin",
     "Spotify_URL": "https://open.spotify.com/track/07p0kLnvfQQ2bLujHyzSGK",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6425,7 +6010,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870686,
     "Position": 182,
     "Title": "Der Teufel und das Licht",
     "Artist": "Kontra K",
@@ -6450,19 +6035,11 @@
     "TotalStreams": 8473,
     "KworbLink": "https://kworb.net/spotify/track/50v2Raz62GdLnRhebGoUEw.html",
     "SpotifyTrackID": "50v2Raz62GdLnRhebGoUEw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:50v2Raz62GdLnRhebGoUEw",
-    "ISRC": "DE1D22600022",
-    "ArtistLinks": [
-      {
-        "Artist": "Kontra K",
-        "SpotifyURL": "https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1558,
@@ -6507,7 +6084,7 @@
     "Duration": "1:08",
     "Popularity": 74,
     "ReleaseDate": "2025-10-17",
-    "Genre": "adult standards, lounge, soul, swing, vocal jazz",
+    "Genre": "christmas, adult standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6541,7 +6118,7 @@
     "Duration": "3:11",
     "Popularity": 55,
     "ReleaseDate": "2009-01-01",
-    "Genre": "adult standards, easy listening, lounge, soul, swing, vocal jazz",
+    "Genre": "christmas, adult standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6608,7 +6185,7 @@
     "Duration": "4:50",
     "Popularity": 92,
     "ReleaseDate": "2017-06-09",
-    "Genre": "ambient pop, dream pop, el paso indie, shoegaze",
+    "Genre": "dream pop",
     "Spotify_URL": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6694,18 +6271,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "BUNT.",
-        "SpotifyURL": "https://open.spotify.com/artist/2CpLIMBoE2ZzyY3ZBCRZ7j"
-      },
-      {
-        "Artist": "Mapei",
-        "SpotifyURL": "https://open.spotify.com/artist/6baWjwY7WiVPCZcW7pqqhz",
-        "ArtistID": 105224
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1272808,
@@ -6744,7 +6310,7 @@
   {
     "SongID": 1238976,
     "Position": 191,
-    "Title": "My Love (feat. T.I.)",
+    "Title": "My Love",
     "Artist": "Justin Timberlake, T.I.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c68f26a3d34fbd0faed2b473",
     "Album": "FutureSex/LoveSounds Deluxe Edition",
@@ -6771,18 +6337,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Timberlake",
-        "SpotifyURL": "https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7"
-      },
-      {
-        "Artist": "T.I.",
-        "SpotifyURL": "https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT",
-        "ArtistID": 103617
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274859099,
@@ -6821,14 +6376,14 @@
   {
     "SongID": 501,
     "Position": 193,
-    "Title": "Feel Good Inc.",
-    "Artist": "Gorillaz, De La Soul",
+    "Title": "Feel Good Inc",
+    "Artist": "Gorillaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",
     "Duration": "3:42",
     "Popularity": 91,
     "ReleaseDate": "2005-05-23",
-    "Genre": "alternative hip hop, modern rock, rock",
+    "Genre": "alternative dance, alternative hip-hop, alternative rock, art pop, art rock, british, electronic, electronica, electropop, english, fabloo, fictional, fictitious artist, fictitious-artist, gorillaz, hip hop, hip-hop, leftfield, parlophone, producer, producteur, rock, rock and indie, synth-pop, trip hop, trip rock, trip-hop, uk, uk garage, virtual band, jazz rap, east coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
     "Platform": "spotify",
     "CountryName": "Switzerland",
@@ -6849,19 +6404,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Gorillaz",
-        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
-        "ArtistID": 313
-      },
-      {
-        "Artist": "De La Soul",
-        "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6",
-        "ArtistID": 12996
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 118677,
@@ -6926,9 +6469,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:2tmwbR99VkM2oJ2dWZ8Vx4",
-    "ISRC": "ITS8O2600010"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274814097,
@@ -7074,7 +6616,7 @@
     "Duration": "4:03",
     "Popularity": 84,
     "ReleaseDate": "1982",
-    "Genre": "album rock, glam metal, hard rock, soft rock",
+    "Genre": "adult contemporary, aor, hard rock, pop and chart, pop rock, rock",
     "Spotify_URL": "https://open.spotify.com/track/2HHtWyy5CgaQbC7XSoOb0e",
     "Platform": "spotify",
     "CountryName": "Switzerland",
