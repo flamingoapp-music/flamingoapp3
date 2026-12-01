@@ -657,6 +657,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 		const img =
 			document.createElement("img");
+		img.loading = "lazy";
 
 		img.src =
 			song.CoverImage ||

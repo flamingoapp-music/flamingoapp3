@@ -134,6 +134,9 @@ document.addEventListener("DOMContentLoaded", function () {
         return {};
     }
 
+    const pager = createChartListPager();
+    let loadVersion = 0;
+
     async function loadArtistData(
         listFile
     ) {
@@ -141,6 +144,8 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
+        const currentVersion = ++loadVersion;
+        pager.stop();
         songList.innerHTML =
             "<li>Loading artist data...</li>";
 
@@ -221,9 +226,10 @@ document.addEventListener("DOMContentLoaded", function () {
                     }
                 );
 
-            renderList(merged);
+            if (currentVersion === loadVersion) renderList(merged);
 
         } catch (error) {
+            if (currentVersion !== loadVersion) return;
             console.error(
                 "Error loading artist data:",
                 error
@@ -250,7 +256,7 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
-        artists.forEach(artist => {
+        pager.render(songList, artists, artist => {
             const li =
                 document.createElement("li");
 
@@ -263,6 +269,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const img =
                 document.createElement("img");
+            img.loading = "lazy";
             img.src =
                 artist.Image ||
                 defaultImage;
@@ -364,7 +371,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
             }
 
-            songList.appendChild(li);
+            return li;
         });
     }
 

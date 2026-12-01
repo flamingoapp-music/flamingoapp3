@@ -19,3 +19,7 @@ El historial local registra actualizaciones de datasets como commits del sitio. 
 ## Límites de la inspección
 
 El orden anterior describe las dependencias observadas en el código. Quedan sin corroborar la programación efectiva de las ejecuciones, la última corrida completa y el estado de producción. No se consultaron APIs ni se ejecutaron los productores.
+
+## Convención de nombres YouTube
+
+Los charts de YouTube se publican en DATABASES/ALL_JSON con el prefijo yt_ en minúsculas. Este nombre coincide con el frontend y con el extractor RAW. Las versiones históricas YT_ siguen disponibles en Git. La consolidación conserva el blob del snapshot MASTER para cada mercado.

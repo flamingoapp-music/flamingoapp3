@@ -284,6 +284,9 @@ document.addEventListener("DOMContentLoaded", function () {
         }];
     }
 
+    const pager = createChartListPager();
+    let loadVersion = 0;
+
     async function loadChartData(chartCode) {
         const chartFiles = chartOptions[chartCode];
 
@@ -292,6 +295,8 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
+        const currentVersion = ++loadVersion;
+        pager.stop();
         const titleEl = document.getElementById("countryName");
         const logoEl = document.getElementById("platformLogo");
         const icon = document.getElementById("countryIcon");
@@ -432,9 +437,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
             }
 
-            updateSongListUI(current);
+            if (currentVersion === loadVersion) updateSongListUI(current);
 
         } catch (error) {
+            if (currentVersion !== loadVersion) return;
             console.error(
                 "Error loading Billboard data:",
                 error
@@ -471,9 +477,7 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
-        songList.innerHTML = "";
-
-        songs.forEach(song => {
+        pager.render(songList, songs, song => {
             const li =
                 document.createElement("li");
 
@@ -485,6 +489,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const img =
                 document.createElement("img");
+            img.loading = "lazy";
             img.src =
                 song.CoverImage ||
                 "images/backgroundlogo.png";
@@ -629,7 +634,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
             }
 
-            songList.appendChild(li);
+            return li;
         });
     }
 });

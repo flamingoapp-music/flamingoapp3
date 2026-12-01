@@ -37,11 +37,14 @@ document.addEventListener("DOMContentLoaded", function () {
 		});
 	}
 
+	const pager = createChartListPager();
 	let loadVersion = 0;
 	loadTopData(chartType);
 
 	function loadTopData(topType) {
 		const currentVersion = ++loadVersion;
+		pager.stop();
+		document.getElementById("songList").textContent = "Loading song data...";
 		const dataFile = `${platformOptions[selectedPlatform]}${topType}.json`;
 
 		document.getElementById("listName").textContent =
@@ -103,7 +106,7 @@ document.addEventListener("DOMContentLoaded", function () {
 					};
 				});
 
-				updateSongListUI(merged.sort((a, b) => a.Position - b.Position).slice(0, 100));
+				updateSongListUI(merged.sort((a, b) => a.Position - b.Position));
 			})
 			.catch(err => {
 				if (currentVersion !== loadVersion) return;
@@ -114,9 +117,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 	function updateSongListUI(songs) {
 		const songList = document.getElementById("songList");
-		songList.innerHTML = "";
-
-		songs.forEach(song => {
+		pager.render(songList, songs, song => {
 			const li = document.createElement("li");
 
 			const rank = document.createElement("div");
@@ -124,6 +125,7 @@ document.addEventListener("DOMContentLoaded", function () {
 			rank.textContent = `${song.Position}.`;
 
 			const img = document.createElement("img");
+			img.loading = "lazy";
 			img.src = song.CoverImage || DEFAULT_COVER;
 			img.alt = `${song.Title} Cover`;
 
@@ -186,7 +188,7 @@ document.addEventListener("DOMContentLoaded", function () {
 				});
 			}
 
-			songList.appendChild(li);
+			return li;
 		});
 	}
 });

@@ -124,7 +124,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const list = document.getElementById('songList'); if (!list) return;
     const li = document.createElement('li');
     const rank = document.createElement('div'); rank.className = 'song-rank'; rank.textContent = `${song.Position}.`;
-    const img = document.createElement('img'); img.src = song.CoverImage; img.alt = `${song.Title} Cover`;
+    const img = document.createElement('img');
+    img.loading = "lazy";
+    img.src = song.CoverImage; img.alt = `${song.Title} Cover`;
     img.onerror = () => { img.onerror = null; img.src = DEFAULT_COVER; };
     const info = document.createElement('div'); info.className = 'song-info-list';
     const title = document.createElement('span'); title.className = 'song-title'; title.textContent = song.Title;
@@ -143,8 +145,8 @@ document.addEventListener('DOMContentLoaded', () => {
   async function more() {
     if (loading || visible >= songs.length) return;
     loading = true; const v = version; const batch = songs.slice(visible, visible + batchSize);
-    for (const song of batch) { if (v !== version) { loading = false; return; } render(song); await new Promise(r => setTimeout(r, 5)); }
-    if (v !== version) { loading = false; return; }
+    for (const song of batch) { if (v !== version) return; render(song); await new Promise(r => setTimeout(r, 5)); }
+    if (v !== version) return;
     visible += batch.length; loading = false;
     if (visible < songs.length && document.documentElement.scrollHeight <= innerHeight + 400) more();
   }

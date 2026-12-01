@@ -594,7 +594,7 @@
 			}
 
 			if (platform === "youtubeInsights") {
-				return [`yt_${code}.json`, `YT_${code}.json`, `YOUTUBE_${code}.json`, `youtube_${code}.json`];
+				return [`yt_${code}.json`, `YOUTUBE_${code}.json`, `youtube_${code}.json`];
 			}
 
 			if (platform === "billboard") {
