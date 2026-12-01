@@ -571,7 +571,7 @@
 		const chartGroups = {
 			spotify:         [["us", "gb", "es", "mx", "kr"]],
 			apple_music:     [["us", "uk", "es", "mx", "kr"]],
-			youtubeInsights: [["us", "es", "mx", "kr"]],
+			youtubeInsights: [["us", "gb", "es", "mx", "kr"]],
 			billboard:       [["hot100", "global200"]],
 		};
 
@@ -719,7 +719,14 @@
 				buttonList.appendChild(button);
 			}
 
-			card.append(img, rank, title, artist, buttonList);
+			card.append(img, rank, title, artist);
+			if (platform === "youtubeInsights" && code === "gb" && top.ChartDate) {
+			    const snapshot = document.createElement("time");
+			    snapshot.dateTime = top.ChartDate;
+			    snapshot.textContent = "Chart date " + top.ChartDate;
+			    card.appendChild(snapshot);
+			}
+			card.appendChild(buttonList);
 			return card;
 		}
 
@@ -750,6 +757,7 @@
 
 						return {
 							Position: entry.Position ?? "",
+							ChartDate: entry.ChartDate,
 							Title: firstNonEmpty(si.Title, entry.Title, "Unknown Title"),
 							Artist: firstNonEmpty(si.Artist, entry.Artist, "Unknown Artist"),
 							Image: getSongImage(id, entry, platformKey),

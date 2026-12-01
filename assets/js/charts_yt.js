@@ -161,6 +161,9 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchJson(`yt_${code}.json`), optional(cfg.si), optional(cfg.ts), optional(cfg.sp), loadAllArtistCatalogs(cfg.artist)
       ]);
       if (v !== version) return;
+      if (code === 'gb' && name && data[0]?.ChartDate) {
+        name.textContent = 'YOUTUBE INSIGHTS UNITED KINGDOM · ' + data[0].ChartDate;
+      }
       const siMap = mapBy(si, 'SongID'), tsMap = mapBy(ts, 'SongID'), spMap = mapBy(sp, 'SongID');
       const maps = buildArtistMaps(af);
       songs = data.map((entry, i) => {
