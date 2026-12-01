@@ -322,6 +322,8 @@
 		const chartTabs  = $$(".chart-tab");
 		const container  = $("#chartCardsContainer");
 		const viewAllBtn = $("#viewAllButton");
+		const weekLabel = $("#topSongsWeek");
+		let renderVersion = 0;
 
 		const chartFileCandidates = {
 			week:    ["top_15_weekly.json", "top_weekly.json"],
@@ -340,6 +342,18 @@
 
 		function setViewAll(k) {
 			if (viewAllBtn) viewAllBtn.href = `topsongs.html?chart=${keyMap[k] || "top_weekly"}`;
+		}
+
+		function formatChartWeek(value) {
+			const match = /^(\d{4})-W(0[1-9]|[1-4]\d|5[0-3])$/.exec(value ?? "");
+			if (!match) return null;
+			const year = Number(match[1]);
+			const date = new Date(Date.UTC(year, 0, 4));
+			const offset = (date.getUTCDay() + 6) % 7;
+			date.setUTCDate(4 - offset + (Number(match[2]) - 1) * 7 + 3);
+			if (date.getUTCFullYear() !== year) return null;
+			date.setUTCDate(date.getUTCDate() - 3);
+			return date;
 		}
 
 		function makeSongCard(song) {
@@ -397,7 +411,10 @@
 		async function renderChart(rawKey) {
 			if (!container) return;
 
+			const version = ++renderVersion;
+			if (weekLabel) weekLabel.hidden = true;
 			await ensureMetaLoaded();
+			if (version !== renderVersion) return;
 
 			const key = normalizeChartKey(rawKey);
 			setActiveTab(key);
@@ -406,11 +423,21 @@
 			container.textContent = "Loading...";
 
 			const data = await getFirstAvailableJSON(JSON_BASE_SONGS, chartFileCandidates[key] || chartFileCandidates.week);
+			if (version !== renderVersion) return;
 			container.textContent = "";
 
 			if (!Array.isArray(data) || data.length === 0) {
 				container.innerHTML = "<p>No data available.</p>";
 				return;
+			}
+
+			if (key === "week" && weekLabel) {
+				const date = data.map(row => formatChartWeek(row.CurrentWeek)).find(Boolean);
+				if (date) {
+					weekLabel.dateTime = date.toISOString().slice(0, 10);
+					weekLabel.textContent = "WEEK OF " + date.toLocaleDateString("en-US", { timeZone: "UTC" });
+					weekLabel.hidden = false;
+				}
 			}
 
 			const top5 = data
@@ -437,6 +464,7 @@
 			for (const s of top5) frag.appendChild(makeSongCard(s));
 
 			requestAnimationFrame(() => {
+				if (version !== renderVersion) return;
 				container.textContent = "";
 				container.appendChild(frag);
 			});
@@ -719,14 +747,7 @@
 				buttonList.appendChild(button);
 			}
 
-			card.append(img, rank, title, artist);
-			if (platform === "youtubeInsights" && code === "gb" && top.ChartDate) {
-			    const snapshot = document.createElement("time");
-			    snapshot.dateTime = top.ChartDate;
-			    snapshot.textContent = "Chart date " + top.ChartDate;
-			    card.appendChild(snapshot);
-			}
-			card.appendChild(buttonList);
+			card.append(img, rank, title, artist, buttonList);
 			return card;
 		}
 
@@ -757,7 +778,6 @@
 
 						return {
 							Position: entry.Position ?? "",
-							ChartDate: entry.ChartDate,
 							Title: firstNonEmpty(si.Title, entry.Title, "Unknown Title"),
 							Artist: firstNonEmpty(si.Artist, entry.Artist, "Unknown Artist"),
 							Image: getSongImage(id, entry, platformKey),
