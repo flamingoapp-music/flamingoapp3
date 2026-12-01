@@ -11,6 +11,7 @@
     "ReleaseDate": "2026-10-08",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
+    "SpotifyTrackID": "6VDw2mGBIa4csypjOhS6JT",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -21,17 +22,17 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
     "ArtistLinks": [
       {
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871259,
     "Position": 2,
     "Title": "Casi",
     "Artist": "Jota Narbaja & Dat Polo",
@@ -40,29 +41,26 @@
     "Duration": "3:54",
     "Popularity": 62,
     "ReleaseDate": "2026-11-02",
-    "Genre": "",
+    "Genre": "alternative rock, power pop, funk rock, soul, pop rock, brazilian rock, post-disco",
     "Spotify_URL": "https://open.spotify.com/track/6IrIOO2DRZ5edKJdHoUvux",
+    "SpotifyTrackID": "6IrIOO2DRZ5edKJdHoUvux",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/6IrIOO2DRZ5edKJdHoUvux",
-    "SpotifyTrackID": "6IrIOO2DRZ5edKJdHoUvux",
-    "TemporarySongID": "spotify:6IrIOO2DRZ5edKJdHoUvux",
-    "ISRC": "ES17F2604547"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848083,
     "Position": 3,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline, rusowsky",
+    "Artist": "KAROL G, Judeline & rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -81,21 +79,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "KAROL G",
-        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-      },
-      {
-        "Artist": "Judeline",
-        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
-      },
-      {
-        "Artist": "rusowsky",
-        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -103,10 +87,10 @@
     "Title": "Sexo Nama (feat. De La Rose)",
     "Artist": "Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-    "Album": "Real Hasta La Muerte II",
-    "Duration": "4:50",
-    "Popularity": 76,
-    "ReleaseDate": "2026-11-26",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
     "Platform": "apple_music",
@@ -119,27 +103,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
-    "SpotifyTrackID": "0quNm8c3QIzX86qnIXp5in",
     "ISRC": "QMFMG2676818",
+    "SpotifyTrackID": "0quNm8c3QIzX86qnIXp5in",
+    "CoverSourceURL": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
     "TemporarySongID": "spotify:0quNm8c3QIzX86qnIXp5in",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1227664,
     "Position": 5,
     "Title": "TU SANCHO",
     "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f13783ebca8686ddc7992e7",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
     "Album": "111XPANTIA",
-    "Duration": "02:57",
-    "Popularity": 87,
+    "Duration": "2:57",
+    "Popularity": 88,
     "ReleaseDate": "2025-05-02",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/6eLQXa6uk2EW8drsiKbABZ",
@@ -164,7 +142,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad57982065339f7dc2058efe",
     "Album": "Pa las Baby's Y Belikeada",
     "Duration": "3:07",
-    "Popularity": 86,
+    "Popularity": 87,
     "ReleaseDate": "2023-10-20",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/6UtWwuheJr5LLDeVypPNx7",
@@ -209,13 +187,13 @@
   {
     "SongID": 1295650,
     "Position": 8,
-    "Title": "Cuando No Era Cantante - Remix",
-    "Artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273709825b6fdd738afbd11dafd",
-    "Album": "\"EMHDM\"",
-    "Duration": "03:03",
-    "Popularity": 89,
-    "ReleaseDate": "2026-02-19",
+    "Title": "Cuando No Era Cantante (Remix)",
+    "Artist": "El Bogueto, Anuel AA, Fuerza Regida & Yung Beef",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27376ca2bb969e79a911090df63",
+    "Album": "Cuando No Era Cantante (Remix)",
+    "Duration": "5:27",
+    "Popularity": 67,
+    "ReleaseDate": "2025-12-10",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2pbSCYzxrG0wa6qcj8IyiE",
     "SpotifyTrackID": "2pbSCYzxrG0wa6qcj8IyiE",
@@ -230,31 +208,13 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "El Bogueto",
-        "SpotifyURL": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
-      },
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      },
-      {
-        "Artist": "Yung Beef",
-        "SpotifyURL": "https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274864595,
     "Position": 9,
     "Title": "Olimpo",
-    "Artist": "Neton Vega, Fuerza Regida",
+    "Artist": "Neton Vega & Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e1ad864f2e476cdd9ebc42b",
     "Album": "Olimpo",
     "Duration": "2:29",
@@ -273,17 +233,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Neton Vega",
-        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
-      },
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -291,10 +241,10 @@
     "Title": "Neblina (feat. Ovy On the Drums)",
     "Artist": "Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-    "Album": "Real Hasta La Muerte II",
-    "Duration": "3:37",
-    "Popularity": 75,
-    "ReleaseDate": "2026-11-26",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
     "Platform": "apple_music",
@@ -307,27 +257,21 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-    "SpotifyTrackID": "3DaqQ9fD4CAWrGCN3pWiso",
     "ISRC": "QMFMG2676800",
+    "SpotifyTrackID": "3DaqQ9fD4CAWrGCN3pWiso",
+    "CoverSourceURL": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
     "TemporarySongID": "spotify:3DaqQ9fD4CAWrGCN3pWiso",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1227666,
     "Position": 11,
     "Title": "Marlboro Rojo",
     "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f13783ebca8686ddc7992e7",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
     "Album": "111XPANTIA",
-    "Duration": "03:04",
-    "Popularity": 87,
+    "Duration": "3:04",
+    "Popularity": 88,
     "ReleaseDate": "2025-05-02",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/3hpm0fTeSqlhJbnqAgaLZs",
@@ -352,7 +296,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
     "Album": "111XPANTIA",
     "Duration": "2:59",
-    "Popularity": 86,
+    "Popularity": 87,
     "ReleaseDate": "2025-05-02",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/6272S5nkbOvQDazRYq6muV",
@@ -374,9 +318,9 @@
     "Position": 13,
     "Title": "ANSIEDAD",
     "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f13783ebca8686ddc7992e7",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
     "Album": "111XPANTIA",
-    "Duration": "02:31",
+    "Duration": "2:31",
     "Popularity": 85,
     "ReleaseDate": "2025-05-02",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
@@ -423,7 +367,7 @@
     "SongID": 1081,
     "Position": 15,
     "Title": "Amanece",
-    "Artist": "Anuel AA, Haze",
+    "Artist": "Anuel AA & Haze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
     "Album": "Amanece",
     "Duration": "3:10",
@@ -442,17 +386,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Haze",
-        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1295619,
@@ -461,7 +395,7 @@
     "Artist": "Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390af5246adcaa93acb721c17",
     "Album": "POR SI MAÑANA NO ESTOY",
-    "Duration": "03:15",
+    "Duration": "3:15",
     "Popularity": 88,
     "ReleaseDate": "2026-02-19",
     "Genre": "",
@@ -485,10 +419,10 @@
     "Title": "Instagram (feat. Blessd & Wisin)",
     "Artist": "Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-    "Album": "Real Hasta La Muerte II",
-    "Duration": "4:29",
-    "Popularity": 72,
-    "ReleaseDate": "2026-11-26",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP",
     "Platform": "apple_music",
@@ -501,23 +435,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP",
-    "SpotifyTrackID": "0Sm5KZ72No0IxfzkRj9myP",
     "ISRC": "QMFMG2676899",
+    "SpotifyTrackID": "0Sm5KZ72No0IxfzkRj9myP",
+    "CoverSourceURL": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP",
     "TemporarySongID": "spotify:0Sm5KZ72No0IxfzkRj9myP",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274813555,
     "Position": 18,
     "Title": "Tu Boda",
-    "Artist": "Oscar Maydon, Fuerza Regida",
+    "Artist": "Oscar Maydon & Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731841b15585341c98f761d252",
     "Album": "Tu Boda",
     "Duration": "3:45",
@@ -536,20 +464,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Oscar Maydon",
-        "SpotifyURL": "https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5"
-      },
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871225,
     "Position": 19,
     "Title": "Los Diablos",
     "Artist": "Anuel AA, Cosculluela & Chris Jedi",
@@ -560,30 +478,28 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino, latin hip hop",
     "Spotify_URL": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
+    "SpotifyTrackID": "5uEAwz0xd8qsvVmWs5O5nQ",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
-    "SpotifyTrackID": "5uEAwz0xd8qsvVmWs5O5nQ",
-    "TemporarySongID": "spotify:5uEAwz0xd8qsvVmWs5O5nQ",
-    "ISRC": "QMFMG2676784"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1227695,
     "Position": 20,
     "Title": "ME JALO",
-    "Artist": "Fuerza Regida, Grupo Frontera",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4cef83f06fc615fe94aeaf5",
+    "Artist": "Fuerza Regida & Grupo Frontera",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304874856f3c501181d060128",
     "Album": "MALA MÍA",
-    "Duration": "03:32",
+    "Duration": "3:32",
     "Popularity": 87,
     "ReleaseDate": "2024-12-19",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
@@ -599,17 +515,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      },
-      {
-        "Artist": "Grupo Frontera",
-        "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 501504,
@@ -619,7 +525,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358f920f157b29869020a0f0d",
     "Album": "PERO NO TE ENAMORES",
     "Duration": "2:29",
-    "Popularity": 80,
+    "Popularity": 81,
     "ReleaseDate": "2024-07-25",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/5AH31dDNgxCMGDdxubNNn4",
@@ -639,12 +545,12 @@
   {
     "SongID": 501510,
     "Position": 22,
-    "Title": "Que Onda",
-    "Artist": "Calle 24, Chino Pacas, Fuerza Regida",
+    "Title": "Qué Onda",
+    "Artist": "Calle 24, Chino Pacas & Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8fd4190e32eed2dfcd00f66",
     "Album": "Que Onda",
-    "Duration": "03:11",
-    "Popularity": 82,
+    "Duration": "3:11",
+    "Popularity": 79,
     "ReleaseDate": "2023-08-30",
     "Genre": "corrido, corridos tumbados, sad sierreno, sierreno",
     "Spotify_URL": "https://open.spotify.com/track/6uIIdjYTxxpWOyWuVXrKQO",
@@ -659,24 +565,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calle 24",
-        "SpotifyURL": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
-      },
-      {
-        "Artist": "Chino Pacas",
-        "SpotifyURL": "https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO"
-      },
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870634,
     "Position": 23,
     "Title": "Drogas y Depresion",
     "Artist": "Anuel AA",
@@ -687,30 +579,22 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0wzp82UN0YQMpEvgAXIGvX",
+    "SpotifyTrackID": "0wzp82UN0YQMpEvgAXIGvX",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/0wzp82UN0YQMpEvgAXIGvX",
-    "SpotifyTrackID": "0wzp82UN0YQMpEvgAXIGvX",
-    "TemporarySongID": "spotify:0wzp82UN0YQMpEvgAXIGvX",
-    "ISRC": "QMFMG2676849",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871260,
     "Position": 24,
     "Title": "Culpa De Ella",
     "Artist": "Corona & Luis Vega",
@@ -721,24 +605,21 @@
     "ReleaseDate": "2026-11-20",
     "Genre": "ranchera, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/1k70oXyQxxwlG1s07t0prf",
+    "SpotifyTrackID": "1k70oXyQxxwlG1s07t0prf",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1k70oXyQxxwlG1s07t0prf",
-    "SpotifyTrackID": "1k70oXyQxxwlG1s07t0prf",
-    "TemporarySongID": "spotify:1k70oXyQxxwlG1s07t0prf",
-    "ISRC": "QMFMG2635786"
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870633,
     "Position": 25,
     "Title": "Bichote",
     "Artist": "Anuel AA",
@@ -749,27 +630,19 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/6S1w1u1J8fldyPXuje4AGw",
+    "SpotifyTrackID": "6S1w1u1J8fldyPXuje4AGw",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/6S1w1u1J8fldyPXuje4AGw",
-    "SpotifyTrackID": "6S1w1u1J8fldyPXuje4AGw",
-    "TemporarySongID": "spotify:6S1w1u1J8fldyPXuje4AGw",
-    "ISRC": "QMFMG2676791",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 2182,
@@ -779,7 +652,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005ee342f4eef2cc6e8436ab",
     "Album": "EL ÚLTIMO TOUR DEL MUNDO",
     "Duration": "2:10",
-    "Popularity": 74,
+    "Popularity": 75,
     "ReleaseDate": "2020-11-27",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5RubKOuDoPn5Kj5TLVxSxY",
@@ -800,7 +673,7 @@
     "SongID": 1256515,
     "Position": 27,
     "Title": "COQUETA",
-    "Artist": "Fuerza Regida, Grupo Frontera",
+    "Artist": "Fuerza Regida & Grupo Frontera",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304874856f3c501181d060128",
     "Album": "MALA MÍA",
     "Duration": "4:01",
@@ -819,23 +692,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      },
-      {
-        "Artist": "Grupo Frontera",
-        "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1257882,
     "Position": 28,
     "Title": "Ojitos Lindos",
-    "Artist": "Bad Bunny, Bomba Estéreo",
+    "Artist": "Bad Bunny & Bomba Estéreo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "4:18",
@@ -854,17 +717,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      },
-      {
-        "Artist": "Bomba Estéreo",
-        "SpotifyURL": "https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 4751,
@@ -874,7 +727,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273548f7ec52da7313de0c5e4a0",
     "Album": "YHLQMDLG",
     "Duration": "3:12",
-    "Popularity": 73,
+    "Popularity": 74,
     "ReleaseDate": "2020-02-29",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2n7ohqg1s68ToAHh4u9mcW",
@@ -895,7 +748,7 @@
     "SongID": 89,
     "Position": 30,
     "Title": "MOJABI GHOST",
-    "Artist": "Tainy, Bad Bunny",
+    "Artist": "Tainy & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f885fb64a381318a1c9c14e4",
     "Album": "DATA",
     "Duration": "3:52",
@@ -914,20 +767,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Tainy",
-        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870635,
     "Position": 31,
     "Title": "Odio Cuando Te Vas",
     "Artist": "Anuel AA",
@@ -938,36 +781,28 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/47MXyoq9LJivP6rZ3grgDQ",
+    "SpotifyTrackID": "47MXyoq9LJivP6rZ3grgDQ",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/47MXyoq9LJivP6rZ3grgDQ",
-    "SpotifyTrackID": "47MXyoq9LJivP6rZ3grgDQ",
-    "TemporarySongID": "spotify:47MXyoq9LJivP6rZ3grgDQ",
-    "ISRC": "QMFMG2676862",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 19074,
     "Position": 32,
     "Title": "LA CANCIÓN",
-    "Artist": "J Balvin, Bad Bunny",
+    "Artist": "J Balvin & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734891d9b25d8919448388f3bb",
     "Album": "OASIS",
-    "Duration": "04:02",
+    "Duration": "4:02",
     "Popularity": 88,
     "ReleaseDate": "2019-06-28",
     "Genre": "reggaeton, reggaeton colombiano, trap latino, urbano latino",
@@ -983,23 +818,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "J Balvin",
-        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848179,
     "Position": 33,
     "Title": "Te Estoy Correteando",
-    "Artist": "LATIN MAFIA, Fred again..",
+    "Artist": "LATIN MAFIA & Fred again..",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
     "Album": "9 months & 50 hours",
     "Duration": "3:13",
@@ -1018,20 +843,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "LATIN MAFIA",
-        "SpotifyURL": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF"
-      },
-      {
-        "Artist": "Fred again..",
-        "SpotifyURL": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870672,
     "Position": 34,
     "Title": "carita linda ;)",
     "Artist": "Alleh",
@@ -1042,37 +857,28 @@
     "ReleaseDate": "2026-11-06",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL",
+    "SpotifyTrackID": "64N5BvavEYBpPoUXglzTQL",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/64N5BvavEYBpPoUXglzTQL",
-    "SpotifyTrackID": "64N5BvavEYBpPoUXglzTQL",
-    "TemporarySongID": "spotify:64N5BvavEYBpPoUXglzTQL",
-    "ISRC": "QTAKV2610001",
-    "ArtistLinks": [
-      {
-        "Artist": "Alleh",
-        "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1227690,
     "Position": 35,
     "Title": "Por Esos Ojos",
     "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b95b1c41682ea985d830e15",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738822719df05ca7708cc9abe8",
     "Album": "Por Esos Ojos",
-    "Duration": "03:08",
-    "Popularity": 80,
+    "Duration": "3:08",
+    "Popularity": 75,
     "ReleaseDate": "2025-02-11",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
     "Spotify_URL": "https://open.spotify.com/track/5jHozZMWbrExAFni95mvvH",
@@ -1101,6 +907,7 @@
     "ReleaseDate": "2026-10-15",
     "Genre": "french house, new rave, neo-psychedelic, indie, r&b, psychedelic rock, acid rock",
     "Spotify_URL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+    "SpotifyTrackID": "4HCOHRCSQelz2GPX8iTamO",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -1111,18 +918,17 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-    "AppleMusicReferenceURL": "https://music.apple.com/us/song/6819802968"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 948814,
     "Position": 37,
     "Title": "DÁKITI",
-    "Artist": "Bad Bunny, JHAYCO",
+    "Artist": "Bad Bunny & JHAYCO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005ee342f4eef2cc6e8436ab",
     "Album": "EL ÚLTIMO TOUR DEL MUNDO",
-    "Duration": "03:25",
+    "Duration": "3:25",
     "Popularity": 80,
     "ReleaseDate": "2020-11-27",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
@@ -1138,7 +944,6 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4MzXwWMhyBbmu6hOcLVD49",
     "ArtistLinks": [
       {
@@ -1149,7 +954,8 @@
         "Artist": "JHAYCO",
         "SpotifyURL": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
       }
-    ]
+    ],
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 13371,
@@ -1158,7 +964,7 @@
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324e38237536babf15b81483a",
     "Album": "El Club de la Pelea I",
-    "Duration": "04:59",
+    "Duration": "4:59",
     "Popularity": 67,
     "ReleaseDate": "2025-05-28",
     "Genre": "argentine rock",
@@ -1183,8 +989,8 @@
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273536521e97eaf8309fe37ed34",
     "Album": "Al Parecer Todo Ha Sido una Trampa",
-    "Duration": "03:53",
-    "Popularity": 68,
+    "Duration": "3:53",
+    "Popularity": 73,
     "ReleaseDate": "2021-10-15",
     "Genre": "argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/1H7ktqkQx1PIuPfNtqvaBs",
@@ -1207,10 +1013,10 @@
     "Title": "Tal Vez Un Ignorante Fui (feat. ROA)",
     "Artist": "Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-    "Album": "Real Hasta La Muerte II",
-    "Duration": "3:20",
-    "Popularity": 72,
-    "ReleaseDate": "2026-11-26",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3rU1WJzA8NNQjwZJGGVfsC",
     "Platform": "apple_music",
@@ -1223,17 +1029,11 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3rU1WJzA8NNQjwZJGGVfsC",
-    "SpotifyTrackID": "3rU1WJzA8NNQjwZJGGVfsC",
     "ISRC": "QMFMG2676912",
+    "SpotifyTrackID": "3rU1WJzA8NNQjwZJGGVfsC",
+    "CoverSourceURL": "https://open.spotify.com/track/3rU1WJzA8NNQjwZJGGVfsC",
     "TemporarySongID": "spotify:3rU1WJzA8NNQjwZJGGVfsC",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861104,
@@ -1267,8 +1067,8 @@
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326ce228721c436cb60cefa22",
     "Album": "Libertad",
-    "Duration": "04:43",
-    "Popularity": 72,
+    "Duration": "4:43",
+    "Popularity": 75,
     "ReleaseDate": "2013-11-27",
     "Genre": "argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/5vHWh24GAsXJ7tnIu8v7UN",
@@ -1288,13 +1088,13 @@
   {
     "SongID": 539838,
     "Position": 43,
-    "Title": "Callaita",
-    "Artist": "Bad Bunny, Tainy",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
-    "Album": "Un Verano Sin Ti",
-    "Duration": "04:10",
-    "Popularity": 81,
-    "ReleaseDate": "2022-05-06",
+    "Title": "Callaíta",
+    "Artist": "Bad Bunny & Tainy",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734aef420e62863ebf622c27f5",
+    "Album": "Callaita",
+    "Duration": "4:10",
+    "Popularity": 74,
+    "ReleaseDate": "2019-05-31",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2TH65lNHgvLxCKXM3apjxI",
     "SpotifyTrackID": "2TH65lNHgvLxCKXM3apjxI",
@@ -1308,23 +1108,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      },
-      {
-        "Artist": "Tainy",
-        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1256413,
     "Position": 44,
     "Title": "Qué Pasaría...",
-    "Artist": "Rauw Alejandro, Bad Bunny",
+    "Artist": "Rauw Alejandro & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6224f2f93c0ab4b2e01b44b",
     "Album": "Cosa Nuestra",
     "Duration": "3:11",
@@ -1343,17 +1133,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Rauw Alejandro",
-        "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861104,
@@ -1381,7 +1161,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870632,
     "Position": 46,
     "Title": "Se Toco El T#tito Con Mi Gl*ck",
     "Artist": "Anuel AA",
@@ -1392,37 +1172,29 @@
     "ReleaseDate": "2026-11-20",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/48m48t4jXHpMbo805OOaj1",
+    "SpotifyTrackID": "48m48t4jXHpMbo805OOaj1",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/48m48t4jXHpMbo805OOaj1",
-    "SpotifyTrackID": "48m48t4jXHpMbo805OOaj1",
-    "TemporarySongID": "spotify:48m48t4jXHpMbo805OOaj1",
-    "ISRC": "QMFMG2615826",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 18861,
     "Position": 47,
     "Title": "TÚ NAME",
     "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273abc2d11a541fa61795691697",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fa46f306883d98d129163e09",
     "Album": "Dolido Pero No Arrepentido",
-    "Duration": "02:32",
-    "Popularity": 79,
+    "Duration": "2:32",
+    "Popularity": 81,
     "ReleaseDate": "2024-02-09",
     "Genre": "corrido, corridos tumbados, sad sierreno, sierreno",
     "Spotify_URL": "https://open.spotify.com/track/3FqUPvubYeRCMsdJ02QyZR",
@@ -1440,7 +1212,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870640,
     "Position": 48,
     "Title": "Marc Anthony",
     "Artist": "Anuel AA",
@@ -1451,27 +1223,19 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4MKYJVjJekjrQqiptLeD8F",
+    "SpotifyTrackID": "4MKYJVjJekjrQqiptLeD8F",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4MKYJVjJekjrQqiptLeD8F",
-    "SpotifyTrackID": "4MKYJVjJekjrQqiptLeD8F",
-    "TemporarySongID": "spotify:4MKYJVjJekjrQqiptLeD8F",
-    "ISRC": "QMFMG2676944",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 86364,
@@ -1481,7 +1245,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
     "Album": "DeBÍ TiRAR MáS FOToS",
     "Duration": "3:24",
-    "Popularity": 91,
+    "Popularity": 92,
     "ReleaseDate": "2025-01-05",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/6J5kc12BW5HuP3d7C3vvx8",
@@ -1502,7 +1266,7 @@
     "SongID": 1136831,
     "Position": 50,
     "Title": "Khé?",
-    "Artist": "Rauw Alejandro, Romeo Santos",
+    "Artist": "Rauw Alejandro & Romeo Santos",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6224f2f93c0ab4b2e01b44b",
     "Album": "Cosa Nuestra",
     "Duration": "3:26",
@@ -1521,20 +1285,22 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
         "Artist": "Rauw Alejandro",
+        "ArtistID": 54,
         "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
       },
       {
         "Artist": "Romeo Santos",
+        "ArtistID": 473,
         "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
       }
-    ]
+    ],
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870636,
     "Position": 51,
     "Title": "Dile",
     "Artist": "Anuel AA",
@@ -1545,27 +1311,19 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4WcOIflQdFMDAsjiq0r0Ji",
+    "SpotifyTrackID": "4WcOIflQdFMDAsjiq0r0Ji",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4WcOIflQdFMDAsjiq0r0Ji",
-    "SpotifyTrackID": "4WcOIflQdFMDAsjiq0r0Ji",
-    "TemporarySongID": "spotify:4WcOIflQdFMDAsjiq0r0Ji",
-    "ISRC": "QMFMG2676872",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -1573,10 +1331,10 @@
     "Title": "Si Me Matan A Balazos (feat. Fuerza Regida)",
     "Artist": "Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-    "Album": "Real Hasta La Muerte II",
-    "Duration": "5:28",
-    "Popularity": 70,
-    "ReleaseDate": "2026-11-26",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0ZFqgyfEmewzCT1Bjs9WUZ",
     "Platform": "apple_music",
@@ -1589,24 +1347,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/0ZFqgyfEmewzCT1Bjs9WUZ",
-    "SpotifyTrackID": "0ZFqgyfEmewzCT1Bjs9WUZ",
     "ISRC": "QMFMG2676949",
+    "SpotifyTrackID": "0ZFqgyfEmewzCT1Bjs9WUZ",
+    "CoverSourceURL": "https://open.spotify.com/track/0ZFqgyfEmewzCT1Bjs9WUZ",
     "TemporarySongID": "spotify:0ZFqgyfEmewzCT1Bjs9WUZ",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 3653,
     "Position": 53,
     "Title": "Dile a El",
     "Artist": "Rauw Alejandro",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbb38f3a3a5b0799aa6988f1",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a21eb86816b82419c247a04a",
     "Album": "Afrodisíaco",
     "Duration": "3:29",
     "Popularity": 79,
@@ -1634,7 +1386,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273519266cd05491a5b5bc22d1e",
     "Album": "X 100PRE",
     "Duration": "3:53",
-    "Popularity": 79,
+    "Popularity": 81,
     "ReleaseDate": "2018-12-23",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4vCAzANUWDE24URV6wQ4ra",
@@ -1655,7 +1407,7 @@
     "SongID": 118,
     "Position": 55,
     "Title": "Me Porto Bonito",
-    "Artist": "Bad Bunny, Chencho Corleone",
+    "Artist": "Bad Bunny & Chencho Corleone",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "2:58",
@@ -1674,23 +1426,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      },
-      {
-        "Artist": "Chencho Corleone",
-        "SpotifyURL": "https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274864367,
     "Position": 56,
-    "Title": "Happy Monday - W Sound 10",
-    "Artist": "W Sound, Hades66, Ovy On The Drums",
+    "Title": "Happy Monday (W Sound 10)",
+    "Artist": "W Sound, Hades66 & Ovy On the Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305894745af220bbb3eef9272",
     "Album": "Happy Monday (W Sound 10)",
     "Duration": "3:06",
@@ -1709,21 +1451,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "W Sound",
-        "SpotifyURL": "https://open.spotify.com/artist/5uwa6tAMMfNbBFIHiI6NV4"
-      },
-      {
-        "Artist": "Hades66",
-        "SpotifyURL": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
-      },
-      {
-        "Artist": "Ovy On The Drums",
-        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272713,
@@ -1776,7 +1504,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870637,
     "Position": 59,
     "Title": "Y Que?",
     "Artist": "Anuel AA",
@@ -1787,36 +1515,28 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4Uyjx4Vnjx6Mqd4QyZnX7T",
+    "SpotifyTrackID": "4Uyjx4Vnjx6Mqd4QyZnX7T",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "SpotifyTrackID": "4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "TemporarySongID": "spotify:4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "ISRC": "QMFMG2676884",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 530419,
     "Position": 60,
     "Title": "Q U E V A S H A C E R H O Y ?",
-    "Artist": "Omar Courtz, De La Rose",
+    "Artist": "Omar Courtz & De La Rose",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273996764071dbd5240eefb2422",
     "Album": "PRIMERA MUSA",
-    "Duration": "03:44",
+    "Duration": "3:44",
     "Popularity": 84,
     "ReleaseDate": "2024-09-20",
     "Genre": "trap boricua, trap latino, urbano latino",
@@ -1832,20 +1552,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Omar Courtz",
-        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
-      },
-      {
-        "Artist": "De La Rose",
-        "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870639,
     "Position": 61,
     "Title": "Perdió La Fe",
     "Artist": "Anuel AA",
@@ -1856,27 +1566,19 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5AXlq2dSwp0KEOg3oEQYiD",
+    "SpotifyTrackID": "5AXlq2dSwp0KEOg3oEQYiD",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/5AXlq2dSwp0KEOg3oEQYiD",
-    "SpotifyTrackID": "5AXlq2dSwp0KEOg3oEQYiD",
-    "TemporarySongID": "spotify:5AXlq2dSwp0KEOg3oEQYiD",
-    "ISRC": "QMFMG2676888",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 502408,
@@ -1886,7 +1588,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358f920f157b29869020a0f0d",
     "Album": "PERO NO TE ENAMORES",
     "Duration": "3:03",
-    "Popularity": 83,
+    "Popularity": 85,
     "ReleaseDate": "2024-07-25",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/3w1h7uNU1Dfk2tOaHiIGat",
@@ -1908,10 +1610,10 @@
     "Position": 63,
     "Title": "Tuyo",
     "Artist": "Mora",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dcec31b44548687b2a81d0c2",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27345aae7e257a0026e3909b803",
     "Album": "Primer Dia de Clases",
-    "Duration": "04:29",
-    "Popularity": 81,
+    "Duration": "4:29",
+    "Popularity": 80,
     "ReleaseDate": "2021-02-05",
     "Genre": "trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4tQofG51E0juZBBVr6pral",
@@ -1981,8 +1683,8 @@
   {
     "SongID": 1274841279,
     "Position": 66,
-    "Title": "De Lejitos - Remix",
-    "Artist": "Jay Wheeler, Omar Courtz",
+    "Title": "De Lejitos (Remix)",
+    "Artist": "Jay Wheeler & Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c132fb4ba462a3859c4f2ff3",
     "Album": "La Voz Favorita",
     "Duration": "4:36",
@@ -2002,27 +1704,17 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Jay Wheeler",
-        "SpotifyURL": "https://open.spotify.com/artist/2cPqdH7XMvwaBJEVjheH8g"
-      },
-      {
-        "Artist": "Omar Courtz",
-        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1273056,
     "Position": 67,
     "Title": "Insuperable",
     "Artist": "Luis Vega",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a70488265af31c1b980ea13c",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e170e08e7794a676f1e72b4",
     "Album": "Insuperable",
-    "Duration": "02:51",
-    "Popularity": 55,
+    "Duration": "2:51",
+    "Popularity": 57,
     "ReleaseDate": "2025-07-08",
     "Genre": "ranchera, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/1ivbpcbZlCnqjvv6UjUDTe",
@@ -2043,11 +1735,11 @@
     "SongID": 1269453,
     "Position": 68,
     "Title": "LUNA",
-    "Artist": "Feid, ATL Jacob",
+    "Artist": "Feid & ATL Jacob",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1aad814a40ec7419c234242",
     "Album": "FERXXOCALIPSIS",
     "Duration": "3:16",
-    "Popularity": 87,
+    "Popularity": 86,
     "ReleaseDate": "2023-12-01",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/7bywjHOc0wSjGGbj04XbVi",
@@ -2062,17 +1754,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Feid",
-        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-      },
-      {
-        "Artist": "ATL Jacob",
-        "SpotifyURL": "https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 11088,
@@ -2081,8 +1763,8 @@
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739516fa5af74cd34fc02a2593",
     "Album": "Voragine",
-    "Duration": "04:41",
-    "Popularity": 68,
+    "Duration": "4:41",
+    "Popularity": 70,
     "ReleaseDate": "2011-05-01",
     "Genre": "argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/1Mqfdem6pgGVoULjSkkcc9",
@@ -2100,7 +1782,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870638,
     "Position": 70,
     "Title": "El Nene 2",
     "Artist": "Anuel AA",
@@ -2111,27 +1793,19 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/4LiHOjh4VqTiImpJXHGomi",
+    "SpotifyTrackID": "4LiHOjh4VqTiImpJXHGomi",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-20",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4LiHOjh4VqTiImpJXHGomi",
-    "SpotifyTrackID": "4LiHOjh4VqTiImpJXHGomi",
-    "TemporarySongID": "spotify:4LiHOjh4VqTiImpJXHGomi",
-    "ISRC": "QMFMG2676939",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 126289,
@@ -2163,11 +1837,11 @@
     "Position": 72,
     "Title": "Todo De Ti",
     "Artist": "Rauw Alejandro",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f793c0c53727d8c5c950f809",
-    "Album": "VICE VERSA",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c160ede886e4e54350c0cec9",
+    "Album": "Todo De Ti",
     "Duration": "3:19",
-    "Popularity": 82,
-    "ReleaseDate": "2021-12-10",
+    "Popularity": 74,
+    "ReleaseDate": "2021-05-20",
     "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/4fSIb4hdOQ151TILNsSEaF",
     "SpotifyTrackID": "4fSIb4hdOQ151TILNsSEaF",
@@ -2187,10 +1861,10 @@
     "SongID": 947371,
     "Position": 73,
     "Title": "VeLDÁ",
-    "Artist": "Bad Bunny, Omar Courtz, Dei V",
+    "Artist": "Bad Bunny, Omar Courtz & Dei V",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
     "Album": "DeBÍ TiRAR MáS FOToS",
-    "Duration": "03:55",
+    "Duration": "3:55",
     "Popularity": 87,
     "ReleaseDate": "2025-01-05",
     "Genre": "reggaeton, trap latino, urbano latino",
@@ -2206,24 +1880,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      },
-      {
-        "Artist": "Omar Courtz",
-        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
-      },
-      {
-        "Artist": "Dei V",
-        "SpotifyURL": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871234,
     "Position": 74,
     "Title": "Tremendo Desastre",
     "Artist": "Myke Towers & Rauw Alejandro",
@@ -2234,27 +1894,24 @@
     "ReleaseDate": "2026-11-19",
     "Genre": "reggaeton, trap latino, urbano latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w",
+    "SpotifyTrackID": "55iSVA6k6fDtFMK98XKy7w",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-20",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w",
-    "SpotifyTrackID": "55iSVA6k6fDtFMK98XKy7w",
-    "TemporarySongID": "spotify:55iSVA6k6fDtFMK98XKy7w",
-    "ISRC": "USWL12605650"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1015,
     "Position": 75,
     "Title": "Hasta Que Dios Diga",
-    "Artist": "Anuel AA, Bad Bunny",
+    "Artist": "Anuel AA & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733cb695bfc1246bdf66161fce",
     "Album": "Emmanuel",
     "Duration": "4:06",
@@ -2273,17 +1930,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274797588,
@@ -2293,7 +1940,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b27ddff7799d494c71b6b308",
     "Album": "Dichavate",
     "Duration": "4:06",
-    "Popularity": 89,
+    "Popularity": 88,
     "ReleaseDate": "2025-12-24",
     "Genre": "timba",
     "Spotify_URL": "https://open.spotify.com/track/6Ab2trdJulkRRhaJ9zVGQa",
@@ -2317,8 +1964,8 @@
     "Artist": "Aitana",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9c382b5b9b3221428da47c2",
     "Album": "CUARTO AZUL",
-    "Duration": "03:03",
-    "Popularity": 90,
+    "Duration": "3:03",
+    "Popularity": 89,
     "ReleaseDate": "2025-05-29",
     "Genre": "2020s, electropop, latin, latin pop",
     "Spotify_URL": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
@@ -2338,12 +1985,12 @@
   {
     "SongID": 1274803581,
     "Position": 78,
-    "Title": "Hey Mor",
-    "Artist": "Ozuna, Feid",
+    "Title": "Hey Mor (feat. Feid)",
+    "Artist": "Ozuna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380f5e31c0a66b5aed16d98e3",
     "Album": "Hey Mor",
     "Duration": "3:16",
-    "Popularity": 75,
+    "Popularity": 65,
     "ReleaseDate": "2022-10-06",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/6Rpbzk2LC8xWZI93RyodAq",
@@ -2358,23 +2005,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Ozuna",
-        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
-      },
-      {
-        "Artist": "Feid",
-        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274801415,
     "Position": 79,
-    "Title": "Safari",
-    "Artist": "J Balvin, Pharrell Williams, BIA, Sky Rompiendo",
+    "Title": "Safari (feat. Pharrell Williams, BIA & Sky)",
+    "Artist": "J Balvin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273734b36a0655aae40d78d70f4",
     "Album": "Energía",
     "Duration": "3:25",
@@ -2393,25 +2030,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "J Balvin",
-        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-      },
-      {
-        "Artist": "Pharrell Williams",
-        "SpotifyURL": "https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8"
-      },
-      {
-        "Artist": "BIA",
-        "SpotifyURL": "https://open.spotify.com/artist/6veh5zbFpm31XsPdjBgPER"
-      },
-      {
-        "Artist": "Sky Rompiendo",
-        "SpotifyURL": "https://open.spotify.com/artist/51XrH5fQP2oIQynuKxSWcW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 59,
@@ -2421,7 +2040,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd2ceb6adaa32ecc83cec5c3",
     "Album": "Holanda",
     "Duration": "3:51",
-    "Popularity": 71,
+    "Popularity": 69,
     "ReleaseDate": "2023-07-28",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/6irysuQyZWd7Bjj7ePiOs2",
@@ -2443,11 +2062,11 @@
     "Position": 81,
     "Title": "⁠LUCES DE COLORES",
     "Artist": "Omar Courtz",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f5966a6bdd5f2f5a225e4f88",
-    "Album": "LUCES DE COLORES",
-    "Duration": "03:36",
-    "Popularity": 84,
-    "ReleaseDate": "2024-02-14",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273996764071dbd5240eefb2422",
+    "Album": "PRIMERA MUSA",
+    "Duration": "3:36",
+    "Popularity": 85,
+    "ReleaseDate": "2024-09-20",
     "Genre": "trap boricua, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5dDlknAL9imbXXl7uG7oqe",
     "SpotifyTrackID": "5dDlknAL9imbXXl7uG7oqe",
@@ -2471,7 +2090,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c63009a31fd0e40092bb26ac",
     "Album": "PLAYA SATURNO",
     "Duration": "3:17",
-    "Popularity": 80,
+    "Popularity": 79,
     "ReleaseDate": "2023-07-07",
     "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/2kz1YOhJiNubjigR1gB1VX",
@@ -2493,10 +2112,10 @@
     "Position": 83,
     "Title": "LATINA FOREVA",
     "Artist": "KAROL G",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734018a6ba07312ec74af169e6",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c0294796e2ee5cf87a47b5f",
     "Album": "Tropicoqueta",
-    "Duration": "02:39",
-    "Popularity": 82,
+    "Duration": "2:39",
+    "Popularity": 83,
     "ReleaseDate": "2025-06-20",
     "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2KrQbq3aqGOFGnkTKnN2XA",
@@ -2521,7 +2140,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382de1ca074ae63cb18fce335",
     "Album": "MAÑANA SERÁ BONITO",
     "Duration": "2:50",
-    "Popularity": 91,
+    "Popularity": 84,
     "ReleaseDate": "2023-02-24",
     "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/505v13epFXodT9fVAJ6h8k",
@@ -2567,7 +2186,7 @@
     "SongID": 177,
     "Position": 86,
     "Title": "Coco Chanel",
-    "Artist": "Eladio Carrion, Bad Bunny",
+    "Artist": "Eladio Carrión & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc8563c0dc75d79e73c2dca0",
     "Album": "3MEN2 KBRN",
     "Duration": "3:28",
@@ -2586,17 +2205,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Eladio Carrion",
-        "SpotifyURL": "https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 488,
@@ -2606,7 +2215,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737cc7b0d6a82846cd8b158f99",
     "Album": "SIXDO",
     "Duration": "2:48",
-    "Popularity": 75,
+    "Popularity": 77,
     "ReleaseDate": "2022-12-02",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0CYTGMBYkwUxrj1MWDLrC5",
@@ -2627,11 +2236,11 @@
     "SongID": 1294376,
     "Position": 88,
     "Title": "Mi Momento Humilde",
-    "Artist": "Luis Vega, Jota Narbaja",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d33cd44a5209ec07ea26836a",
+    "Artist": "Luis Vega & Jota Narbaja",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f674940a282ac3e360a95f0",
     "Album": "Mi Momento Humilde",
-    "Duration": "03:22",
-    "Popularity": 36,
+    "Duration": "3:22",
+    "Popularity": 57,
     "ReleaseDate": "2026-02-10",
     "Genre": "ranchera, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/48Dyra3QzxrQ0yLFVjtCBU",
@@ -2646,17 +2255,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Luis Vega",
-        "SpotifyURL": "https://open.spotify.com/artist/5JMJt80HJWR1e4hMw63Z5t"
-      },
-      {
-        "Artist": "Jota Narbaja",
-        "SpotifyURL": "https://open.spotify.com/artist/3ttX2IijhFJOYwI1NkDtch"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1257681,
@@ -2687,11 +2286,11 @@
     "SongID": 1274829225,
     "Position": 90,
     "Title": "SIEMPRE",
-    "Artist": "Fran Aliss, Corona",
+    "Artist": "Fran Aliss & Corona",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bcbde39f03456ac106a07e47",
     "Album": "SIEMPRE",
     "Duration": "2:46",
-    "Popularity": 33,
+    "Popularity": 49,
     "ReleaseDate": "2026-01-16",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/51K8mSrlrwWeJL7Vl4usFc",
@@ -2706,17 +2305,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Fran Aliss",
-        "SpotifyURL": "https://open.spotify.com/artist/3PlgEHWfJplE2qFIVCls6E"
-      },
-      {
-        "Artist": "Corona",
-        "SpotifyURL": "https://open.spotify.com/artist/61HN3ENIM36CPLXzPTvfxJ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 2796,
@@ -2725,7 +2314,7 @@
     "Artist": "Ozuna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0a875d7f1bfe4ec4aaffa48",
     "Album": "Odisea",
-    "Duration": "03:08",
+    "Duration": "3:08",
     "Popularity": 85,
     "ReleaseDate": "2017-08-25",
     "Genre": "puerto rican pop, reggaeton, trap latino, urbano latino",
@@ -2747,11 +2336,11 @@
     "SongID": 1274813556,
     "Position": 92,
     "Title": "UNA CERVEZA",
-    "Artist": "Fuerza Regida, Manuel Turizo",
+    "Artist": "Fuerza Regida & Manuel Turizo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad57982065339f7dc2058efe",
     "Album": "Pa las Baby's Y Belikeada",
     "Duration": "4:39",
-    "Popularity": 83,
+    "Popularity": 84,
     "ReleaseDate": "2023-10-20",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos, reggaeton, colombian pop, latin, pop urbano",
     "Spotify_URL": "https://open.spotify.com/track/0lbDzTINTToToBpkrnQT2t",
@@ -2766,27 +2355,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      },
-      {
-        "Artist": "Manuel Turizo",
-        "SpotifyURL": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274827106,
     "Position": 93,
     "Title": "LA GRACIOSA",
-    "Artist": "Quevedo, Elvis Crespo",
+    "Artist": "Quevedo & Elvis Crespo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
     "Album": "EL BAIFO",
     "Duration": "4:17",
-    "Popularity": 84,
+    "Popularity": 83,
     "ReleaseDate": "2026-04-24",
     "Genre": "latin trap, reggaeton, merengue, latin dance, salsa, latin",
     "Spotify_URL": "https://open.spotify.com/track/0TJYJrUDKQ1btt4g0Xwklw",
@@ -2801,23 +2380,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Quevedo",
-        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
-      },
-      {
-        "Artist": "Elvis Crespo",
-        "SpotifyURL": "https://open.spotify.com/artist/1c22GXH30ijlOfXhfLz9Df"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274800830,
     "Position": 94,
     "Title": "HARLEY QUINN",
-    "Artist": "Fuerza Regida, Marshmello",
+    "Artist": "Fuerza Regida & Marshmello",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad57982065339f7dc2058efe",
     "Album": "Pa las Baby's Y Belikeada",
     "Duration": "2:23",
@@ -2836,17 +2405,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      },
-      {
-        "Artist": "Marshmello",
-        "SpotifyURL": "https://open.spotify.com/artist/64KEffDW9EtZ1y2vBYgq8T"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848655,
@@ -2856,7 +2415,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3ed3ccddcb1dfdfa9f9345b",
     "Album": "Dime Tú",
     "Duration": "2:19",
-    "Popularity": 52,
+    "Popularity": 69,
     "ReleaseDate": "2026-08-20",
     "Genre": "cumbia",
     "Spotify_URL": "https://open.spotify.com/track/2tE00CWlJrVIRQKJLpFZGf",
@@ -2880,7 +2439,7 @@
     "Artist": "Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390af5246adcaa93acb721c17",
     "Album": "POR SI MAÑANA NO ESTOY",
-    "Duration": "03:27",
+    "Duration": "3:27",
     "Popularity": 84,
     "ReleaseDate": "2026-02-19",
     "Genre": "",
@@ -2902,11 +2461,11 @@
     "SongID": 1274860447,
     "Position": 97,
     "Title": "Macacoa 2000 (from GTAVI: The Album)",
-    "Artist": "Rauw Alejandro, Grand Theft Auto VI",
+    "Artist": "Rauw Alejandro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27344ccd312ed8ef76018e22b8b",
     "Album": "Macacoa 2000 (from GTAVI: The Album)",
     "Duration": "2:53",
-    "Popularity": 79,
+    "Popularity": 80,
     "ReleaseDate": "2026-09-17",
     "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/7GtO6G2Iue3yfIYhx36JZn",
@@ -2921,27 +2480,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Rauw Alejandro",
-        "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-      },
-      {
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274801623,
     "Position": 98,
-    "Title": "SOBERBIO - REMIX",
-    "Artist": "JERÔME, Corona, Mc Tota",
+    "Title": "SOBERBIO (REMIX)",
+    "Artist": "JERÔME, Corona & Mc Tota",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730dcd391bad5182dc081a0ee0",
     "Album": "SOBERBIO (REMIX)",
     "Duration": "3:01",
-    "Popularity": 52,
+    "Popularity": 51,
     "ReleaseDate": "2026-03-13",
     "Genre": "rkt, turreo, guaracha",
     "Spotify_URL": "https://open.spotify.com/track/31YmJA87Y1LS2SFKGbHNzT",
@@ -2957,31 +2506,17 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "JERÔME",
-        "SpotifyURL": "https://open.spotify.com/artist/2MFxzEk0GXxdNpCYdLnRy2"
-      },
-      {
-        "Artist": "Corona",
-        "SpotifyURL": "https://open.spotify.com/artist/61HN3ENIM36CPLXzPTvfxJ"
-      },
-      {
-        "Artist": "Mc Tota",
-        "SpotifyURL": "https://open.spotify.com/artist/3GDW0G0V4tmHof4ujHvnOW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 359,
     "Position": 99,
     "Title": "LA INOCENTE",
-    "Artist": "Mora, Feid",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273851222dc5c5681bd4c3119d3",
+    "Artist": "Mora & Feid",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9a9de396bb621a2822fb278",
     "Album": "MICRODOSIS",
-    "Duration": "03:22",
-    "Popularity": 79,
+    "Duration": "3:22",
+    "Popularity": 80,
     "ReleaseDate": "2022-04-01",
     "Genre": "trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5jt25aFjW2kNoBqaEVaz5W",
@@ -2996,27 +2531,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Mora",
-        "SpotifyURL": "https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S"
-      },
-      {
-        "Artist": "Feid",
-        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 483,
     "Position": 100,
     "Title": "DONDE SE APRENDE A QUERER?",
     "Artist": "Mora",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cc96ed1e38fa517608c2fb0",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736f78adeb660b81a1c286a64f",
     "Album": "ESTRELLA",
-    "Duration": "02:24",
-    "Popularity": 86,
+    "Duration": "2:24",
+    "Popularity": 72,
     "ReleaseDate": "2023-08-28",
     "Genre": "trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0sfk352FO8bJUjWjIsyzSR",
@@ -3037,11 +2562,11 @@
     "SongID": 130,
     "Position": 101,
     "Title": "QLONA",
-    "Artist": "KAROL G, Peso Pluma",
+    "Artist": "KAROL G & Peso Pluma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a8c1bbd60d89887c5016245",
     "Album": "MAÑANA SERÁ BONITO (BICHOTA SEASON)",
     "Duration": "2:52",
-    "Popularity": 81,
+    "Popularity": 73,
     "ReleaseDate": "2023-08-11",
     "Genre": "reggaeton, latin, urbano latino, corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, banda",
     "Spotify_URL": "https://open.spotify.com/track/3XB5uhhlYSnkxpSihkNQwh",
@@ -3056,17 +2581,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "KAROL G",
-        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-      },
-      {
-        "Artist": "Peso Pluma",
-        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 3968,
@@ -3076,7 +2591,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a01abf0f3b93ee5902fef2a7",
     "Album": "Easy Money Baby",
     "Duration": "3:06",
-    "Popularity": 77,
+    "Popularity": 79,
     "ReleaseDate": "2020-01-24",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/43NqTeL8pgBxKHPMiJKUP5",
@@ -3098,13 +2613,13 @@
     "Position": 103,
     "Title": "mi almohada",
     "Artist": "Mika Malky & Fran Aliss",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335990f9ad9c4701d59cd260a",
-    "Album": "mi almohada",
-    "Duration": "2:45",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/23hPqPySIRgWbtTO59gaRy",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -3115,10 +2630,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:23hPqPySIRgWbtTO59gaRy",
-    "SpotifyTrackID": "23hPqPySIRgWbtTO59gaRy",
-    "ISRC": "QMFMF2610974"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274801100,
@@ -3128,7 +2640,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
     "Album": "Kiss All The Time. Disco, Occasionally.",
     "Duration": "4:08",
-    "Popularity": 89,
+    "Popularity": 92,
     "ReleaseDate": "2026-03-06",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
@@ -3171,10 +2683,10 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": 1274813495,
+    "SongID": null,
     "Position": 106,
-    "Title": "Amor a Primera Vista",
-    "Artist": "Los Ángeles Azules, Belinda, Lalo Ebratt, Horacio Palencia",
+    "Title": "Amor a Primera Vista (feat. Horacio Palencia)",
+    "Artist": "Los Ángeles Azules, Belinda & Lalo Ebratt",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e85d996af92e8295e676f6db",
     "Album": "Amor a Primera Vista",
     "Duration": "3:40",
@@ -3188,29 +2700,11 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-3",
-    "SongIDSource": "master_verified_apple_credits",
+    "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Los Ángeles Azules",
-        "SpotifyURL": "https://open.spotify.com/artist/0ZCO8oVkMj897cKgFH7fRW"
-      },
-      {
-        "Artist": "Belinda",
-        "SpotifyURL": "https://open.spotify.com/artist/5LeiVcEnsZcwc133TUhJNW"
-      },
-      {
-        "Artist": "Lalo Ebratt",
-        "SpotifyURL": "https://open.spotify.com/artist/1GAymyGBvB4gQy5Z5LZ1Wj"
-      },
-      {
-        "Artist": "Horacio Palencia",
-        "SpotifyURL": "https://open.spotify.com/artist/7arK8QUX7X61NIkChn9no2"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 501515,
@@ -3219,7 +2713,7 @@
     "Artist": "Feid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273746cdeef8d4a4110f1b5af29",
     "Album": "SORRY 4 THAT MUCH",
-    "Duration": "03:27",
+    "Duration": "3:27",
     "Popularity": 71,
     "ReleaseDate": "2024-06-07",
     "Genre": "reggaeton, urbano latino",
@@ -3245,7 +2739,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308c97ac72c35d8da53bc5728",
     "Album": "Ya no tengo tiempo",
     "Duration": "3:58",
-    "Popularity": 36,
+    "Popularity": 51,
     "ReleaseDate": "2026-05-14",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3iEbNGfx4cHI1ugyWVhqoA",
@@ -3342,11 +2836,11 @@
     "Position": 112,
     "Title": "Si Antes Te Hubiera Conocido",
     "Artist": "KAROL G",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c0294796e2ee5cf87a47b5f",
-    "Album": "Tropicoqueta",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273491678beaffcefac517a699e",
+    "Album": "Si Antes Te Hubiera Conocido",
     "Duration": "3:15",
-    "Popularity": 87,
-    "ReleaseDate": "2025-06-20",
+    "Popularity": 83,
+    "ReleaseDate": "2024-06-21",
     "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/6WatFBLVB0x077xWeoVc2k",
     "SpotifyTrackID": "6WatFBLVB0x077xWeoVc2k",
@@ -3366,10 +2860,10 @@
     "SongID": 20191,
     "Position": 113,
     "Title": "Brickell",
-    "Artist": "Feid, Yandel",
+    "Artist": "Feid & Yandel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d9e4531af31264051a5fbe9",
     "Album": "MANIFESTING 20-05",
-    "Duration": "03:00",
+    "Duration": "3:00",
     "Popularity": 73,
     "ReleaseDate": "2024-04-10",
     "Genre": "colombian pop, pop reggaeton, reggaeton, reggaeton colombiano, trap latino, urbano latino",
@@ -3385,22 +2879,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Feid",
-        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-      },
-      {
-        "Artist": "Yandel",
-        "SpotifyURL": "https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 68791,
     "Position": 114,
-    "Title": "Borro Cassette",
+    "Title": "Borró Cassette",
     "Artist": "Maluma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7b78f86d070f52f45ad125f",
     "Album": "Pretty Boy, Dirty Boy",
@@ -3429,7 +2913,7 @@
     "Artist": "Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390af5246adcaa93acb721c17",
     "Album": "POR SI MAÑANA NO ESTOY",
-    "Duration": "04:11",
+    "Duration": "4:11",
     "Popularity": 81,
     "ReleaseDate": "2026-02-19",
     "Genre": "",
@@ -3450,8 +2934,8 @@
   {
     "SongID": 2033,
     "Position": 116,
-    "Title": "QUE PRETENDES",
-    "Artist": "J Balvin, Bad Bunny",
+    "Title": "QUÉ PRETENDES",
+    "Artist": "J Balvin & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734891d9b25d8919448388f3bb",
     "Album": "OASIS",
     "Duration": "3:42",
@@ -3470,27 +2954,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "J Balvin",
-        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272760,
     "Position": 117,
     "Title": "Niño",
     "Artist": "Milo j",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d56059181de93d90817e8b0b",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731df4a6df45ab77ef61e2e1ff",
     "Album": "La Vida Era Más Corta",
     "Duration": "3:30",
-    "Popularity": 84,
+    "Popularity": 83,
     "ReleaseDate": "2025-09-25",
     "Genre": "argentine trap",
     "Spotify_URL": "https://open.spotify.com/track/4aDbrgm1ZaebS1Bb2dOXac",
@@ -3540,7 +3014,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273754362398bd77e0347dbada3",
     "Album": "LVEU: VIVE LA TUYA...NO LA MIA",
     "Duration": "2:54",
-    "Popularity": 80,
+    "Popularity": 79,
     "ReleaseDate": "2023-09-18",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/7iUtQNMRB8ZkKC4AmEuCJC",
@@ -3561,11 +3035,11 @@
     "SongID": 1274813612,
     "Position": 120,
     "Title": "HOLLYWOOD",
-    "Artist": "Peso Pluma, Estevan Plazola",
+    "Artist": "Peso Pluma & Estevan Plazola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732690127e1d6cd0aa35cc353b",
     "Album": "ÉXODO",
     "Duration": "4:44",
-    "Popularity": 81,
+    "Popularity": 82,
     "ReleaseDate": "2024-06-20",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sad sierreño, banda",
     "Spotify_URL": "https://open.spotify.com/track/5GTBdEjZe7zEDp1N0eCZE4",
@@ -3580,23 +3054,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Peso Pluma",
-        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
-      },
-      {
-        "Artist": "Estevan Plazola",
-        "SpotifyURL": "https://open.spotify.com/artist/4Rh80sXmcG4xDP1r6dTNiQ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861166,
     "Position": 121,
     "Title": "Flash (Minha Mente) 💠",
-    "Artist": "Hugo & Guilherme, Zé Vaqueiro",
+    "Artist": "Hugo & Guilherme & Zé Vaqueiro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374d0b1bff38ab6c67aaa0641",
     "Album": "Flash (Minha Mente) 💠",
     "Duration": "2:37",
@@ -3615,17 +3079,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Hugo & Guilherme",
-        "SpotifyURL": "https://open.spotify.com/artist/1LIuN7ov1IBQDdLsU83ojl"
-      },
-      {
-        "Artist": "Zé Vaqueiro",
-        "SpotifyURL": "https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1295620,
@@ -3634,7 +3088,7 @@
     "Artist": "Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390af5246adcaa93acb721c17",
     "Album": "POR SI MAÑANA NO ESTOY",
-    "Duration": "04:24",
+    "Duration": "4:24",
     "Popularity": 87,
     "ReleaseDate": "2026-02-19",
     "Genre": "",
@@ -3660,7 +3114,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b4070df60fced11f282548d0",
     "Album": "The Last Don",
     "Duration": "3:24",
-    "Popularity": 86,
+    "Popularity": 87,
     "ReleaseDate": "2003-01-01",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/69Ej1xrGjOcHvIMtMKxK0G",
@@ -3681,11 +3135,11 @@
     "SongID": 20329,
     "Position": 124,
     "Title": "ERROR 403",
-    "Artist": "Lu de la Tower, Corona",
+    "Artist": "Lu de la Tower & Corona",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733bd8ceac47a73d00d1a916f8",
     "Album": "ERROR 403",
-    "Duration": "02:29",
-    "Popularity": 53,
+    "Duration": "2:29",
+    "Popularity": 0,
     "ReleaseDate": "2023-11-24",
     "Genre": "pop boliviano",
     "Spotify_URL": "https://open.spotify.com/track/0LWwRQvunwufzUbWARrtX4",
@@ -3700,17 +3154,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lu de la Tower",
-        "SpotifyURL": "https://open.spotify.com/artist/52299B9p02G2fK6Tx0lDVQ"
-      },
-      {
-        "Artist": "Corona",
-        "SpotifyURL": "https://open.spotify.com/artist/61HN3ENIM36CPLXzPTvfxJ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845698,
@@ -3720,7 +3164,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bed3161d2cb88d1f959bd88f",
     "Album": "amoureux",
     "Duration": "2:13",
-    "Popularity": 77,
+    "Popularity": 78,
     "ReleaseDate": "2026-06-17",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/172YRaBrecw8yp15qJhnzd",
@@ -3741,11 +3185,11 @@
     "SongID": 40340,
     "Position": 126,
     "Title": "LADY GAGA",
-    "Artist": "Peso Pluma, Gabito Ballesteros, Junior H",
+    "Artist": "Peso Pluma, Gabito Ballesteros & Junior H",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fb583ed96f8f35cbf2897ba",
     "Album": "GÉNESIS",
-    "Duration": "03:32",
-    "Popularity": 78,
+    "Duration": "3:32",
+    "Popularity": 79,
     "ReleaseDate": "2023-06-29",
     "Genre": "corridos tumbados, sad sierreno",
     "Spotify_URL": "https://open.spotify.com/track/7mXuWTczZNxG5EDcjFEuJR",
@@ -3760,27 +3204,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Peso Pluma",
-        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
-      },
-      {
-        "Artist": "Gabito Ballesteros",
-        "SpotifyURL": "https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf"
-      },
-      {
-        "Artist": "Junior H",
-        "SpotifyURL": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 2658,
     "Position": 127,
     "Title": "LOKERA",
-    "Artist": "Rauw Alejandro, Lyanno, Brray",
+    "Artist": "Rauw Alejandro, Lyanno & Brray",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee607f4ec65e7c54610be8b1",
     "Album": "SATURNO",
     "Duration": "3:17",
@@ -3799,32 +3229,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Rauw Alejandro",
-        "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-      },
-      {
-        "Artist": "Lyanno",
-        "SpotifyURL": "https://open.spotify.com/artist/1Ts9of7VPZElwPQnqnDSfW"
-      },
-      {
-        "Artist": "Brray",
-        "SpotifyURL": "https://open.spotify.com/artist/1GKIlPFdcewHtpDVCQ8zmJ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1228394,
     "Position": 128,
     "Title": "capaz (merengueton)",
-    "Artist": "Alleh, Yorghaki",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736abd0fcf50a20ac09a028c92",
-    "Album": "LA CIUDAD",
-    "Duration": "02:53",
-    "Popularity": 87,
-    "ReleaseDate": "2024-12-24",
+    "Artist": "Alleh & Yorghaki",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e686e94b5140cb98362235a6",
+    "Album": "capaz (merengueton)",
+    "Duration": "2:53",
+    "Popularity": 10,
+    "ReleaseDate": "2024-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QbfCvCAOCrSGNcGjtOjYM",
     "SpotifyTrackID": "3QbfCvCAOCrSGNcGjtOjYM",
@@ -3838,27 +3254,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Alleh",
-        "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
-      },
-      {
-        "Artist": "Yorghaki",
-        "SpotifyURL": "https://open.spotify.com/artist/4eq1q0o9XPyNq9RG3fNDD1"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1284988,
     "Position": 129,
     "Title": "ROSONES",
-    "Artist": "Jorsshh, Fuerza Regida",
+    "Artist": "Jorsshh & Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733ad59c0dc625065abeef8bed",
     "Album": "ROSONES",
-    "Duration": "02:58",
-    "Popularity": 73,
+    "Duration": "2:58",
+    "Popularity": 72,
     "ReleaseDate": "2024-11-15",
     "Genre": "corrido, corridos tumbados, corridos bélicos",
     "Spotify_URL": "https://open.spotify.com/track/6x59lSlNU7TvsJZy7134uC",
@@ -3873,27 +3279,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Jorsshh",
-        "SpotifyURL": "https://open.spotify.com/artist/3HJq88k0us5XSJ4tD3J8RG"
-      },
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 4540,
     "Position": 130,
-    "Title": "Dile Que Tu Me Quieres",
+    "Title": "Dile Que Tú Me Quieres",
     "Artist": "Ozuna",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0a875d7f1bfe4ec4aaffa48",
     "Album": "Odisea",
-    "Duration": "03:46",
-    "Popularity": 87,
+    "Duration": "3:46",
+    "Popularity": 85,
     "ReleaseDate": "2017-08-25",
     "Genre": "puerto rican pop, reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5u5MvmVtitax9R1Mxh3reC",
@@ -3904,8 +3300,8 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+23",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -3918,7 +3314,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273734b36a0655aae40d78d70f4",
     "Album": "Energía",
     "Duration": "3:29",
-    "Popularity": 73,
+    "Popularity": 75,
     "ReleaseDate": "2016-06-24",
     "Genre": "reggaeton, latin",
     "Spotify_URL": "https://open.spotify.com/track/5kdTuoKeqdnblCop75wMuX",
@@ -3943,7 +3339,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7e1e401bfc22ce7839fa800",
     "Album": "Donde Hubo Fuego Cenizas Quedan",
     "Duration": "3:28",
-    "Popularity": 78,
+    "Popularity": 79,
     "ReleaseDate": "2026-08-14",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2ffXkUDtPJ29jZulZjPqqJ",
@@ -3967,7 +3363,7 @@
     "Artist": "Maluma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343d4c3906c628a39dcb790ca",
     "Album": "Cosas Pendientes",
-    "Duration": "03:04",
+    "Duration": "3:04",
     "Popularity": 73,
     "ReleaseDate": "2024-11-21",
     "Genre": "reggaeton, latin, urbano latino",
@@ -3990,11 +3386,11 @@
     "Position": 134,
     "Title": "Felices los 4",
     "Artist": "Maluma",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fa9c0acaf11becc12d22300",
-    "Album": "F.A.M.E.",
-    "Duration": "03:50",
-    "Popularity": 81,
-    "ReleaseDate": "2018-05-18",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9732b592276542ecafa6c6d",
+    "Album": "Felices los 4",
+    "Duration": "3:49",
+    "Popularity": 3,
+    "ReleaseDate": "2017-04-21",
     "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0qYTZCo5Bwh1nsUFGZP3zn",
     "SpotifyTrackID": "0qYTZCo5Bwh1nsUFGZP3zn",
@@ -4014,11 +3410,11 @@
     "SongID": 1272736,
     "Position": 135,
     "Title": "AURORA",
-    "Artist": "Mora, De La Rose",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733c4cddfe8890b8a9d4788fa3",
+    "Artist": "Mora & De La Rose",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cbf1f88953e2f87db81f9bd",
     "Album": "LO MISMO DE SIEMPRE",
-    "Duration": "03:12",
-    "Popularity": 74,
+    "Duration": "3:12",
+    "Popularity": 75,
     "ReleaseDate": "2025-05-18",
     "Genre": "urbano latino, trap latino, reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/18m5dJOPB2geFwOymXNaWg",
@@ -4033,17 +3429,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Mora",
-        "SpotifyURL": "https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S"
-      },
-      {
-        "Artist": "De La Rose",
-        "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 501542,
@@ -4052,8 +3438,8 @@
     "Artist": "Luis Vega",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aa10b12778d002829c50d1d9",
     "Album": "La Foto",
-    "Duration": "03:13",
-    "Popularity": 56,
+    "Duration": "3:13",
+    "Popularity": 53,
     "ReleaseDate": "2024-08-07",
     "Genre": "pop boliviano",
     "Spotify_URL": "https://open.spotify.com/track/1BSijYfeMpjKCzfROYNKh7",
@@ -4073,8 +3459,8 @@
   {
     "SongID": 1252424,
     "Position": 137,
-    "Title": "YOGURCITO REMIX (feat. Kris R., ROA)",
-    "Artist": "Blessd, Anuel AA, Yan Block, Luar La L, Kris R., ROA",
+    "Title": "YOGURCITO REMIX (feat. ROA, Yan Block)",
+    "Artist": "Blessd, Anuel AA, Kris R. & Luar La L",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c0a3b32051a3ca160de361a",
     "Album": "YOGURCITO REMIX (feat. Kris R., ROA)",
     "Duration": "6:15",
@@ -4094,46 +3480,20 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Blessd",
-        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX"
-      },
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Yan Block",
-        "SpotifyURL": "https://open.spotify.com/artist/6TKygPpVT29oGUogu4J9Ec"
-      },
-      {
-        "Artist": "Luar La L",
-        "SpotifyURL": "https://open.spotify.com/artist/4axKuDPr6WKcDCyh8vueTY"
-      },
-      {
-        "Artist": "Kris R.",
-        "SpotifyURL": "https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK"
-      },
-      {
-        "Artist": "ROA",
-        "SpotifyURL": "https://open.spotify.com/artist/4cYbf45YbZptNISnhay0xH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 138,
     "Title": "X",
     "Artist": "JHAYCO",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730fe676a1c4dec35eb9b84dca",
-    "Album": "Grand Theft Auto VI: The Album",
-    "Duration": "3:11",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/2jxAeWwgNBd4XgYPn1POoX",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -4144,16 +3504,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:2jxAeWwgNBd4XgYPn1POoX",
-    "SpotifyTrackID": "2jxAeWwgNBd4XgYPn1POoX",
-    "ISRC": "USAT22606569",
-    "ArtistLinks": [
-      {
-        "Artist": "JHAYCO",
-        "SpotifyURL": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274801632,
@@ -4162,8 +3513,8 @@
     "Artist": "JHAYCO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ed133ea8f343f0f451346a44",
     "Album": "Le Clique: Vida Rockstar (X)",
-    "Duration": "03:15",
-    "Popularity": 59,
+    "Duration": "3:15",
+    "Popularity": 60,
     "ReleaseDate": "2024-09-06",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0is6uOl136Cp8l6UJyfES2",
@@ -4184,7 +3535,7 @@
     "SongID": 501508,
     "Position": 140,
     "Title": "Según Quién",
-    "Artist": "Maluma, Carín León",
+    "Artist": "Maluma & Carin leon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733922dfdc676790220e0a7750",
     "Album": "Don Juan",
     "Duration": "2:22",
@@ -4203,26 +3554,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Maluma",
-        "SpotifyURL": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
-      },
-      {
-        "Artist": "Carín León",
-        "SpotifyURL": "https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274799078,
     "Position": 141,
-    "Title": "Me Acostumbre (feat. Bad Bunny)",
-    "Artist": "Arcángel, Bad Bunny",
+    "Title": "Me Acostumbré (feat. Bad Bunny)",
+    "Artist": "Arcángel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e4593a7e8147f25147480a51",
     "Album": "Me Acostumbre (feat. Bad Bunny)",
-    "Duration": "04:23",
+    "Duration": "4:23",
     "Popularity": 73,
     "ReleaseDate": "2017-04-11",
     "Genre": "reggaeton, trap latino, urbano latino",
@@ -4238,26 +3579,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Arcángel",
-        "SpotifyURL": "https://open.spotify.com/artist/4SsVbpTthjScTS7U2hmr1X"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1284714,
     "Position": 142,
     "Title": "Amor de Vago",
-    "Artist": "La T y La M, Malandro",
+    "Artist": "La T y la M & Malandro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a9f7ec9090bd99e451b6644",
     "Album": "Amor de Vago",
-    "Duration": "03:08",
+    "Duration": "3:08",
     "Popularity": 74,
     "ReleaseDate": "2024-08-23",
     "Genre": "cumbia, cuarteto, rkt, turreo",
@@ -4273,17 +3604,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "La T y La M",
-        "SpotifyURL": "https://open.spotify.com/artist/1FxPMQ9A0882eNDx3ZkD6B"
-      },
-      {
-        "Artist": "Malandro",
-        "SpotifyURL": "https://open.spotify.com/artist/6Gsh7oJoJ5EQUuQk0EhfWL"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1295566,
@@ -4292,7 +3613,7 @@
     "Artist": "Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390af5246adcaa93acb721c17",
     "Album": "POR SI MAÑANA NO ESTOY",
-    "Duration": "03:19",
+    "Duration": "3:19",
     "Popularity": 81,
     "ReleaseDate": "2026-02-19",
     "Genre": "",
@@ -4342,8 +3663,8 @@
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273380ad81a5e81851b0a67e247",
     "Album": "Mentira La Verdad",
-    "Duration": "03:48",
-    "Popularity": 68,
+    "Duration": "3:48",
+    "Popularity": 71,
     "ReleaseDate": "2016-09-16",
     "Genre": "argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/23FJGRug9hlYUIBnrmkIBX",
@@ -4390,10 +3711,10 @@
     "Position": 147,
     "Title": "Fuga",
     "Artist": "Jay Wheeler",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734fa47b47054f07cd5f849bac",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c132fb4ba462a3859c4f2ff3",
     "Album": "La Voz Favorita",
     "Duration": "3:01",
-    "Popularity": 83,
+    "Popularity": 82,
     "ReleaseDate": "2026-05-28",
     "Genre": "reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/1nsSptqJG7xzP6vDgeoJ41",
@@ -4414,11 +3735,11 @@
     "SongID": 2644,
     "Position": 148,
     "Title": "Lo Siento BB:/",
-    "Artist": "Tainy, Bad Bunny, Julieta Venegas",
+    "Artist": "Tainy, Bad Bunny & Julieta Venegas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f885fb64a381318a1c9c14e4",
     "Album": "DATA",
     "Duration": "3:26",
-    "Popularity": 79,
+    "Popularity": 80,
     "ReleaseDate": "2023-06-29",
     "Genre": "reggaeton, trap latino, latin, urbano latino, latin pop, latin rock",
     "Spotify_URL": "https://open.spotify.com/track/04x1x0L8BYyIv1XlcJxWfi",
@@ -4433,21 +3754,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Tainy",
-        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      },
-      {
-        "Artist": "Julieta Venegas",
-        "SpotifyURL": "https://open.spotify.com/artist/2QWIScpFDNxmS6ZEMIUvgm"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 501517,
@@ -4457,7 +3764,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347e9618ef7411438f9c9478b",
     "Album": "INCÓMODO",
     "Duration": "2:25",
-    "Popularity": 79,
+    "Popularity": 80,
     "ReleaseDate": "2024-08-22",
     "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, música mexicana",
     "Spotify_URL": "https://open.spotify.com/track/6X6m4xmdFcz31p1h7Qg68c",
@@ -4477,15 +3784,16 @@
   {
     "SongID": 1081,
     "Position": 150,
-    "Title": "Amanece",
-    "Artist": "Anuel AA, Haze",
+    "Title": "Amanece (feat. Haze)",
+    "Artist": "Anuel AA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Amanece",
+    "Duration": "3:10",
+    "Popularity": 87,
+    "ReleaseDate": "2018-12-14",
+    "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1LiN0Z98FkR1t0m8KmLcAH",
+    "SpotifyTrackID": "1LiN0Z98FkR1t0m8KmLcAH",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -4496,29 +3804,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1LiN0Z98FkR1t0m8KmLcAH",
-    "SpotifyTrackID": "1LiN0Z98FkR1t0m8KmLcAH",
     "ISRC": "USDXS1806044",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Haze",
-        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
-      }
-    ]
+    "CoverSourceURL": "https://open.spotify.com/track/1LiN0Z98FkR1t0m8KmLcAH",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1228432,
     "Position": 151,
     "Title": "no tiene sentido",
     "Artist": "Beéle",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a346fc13b57ac8af62b59c0a",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732feb67a486bcf117e7fb15b0",
     "Album": "BORONDO",
-    "Duration": "02:38",
+    "Duration": "2:38",
     "Popularity": 84,
     "ReleaseDate": "2025-05-15",
     "Genre": "latin afrobeats, pop urbano, reggaeton",
@@ -4539,8 +3836,8 @@
   {
     "SongID": 1295733,
     "Position": 152,
-    "Title": "La Plena - W Sound 05",
-    "Artist": "W Sound, Beéle, Ovy On The Drums",
+    "Title": "La Plena (W Sound 05)",
+    "Artist": "W Sound, Beéle & Ovy On the Drums",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0353d023daf5ebda0eb003b",
     "Album": "La Plena (W Sound 05)",
     "Duration": "2:30",
@@ -4559,21 +3856,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "W Sound",
-        "SpotifyURL": "https://open.spotify.com/artist/5uwa6tAMMfNbBFIHiI6NV4"
-      },
-      {
-        "Artist": "Beéle",
-        "SpotifyURL": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
-      },
-      {
-        "Artist": "Ovy On The Drums",
-        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274834339,
@@ -4583,7 +3866,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bdd10e515789865d5fcbb15f",
     "Album": "DesOrden",
     "Duration": "2:36",
-    "Popularity": 75,
+    "Popularity": 76,
     "ReleaseDate": "2026-05-07",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2Fd7PA5quhm73Aw7H3FwwN",
@@ -4603,12 +3886,12 @@
   {
     "SongID": 722600,
     "Position": 154,
-    "Title": "mi refe",
-    "Artist": "Beéle, Ovy On The Drums",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a75477f9677120e20457cbe",
+    "Title": "Mi Refe",
+    "Artist": "Beéle & Ovy On the Drums",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fadf4f897c40ac7a63c6b458",
     "Album": "mi refe",
-    "Duration": "02:39",
-    "Popularity": 83,
+    "Duration": "2:39",
+    "Popularity": 75,
     "ReleaseDate": "2024-12-05",
     "Genre": "pop urbano, reggaeton, latin afrobeat",
     "Spotify_URL": "https://open.spotify.com/track/7ricDBUakN3N0YkkKE8Obu",
@@ -4623,28 +3906,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Beéle",
-        "SpotifyURL": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
-      },
-      {
-        "Artist": "Ovy On The Drums",
-        "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 124333,
     "Position": 155,
-    "Title": "Amiga mía",
+    "Title": "Amiga Mía",
     "Artist": "Alejandro Sanz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730eb3e415c8a372c1441e1d32",
     "Album": "MTV Unplugged",
     "Duration": "5:04",
-    "Popularity": 60,
-    "ReleaseDate": "2001-11-19",
+    "Popularity": 63,
+    "ReleaseDate": "2001",
     "Genre": "latin pop",
     "Spotify_URL": "https://open.spotify.com/track/5Vf0C2h6SgNO2WbWm6TNNh",
     "SpotifyTrackID": "5Vf0C2h6SgNO2WbWm6TNNh",
@@ -4663,13 +3936,13 @@
   {
     "SongID": 57,
     "Position": 156,
-    "Title": "SABOR FRESA",
+    "Title": "Sabor Fresa",
     "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cfe3eb72c48b93971e53efd9",
-    "Album": "SABOR FRESA",
-    "Duration": "02:36",
-    "Popularity": 76,
-    "ReleaseDate": "2023-06-22",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad57982065339f7dc2058efe",
+    "Album": "Pa las Baby's Y Belikeada",
+    "Duration": "2:36",
+    "Popularity": 75,
+    "ReleaseDate": "2023-10-20",
     "Genre": "corrido, corridos tumbados, sad sierreno, sierreno",
     "Spotify_URL": "https://open.spotify.com/track/3kx21xR6IboC9HVdajgBoc",
     "SpotifyTrackID": "3kx21xR6IboC9HVdajgBoc",
@@ -4689,12 +3962,12 @@
     "SongID": 3502,
     "Position": 157,
     "Title": "Adicto",
-    "Artist": "Tainy, Anuel AA, Ozuna",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27354e5aec17a447066f52874fb",
-    "Album": "Adicto (with Anuel AA & Ozuna)",
-    "Duration": "04:30",
-    "Popularity": 77,
-    "ReleaseDate": "2019-08-22",
+    "Artist": "Tainy, Anuel AA & Ozuna",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733530ed01a7c567c609859042",
+    "Album": "Está Pegada",
+    "Duration": "4:30",
+    "Popularity": 6,
+    "ReleaseDate": "2023-05-19",
     "Genre": "pop reggaeton, reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1ECsGTAZ9SiHIx4CnGCUbD",
     "SpotifyTrackID": "1ECsGTAZ9SiHIx4CnGCUbD",
@@ -4708,21 +3981,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Tainy",
-        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-      },
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Ozuna",
-        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 450,
@@ -4732,7 +3991,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
     "Album": "Un Verano Sin Ti",
     "Duration": "4:05",
-    "Popularity": 84,
+    "Popularity": 85,
     "ReleaseDate": "2022-05-06",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/6Xom58OOXk2SoU711L2IXO",
@@ -4754,9 +4013,9 @@
     "Position": 159,
     "Title": "Hawái",
     "Artist": "Maluma",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387d15f78ec75621d40028baf",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273079fb6c5ba37dc11d66ce1e2",
     "Album": "PAPI JUANCHO",
-    "Duration": "03:19",
+    "Duration": "3:19",
     "Popularity": 83,
     "ReleaseDate": "2020-08-21",
     "Genre": "latin pop, reggaeton, reggaeton colombiano, trap latino, urbano latino",
@@ -4777,12 +4036,12 @@
   {
     "SongID": 1274806005,
     "Position": 160,
-    "Title": "No Es Mi Culpa - Remix",
-    "Artist": "Jessi Uribe, Anderson Raura",
+    "Title": "No Es Mi Culpa (Remix)",
+    "Artist": "Jessi Uribe & Anderson Raura",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739185b1307b56aedbaf126fad",
     "Album": "No Es Mi Culpa (Remix)",
     "Duration": "2:26",
-    "Popularity": 65,
+    "Popularity": 66,
     "ReleaseDate": "2026-02-13",
     "Genre": "musica popular colombiana, ranchera, vallenato, banda",
     "Spotify_URL": "https://open.spotify.com/track/60iSYaCH7YByeOonVbu77s",
@@ -4798,17 +4057,7 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Jessi Uribe",
-        "SpotifyURL": "https://open.spotify.com/artist/3SN7I8KV2qBwTCZ4aNDcbS"
-      },
-      {
-        "Artist": "Anderson Raura",
-        "SpotifyURL": "https://open.spotify.com/artist/2UFwqLoVXvOoTCxdlVbucA"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272718,
@@ -4840,13 +4089,13 @@
     "Position": 162,
     "Title": "Cuchillos Guantanamera",
     "Artist": "Airbag",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273536521e97eaf8309fe37ed34",
-    "Album": "Al Parecer Todo Ha Sido una Trampa",
-    "Duration": "4:12",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/1O1Ecizt4OlafR3o20MXmR",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -4857,16 +4106,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:1O1Ecizt4OlafR3o20MXmR",
-    "SpotifyTrackID": "1O1Ecizt4OlafR3o20MXmR",
-    "ISRC": "ARF472100140",
-    "ArtistLinks": [
-      {
-        "Artist": "Airbag",
-        "SpotifyURL": "https://open.spotify.com/artist/1wKDGglKV4FsFS85r2Dmpr"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 27544,
@@ -4875,8 +4115,8 @@
     "Artist": "Luis Vega",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733c4b7a0ebe86f727113a6f99",
     "Album": "Bailando Conmigo",
-    "Duration": "03:13",
-    "Popularity": 56,
+    "Duration": "3:13",
+    "Popularity": 0,
     "ReleaseDate": "2023-02-10",
     "Genre": "pop boliviano",
     "Spotify_URL": "https://open.spotify.com/track/50oP4ToVfNdIQTDHr4dTyC",
@@ -4901,7 +4141,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733922dfdc676790220e0a7750",
     "Album": "Don Juan",
     "Duration": "3:21",
-    "Popularity": 76,
+    "Popularity": 77,
     "ReleaseDate": "2023-08-25",
     "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/387Dc03iCK2iZ6PBHU1Vb5",
@@ -4921,12 +4161,12 @@
   {
     "SongID": 32,
     "Position": 165,
-    "Title": "CLASSY 101",
-    "Artist": "Feid, Young Miko",
+    "Title": "Classy 101",
+    "Artist": "Feid & Young Miko",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329ebee2b5fb008871fcd201a",
     "Album": "CLASSY 101",
     "Duration": "3:15",
-    "Popularity": 78,
+    "Popularity": 71,
     "ReleaseDate": "2023-03-31",
     "Genre": "reggaeton, urbano latino, trap latino",
     "Spotify_URL": "https://open.spotify.com/track/6XSqqQIy7Lm7SnwxS4NrGx",
@@ -4941,17 +4181,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Feid",
-        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-      },
-      {
-        "Artist": "Young Miko",
-        "SpotifyURL": "https://open.spotify.com/artist/3qsKSpcV3ncke3hw52JSMB"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274803991,
@@ -4961,7 +4191,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27364af2adece87342488709498",
     "Album": "Buenos Términos",
     "Duration": "2:30",
-    "Popularity": 60,
+    "Popularity": 59,
     "ReleaseDate": "2025-07-31",
     "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/0cpMZWmQnyjkoh9BrNgTMb",
@@ -4983,10 +4213,10 @@
     "Position": 167,
     "Title": "El Perdedor",
     "Artist": "Maluma",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733c3acd23605ccd1a9fd038bd",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7b78f86d070f52f45ad125f",
     "Album": "Pretty Boy, Dirty Boy",
-    "Duration": "03:26",
-    "Popularity": 83,
+    "Duration": "3:27",
+    "Popularity": 84,
     "ReleaseDate": "2015-10-30",
     "Genre": "reggaeton, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/1iEwyiSLAunPR6uouANE0O",
@@ -5011,7 +4241,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad57982065339f7dc2058efe",
     "Album": "Pa las Baby's Y Belikeada",
     "Duration": "3:24",
-    "Popularity": 80,
+    "Popularity": 81,
     "ReleaseDate": "2023-10-20",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/4zfQER4owi8q6NL8Gg63Ya",
@@ -5035,8 +4265,8 @@
     "Artist": "Daddy Yankee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d55d06f510870ea67dccbb2e",
     "Album": "Mundial (Deluxe Version)",
-    "Duration": "03:22",
-    "Popularity": 77,
+    "Duration": "3:22",
+    "Popularity": 4,
     "ReleaseDate": "2010-04-27",
     "Genre": "latin hip hop, reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/33a2zTGZocgU9XVDDILHM3",
@@ -5058,9 +4288,9 @@
     "Position": 170,
     "Title": "top diesel",
     "Artist": "Beéle",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a346fc13b57ac8af62b59c0a",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732feb67a486bcf117e7fb15b0",
     "Album": "BORONDO",
-    "Duration": "03:09",
+    "Duration": "3:09",
     "Popularity": 79,
     "ReleaseDate": "2025-05-15",
     "Genre": "latin afrobeats, pop urbano, reggaeton",
@@ -5082,12 +4312,12 @@
     "SongID": 14,
     "Position": 171,
     "Title": "PERRO NEGRO",
-    "Artist": "Bad Bunny, Feid",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273017d5e26552345c4b1575b6c",
-    "Album": "a Gift & a Curse",
-    "Duration": "02:05",
+    "Artist": "Bad Bunny & Feid",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d",
+    "Album": "nadie sabe lo que va a pasar mañana",
+    "Duration": "2:42",
     "Popularity": 82,
-    "ReleaseDate": "2023-06-16",
+    "ReleaseDate": "2023-10-13",
     "Genre": "atl hip hop, melodic rap, rap, trap",
     "Spotify_URL": "https://open.spotify.com/track/7iQXYTyuG13aoeHxGG28Nh",
     "SpotifyTrackID": "7iQXYTyuG13aoeHxGG28Nh",
@@ -5101,23 +4331,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      },
-      {
-        "Artist": "Feid",
-        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848838,
     "Position": 172,
     "Title": "Hecho para ti",
-    "Artist": "LATIN MAFIA, Omar Apollo",
+    "Artist": "LATIN MAFIA & Omar Apollo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739715b7aafea2cbe934f63499",
     "Album": "Hecho para ti",
     "Duration": "2:32",
@@ -5136,26 +4356,16 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "LATIN MAFIA",
-        "SpotifyURL": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF"
-      },
-      {
-        "Artist": "Omar Apollo",
-        "SpotifyURL": "https://open.spotify.com/artist/5FxD8fkQZ6KcsSYupDVoSO"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1453,
     "Position": 173,
     "Title": "MEMORIAS",
-    "Artist": "Mora, JHAYCO",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273851222dc5c5681bd4c3119d3",
+    "Artist": "Mora & JHAYCO",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9a9de396bb621a2822fb278",
     "Album": "MICRODOSIS",
-    "Duration": "03:48",
+    "Duration": "3:48",
     "Popularity": 75,
     "ReleaseDate": "2022-04-01",
     "Genre": "trap latino, urbano latino",
@@ -5171,27 +4381,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Mora",
-        "SpotifyURL": "https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S"
-      },
-      {
-        "Artist": "JHAYCO",
-        "SpotifyURL": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274803993,
     "Position": 174,
     "Title": "Pensándote",
-    "Artist": "Rauw Alejandro, Tainy",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbb38f3a3a5b0799aa6988f1",
+    "Artist": "Rauw Alejandro & Tainy",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a21eb86816b82419c247a04a",
     "Album": "Afrodisíaco",
     "Duration": "3:36",
-    "Popularity": 74,
+    "Popularity": 72,
     "ReleaseDate": "2020-11-13",
     "Genre": "reggaeton, urbano latino, trap latino, latin",
     "Spotify_URL": "https://open.spotify.com/track/2wnhst8yHA4gKuojAgZedh",
@@ -5206,30 +4406,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Rauw Alejandro",
-        "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-      },
-      {
-        "Artist": "Tainy",
-        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 175,
     "Title": "Sexy Magic",
     "Artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Etienne de Crécy & Fred again..",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bce0a2bb13f9e12f805aa8a5",
-    "Album": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-    "Duration": "3:15",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/3iv9nZTuqDNodAwT7XRh7d",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Bolivia",
     "CountryCode": "bo",
@@ -5240,20 +4430,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:3iv9nZTuqDNodAwT7XRh7d",
-    "SpotifyTrackID": "3iv9nZTuqDNodAwT7XRh7d",
-    "ISRC": "USAT22606565"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274800829,
     "Position": 176,
     "Title": "INMORTAL",
-    "Artist": "Fuerza Regida, Chuyin",
+    "Artist": "Fuerza Regida & Chuyin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad57982065339f7dc2058efe",
     "Album": "Pa las Baby's Y Belikeada",
     "Duration": "2:17",
-    "Popularity": 79,
+    "Popularity": 80,
     "ReleaseDate": "2023-10-20",
     "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
     "Spotify_URL": "https://open.spotify.com/track/3BssiKHkHy0zXZCj1T8TcJ",
@@ -5268,28 +4455,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      },
-      {
-        "Artist": "Chuyin",
-        "SpotifyURL": "https://open.spotify.com/artist/5c8ZR64evQ00Spl73s76fo"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1276355,
     "Position": 177,
     "Title": "Puñaladas",
     "Artist": "Lauta, Amigo de Artistas & Tote",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de0489bb178b9c1eebf1b4a1",
-    "Album": "Puñaladas",
-    "Duration": "02:19",
-    "Popularity": 74,
-    "ReleaseDate": "2025-11-20",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1283cea706d6345e62aa3ff",
+    "Album": "Inhlanhla Izanebhadi",
+    "Duration": "3:43",
+    "Popularity": 0,
+    "ReleaseDate": "2025-11-21",
     "Genre": "maskandi, traditional music",
     "Spotify_URL": "https://open.spotify.com/track/0eMZ02Yropyb1k5aqMrUZQ",
     "SpotifyTrackID": "0eMZ02Yropyb1k5aqMrUZQ",
@@ -5338,7 +4515,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a01abf0f3b93ee5902fef2a7",
     "Album": "Easy Money Baby",
     "Duration": "3:34",
-    "Popularity": 73,
+    "Popularity": 74,
     "ReleaseDate": "2020-01-24",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/3JHpk0DOTOzyh0777JFAky",
@@ -5359,11 +4536,11 @@
     "SongID": 1274827097,
     "Position": 180,
     "Title": "AL GOLPITO",
-    "Artist": "Quevedo, Nueva Línea",
+    "Artist": "Quevedo & Nueva Línea",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
     "Album": "EL BAIFO",
     "Duration": "3:27",
-    "Popularity": 83,
+    "Popularity": 82,
     "ReleaseDate": "2026-04-24",
     "Genre": "latin trap, reggaeton",
     "Spotify_URL": "https://open.spotify.com/track/6LD1tYOKReFqZh5ZdCdxIz",
@@ -5378,17 +4555,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Quevedo",
-        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
-      },
-      {
-        "Artist": "Nueva Línea",
-        "SpotifyURL": "https://open.spotify.com/artist/0znHeiocrsC2Bj33L7FBzM"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 117042,
@@ -5444,12 +4611,12 @@
     "SongID": 531611,
     "Position": 183,
     "Title": "SERIO CON ESE Q",
-    "Artist": "Omar Courtz, Anuel AA",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735410ccb23b19fd3606f47d09",
-    "Album": "SERIO CON ESE Q",
-    "Duration": "04:07",
+    "Artist": "Omar Courtz & Anuel AA",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273996764071dbd5240eefb2422",
+    "Album": "PRIMERA MUSA",
+    "Duration": "4:07",
     "Popularity": 74,
-    "ReleaseDate": "2024-07-25",
+    "ReleaseDate": "2024-09-20",
     "Genre": "trap boricua, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5KJUqkXzzwEkoTuIL4EYEI",
     "SpotifyTrackID": "5KJUqkXzzwEkoTuIL4EYEI",
@@ -5463,28 +4630,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Omar Courtz",
-        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
-      },
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 999486,
     "Position": 184,
     "Title": "Amor",
     "Artist": "Emmanuel Cortes",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737650590fc96e209adb610afa",
-    "Album": "Amor Y Luna",
-    "Duration": "02:22",
-    "Popularity": 89,
-    "ReleaseDate": "2024-04-16",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302f41f10ba56cc9009cbe5f1",
+    "Album": "Memorias <3",
+    "Duration": "3:22",
+    "Popularity": 5,
+    "ReleaseDate": "2023-07-28",
     "Genre": "música mexicana, cumbia norteña",
     "Spotify_URL": "https://open.spotify.com/track/0hkoQgoqic1qQtxPOudmrx",
     "SpotifyTrackID": "0hkoQgoqic1qQtxPOudmrx",
@@ -5533,7 +4690,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738962a4b9f4e3e1e8ede55d02",
     "Album": "Te Imagino",
     "Duration": "4:11",
-    "Popularity": 64,
+    "Popularity": 85,
     "ReleaseDate": "2026-10-21",
     "Genre": "reggaeton, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
@@ -5553,8 +4710,8 @@
   {
     "SongID": 1110,
     "Position": 187,
-    "Title": "No Me Conoce - Remix",
-    "Artist": "JHAYCO, J Balvin, Bad Bunny",
+    "Title": "No Me Conoce (Remix)",
+    "Artist": "JHAYCO, J Balvin & Bad Bunny",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273614b5974ec6e23185462700b",
     "Album": "Famouz",
     "Duration": "5:09",
@@ -5574,30 +4731,16 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "JHAYCO",
-        "SpotifyURL": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
-      },
-      {
-        "Artist": "J Balvin",
-        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-      },
-      {
-        "Artist": "Bad Bunny",
-        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274803119,
     "Position": 188,
     "Title": "REINA",
-    "Artist": "Mora, SAIKO",
+    "Artist": "Mora & SAIKO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736f78adeb660b81a1c286a64f",
     "Album": "ESTRELLA",
-    "Duration": "03:31",
+    "Duration": "3:31",
     "Popularity": 69,
     "ReleaseDate": "2023-08-28",
     "Genre": "trap latino, urbano latino, reggaeton",
@@ -5613,27 +4756,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Mora",
-        "SpotifyURL": "https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S"
-      },
-      {
-        "Artist": "SAIKO",
-        "SpotifyURL": "https://open.spotify.com/artist/2O8vbr4RYPpk6MRA4fio7u"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 245599,
     "Position": 189,
-    "Title": "Solo aquí",
+    "Title": "Solo Aqui",
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f125b5c23f45fe97734ce93",
     "Album": "Airbag",
     "Duration": "3:54",
-    "Popularity": 68,
+    "Popularity": 67,
     "ReleaseDate": "2004",
     "Genre": "argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/0OcYoSGA1CFGZcCuPLyfhj",
@@ -5654,7 +4787,7 @@
     "SongID": 198095,
     "Position": 190,
     "Title": "TQG",
-    "Artist": "KAROL G, Shakira",
+    "Artist": "KAROL G & Shakira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382de1ca074ae63cb18fce335",
     "Album": "MAÑANA SERÁ BONITO",
     "Duration": "3:17",
@@ -5673,17 +4806,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
         "Artist": "KAROL G",
+        "ArtistID": 376,
         "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
       },
       {
         "Artist": "Shakira",
+        "ArtistID": 92472,
         "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
       }
-    ]
+    ],
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 530541,
@@ -5692,8 +4827,8 @@
     "Artist": "Omar Courtz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273996764071dbd5240eefb2422",
     "Album": "PRIMERA MUSA",
-    "Duration": "02:35",
-    "Popularity": 60,
+    "Duration": "2:35",
+    "Popularity": 74,
     "ReleaseDate": "2024-09-20",
     "Genre": "trap boricua, trap latino, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/7E5qtyFBvbyfNbHOTR42rs",
@@ -5717,8 +4852,8 @@
     "Artist": "Airbag",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273529375eb62089100a9620ba8",
     "Album": "Verte De Cerca",
-    "Duration": "03:03",
-    "Popularity": 46,
+    "Duration": "3:03",
+    "Popularity": 67,
     "ReleaseDate": "2024-12-12",
     "Genre": "argentine rock",
     "Spotify_URL": "https://open.spotify.com/track/1lBtesQvkn4IC5RSl8oTaE",
@@ -5739,7 +4874,7 @@
     "SongID": 1269536,
     "Position": 193,
     "Title": "Mi Gente",
-    "Artist": "J Balvin, Willy William",
+    "Artist": "J Balvin & Willy William",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dda2b86297d3bfb519f8b785",
     "Album": "Vibras",
     "Duration": "3:05",
@@ -5758,27 +4893,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "J Balvin",
-        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-      },
-      {
-        "Artist": "Willy William",
-        "SpotifyURL": "https://open.spotify.com/artist/4RSyJzf7ef6Iu2rnLdabNq"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274801634,
     "Position": 194,
     "Title": "Passoa",
-    "Artist": "JHAYCO, Kapo",
+    "Artist": "JHAYCO & Kapo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6336772f71447521b2f2b7d",
     "Album": "Passoa",
     "Duration": "5:09",
-    "Popularity": 67,
+    "Popularity": 58,
     "ReleaseDate": "2024-08-09",
     "Genre": "reggaeton, trap latino, urbano latino, latin afrobeats",
     "Spotify_URL": "https://open.spotify.com/track/1NKUaH2zobKBC8LIcUH0p0",
@@ -5793,17 +4918,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "JHAYCO",
-        "SpotifyURL": "https://open.spotify.com/artist/6nVcHLIgY5pE2YCl8ubca1"
-      },
-      {
-        "Artist": "Kapo",
-        "SpotifyURL": "https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 2896,
@@ -5812,7 +4927,7 @@
     "Artist": "Arcángel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273294ea58a8ac4ae598c46d0b0",
     "Album": "El Fenomeno",
-    "Duration": "03:34",
+    "Duration": "3:34",
     "Popularity": 83,
     "ReleaseDate": "2008-12-08",
     "Genre": "latin hip hop, reggaeton, trap latino, urbano latino",
@@ -5862,7 +4977,7 @@
     "Artist": "Mora",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f99a0f640274d2be2bf9f71",
     "Album": "RÁPIDO",
-    "Duration": "03:02",
+    "Duration": "3:02",
     "Popularity": 68,
     "ReleaseDate": "2023-04-27",
     "Genre": "trap latino, urbano latino",
@@ -5888,7 +5003,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bfc5e218df1fd72e8393680",
     "Album": "El Cartel: The Big Boss",
     "Duration": "3:29",
-    "Popularity": 79,
+    "Popularity": 80,
     "ReleaseDate": "2007-06-05",
     "Genre": "reggaeton, latin",
     "Spotify_URL": "https://open.spotify.com/track/0nhbuIdjSaPEdflhu3fK2l",
@@ -5908,12 +5023,12 @@
   {
     "SongID": 136709,
     "Position": 199,
-    "Title": "Rechazame",
+    "Title": "Recházame",
     "Artist": "Prince Royce",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a484690118ec2c7a2e2ae124",
     "Album": "Prince Royce",
-    "Duration": "03:43",
-    "Popularity": 79,
+    "Duration": "3:43",
+    "Popularity": 85,
     "ReleaseDate": "2010",
     "Genre": "bachata, latin hip hop, latin pop, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/07p0kLnvfQQ2bLujHyzSGK",
@@ -5934,12 +5049,12 @@
     "SongID": 1246482,
     "Position": 200,
     "Title": "Gil",
-    "Artist": "Milo j, Trueno",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c32f2068524563984cf0cb69",
-    "Album": "Gil",
-    "Duration": "03:53",
-    "Popularity": 48,
-    "ReleaseDate": "2025-09-24",
+    "Artist": "Milo j & Trueno",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731df4a6df45ab77ef61e2e1ff",
+    "Album": "La Vida Era Más Corta",
+    "Duration": "3:53",
+    "Popularity": 78,
+    "ReleaseDate": "2025-09-25",
     "Genre": "argentine trap",
     "Spotify_URL": "https://open.spotify.com/track/5jgmQkVypORb3enASCxjYs",
     "SpotifyTrackID": "5jgmQkVypORb3enASCxjYs",
@@ -5953,16 +5068,6 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Milo j",
-        "SpotifyURL": "https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3"
-      },
-      {
-        "Artist": "Trueno",
-        "SpotifyURL": "https://open.spotify.com/artist/2x7PC78TmgqpEIjaGAZ0Oz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   }
 ]

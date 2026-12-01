@@ -31,34 +31,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 3433,
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "ArtistID": 94948,
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "ArtistID": 41,
-        "Artist": "SZA",
-        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-      },
-      {
-        "ArtistID": 101085,
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      },
-      {
-        "ArtistID": 69880,
-        "Artist": "King Gizzard & The Lizard Wizard",
-        "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1281434,
@@ -122,19 +95,11 @@
     "TotalStreams": 1872577990,
     "KworbLink": "https://kworb.net/spotify/track/2FRnf9qhLbvw8fu4IBXx78.html",
     "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848095,
@@ -180,7 +145,7 @@
     "Duration": "3:45",
     "Popularity": 100,
     "ReleaseDate": "2026-08-07",
-    "Genre": "reggaeton, latin, urbano latino",
+    "Genre": "reggaeton, latin, urbano latino, neoperreo",
     "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -198,7 +163,7 @@
     "TotalStreams": 510829293,
     "KworbLink": "https://kworb.net/spotify/track/3h5T5JypYU7huFiVYhv1dr.html",
     "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -282,7 +247,7 @@
     "Duration": "2:10",
     "Popularity": 90,
     "ReleaseDate": "1957-12-02",
-    "Genre": "christmas, villancicos",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -365,7 +330,7 @@
     "TotalStreams": 92578777,
     "KworbLink": "https://kworb.net/spotify/track/6VDw2mGBIa4csypjOhS6JT.html",
     "SpotifyTrackID": "6VDw2mGBIa4csypjOhS6JT",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -435,9 +400,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0quNm8c3QIzX86qnIXp5in",
-    "ISRC": "QMFMG2676818"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274804551,
@@ -550,7 +514,7 @@
     "Duration": "3:49",
     "Popularity": 88,
     "ReleaseDate": "2013-10-25",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -641,7 +605,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871225,
     "Position": 19,
     "Title": "Los Diablos",
     "Artist": "Anuel AA, Cosculluela, Chris Jedi",
@@ -670,9 +634,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5uEAwz0xd8qsvVmWs5O5nQ",
-    "ISRC": "QMFMG2676784"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -705,9 +667,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb",
-    "ISRC": "USAT22608418"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1227620,
@@ -773,9 +734,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3DaqQ9fD4CAWrGCN3pWiso",
-    "ISRC": "QMFMG2676800"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1277459,
@@ -787,7 +747,7 @@
     "Duration": "2:31",
     "Popularity": 61,
     "ReleaseDate": "1963",
-    "Genre": "k-pop",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -820,7 +780,7 @@
     "Duration": "1:57",
     "Popularity": 90,
     "ReleaseDate": "1959-01-01",
-    "Genre": "adult standards, easy listening, lounge, vocal jazz",
+    "Genre": "christmas, adult standards, big band, swing music",
     "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -874,19 +834,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
-        "ArtistID": 92734
-      },
-      {
-        "Artist": "Haze",
-        "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE",
-        "ArtistID": 105573
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1282823,
@@ -923,7 +871,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870633,
     "Position": 27,
     "Title": "Bichote",
     "Artist": "Anuel AA",
@@ -948,19 +896,11 @@
     "TotalStreams": 2385917,
     "KworbLink": "https://kworb.net/spotify/track/6S1w1u1J8fldyPXuje4AGw.html",
     "SpotifyTrackID": "6S1w1u1J8fldyPXuje4AGw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:6S1w1u1J8fldyPXuje4AGw",
-    "ISRC": "QMFMG2676791",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 108650,
@@ -997,7 +937,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870632,
     "Position": 29,
     "Title": "Se Toco El T#tito Con Mi Gl*ck",
     "Artist": "Anuel AA",
@@ -1023,19 +963,11 @@
     "TotalStreams": 6975469,
     "KworbLink": "https://kworb.net/spotify/track/48m48t4jXHpMbo805OOaj1.html",
     "SpotifyTrackID": "48m48t4jXHpMbo805OOaj1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:48m48t4jXHpMbo805OOaj1",
-    "ISRC": "QMFMG2615826",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1285218,
@@ -1241,14 +1173,14 @@
   {
     "SongID": 123842,
     "Position": 36,
-    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+    "Title": "Just Give Me a Reason",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
     "Duration": "4:02",
     "Popularity": 94,
     "ReleaseDate": "2012-09-18",
-    "Genre": "dance pop, pop",
+    "Genre": "indie pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -1281,7 +1213,7 @@
     "Duration": "4:11",
     "Popularity": 91,
     "ReleaseDate": "2025-03-07",
-    "Genre": "art pop, pop",
+    "Genre": "art pop, pop, 2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
     "Spotify_URL": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -1450,7 +1382,7 @@
     "Duration": "4:49",
     "Popularity": 95,
     "ReleaseDate": "1998",
-    "Genre": "neo mellow, permanent wave, pop rock, post-grunge",
+    "Genre": "', acoustic rock, alternative rock, classic pop and rock, electropop, hardcore punk, jangle pop, pop punk, pop rock, post-grunge, power pop, punk rock, rock, soft rock, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -1483,7 +1415,7 @@
     "Duration": "3:01",
     "Popularity": 79,
     "ReleaseDate": "2020-12-04",
-    "Genre": "brill building pop, classic girl group, motown, rock-and-roll",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -1672,7 +1604,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870634,
     "Position": 49,
     "Title": "Drogas y Depresion",
     "Artist": "Anuel AA",
@@ -1697,19 +1629,11 @@
     "TotalStreams": 1954765,
     "KworbLink": "https://kworb.net/spotify/track/0wzp82UN0YQMpEvgAXIGvX.html",
     "SpotifyTrackID": "0wzp82UN0YQMpEvgAXIGvX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:0wzp82UN0YQMpEvgAXIGvX",
-    "ISRC": "QMFMG2676849",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274801100,
@@ -1771,7 +1695,7 @@
     "TotalStreams": 46599127,
     "KworbLink": "https://kworb.net/spotify/track/0vGKL7wzfkhzGEJScbYt7N.html",
     "SpotifyTrackID": "0vGKL7wzfkhzGEJScbYt7N",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -2153,7 +2077,7 @@
     "Duration": "1:59",
     "Popularity": 82,
     "ReleaseDate": "2011-10-24",
-    "Genre": "adult standards, canadian pop, jazz pop, lounge",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2220,7 +2144,7 @@
     "Duration": "4:04",
     "Popularity": 93,
     "ReleaseDate": "2023-06-23",
-    "Genre": "k-pop",
+    "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop, k-pop, nepo baby",
     "Spotify_URL": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2342,24 +2266,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0Sm5KZ72No0IxfzkRj9myP",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      },
-      {
-        "Artist": "Blessd",
-        "SpotifyURL": "https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX",
-        "ArtistID": 642
-      },
-      {
-        "Artist": "Wisin",
-        "SpotifyURL": "https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz"
-      }
-    ],
-    "ISRC": "QMFMG2676899"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274848527,
@@ -2388,14 +2296,14 @@
     "TotalStreams": 89491731,
     "KworbLink": "https://kworb.net/spotify/track/0tW2gwaRzFQQrgr2UCO56G.html",
     "SpotifyTrackID": "0tW2gwaRzFQQrgr2UCO56G",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870635,
     "Position": 70,
     "Title": "Odio Cuando Te Vas",
     "Artist": "Anuel AA",
@@ -2420,19 +2328,11 @@
     "TotalStreams": 1727100,
     "KworbLink": "https://kworb.net/spotify/track/47MXyoq9LJivP6rZ3grgDQ.html",
     "SpotifyTrackID": "47MXyoq9LJivP6rZ3grgDQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:47MXyoq9LJivP6rZ3grgDQ",
-    "ISRC": "QMFMG2676862",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -2465,9 +2365,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4",
-    "ISRC": "USAT22608297"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 123054,
@@ -2479,7 +2378,7 @@
     "Duration": "4:18",
     "Popularity": 85,
     "ReleaseDate": "1995-10-02",
-    "Genre": "beatlesque, britpop, madchester, permanent wave, rock",
+    "Genre": "britpop",
     "Spotify_URL": "https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2541,14 +2440,14 @@
   {
     "SongID": 11272,
     "Position": 74,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
+    "Title": "Cinderella",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e92f776279eaf45d14a33fd",
     "Album": "The Divine Feminine",
     "Duration": "8:00",
     "Popularity": 92,
     "ReleaseDate": "2016-09-16",
-    "Genre": "hip hop, pittsburgh rap, rap",
+    "Genre": "accordion, french, jazz, trap soul",
     "Spotify_URL": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2615,7 +2514,7 @@
     "Duration": "3:50",
     "Popularity": 93,
     "ReleaseDate": "2016-11-25",
-    "Genre": "french house, electronic, electro",
+    "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop, french house, electronic, electro",
     "Spotify_URL": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2882,7 +2781,7 @@
     "Duration": "3:34",
     "Popularity": 91,
     "ReleaseDate": "1999-02-23",
-    "Genre": "atl hip hop, contemporary r&b, dance pop, girl group, hip pop, r&b, urban contemporary",
+    "Genre": "contemporary r&b, crunk, hip hop rnb and dance hall, new jack swing, pop, pop rap",
     "Spotify_URL": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2915,7 +2814,7 @@
     "Duration": "4:13",
     "Popularity": 85,
     "ReleaseDate": "2007-04-24",
-    "Genre": "garage rock, modern rock, permanent wave, rock, sheffield indie",
+    "Genre": "indie, garage rock",
     "Spotify_URL": "https://open.spotify.com/track/58ge6dfP91o9oXMzq3XkIS",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -2968,9 +2867,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:3rU1WJzA8NNQjwZJGGVfsC",
-    "ISRC": "QMFMG2676912"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 500,
@@ -3068,9 +2966,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4MXFcXnEb4JzG6h4vpiUWB",
-    "ISRC": "QZQAY2697061"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 211,
@@ -3116,7 +3013,7 @@
     "Duration": "3:34",
     "Popularity": 86,
     "ReleaseDate": "2010-10-05",
-    "Genre": "beatlesque, classic rock, rock",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3138,19 +3035,7 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "John Lennon",
-        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
-        "ArtistID": 2314
-      },
-      {
-        "Artist": "Yoko Ono",
-        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
-        "ArtistID": 69075
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274800683,
@@ -3195,7 +3080,7 @@
     "Duration": "3:11",
     "Popularity": 55,
     "ReleaseDate": "2009-01-01",
-    "Genre": "adult standards, easy listening, lounge, soul, swing, vocal jazz",
+    "Genre": "christmas, adult standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3229,7 +3114,7 @@
     "Duration": "3:40",
     "Popularity": 85,
     "ReleaseDate": "1991-11-25",
-    "Genre": "classic uk pop, rockabilly",
+    "Genre": "christmas, rockabilly",
     "Spotify_URL": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3350,8 +3235,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ISRC": "GBAYE0000267"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 199,
@@ -3363,7 +3247,7 @@
     "Duration": "3:36",
     "Popularity": 92,
     "ReleaseDate": "2000-10-24",
-    "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
+    "Genre": "nu metal, rap metal, rock, alternative metal",
     "Spotify_URL": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3396,7 +3280,7 @@
     "Duration": "3:28",
     "Popularity": 17,
     "ReleaseDate": "2015-04-06",
-    "Genre": "indie folk, stomp and holler",
+    "Genre": "indie folk, indie rock, nuno",
     "Spotify_URL": "https://open.spotify.com/track/3hRV0jL3vUpRrcy398teAU",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3429,7 +3313,7 @@
     "Duration": "3:47",
     "Popularity": 85,
     "ReleaseDate": "1980-05-16",
-    "Genre": "classic rock, mellow gold, rock, soft rock",
+    "Genre": "00s, 60s, 70s, 80s, 90s, british, classic pop and rock, classical, composer, english, folk, grammy winner, male vocalists, pop, pop rock, pop soul, pop/rock, rock, rock & roll, rock and roll, singer-songwriter, singer/songwriter, soft rock, standards, synthpop, the beatles, uk, united kingdom, western classical music",
     "Spotify_URL": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3487,7 +3371,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870636,
     "Position": 102,
     "Title": "Dile",
     "Artist": "Anuel AA",
@@ -3512,19 +3396,11 @@
     "TotalStreams": 1448920,
     "KworbLink": "https://kworb.net/spotify/track/4WcOIflQdFMDAsjiq0r0Ji.html",
     "SpotifyTrackID": "4WcOIflQdFMDAsjiq0r0Ji",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4WcOIflQdFMDAsjiq0r0Ji",
-    "ISRC": "QMFMG2676872",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 86364,
@@ -3660,7 +3536,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870637,
     "Position": 107,
     "Title": "Y Que?",
     "Artist": "Anuel AA",
@@ -3685,19 +3561,11 @@
     "TotalStreams": 1422367,
     "KworbLink": "https://kworb.net/spotify/track/4Uyjx4Vnjx6Mqd4QyZnX7T.html",
     "SpotifyTrackID": "4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4Uyjx4Vnjx6Mqd4QyZnX7T",
-    "ISRC": "QMFMG2676884",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1272713,
@@ -3768,7 +3636,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871224,
     "Position": 110,
     "Title": "Dilruba Dilnasheen",
     "Artist": "Rito Riba, Siddhant Kaushal",
@@ -3798,21 +3666,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3ZhV3K4tmdYofyLKPS5KqF",
-    "ArtistLinks": [
-      {
-        "Artist": "Rito Riba",
-        "SpotifyURL": "https://open.spotify.com/artist/63QHbwCDdJ50C72D4ojeo1",
-        "ArtistID": 6703
-      },
-      {
-        "Artist": "Siddhant Kaushal",
-        "SpotifyURL": "https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ",
-        "ArtistID": 68848
-      }
-    ],
-    "ISRC": "USA2P2673547"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274804073,
@@ -3881,7 +3735,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870638,
     "Position": 113,
     "Title": "El Nene 2",
     "Artist": "Anuel AA",
@@ -3906,19 +3760,11 @@
     "TotalStreams": 1393531,
     "KworbLink": "https://kworb.net/spotify/track/4LiHOjh4VqTiImpJXHGomi.html",
     "SpotifyTrackID": "4LiHOjh4VqTiImpJXHGomi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4LiHOjh4VqTiImpJXHGomi",
-    "ISRC": "QMFMG2676939",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1256515,
@@ -3947,7 +3793,7 @@
     "TotalStreams": 759541795,
     "KworbLink": "https://kworb.net/spotify/track/1PREzVLuDT6PSE9sej4wnV.html",
     "SpotifyTrackID": "1PREzVLuDT6PSE9sej4wnV",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -3997,7 +3843,7 @@
     "Duration": "1:25",
     "Popularity": 85,
     "ReleaseDate": "1990",
-    "Genre": "post-romantic era, ukrainian classical",
+    "Genre": "soundtrack, score",
     "Spotify_URL": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4018,19 +3864,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Mykola Dmytrovych Leontovych",
-        "ArtistID": 49639,
-        "SpotifyURL": "https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF"
-      },
-      {
-        "Artist": "John Williams",
-        "SpotifyURL": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb",
-        "ArtistID": 856
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 556034,
@@ -4108,7 +3942,7 @@
     "Duration": "3:00",
     "Popularity": 89,
     "ReleaseDate": "2024-04-05",
-    "Genre": "singer-songwriter pop",
+    "Genre": "opm, p-pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/3xkHsmpQCBMytMJNiDf3Ii",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4136,7 +3970,7 @@
     "SongID": 1274819986,
     "Position": 120,
     "Title": "Jamaican (Bam Bam)",
-    "Artist": "HUGEL, SOLTO (FR)",
+    "Artist": "HUGEL",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273450a730dd72f3bf49882ae9d",
     "Album": "Jamaican (Bam Bam)",
     "Duration": "2:36",
@@ -4163,17 +3997,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUGEL",
-        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-      },
-      {
-        "Artist": "SOLTO (FR)",
-        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -4206,9 +4030,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4h3tY2zV4easaHEAbHVmgj",
-    "ISRC": "USAT22608006"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1227627,
@@ -4437,7 +4260,7 @@
     "TotalStreams": 3981279930,
     "KworbLink": "https://kworb.net/spotify/track/0RiRZpuVRbi7oqRdSMwhQY.html",
     "SpotifyTrackID": "0RiRZpuVRbi7oqRdSMwhQY",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4609,7 +4432,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870639,
     "Position": 134,
     "Title": "Perdio La Fe",
     "Artist": "Anuel AA",
@@ -4634,22 +4457,14 @@
     "TotalStreams": 1318177,
     "KworbLink": "https://kworb.net/spotify/track/5AXlq2dSwp0KEOg3oEQYiD.html",
     "SpotifyTrackID": "5AXlq2dSwp0KEOg3oEQYiD",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5AXlq2dSwp0KEOg3oEQYiD",
-    "ISRC": "QMFMG2676888",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870640,
     "Position": 135,
     "Title": "Marc Anthony",
     "Artist": "Anuel AA",
@@ -4674,19 +4489,11 @@
     "TotalStreams": 1313441,
     "KworbLink": "https://kworb.net/spotify/track/4MKYJVjJekjrQqiptLeD8F.html",
     "SpotifyTrackID": "4MKYJVjJekjrQqiptLeD8F",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4MKYJVjJekjrQqiptLeD8F",
-    "ISRC": "QMFMG2676944",
-    "ArtistLinks": [
-      {
-        "Artist": "Anuel AA",
-        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274838900,
@@ -4698,7 +4505,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, rock and indie",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4722,7 +4529,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870652,
     "Position": 137,
     "Title": "My Moon My Man",
     "Artist": "FINNEAS",
@@ -4748,20 +4555,11 @@
     "TotalStreams": 2518819,
     "KworbLink": "https://kworb.net/spotify/track/3VYSKGBdjbGC4owpHULCPe.html",
     "SpotifyTrackID": "3VYSKGBdjbGC4owpHULCPe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe",
-    "ArtistLinks": [
-      {
-        "Artist": "FINNEAS",
-        "SpotifyURL": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
-        "ArtistID": 6492
-      }
-    ],
-    "ISRC": "USUG12609412"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 371,
@@ -4773,7 +4571,7 @@
     "Duration": "3:40",
     "Popularity": 88,
     "ReleaseDate": "2010-05-11",
-    "Genre": "dance pop, pop",
+    "Genre": "2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
     "Spotify_URL": "https://open.spotify.com/track/7BqBn9nzAq8spo5e7cZ0dJ",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4939,7 +4737,7 @@
     "Duration": "3:52",
     "Popularity": 89,
     "ReleaseDate": "2024-01-12",
-    "Genre": "alternative metal, funk metal, nu metal, pop rock, post-grunge",
+    "Genre": "nu metal",
     "Spotify_URL": "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4972,7 +4770,7 @@
     "Duration": "3:35",
     "Popularity": 65,
     "ReleaseDate": "2011-01-01",
-    "Genre": "edm",
+    "Genre": "barbade, barbadian, barbadien, barbados, contemporary r b, contemporary r&b, dance, dance-pop, dancehall, electro house, electropop, female vocal, hip hop, icon, influential pop star, pop, pop and chart, pop culture, pop soul, pop star, r&b, reggae, rehab, rihanna, rnb, edm",
     "Spotify_URL": "https://open.spotify.com/track/1zv3WFUbZ5vPxFq9I2jAU1",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4998,14 +4796,14 @@
   {
     "SongID": 803471,
     "Position": 145,
-    "Title": "iqro'",
+    "Title": "Iqro'",
     "Artist": "Raim Laode",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9d1f9b5d3275b0625e13e79",
     "Album": "iqro'",
     "Duration": "3:54",
     "Popularity": 87,
     "ReleaseDate": "2026-04-24",
-    "Genre": "indonesian pop, indonesian indie",
+    "Genre": "indonesian pop, malay, indonesian indie",
     "Spotify_URL": "https://open.spotify.com/track/2ImWVGyYTRMi64861WCCcq",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5071,7 +4869,7 @@
     "Duration": "3:51",
     "Popularity": 89,
     "ReleaseDate": "2012-01-01",
-    "Genre": "pop",
+    "Genre": "pop, hip hop, hip hop rnb and dance hall, pop rap, rap",
     "Spotify_URL": "https://open.spotify.com/track/1XGmzt0PVuFgQYYnV2It7A",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5104,7 +4902,7 @@
     "Duration": "2:35",
     "Popularity": 84,
     "ReleaseDate": "1999-08-23",
-    "Genre": "adult standards, easy listening, lounge",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5124,24 +4922,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Perry Como",
-        "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
-        "ArtistID": 959
-      },
-      {
-        "Artist": "The Fontane Sisters",
-        "SpotifyURL": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15",
-        "ArtistID": 13539
-      },
-      {
-        "Artist": "Mitchell Ayres & His Orchestra",
-        "SpotifyURL": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5",
-        "ArtistID": 10586
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 130782,
@@ -5187,7 +4968,7 @@
     "Duration": "4:50",
     "Popularity": 92,
     "ReleaseDate": "2017-06-09",
-    "Genre": "ambient pop, dream pop, el paso indie, shoegaze",
+    "Genre": "dream pop",
     "Spotify_URL": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5211,7 +4992,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870489,
     "Position": 151,
     "Title": "체포하겠어",
     "Artist": "ILLIT",
@@ -5237,22 +5018,14 @@
     "TotalStreams": 21755588,
     "KworbLink": "https://kworb.net/spotify/track/30T1Q5lsYzCEKzifUWwFWM.html",
     "SpotifyTrackID": "30T1Q5lsYzCEKzifUWwFWM",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:30T1Q5lsYzCEKzifUWwFWM",
-    "ISRC": "USA2P2661210",
-    "ArtistLinks": [
-      {
-        "Artist": "ILLIT",
-        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274871234,
     "Position": 152,
     "Title": "Tremendo Desastre",
     "Artist": "Myke Towers, Rauw Alejandro",
@@ -5281,21 +5054,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:55iSVA6k6fDtFMK98XKy7w",
-    "ISRC": "USWL12605650"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 501,
     "Position": 153,
-    "Title": "Feel Good Inc.",
-    "Artist": "Gorillaz, De La Soul",
+    "Title": "Feel Good Inc",
+    "Artist": "Gorillaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
     "Album": "Demon Days",
     "Duration": "3:42",
     "Popularity": 91,
     "ReleaseDate": "2005-05-23",
-    "Genre": "alternative hip hop, modern rock, rock",
+    "Genre": "alternative dance, alternative hip-hop, alternative rock, art pop, art rock, british, electronic, electronica, electropop, english, fabloo, fictional, fictitious artist, fictitious-artist, gorillaz, hip hop, hip-hop, leftfield, parlophone, producer, producteur, rock, rock and indie, synth-pop, trip hop, trip rock, trip-hop, uk, uk garage, virtual band, jazz rap, east coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5316,19 +5087,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Gorillaz",
-        "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
-        "ArtistID": 313
-      },
-      {
-        "Artist": "De La Soul",
-        "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6",
-        "ArtistID": 12996
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 207,
@@ -5340,7 +5099,7 @@
     "Duration": "5:56",
     "Popularity": 91,
     "ReleaseDate": "1987-07-21",
-    "Genre": "rock, glam metal, hard rock",
+    "Genre": "rock, glam metal, hard rock, classic rock",
     "Spotify_URL": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5373,7 +5132,7 @@
     "Duration": "5:39",
     "Popularity": 90,
     "ReleaseDate": "2025-12-05",
-    "Genre": "alternative, indie",
+    "Genre": "alternative rock, heartland rock, indie rock, pop soul",
     "Spotify_URL": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5639,7 +5398,7 @@
     "Duration": "3:53",
     "Popularity": 90,
     "ReleaseDate": "2017-07-14",
-    "Genre": "hip hop, pop rap, rap, southern hip hop, trap",
+    "Genre": "german, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5673,7 +5432,7 @@
     "Duration": "4:17",
     "Popularity": 91,
     "ReleaseDate": "2013-01-01",
-    "Genre": "piano rock, pop",
+    "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/2tpWsVSb9UEmDRxAl1zhX1",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5733,7 +5492,7 @@
     "SongID": 1274861165,
     "Position": 166,
     "Title": "Geme Baixo",
-    "Artist": "MC Jvila, Menor MC, DJ Dael, G.A, DJ JOÃO PEREIRA, Galdino, Honaiser",
+    "Artist": "MC Jvila, Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c942f2d212484ee53db9b73",
     "Album": "Geme Baixo",
     "Duration": "4:03",
@@ -5760,43 +5519,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "MC Jvila",
-        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO",
-        "ArtistID": 33434
-      },
-      {
-        "Artist": "Menor MC",
-        "SpotifyURL": "https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS"
-      },
-      {
-        "Artist": "DJ Dael",
-        "SpotifyURL": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp",
-        "ArtistID": 48933
-      },
-      {
-        "Artist": "G.A",
-        "SpotifyURL": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE",
-        "ArtistID": 104064
-      },
-      {
-        "Artist": "DJ JOÃO PEREIRA",
-        "SpotifyURL": "https://open.spotify.com/artist/1tPQcKxMrvf09Ry8zk68gt",
-        "ArtistID": 49501
-      },
-      {
-        "Artist": "Galdino",
-        "SpotifyURL": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj",
-        "ArtistID": 66199
-      },
-      {
-        "Artist": "Honaiser",
-        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT",
-        "ArtistID": 66617
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274813184,
@@ -5941,7 +5664,7 @@
     "Duration": "4:01",
     "Popularity": 77,
     "ReleaseDate": "1987-08-02",
-    "Genre": "soft rock, sophisti-pop",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -5974,7 +5697,7 @@
     "Duration": "3:25",
     "Popularity": 4,
     "ReleaseDate": "2016-08-05",
-    "Genre": "dance pop, edm, electronic trap, pop, pop dance",
+    "Genre": "2010s, alternative r&b, contemporary r&b, dance, edm, electropop, hip hop, moombahton, rap, split me up, trap",
     "Spotify_URL": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6008,7 +5731,7 @@
     "Duration": "4:11",
     "Popularity": 1,
     "ReleaseDate": "2015-08-21",
-    "Genre": "canadian pop, dance pop, pop",
+    "Genre": "2010s, 2020s, chillwave, dance, dance-pop, disco, electropop, folk, pop, pop rock, synth-pop, synthpop, teen pop",
     "Spotify_URL": "https://open.spotify.com/track/5e0vgBWfwToyphURwynSXa",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6025,8 +5748,8 @@
     "TotalStreams": 21558470,
     "KworbLink": "https://kworb.net/spotify/track/5e0vgBWfwToyphURwynSXa.html",
     "SpotifyTrackID": "5e0vgBWfwToyphURwynSXa",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -6035,7 +5758,7 @@
     "SongID": 1284108,
     "Position": 174,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
     "Duration": "3:14",
@@ -6059,33 +5782,11 @@
     "TotalStreams": 2001374254,
     "KworbLink": "https://kworb.net/spotify/track/1CPZ5BxNNd0n0nF4Orb9JS.html",
     "SpotifyTrackID": "1CPZ5BxNNd0n0nF4Orb9JS",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUNTR/X",
-        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
-      },
-      {
-        "Artist": "EJAE",
-        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
-      },
-      {
-        "Artist": "AUDREY NUNA",
-        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
-      },
-      {
-        "Artist": "REI AMI",
-        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
-      },
-      {
-        "Artist": "KPop Demon Hunters Cast",
-        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 109923,
@@ -6114,7 +5815,7 @@
     "TotalStreams": 547770152,
     "KworbLink": "https://kworb.net/spotify/track/6czM6UMQD9qE5GAUp68oud.html",
     "SpotifyTrackID": "6czM6UMQD9qE5GAUp68oud",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6224,14 +5925,14 @@
   {
     "SongID": 605184,
     "Position": 179,
-    "Title": "See You Again (feat. Kali Uchis)",
+    "Title": "See You Again",
     "Artist": "Tyler, The Creator, Kali Uchis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738940ac99f49e44f59e6f7fb3",
     "Album": "Flower Boy",
     "Duration": "3:00",
     "Popularity": 91,
     "ReleaseDate": "2017-07-21",
-    "Genre": "hip hop, rap",
+    "Genre": "_fix whosampled dupe url, hardcore hip hop, hip hop, horrorcore, poggers, west coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6264,7 +5965,7 @@
     "Duration": "1:08",
     "Popularity": 74,
     "ReleaseDate": "2025-10-17",
-    "Genre": "adult standards, lounge, soul, swing, vocal jazz",
+    "Genre": "christmas, adult standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6364,7 +6065,7 @@
     "Duration": "3:56",
     "Popularity": 81,
     "ReleaseDate": "2004-01-01",
-    "Genre": "neo mellow, piano rock, pop rock",
+    "Genre": "alternative pop, alternative rock, downtempo, dream pop, english, indie pop, indie rock, piano rock, pop rock, post-britpop, rock, rock and indie, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/0ll8uFnc0nANY35E0Lfxvg",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6519,9 +6220,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0ZFqgyfEmewzCT1Bjs9WUZ",
-    "ISRC": "QMFMG2676949"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274841279,
@@ -6567,7 +6267,7 @@
     "Duration": "4:11",
     "Popularity": 86,
     "ReleaseDate": "1985-02-25",
-    "Genre": "new romantic, new wave, new wave pop, permanent wave, rock, sophisti-pop, synthpop",
+    "Genre": "new wave, synthpop",
     "Spotify_URL": "https://open.spotify.com/track/4RvWPyQ5RL0ao9LPZeSouE",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6600,7 +6300,7 @@
     "Duration": "3:42",
     "Popularity": 82,
     "ReleaseDate": "1984-11-25",
-    "Genre": "musical advocacy",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6666,7 +6366,7 @@
     "Duration": "4:44",
     "Popularity": 90,
     "ReleaseDate": "2011-04-29",
-    "Genre": "dance pop, pop, urban contemporary",
+    "Genre": "contemporary r&b, dance, dance-pop, electro house, electronic, latin, latin pop, pop, pop and chart, pop rap, reggaeton, 2000s, 2010s, electropop, eurodance, global warming meltdown, hip hop, hip house, hiphop, maltido, pitbull, southern hip hop",
     "Spotify_URL": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6691,14 +6391,14 @@
   {
     "SongID": 1119,
     "Position": 193,
-    "Title": "Give Me Everything (feat. Nayer)",
-    "Artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
+    "Title": "Give Me Everything",
+    "Artist": "Pitbull, Ne-Yo, AFROJACK, Nayer",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dc7483a9fcfce54822a2f19",
     "Album": "Planet Pit (Deluxe Version)",
     "Duration": "4:12",
     "Popularity": 90,
     "ReleaseDate": "2011-06-17",
-    "Genre": "dance pop, miami hip hop, pop",
+    "Genre": "2000s, 2010s, dance, dance-pop, electro house, electropop, eurodance, global warming meltdown, hip hop, hip house, hiphop, latin, latin pop, maltido, pitbull, pop rap, southern hip hop, edm, big room, rap, west coast hip hop, cloud rap, latin dance",
     "Spotify_URL": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -6718,29 +6418,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Pitbull",
-        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg",
-        "ArtistID": 315
-      },
-      {
-        "Artist": "AFROJACK",
-        "SpotifyURL": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz",
-        "ArtistID": 65060
-      },
-      {
-        "Artist": "Ne-Yo",
-        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj",
-        "ArtistID": 94265
-      },
-      {
-        "Artist": "Nayer",
-        "SpotifyURL": "https://open.spotify.com/artist/1ruutHJcECI7cos2n5TqpO",
-        "ArtistID": 318
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 2015,
@@ -6938,9 +6616,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:0cTtcAijZMezfKNEAM2Wr6",
-    "ISRC": "IND292513785"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274799558,

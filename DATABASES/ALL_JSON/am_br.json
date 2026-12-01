@@ -2,7 +2,7 @@
   {
     "SongID": 1274861164,
     "Position": 1,
-    "Title": "Pós - Ao Vivo",
+    "Title": "Pós (Ao Vivo)",
     "Artist": "Felipe e Rodrigo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c5a6ec393f8a3827c3f3312e",
     "Album": "Pós (Ao Vivo)",
@@ -36,6 +36,7 @@
     "ReleaseDate": "2026-10-15",
     "Genre": "french house, new rave, neo-psychedelic, indie, r&b, psychedelic rock, acid rock",
     "Spotify_URL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+    "SpotifyTrackID": "4HCOHRCSQelz2GPX8iTamO",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -46,15 +47,14 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-    "AppleMusicReferenceURL": "https://music.apple.com/us/song/6819802968"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848128,
     "Position": 3,
     "Title": "Postinho de Gasolina",
-    "Artist": "João Gustavo e Murilo, Grelo",
+    "Artist": "João Gustavo e Murilo & Grelo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a5ab94b38aec77383bde6ff",
     "Album": "Postinho de Gasolina",
     "Duration": "2:23",
@@ -73,27 +73,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "João Gustavo e Murilo",
-        "SpotifyURL": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
-      },
-      {
-        "Artist": "Grelo",
-        "SpotifyURL": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861091,
     "Position": 4,
     "Title": "Housewife",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c6236a76fbcee4f1b8ace08",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
     "Album": "Housewife",
     "Duration": "3:28",
-    "Popularity": 86,
+    "Popularity": 99,
     "ReleaseDate": "2026-10-15",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
@@ -113,12 +103,12 @@
   {
     "SongID": 1274857713,
     "Position": 5,
-    "Title": "Mega Hair - Ao Vivo",
-    "Artist": "Netto Brito, Luan Pereira",
+    "Title": "Mega Hair (Ao Vivo)",
+    "Artist": "Netto Brito & Luan Pereira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e91881ea1beeea44ecff0e5e",
     "Album": "Mega Hair (Ao Vivo)",
     "Duration": "2:33",
-    "Popularity": 82,
+    "Popularity": 85,
     "ReleaseDate": "2026-09-18",
     "Genre": "arrocha, seresta, brega, forró, piseiro, agronejo, sertanejo, sertanejo universitário",
     "Spotify_URL": "https://open.spotify.com/track/6lZjGV5YRf4JP82ylbO0yu",
@@ -133,17 +123,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Netto Brito",
-        "SpotifyURL": "https://open.spotify.com/artist/1slHyPE5gIYlHAKLiLv9PU"
-      },
-      {
-        "Artist": "Luan Pereira",
-        "SpotifyURL": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 11178,
@@ -173,12 +153,12 @@
   {
     "SongID": 205263,
     "Position": 7,
-    "Title": "Whisky e Gelo - Acústico",
+    "Title": "Whisky e Gelo (Acústico)",
     "Artist": "Zé Neto & Cristiano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731ab5ea0a0186070656c62755",
     "Album": "Acústico de Novo",
     "Duration": "2:33",
-    "Popularity": 67,
+    "Popularity": 72,
     "ReleaseDate": "2019-01-11",
     "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/3Exj9ecmWalLPR6wHSxDFf",
@@ -197,10 +177,10 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": 1274861165,
+    "SongID": null,
     "Position": 8,
-    "Title": "Geme Baixo",
-    "Artist": "MC Jvila, Menor MC, DJ Dael, G.A, DJ JOÃO PEREIRA, Galdino, Honaiser",
+    "Title": "Geme Baixo (feat. DJ JOAO PEREIRA, Galdino & Honaiser)",
+    "Artist": "MC Jvila, Menor MC, DJ Dael & G.A",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c942f2d212484ee53db9b73",
     "Album": "Geme Baixo",
     "Duration": "4:03",
@@ -214,42 +194,12 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+1",
-    "SongIDSource": "master_verified_apple_credits",
+    "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "ISRC": "BRWMB2601388",
-    "ArtistLinks": [
-      {
-        "Artist": "MC Jvila",
-        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-      },
-      {
-        "Artist": "Menor MC",
-        "SpotifyURL": "https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS"
-      },
-      {
-        "Artist": "DJ Dael",
-        "SpotifyURL": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp"
-      },
-      {
-        "Artist": "G.A",
-        "SpotifyURL": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
-      },
-      {
-        "Artist": "DJ JOÃO PEREIRA",
-        "SpotifyURL": "https://open.spotify.com/artist/1tPQcKxMrvf09Ry8zk68gt"
-      },
-      {
-        "Artist": "Galdino",
-        "SpotifyURL": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
-      },
-      {
-        "Artist": "Honaiser",
-        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848762,
@@ -259,7 +209,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
     "Album": "PRIMA",
     "Duration": "3:01",
-    "Popularity": 52,
+    "Popularity": 98,
     "ReleaseDate": "2026-09-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
@@ -277,7 +227,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871261,
     "Position": 10,
     "Title": "BATE COXA",
     "Artist": "PEDRO SAMPAIO, Mc Iguinho Ct, Gordinho Bolado & MC Marsha",
@@ -288,31 +238,28 @@
     "ReleaseDate": "2026-11-26",
     "Genre": "brazilian funk, funk pop, funk carioca, brazilian pop, brega funk, brega, funk bruxaria",
     "Spotify_URL": "https://open.spotify.com/track/3gnZz7pYaSiZIrsQGvNh8P",
+    "SpotifyTrackID": "3gnZz7pYaSiZIrsQGvNh8P",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+24",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3gnZz7pYaSiZIrsQGvNh8P",
-    "SpotifyTrackID": "3gnZz7pYaSiZIrsQGvNh8P",
-    "TemporarySongID": "spotify:3gnZz7pYaSiZIrsQGvNh8P",
-    "ISRC": "BRSME2601202"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1245452,
     "Position": 11,
-    "Title": "Eu Te Seguro - Ao Vivo",
-    "Artist": "Panda, MJ Records",
+    "Title": "Eu Te Seguro (Ao Vivo)",
+    "Artist": "Panda & MJ Records",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bfd85a89e28cbbc84b1d1ae3",
     "Album": "Eu Te Seguro (Ao Vivo)",
     "Duration": "2:28",
-    "Popularity": 83,
+    "Popularity": 79,
     "ReleaseDate": "2025-09-18",
     "Genre": "sertanejo, sertanejo universitário",
     "Spotify_URL": "https://open.spotify.com/track/587Lf3LyhC8smoFnNIQtn3",
@@ -327,27 +274,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Panda",
-        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
-      },
-      {
-        "Artist": "MJ Records",
-        "SpotifyURL": "https://open.spotify.com/artist/0oAZhL6hFrM3YRr6QzjlOf"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274817306,
     "Position": 12,
-    "Title": "Cadeira Cativa - Ao Vivo",
+    "Title": "Cadeira Cativa (Ao Vivo)",
     "Artist": "Zé Neto & Cristiano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd6a20fcede386d2d3de6f91",
     "Album": "Vocês & Deus, Vol. 1 (Ao Vivo no Rio de Janeiro)",
     "Duration": "2:40",
-    "Popularity": 76,
+    "Popularity": 59,
     "ReleaseDate": "2026-04-07",
     "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/7gx504HCEsTgxmyPNov5Lh",
@@ -367,12 +304,12 @@
   {
     "SongID": 1274848133,
     "Position": 13,
-    "Title": "Puxa o Lança",
-    "Artist": "MC Jvila, KayBlack, Veigh, Vulgo FK, Honaiser, Nagalli, Stick, Toledo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db6dda0333a090d50a261a91",
+    "Title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
+    "Artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc4125526f76a1a3d83a5e5f",
     "Album": "Puxa o Lança",
     "Duration": "4:51",
-    "Popularity": 53,
+    "Popularity": 78,
     "ReleaseDate": "2026-08-31",
     "Genre": "brazilian funk, trap funk, brazilian trap, trap, brazilian hip hop",
     "Spotify_URL": "https://open.spotify.com/track/72m54VmBbdjPyuMhHdqUEJ",
@@ -387,44 +324,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "MC Jvila",
-        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-      },
-      {
-        "Artist": "KayBlack",
-        "SpotifyURL": "https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy"
-      },
-      {
-        "Artist": "Veigh",
-        "SpotifyURL": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
-      },
-      {
-        "Artist": "Vulgo FK",
-        "SpotifyURL": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
-      },
-      {
-        "Artist": "Honaiser",
-        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
-      },
-      {
-        "Artist": "Nagalli",
-        "SpotifyURL": "https://open.spotify.com/artist/6TPJK8tv3AKKSsw0lENTQk"
-      },
-      {
-        "Artist": "Stick",
-        "SpotifyURL": "https://open.spotify.com/artist/06DkLIR1RQFV7kEom04Frt"
-      },
-      {
-        "Artist": "Toledo",
-        "SpotifyURL": "https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871262,
     "Position": 14,
     "Title": "DESFILE BÉLICO",
     "Artist": "TOKIODK & Pietro Zucaratto",
@@ -435,32 +338,29 @@
     "ReleaseDate": "2026-11-03",
     "Genre": "brazilian trap, boom bap, brazilian hip hop, trap, trap funk",
     "Spotify_URL": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5",
+    "SpotifyTrackID": "5zghRet0cSO1q8HW5KOrr5",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5",
-    "SpotifyTrackID": "5zghRet0cSO1q8HW5KOrr5",
-    "TemporarySongID": "spotify:5zghRet0cSO1q8HW5KOrr5",
-    "ISRC": "BRWMB2601539"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 121856,
     "Position": 15,
     "Title": "Melhor Que Muita Gente (O Copo Não Mente)",
     "Artist": "Israel & Rodolffo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c24c4c41dbcaeb370605685c",
-    "Album": "הלב על השולחן",
-    "Duration": "03:54",
-    "Popularity": 40,
-    "ReleaseDate": "2013-03-18",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b17bcd0d29982ed355bbbf7",
+    "Album": "Aqui e Agora (Deluxe) [Ao Vivo]",
+    "Duration": "2:41",
+    "Popularity": 37,
+    "ReleaseDate": "2021-08-20",
     "Genre": "israeli mediterranean, israeli pop, mizrahi, persian pop",
     "Spotify_URL": "https://open.spotify.com/track/2rFQnkqRVcpKkMj1oLPMyb",
     "SpotifyTrackID": "2rFQnkqRVcpKkMj1oLPMyb",
@@ -480,7 +380,7 @@
     "SongID": 1274861166,
     "Position": 16,
     "Title": "Flash (Minha Mente) 💠",
-    "Artist": "Hugo & Guilherme, Zé Vaqueiro",
+    "Artist": "Hugo & Guilherme & Zé Vaqueiro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374d0b1bff38ab6c67aaa0641",
     "Album": "Flash (Minha Mente) 💠",
     "Duration": "2:37",
@@ -499,17 +399,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Hugo & Guilherme",
-        "SpotifyURL": "https://open.spotify.com/artist/1LIuN7ov1IBQDdLsU83ojl"
-      },
-      {
-        "Artist": "Zé Vaqueiro",
-        "SpotifyURL": "https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274840323,
@@ -519,7 +409,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a",
     "Album": "the cure",
     "Duration": "4:57",
-    "Popularity": 91,
+    "Popularity": 88,
     "ReleaseDate": "2026-05-22",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96",
@@ -539,12 +429,12 @@
   {
     "SongID": 1274857714,
     "Position": 18,
-    "Title": "Flash - Ao Vivo",
+    "Title": "Flash (Ao Vivo)",
     "Artist": "Hugo & Guilherme",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd2004e8b5648236665ffca1",
     "Album": "Flash (Ao Vivo)",
     "Duration": "2:11",
-    "Popularity": 83,
+    "Popularity": 86,
     "ReleaseDate": "2026-08-20",
     "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/3rRihXlOCLUlkQTzglpwCi",
@@ -569,7 +459,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
     "Album": "Ain't In LA",
     "Duration": "3:04",
-    "Popularity": 93,
+    "Popularity": 91,
     "ReleaseDate": "2026-07-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj",
@@ -589,8 +479,8 @@
   {
     "SongID": 1274842415,
     "Position": 20,
-    "Title": "Cuida do Pet",
-    "Artist": "Oldilla, Mc Iguinho Ct, MC Willian, Aaron Modesto, Mc Negão Original, DU'L, Dj Aladin GDB",
+    "Title": "Cuida do Pet (feat. Mc Negão Original, DU'L & Dj Aladin GDB)",
+    "Artist": "Oldilla, Mc Iguinho Ct, MC Willian & Aaron Modesto",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273abee4fe3c7900628e21a07d5",
     "Album": "Cuida do Pet",
     "Duration": "7:39",
@@ -609,37 +499,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Oldilla",
-        "SpotifyURL": "https://open.spotify.com/artist/6sW5k31iA8sTy0i2goUKF9"
-      },
-      {
-        "Artist": "Mc Iguinho Ct",
-        "SpotifyURL": "https://open.spotify.com/artist/3oAVbOfRvgOoCAEKnpohSo"
-      },
-      {
-        "Artist": "MC Willian",
-        "SpotifyURL": "https://open.spotify.com/artist/5eJi7nckPalxu8R7AAyfuO"
-      },
-      {
-        "Artist": "Aaron Modesto",
-        "SpotifyURL": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
-      },
-      {
-        "Artist": "Mc Negão Original",
-        "SpotifyURL": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
-      },
-      {
-        "Artist": "DU'L",
-        "SpotifyURL": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
-      },
-      {
-        "Artist": "Dj Aladin GDB",
-        "SpotifyURL": "https://open.spotify.com/artist/1IVneWn4g15GupVFKwNdGJ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1261361,
@@ -673,8 +533,8 @@
     "Artist": "Israel & Rodolffo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c70dccaaf0566cc019f3deda",
     "Album": "Termômetro",
-    "Duration": "02:55",
-    "Popularity": 67,
+    "Duration": "2:55",
+    "Popularity": 73,
     "ReleaseDate": "2024-10-03",
     "Genre": "agronejo, arrocha, sertanejo, sertanejo pop, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/6ukVCqH77f6cwRHyJBhGgy",
@@ -694,8 +554,8 @@
   {
     "SongID": 1164053,
     "Position": 23,
-    "Title": "P do Pecado - Ao Vivo",
-    "Artist": "Grupo Menos É Mais, Simone Mendes",
+    "Title": "P do Pecado (Ao Vivo)",
+    "Artist": "Grupo Menos É Mais & Simone Mendes",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eb9bb75e0b5472777ba0291",
     "Album": "P do Pecado (Ao Vivo)",
     "Duration": "3:12",
@@ -714,17 +574,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Grupo Menos É Mais",
-        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-      },
-      {
-        "Artist": "Simone Mendes",
-        "SpotifyURL": "https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -732,12 +582,12 @@
     "Title": "Go Easy",
     "Artist": "Dua Lipa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8b29eb380509bdaee35e15c",
-    "Album": "Go Easy (from GTAVI: The Album)",
-    "Duration": "3:11",
-    "Popularity": 80,
-    "ReleaseDate": "2026-11-19",
-    "Genre": "pop",
-    "Spotify_URL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -748,14 +598,14 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
     "ArtistLinks": [
       {
         "Artist": "Dua Lipa",
         "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
       }
-    ]
+    ],
+    "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845596,
@@ -765,7 +615,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
     "Album": "you seem pretty sad for a girl so in love",
     "Duration": "3:29",
-    "Popularity": 96,
+    "Popularity": 90,
     "ReleaseDate": "2026-06-12",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4",
@@ -790,7 +640,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343c1b6c8d02e09d56b4ff1fd",
     "Album": "Primavera",
     "Duration": "4:00",
-    "Popularity": 61,
+    "Popularity": 82,
     "ReleaseDate": "2026-10-22",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/3qe1l1SXlr1Vamkt0h3G9b",
@@ -810,12 +660,12 @@
   {
     "SongID": 1274851124,
     "Position": 27,
-    "Title": "Plano C - Ao Vivo",
+    "Title": "Plano C (Ao Vivo)",
     "Artist": "Zé Neto & Cristiano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ede6a29e3b312fba44c9c8f9",
     "Album": "Vocês & Deus (Ao Vivo no Rio de Janeiro)",
     "Duration": "2:54",
-    "Popularity": 80,
+    "Popularity": 83,
     "ReleaseDate": "2026-09-03",
     "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/6xQwzsTwW0GFeYfADodNsc",
@@ -835,7 +685,7 @@
   {
     "SongID": 532777,
     "Position": 28,
-    "Title": "Apaga Apaga Apaga - Ao Vivo",
+    "Title": "Apaga Apaga Apaga (Ao Vivo)",
     "Artist": "Danilo e Davi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d5f00c853be5debb5eba851",
     "Album": "Toma Essa Verdade (Ao Vivo)",
@@ -861,11 +711,11 @@
     "SongID": 1287544,
     "Position": 29,
     "Title": "JETSKI",
-    "Artist": "PEDRO SAMPAIO, MC Meno K, Melody",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db856c80b9caed8d46a37436",
+    "Artist": "PEDRO SAMPAIO, MC Meno K & Melody",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ff932c2dcd38600e7d097e09",
     "Album": "JETSKI",
-    "Duration": "02:28",
-    "Popularity": 81,
+    "Duration": "2:28",
+    "Popularity": 79,
     "ReleaseDate": "2025-12-18",
     "Genre": "brazilian funk, funk pop, funk carioca, brazilian pop, brega funk",
     "Spotify_URL": "https://open.spotify.com/track/3jhyw60F61gc7nC4dblqtC",
@@ -880,31 +730,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "PEDRO SAMPAIO",
-        "SpotifyURL": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
-      },
-      {
-        "Artist": "MC Meno K",
-        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-      },
-      {
-        "Artist": "Melody",
-        "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 538690,
     "Position": 30,
-    "Title": "Última Saudade - Ao Vivo",
+    "Title": "Última Saudade (Ao Vivo)",
     "Artist": "Henrique & Juliano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ecff9ded7c05db43e5efcc33",
     "Album": "Manifesto Musical 2 (Ao Vivo / EP1)",
-    "Duration": "02:30",
-    "Popularity": 71,
+    "Duration": "2:30",
+    "Popularity": 8,
     "ReleaseDate": "2024-09-27",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/1wubETHu3SeJHfbz9itEH0",
@@ -925,11 +761,11 @@
     "SongID": 801095,
     "Position": 31,
     "Title": "Peão Todo Tatuado",
-    "Artist": "Jeninho, Mariana Fagundes",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27353011fef9c8dabe454bf865d",
+    "Artist": "Jeninho & Mariana Fagundes",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b475e7b048541cd6fcc3bdc",
     "Album": "Peão Todo Tatuado",
-    "Duration": "02:13",
-    "Popularity": 64,
+    "Duration": "2:13",
+    "Popularity": 85,
     "ReleaseDate": "2026-03-06",
     "Genre": "agronejo, sertanejo",
     "Spotify_URL": "https://open.spotify.com/track/1wrA9K1P177mkPNt9BB2OZ",
@@ -944,17 +780,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Jeninho",
-        "SpotifyURL": "https://open.spotify.com/artist/6MV2UXdX8Pqy25rI7dl6os"
-      },
-      {
-        "Artist": "Mariana Fagundes",
-        "SpotifyURL": "https://open.spotify.com/artist/63yBOaK3N1kG2g1M5ZxBox"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 8906,
@@ -964,7 +790,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1e6e82b134df4e6e15e5f30",
     "Album": "Molhando o Volante",
     "Duration": "2:42",
-    "Popularity": 60,
+    "Popularity": 61,
     "ReleaseDate": "2021-12-10",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/3ITkrUvAA6gzxer2UIom3P",
@@ -988,8 +814,8 @@
     "Artist": "Matheus & Kauan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27327a52bf01fd059d51280e740",
     "Album": "Expectativa x Realidade",
-    "Duration": "02:43",
-    "Popularity": 65,
+    "Duration": "2:43",
+    "Popularity": 57,
     "ReleaseDate": "2021-07-02",
     "Genre": "agronejo, arrocha, pop nacional, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/1wdhj1r7aeWVDUl9d18YKu",
@@ -1010,11 +836,11 @@
     "SongID": 1274849961,
     "Position": 34,
     "Title": "Você Já Sabe",
-    "Artist": "Anitta, Los Brasileros",
+    "Artist": "Anitta & Los Brasileros",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
     "Album": "EQUILIBRIVM II",
     "Duration": "2:44",
-    "Popularity": 76,
+    "Popularity": 74,
     "ReleaseDate": "2026-07-24",
     "Genre": "brazilian pop, funk pop, brazilian funk, funk carioca",
     "Spotify_URL": "https://open.spotify.com/track/0kcS3YhPRQnpUOUSiHDW1R",
@@ -1029,69 +855,32 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "Los Brasileros",
-        "SpotifyURL": "https://open.spotify.com/artist/0j1Tuh5A6zWMI4nAjPjBsW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274860539,
     "Position": 35,
-    "Title": "Ta Pedindo Toma",
-    "Artist": "MC Leozinho ZS, MC Murilo MT, Mc DR, DJ JHOW BEATS, MC RN do Capão, Mc Pelourinho",
+    "Title": "Tá Pedindo Toma",
+    "Artist": "MC Leozinho Zs, MC Murilo MT, Mc DR, DJ Jhow Beats, MC RN DO CAPÃO & MC Pelourinho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358cd2ec75d9e36240cad9dce",
     "Album": "Na Contramão",
     "Duration": "4:36",
     "Popularity": 85,
     "ReleaseDate": "2026-07-28",
-    "Genre": "",
+    "Genre": "brazilian funk, funk consciente, trap funk",
     "Spotify_URL": "https://open.spotify.com/track/5GAAx9l33gDaECUMPcEP7y",
+    "SpotifyTrackID": "5GAAx9l33gDaECUMPcEP7y",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+3",
-    "SongIDSource": "master_verified_spotify_recording",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "5GAAx9l33gDaECUMPcEP7y",
-    "ISRC": "BK4DA2660956",
-    "ArtistLinks": [
-      {
-        "Artist": "MC Leozinho ZS",
-        "SpotifyURL": "https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8"
-      },
-      {
-        "Artist": "MC Murilo MT",
-        "SpotifyURL": "https://open.spotify.com/artist/0KelBuBLAY4mPbrEdNtzlP"
-      },
-      {
-        "Artist": "Mc DR",
-        "SpotifyURL": "https://open.spotify.com/artist/02RhvXTIhg46MyWF8yN6GG"
-      },
-      {
-        "Artist": "DJ JHOW BEATS",
-        "SpotifyURL": "https://open.spotify.com/artist/4CpxOMOqIfPQmEet9UnWhe"
-      },
-      {
-        "Artist": "MC RN do Capão",
-        "SpotifyURL": "https://open.spotify.com/artist/0ktgQZv6VIj48TP9VupyFB"
-      },
-      {
-        "Artist": "Mc Pelourinho",
-        "SpotifyURL": "https://open.spotify.com/artist/7xjBn5rLzBR2MsY3SN5odx"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 32176,
@@ -1101,7 +890,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cbdde8a138debae4178aaaa4",
     "Album": "Foi por Conveniência",
     "Duration": "3:25",
-    "Popularity": 76,
+    "Popularity": 80,
     "ReleaseDate": "2021-01-15",
     "Genre": "sertanejo, sertanejo universitário, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/6niGCULksHzD0NHyX3zCuB",
@@ -1144,46 +933,38 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": 1274867100,
+    "SongID": null,
     "Position": 38,
-    "Title": "Wonderwall - Remastered",
+    "Title": "Wonderwall (Remastered)",
     "Artist": "Oasis",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
-    "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
-    "Duration": "4:18",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-3",
-    "SongIDSource": "master_verified_spotify_recording",
+    "SongIDSource": "needs_review",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "7ygpwy2qP3NbrxVkHvUhXY",
-    "ISRC": "GBQCP1400109",
-    "ArtistLinks": [
-      {
-        "Artist": "Oasis",
-        "SpotifyURL": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274800193,
     "Position": 39,
     "Title": "Pirulito Vermelho",
-    "Artist": "Diego & Victor Hugo, Luan Pereira",
+    "Artist": "Diego & Victor Hugo & Luan Pereira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273814d9be55b30879a76bcf46c",
     "Album": "Pirulito Vermelho",
-    "Duration": "02:32",
-    "Popularity": 56,
+    "Duration": "2:32",
+    "Popularity": 55,
     "ReleaseDate": "2023-06-30",
     "Genre": "sertanejo, sertanejo universitário, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/1Z3QqD45wKKN6fUKBXSvcZ",
@@ -1198,17 +979,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Diego & Victor Hugo",
-        "SpotifyURL": "https://open.spotify.com/artist/3k68C6mNMJL6OaAdWeW2ZF"
-      },
-      {
-        "Artist": "Luan Pereira",
-        "SpotifyURL": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848095,
@@ -1218,7 +989,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
     "Album": "Stop The Wedding!",
     "Duration": "3:18",
-    "Popularity": 85,
+    "Popularity": 94,
     "ReleaseDate": "2026-08-07",
     "Genre": "indie folk, pop",
     "Spotify_URL": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T",
@@ -1268,7 +1039,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321ebf49b3292c3f0f575f0f5",
     "Album": "Appetite For Destruction",
     "Duration": "5:56",
-    "Popularity": 90,
+    "Popularity": 91,
     "ReleaseDate": "1987-07-21",
     "Genre": "rock, glam metal, hard rock",
     "Spotify_URL": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW",
@@ -1288,10 +1059,10 @@
   {
     "SongID": 1274845646,
     "Position": 43,
-    "Title": "Bala Alojada - Ao Vivo",
+    "Title": "Bala Alojada (Ao Vivo)",
     "Artist": "Gusttavo Lima",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379df431b1bbf5bb6c2283963",
-    "Album": "Bala Alojada",
+    "Album": "Bala Alojada (Ao Vivo)",
     "Duration": "3:38",
     "Popularity": 77,
     "ReleaseDate": "2026-06-25",
@@ -1311,7 +1082,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871263,
     "Position": 44,
     "Title": "Mon Amour",
     "Artist": "Baco Exu do Blues & Marina Sena",
@@ -1322,32 +1093,29 @@
     "ReleaseDate": "2026-11-05",
     "Genre": "brazilian hip hop, brazilian trap, brazilian pop, new mpb, mpb",
     "Spotify_URL": "https://open.spotify.com/track/69lnNVsVKJs3yrfv06UZtI",
+    "SpotifyTrackID": "69lnNVsVKJs3yrfv06UZtI",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/69lnNVsVKJs3yrfv06UZtI",
-    "SpotifyTrackID": "69lnNVsVKJs3yrfv06UZtI",
-    "TemporarySongID": "spotify:69lnNVsVKJs3yrfv06UZtI",
-    "ISRC": "BX2DO2600001"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272627,
     "Position": 45,
     "Title": "Ordinary",
     "Artist": "Alex Warren",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342fe69c0e7e5c92f01ece8ce",
-    "Album": "You'll Be Alright, Kid (Chapter 1)",
-    "Duration": "03:06",
-    "Popularity": 91,
-    "ReleaseDate": "2024-09-26",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273457cfd5a54720ab3b0820064",
+    "Album": "Ordinary",
+    "Duration": "3:06",
+    "Popularity": 87,
+    "ReleaseDate": "2025-02-07",
     "Genre": "film composer, composer",
     "Spotify_URL": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe",
     "SpotifyTrackID": "6qqrTXSdwiJaq8SO0X2lSe",
@@ -1367,12 +1135,12 @@
     "SongID": 199,
     "Position": 46,
     "Title": "In the End",
-    "Artist": "Linkin Park",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
-    "Album": "Hybrid Theory (Bonus Edition)",
-    "Duration": "03:36",
-    "Popularity": 88,
-    "ReleaseDate": "2000-10-24",
+    "Artist": "LINKIN PARK",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366e2ae8f422bddd8eda5b93f",
+    "Album": "Hybrid Theory (20th Anniversary Edition)",
+    "Duration": "3:36",
+    "Popularity": 53,
+    "ReleaseDate": "2020-10-09",
     "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
     "Spotify_URL": "https://open.spotify.com/track/6zyrb7dW1IR4Hrc8nXJsln",
     "SpotifyTrackID": "6zyrb7dW1IR4Hrc8nXJsln",
@@ -1386,13 +1154,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Linkin Park",
-        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861811,
@@ -1402,7 +1164,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b7a067d3559a8f0c64aa7fb",
     "Album": "Marília Mendonça: Sentimento Louco (Música da Série Original Amazon Prime)",
     "Duration": "3:41",
-    "Popularity": 57,
+    "Popularity": 74,
     "ReleaseDate": "2026-10-16",
     "Genre": "sertanejo, sertanejo universitário, arrocha, forró",
     "Spotify_URL": "https://open.spotify.com/track/18s4aBaBI64S70hv3ghiDw",
@@ -1447,12 +1209,12 @@
   {
     "SongID": 1273151,
     "Position": 49,
-    "Title": "Posso Até Não Te Dar Flores",
-    "Artist": "DJ Japa NK, MC Meno K, MC Ryan SP, Mc Jacaré, DJ DAVI DOGDOG",
+    "Title": "Posso Até Não Te Dar Flores (feat. DJ DAVI DOGDOG)",
+    "Artist": "DJ Japa NK, MC Meno K, MC Ryan SP & Mc Jacaré",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735ed03182ae8c1215b54c1fca",
     "Album": "Posso Até Não Te Dar Flores",
     "Duration": "2:42",
-    "Popularity": 86,
+    "Popularity": 82,
     "ReleaseDate": "2025-09-11",
     "Genre": "brazilian funk, trap funk, funk consciente, funk carioca",
     "Spotify_URL": "https://open.spotify.com/track/4tYCyoSpv0Ujpfwcneb02l",
@@ -1467,29 +1229,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "DJ Japa NK",
-        "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
-      },
-      {
-        "Artist": "MC Meno K",
-        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-      },
-      {
-        "Artist": "MC Ryan SP",
-        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
-      },
-      {
-        "Artist": "Mc Jacaré",
-        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
-      },
-      {
-        "Artist": "DJ DAVI DOGDOG",
-        "SpotifyURL": "https://open.spotify.com/artist/5ffbqOCrcxCejQ7oqfWXm9"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 925,
@@ -1499,7 +1239,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735966dfc026a261d899bc9d54",
     "Album": "Dua Lipa (Deluxe)",
     "Duration": "3:29",
-    "Popularity": 80,
+    "Popularity": 78,
     "ReleaseDate": "2017-06-02",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2ekn2ttSfGqwhhate0LSR0",
@@ -1519,12 +1259,12 @@
   {
     "SongID": 1274802815,
     "Position": 51,
-    "Title": "Paraquedas",
-    "Artist": "Matheus & Kauan, Gusttavo Lima",
+    "Title": "Paraquedas (feat. Gusttavo Lima)",
+    "Artist": "Matheus & Kauan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735644e1d77fb128636fc628c9",
     "Album": "Paraquedas",
-    "Duration": "02:59",
-    "Popularity": 21,
+    "Duration": "2:59",
+    "Popularity": 25,
     "ReleaseDate": "2011",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/12YJf0ni1MGw5p767Kn2Qy",
@@ -1539,28 +1279,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Matheus & Kauan",
-        "SpotifyURL": "https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr"
-      },
-      {
-        "Artist": "Gusttavo Lima",
-        "SpotifyURL": "https://open.spotify.com/artist/7MiDcPa6UiV3In7lIM71IN"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 121681,
     "Position": 52,
     "Title": "Tempo Perdido",
     "Artist": "Legião Urbana",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733035f33101cf3c84a83e2db7",
-    "Album": "Mais Do Mesmo",
-    "Duration": "05:02",
-    "Popularity": 50,
-    "ReleaseDate": "1998-01-01",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731eb5e996639036a49b09f1e5",
+    "Album": "Dois",
+    "Duration": "5:02",
+    "Popularity": 79,
+    "ReleaseDate": "1986-01-01",
     "Genre": "brazilian rock, mpb, rock brasiliense, rock nacional brasileiro",
     "Spotify_URL": "https://open.spotify.com/track/7MnT7msJZg3XBAS0OTfGrB",
     "SpotifyTrackID": "7MnT7msJZg3XBAS0OTfGrB",
@@ -1584,7 +1314,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca35237571dbce12a43fbb4",
     "Album": "Decretos Reais",
     "Duration": "2:46",
-    "Popularity": 67,
+    "Popularity": 70,
     "ReleaseDate": "2023-05-25",
     "Genre": "sertanejo, sertanejo universitário, arrocha, forró",
     "Spotify_URL": "https://open.spotify.com/track/53PpijFATt35Zxfl6LTxoK",
@@ -1604,12 +1334,12 @@
   {
     "SongID": 501603,
     "Position": 54,
-    "Title": "Coração Partido (Corazón Partío) - Ao Vivo",
+    "Title": "Coração Partido (Corazón Partío) [Ao Vivo]",
     "Artist": "Grupo Menos É Mais",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735645e61562deebdda78755b6",
     "Album": "Churrasquinho 3 (Ao Vivo)",
     "Duration": "3:15",
-    "Popularity": 77,
+    "Popularity": 76,
     "ReleaseDate": "2024-11-14",
     "Genre": "pagode, samba",
     "Spotify_URL": "https://open.spotify.com/track/6Kyl2nFgU0J8WBlbBvDv6g",
@@ -1630,11 +1360,11 @@
     "SongID": 1274849545,
     "Position": 55,
     "Title": "Sal Grosso",
-    "Artist": "Anitta, KBrum",
+    "Artist": "Anitta & KBrum",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
     "Album": "EQUILIBRIVM II",
     "Duration": "2:31",
-    "Popularity": 80,
+    "Popularity": 73,
     "ReleaseDate": "2026-07-24",
     "Genre": "brazilian pop, funk pop, funk carioca, brazilian funk",
     "Spotify_URL": "https://open.spotify.com/track/3DdilHpKlj1sNWr1C0jZKL",
@@ -1649,17 +1379,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "KBrum",
-        "SpotifyURL": "https://open.spotify.com/artist/7hc0T3k2vWAdkpJyucSXrw"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274799088,
@@ -1669,7 +1389,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3af0c2355c24ed7023cd394",
     "Album": "Sweetener",
     "Duration": "3:25",
-    "Popularity": 81,
+    "Popularity": 82,
     "ReleaseDate": "2018-08-17",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2qT1uLXPVPzGgFOx4jtEuo",
@@ -1689,12 +1409,12 @@
   {
     "SongID": 1274826918,
     "Position": 57,
-    "Title": "Aproveita Que Eu Tô Brigado - Ao Vivo",
-    "Artist": "NATTAN, Zé Vaqueiro",
+    "Title": "Aproveita Que Eu Tô Brigado (Ao Vivo)",
+    "Artist": "Nattan & Zé Vaqueiro",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d53f514696d38a297e195eda",
     "Album": "Aproveita Que Eu Tô Brigado (Ao Vivo)",
     "Duration": "2:36",
-    "Popularity": 71,
+    "Popularity": 75,
     "ReleaseDate": "2026-04-10",
     "Genre": "piseiro, forró, sertanejo, arrocha, brega, pagode, seresta",
     "Spotify_URL": "https://open.spotify.com/track/1eJkYhVgo49gndzoCVAwaR",
@@ -1709,26 +1429,16 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "NATTAN",
-        "SpotifyURL": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
-      },
-      {
-        "Artist": "Zé Vaqueiro",
-        "SpotifyURL": "https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1228578,
     "Position": 58,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga, Bruno Mars",
+    "Artist": "Lady Gaga & Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
-    "Duration": "04:11",
+    "Duration": "4:11",
     "Popularity": 90,
     "ReleaseDate": "2024-08-16",
     "Genre": "art pop, pop",
@@ -1744,17 +1454,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lady Gaga",
-        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-      },
-      {
-        "Artist": "Bruno Mars",
-        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -1762,10 +1462,10 @@
     "Title": "Resenha dos Amigos 2.0 ( Especial ) [feat. Ana Liz, Sofia Reis, Davi Motta & Camila Miranda]",
     "Artist": "DG e Batidão Stronda, Iguzin, DLIMA7 & Bernardo Gomes",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273782b1e29593f0422d6de0231",
-    "Album": "Resenha dos Amigos 2.0 ( Especial )",
-    "Duration": "4:15",
-    "Popularity": 74,
-    "ReleaseDate": "2026-11-11",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5",
     "Platform": "apple_music",
@@ -1778,11 +1478,11 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5",
-    "SpotifyTrackID": "7wW8HwFnKatnDBIFmbOLc5",
     "ISRC": "BK89V2600182",
-    "TemporarySongID": "spotify:7wW8HwFnKatnDBIFmbOLc5"
+    "SpotifyTrackID": "7wW8HwFnKatnDBIFmbOLc5",
+    "CoverSourceURL": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5",
+    "TemporarySongID": "spotify:7wW8HwFnKatnDBIFmbOLc5",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1239705,
@@ -1792,7 +1492,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
     "Album": "Harry Styles",
     "Duration": "5:40",
-    "Popularity": 91,
+    "Popularity": 93,
     "ReleaseDate": "2017-05-12",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
@@ -1812,12 +1512,12 @@
   {
     "SongID": 1273138,
     "Position": 61,
-    "Title": "Pela Última Vez - Ao Vivo",
-    "Artist": "Grupo Menos É Mais, NATTAN",
+    "Title": "Pela Última Vez (Ao Vivo)",
+    "Artist": "Grupo Menos É Mais & Nattan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3a84299d88bec7a3ad8371b",
     "Album": "Pela Última Vez (Ao Vivo)",
     "Duration": "2:42",
-    "Popularity": 74,
+    "Popularity": 73,
     "ReleaseDate": "2025-08-20",
     "Genre": "pagode, samba, piseiro, forró, sertanejo, arrocha, brega, seresta",
     "Spotify_URL": "https://open.spotify.com/track/4bxyHku6rNffRealVxu30p",
@@ -1832,17 +1532,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Grupo Menos É Mais",
-        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-      },
-      {
-        "Artist": "NATTAN",
-        "SpotifyURL": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 22419,
@@ -1851,8 +1541,8 @@
     "Artist": "Marília Mendonça",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330e50fcaccd8064ea785c0ae",
     "Album": "Decretos Reais, Vol. 3",
-    "Duration": "03:21",
-    "Popularity": 59,
+    "Duration": "3:21",
+    "Popularity": 48,
     "ReleaseDate": "2023-03-16",
     "Genre": "arrocha, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/72vwG7lcOTPgT2YgYpg505",
@@ -1872,13 +1562,13 @@
   {
     "SongID": 1061515,
     "Position": 63,
-    "Title": "Anjos (Pra quem tem fé)",
+    "Title": "Anjos (Pra Quem Tem Fé)",
     "Artist": "O Rappa",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e21e98d86b35836d8402b9e",
-    "Album": "O Rappa - Acústico Oficina Francisco Brennand (Deluxe) [Ao Vivo]",
-    "Duration": "07:18",
-    "Popularity": 47,
-    "ReleaseDate": "2016-05-27",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba22c87c3148dce9c95ad7bb",
+    "Album": "Nunca Tem Fim (Standard)",
+    "Duration": "6:59",
+    "Popularity": 78,
+    "ReleaseDate": "2013-08-15",
     "Genre": "brazilian rock, mpb, brazilian pop, brazilian hip hop",
     "Spotify_URL": "https://open.spotify.com/track/1UvWx2hgpxlF7HPbwLSmIY",
     "SpotifyTrackID": "1UvWx2hgpxlF7HPbwLSmIY",
@@ -1922,12 +1612,12 @@
   {
     "SongID": 600807,
     "Position": 65,
-    "Title": "Romântico - Ao Vivo",
+    "Title": "Romântico (Ao Vivo)",
     "Artist": "Henrique & Juliano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27389397423988f4c53a4903cfa",
     "Album": "Manifesto Musical 2 (Ao Vivo / EP2)",
-    "Duration": "03:03",
-    "Popularity": 64,
+    "Duration": "3:03",
+    "Popularity": 3,
     "ReleaseDate": "2024-11-01",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/7FdGeazienHpcYz9KYAuWW",
@@ -1947,12 +1637,12 @@
   {
     "SongID": 1273084,
     "Position": 66,
-    "Title": "Tubarões - Ao Vivo",
-    "Artist": "Diego & Victor Hugo, Diego, Victor Hugo",
+    "Title": "Tubarões (Ao Vivo)",
+    "Artist": "Diego & Victor Hugo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27319253d686d90dda9f8da689f",
     "Album": "Tubarões (Ao Vivo)",
-    "Duration": "02:42",
-    "Popularity": 82,
+    "Duration": "2:42",
+    "Popularity": 10,
     "ReleaseDate": "2025-02-13",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo, piseiro",
     "Spotify_URL": "https://open.spotify.com/track/6Emsu0BaMpG0ilZCRT8KHZ",
@@ -1967,31 +1657,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Diego & Victor Hugo",
-        "SpotifyURL": "https://open.spotify.com/artist/3k68C6mNMJL6OaAdWeW2ZF"
-      },
-      {
-        "Artist": "Diego",
-        "SpotifyURL": "https://open.spotify.com/artist/7LhZFr6gyaW6KzVCMr40M8"
-      },
-      {
-        "Artist": "Victor Hugo",
-        "SpotifyURL": "https://open.spotify.com/artist/2l49kVAvFQsuOM2SGsq0Pz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848136,
     "Position": 67,
     "Title": "Não Me Cutuca",
-    "Artist": "Anitta, Alceu Valença",
+    "Artist": "Anitta & Alceu Valença",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
     "Album": "EQUILIBRIVM II",
     "Duration": "2:35",
-    "Popularity": 80,
+    "Popularity": 75,
     "ReleaseDate": "2026-07-24",
     "Genre": "brazilian pop, funk pop, funk carioca, brazilian funk, mpb, forró tradicional, forró",
     "Spotify_URL": "https://open.spotify.com/track/02BhbpQKWCVjqVBUsvOL7i",
@@ -2006,27 +1682,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "Alceu Valença",
-        "SpotifyURL": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274802754,
     "Position": 68,
     "Title": "Esqueça-Me Se For Capaz",
-    "Artist": "Marília Mendonça, Maiara & Maraisa",
+    "Artist": "Marília Mendonça & Maiara & Maraisa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ed454af2f9a6719f4155241",
     "Album": "Festa das Patroas 35%",
     "Duration": "2:49",
-    "Popularity": 70,
+    "Popularity": 72,
     "ReleaseDate": "2021-10-14",
     "Genre": "sertanejo, sertanejo universitário, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/4qsOrxBv09HhNSpsgMRXdC",
@@ -2041,27 +1707,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Marília Mendonça",
-        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-      },
-      {
-        "Artist": "Maiara & Maraisa",
-        "SpotifyURL": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274849962,
     "Position": 69,
     "Title": "Feitiço",
-    "Artist": "Anitta, Mart'nália",
+    "Artist": "Anitta & Mart'nália",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
     "Album": "EQUILIBRIVM II",
     "Duration": "2:53",
-    "Popularity": 75,
+    "Popularity": 73,
     "ReleaseDate": "2026-07-24",
     "Genre": "brazilian pop, funk pop, brazilian funk, funk carioca, samba, mpb",
     "Spotify_URL": "https://open.spotify.com/track/0lnSxqDmMSOZd64f1QPmc9",
@@ -2076,30 +1732,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "Mart'nália",
-        "SpotifyURL": "https://open.spotify.com/artist/4EUuQxMNowMUEs5gu4BzBX"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861175,
     "Position": 70,
-    "Title": "Nada Pra Fazer (Casa das P*)",
-    "Artist": "MC GP, Mc Negão Original, MC Ryan SP, Mc IG, MC Meno K, Brenninho VJ, Mc Dena, MC Jvila, Vulgo FK, Aaron Modesto, DJ Glenner, Dj Daltin no Beat, DJ Menor PR",
+    "Title": "Nada Pra Fazer (Casa das P*) [feat. Aaron Modesto, Brenninho VJ, DJ Glenner, DJ Menor PR, Dj Daltin no Beat, MC Jvila, MC Meno K, Mc Dena & Vulgo FK]",
+    "Artist": "Mc GP, Mc Negão Original, MC Ryan SP & Mc IG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273377be24b2bac2fb47c5270e7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Nada Pra Fazer (Casa das P*)",
+    "Duration": "8:46",
+    "Popularity": 81,
+    "ReleaseDate": "2026-08-20",
+    "Genre": "brazilian funk, funk consciente, trap funk, funk carioca, brazilian trap, trap, brazilian hip hop",
     "Spotify_URL": "https://open.spotify.com/track/7DshyZBWSsQRzn4EdpJcyI",
+    "SpotifyTrackID": "7DshyZBWSsQRzn4EdpJcyI",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -2110,77 +1757,22 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7DshyZBWSsQRzn4EdpJcyI",
-    "SpotifyTrackID": "7DshyZBWSsQRzn4EdpJcyI",
     "ISRC": "QRVHV2600022",
-    "ArtistLinks": [
-      {
-        "Artist": "MC GP",
-        "SpotifyURL": "https://open.spotify.com/artist/5s27i7oqhNWIcE4HeoVdq0"
-      },
-      {
-        "Artist": "Mc Negão Original",
-        "SpotifyURL": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
-      },
-      {
-        "Artist": "MC Ryan SP",
-        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
-      },
-      {
-        "Artist": "Mc IG",
-        "SpotifyURL": "https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN"
-      },
-      {
-        "Artist": "MC Meno K",
-        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-      },
-      {
-        "Artist": "Brenninho VJ",
-        "SpotifyURL": "https://open.spotify.com/artist/2XKAwrTieZHEnU6mgALhgN"
-      },
-      {
-        "Artist": "Mc Dena",
-        "SpotifyURL": "https://open.spotify.com/artist/4J2dAJV1pnSqZIXUhN9615"
-      },
-      {
-        "Artist": "MC Jvila",
-        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-      },
-      {
-        "Artist": "Vulgo FK",
-        "SpotifyURL": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
-      },
-      {
-        "Artist": "Aaron Modesto",
-        "SpotifyURL": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
-      },
-      {
-        "Artist": "DJ Glenner",
-        "SpotifyURL": "https://open.spotify.com/artist/6XX6KGpomRDPmGGm7bofCK"
-      },
-      {
-        "Artist": "Dj Daltin no Beat",
-        "SpotifyURL": "https://open.spotify.com/artist/2lFKqFqItmkHQB8jKilc44"
-      },
-      {
-        "Artist": "DJ Menor PR",
-        "SpotifyURL": "https://open.spotify.com/artist/6dGVV3sQ1UpurvUsxob4hu"
-      }
-    ]
+    "CoverSourceURL": "https://open.spotify.com/track/7DshyZBWSsQRzn4EdpJcyI",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 71,
     "Title": "Eu Me Rendo (Ao Vivo)",
     "Artist": "Felipe e Rodrigo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a59608eb6c89f0f618b4e128",
-    "Album": "No Sentimento em Brasília Vol. 1 (Ao Vivo)",
-    "Duration": "2:48",
-    "Popularity": 86,
-    "ReleaseDate": "2026-11-05",
-    "Genre": "sertanejo, sertanejo universitário, agronejo",
-    "Spotify_URL": "https://open.spotify.com/track/2hxXNu9FBZwcGQ6FnECOVH",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -2191,27 +1783,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2hxXNu9FBZwcGQ6FnECOVH",
     "SpotifyTrackID": "2hxXNu9FBZwcGQ6FnECOVH",
     "TemporarySongID": "spotify:2hxXNu9FBZwcGQ6FnECOVH",
-    "ISRC": "QRVEB2600070",
-    "ArtistLinks": [
-      {
-        "Artist": "Felipe e Rodrigo",
-        "SpotifyURL": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274805958,
     "Position": 72,
-    "Title": "Gauchinha",
-    "Artist": "DJ Japa NK, MC Meno K, MC Ryan SP, Mc Brinquedo, MC LUUKY",
+    "Title": "Gauchinha (feat. MC LUUKY)",
+    "Artist": "DJ Japa NK, MC Meno K, MC Ryan SP & Mc Brinquedo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bb2624be0c78ed088dd4d237",
     "Album": "Beat Que Te Deixa Alerta",
     "Duration": "4:33",
-    "Popularity": 86,
+    "Popularity": 76,
     "ReleaseDate": "2025-12-17",
     "Genre": "brazilian funk, trap funk, funk consciente, funk carioca",
     "Spotify_URL": "https://open.spotify.com/track/7qqixxBvZIGSep53Eh2o0b",
@@ -2226,32 +1810,10 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "DJ Japa NK",
-        "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
-      },
-      {
-        "Artist": "MC Meno K",
-        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-      },
-      {
-        "Artist": "MC Ryan SP",
-        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
-      },
-      {
-        "Artist": "Mc Brinquedo",
-        "SpotifyURL": "https://open.spotify.com/artist/1SZXYhJz4sqEss888VmWLP"
-      },
-      {
-        "Artist": "MC LUUKY",
-        "SpotifyURL": "https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870738,
     "Position": 73,
     "Title": "Crazy For You",
     "Artist": "Lana Del Rey",
@@ -2260,35 +1822,26 @@
     "Duration": "3:43",
     "Popularity": 80,
     "ReleaseDate": "2026-11-20",
-    "Genre": "",
+    "Genre": "+usa (new york:manhatten), 2010s, 2020s, alternative, alternative country, alternative pop, american, americana, art pop, ballad, chamber pop, dream pop, electronic, film soundtrack, hawaiian glam metal, indie pop, indie/dream-pop, karen, neo-psychedelia, next, pop, pop. alternative, question for the culture, remix, sad girl pop, sadcore, singer, singer-songwriter, trip hop, tumblr",
     "Spotify_URL": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C",
+    "SpotifyTrackID": "7atOpwxr1aIeRlyGEPNn0C",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-13",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C",
-    "SpotifyTrackID": "7atOpwxr1aIeRlyGEPNn0C",
-    "TemporarySongID": "spotify:7atOpwxr1aIeRlyGEPNn0C",
-    "ISRC": "USAT22606589",
-    "ArtistLinks": [
-      {
-        "Artist": "Lana Del Rey",
-        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845644,
     "Position": 74,
-    "Title": "Pau Pra Toda Obra",
-    "Artist": "Mc Jacaré, MC Ryan SP, Mc IG, Mc Lele JP",
+    "Title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
+    "Artist": "Mc Jacaré, MC Ryan SP & Mc IG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2e1ee4b54f545c7835d820e",
     "Album": "Pau Pra Toda Obra",
     "Duration": "3:48",
@@ -2307,36 +1860,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Mc Jacaré",
-        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
-      },
-      {
-        "Artist": "MC Ryan SP",
-        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
-      },
-      {
-        "Artist": "Mc IG",
-        "SpotifyURL": "https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN"
-      },
-      {
-        "Artist": "Mc Lele JP",
-        "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 204864,
     "Position": 75,
-    "Title": "Áudio - Ao Vivo em Brasília",
+    "Title": "Áudio (Ao Vivo em Brasília)",
     "Artist": "Diego & Victor Hugo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273deb164b57dd85d716ba3f252",
-    "Album": "Diego & Victor Hugo Ao Vivo em Brasília",
-    "Duration": "03:10",
-    "Popularity": 59,
-    "ReleaseDate": "2019-07-12",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4bcb493feeb9ac25cbfa023",
+    "Album": "Diego & Victor Hugo Ao Vivo em Brasília - EP1",
+    "Duration": "3:10",
+    "Popularity": 0,
+    "ReleaseDate": "2019-03-22",
     "Genre": "arrocha, sertanejo, sertanejo pop, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/2PqPSf3gtTED79rWGwVtYg",
     "SpotifyTrackID": "2PqPSf3gtTED79rWGwVtYg",
@@ -2360,7 +1895,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
     "Album": "After Hours",
     "Duration": "3:20",
-    "Popularity": 91,
+    "Popularity": 92,
     "ReleaseDate": "2020-03-20",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
@@ -2380,12 +1915,12 @@
   {
     "SongID": 1274801145,
     "Position": 77,
-    "Title": "Completa A Frase (Completa Aí) - Ao Vivo",
-    "Artist": "Henrique & Juliano, Marília Mendonça",
+    "Title": "Completa A Frase (Completa Aí) [Ao Vivo] [feat. Marília Mendonça]",
+    "Artist": "Henrique & Juliano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732da993a8afebba2c2e68ce75",
     "Album": "Menos É Mais (Ao Vivo)",
-    "Duration": "03:10",
-    "Popularity": 20,
+    "Duration": "3:10",
+    "Popularity": 65,
     "ReleaseDate": "2018-10-05",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/2Qsbsh2kRyFa2VboTK1s28",
@@ -2400,27 +1935,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Henrique & Juliano",
-        "SpotifyURL": "https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT"
-      },
-      {
-        "Artist": "Marília Mendonça",
-        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 204922,
     "Position": 78,
-    "Title": "Pra Sempre Com Você - Ao Vivo",
+    "Title": "Pra Sempre Com Você (Ao Vivo)",
     "Artist": "Jorge & Mateus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736871f3c5c8238f18a9ba88f7",
     "Album": "Como. Sempre Feito. Nunca (Ao Vivo)",
     "Duration": "3:27",
-    "Popularity": 78,
+    "Popularity": 79,
     "ReleaseDate": "2016-02-19",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/2KGv51jgAz8OTjNPyRryfq",
@@ -2440,12 +1965,12 @@
   {
     "SongID": 108652,
     "Position": 79,
-    "Title": "Beauty And A Beat",
-    "Artist": "Justin Bieber, Nicki Minaj",
+    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
+    "Artist": "Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
-    "Popularity": 91,
+    "Popularity": 88,
     "ReleaseDate": "2012-06-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/190jyVPHYjAqEaOGmMzdyk",
@@ -2460,28 +1985,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      },
-      {
-        "Artist": "Nicki Minaj",
-        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 205427,
     "Position": 80,
-    "Title": "Online - Ao Vivo",
+    "Title": "Online (Ao Vivo)",
     "Artist": "Henrique & Juliano",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27350eb8b741c09b9159338fa9f",
-    "Album": "Ao Vivo No Ibirapuera",
-    "Duration": "03:03",
-    "Popularity": 59,
-    "ReleaseDate": "2020-05-15",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397e177cf27a7833d6f9082ce",
+    "Album": "Ao Vivo no Ibirapuera, Vol. 2",
+    "Duration": "3:03",
+    "Popularity": 0,
+    "ReleaseDate": "2020-03-20",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/42ynW96YtyRkp1nx2vE4g9",
     "SpotifyTrackID": "42ynW96YtyRkp1nx2vE4g9",
@@ -2502,10 +2017,10 @@
     "Position": 81,
     "Title": "Black",
     "Artist": "Pearl Jam",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d400d27cba05bb0545533864",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
     "Album": "Ten",
-    "Duration": "05:42",
-    "Popularity": 76,
+    "Duration": "5:42",
+    "Popularity": 85,
     "ReleaseDate": "1991-08-27",
     "Genre": "alternative metal, alternative rock, grunge, permanent wave, rock",
     "Spotify_URL": "https://open.spotify.com/track/5Xak5fmy089t0FYmh3VJiY",
@@ -2527,13 +2042,13 @@
     "Position": 82,
     "Title": "Don't Stop Believin' (2024 Remaster)",
     "Artist": "Journey",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370b5c118e7ac6b8a457e81e8",
-    "Album": "Greatest Hits (2024 Remaster)",
-    "Duration": "4:10",
-    "Popularity": 65,
-    "ReleaseDate": "1988-11-29",
-    "Genre": "aor, classic rock",
-    "Spotify_URL": "https://open.spotify.com/track/5ehcf6UL1TkwozB386cRAp",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -2544,17 +2059,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/5ehcf6UL1TkwozB386cRAp",
     "SpotifyTrackID": "5ehcf6UL1TkwozB386cRAp",
     "TemporarySongID": "spotify:5ehcf6UL1TkwozB386cRAp",
-    "ISRC": "USSM19932790",
-    "ArtistLinks": [
-      {
-        "Artist": "Journey",
-        "SpotifyURL": "https://open.spotify.com/artist/0rvjqX7ttXeg3mTy8Xscbt"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1239704,
@@ -2564,7 +2071,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
     "Album": "÷ (Deluxe)",
     "Duration": "3:53",
-    "Popularity": 56,
+    "Popularity": 91,
     "ReleaseDate": "2017-03-03",
     "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
@@ -2584,12 +2091,12 @@
   {
     "SongID": 1242691,
     "Position": 84,
-    "Title": "SEQUÊNCIA FEITICEIRA",
-    "Artist": "PEDRO SAMPAIO, Mc Gw, Mc Jhey, Mc Rodrigo do CN, MC Nito",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dafc1f82e303fe631cbaf053",
+    "Title": "SEQUÊNCIA FEITICEIRA (feat. MC Nito)",
+    "Artist": "PEDRO SAMPAIO, Mc Gw, Mc Jhey & Mc Rodrigo do CN",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ecafdc0f55bd8741dc163357",
     "Album": "SEQUÊNCIA FEITICEIRA",
-    "Duration": "02:09",
-    "Popularity": 58,
+    "Duration": "2:09",
+    "Popularity": 73,
     "ReleaseDate": "2025-08-28",
     "Genre": "brazilian funk, funk pop, funk carioca, brega funk, brazilian pop",
     "Spotify_URL": "https://open.spotify.com/track/4Lwm0XFseZ09OBdmUJlcYp",
@@ -2604,29 +2111,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "PEDRO SAMPAIO",
-        "SpotifyURL": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
-      },
-      {
-        "Artist": "Mc Gw",
-        "SpotifyURL": "https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2"
-      },
-      {
-        "Artist": "Mc Jhey",
-        "SpotifyURL": "https://open.spotify.com/artist/34giN3qeTOdgDSJIdtIMdm"
-      },
-      {
-        "Artist": "Mc Rodrigo do CN",
-        "SpotifyURL": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
-      },
-      {
-        "Artist": "MC Nito",
-        "SpotifyURL": "https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -2634,10 +2119,10 @@
     "Title": "Ai Bebê (feat. ARIA VEGA)",
     "Artist": "Zé Felipe & Felipe Amorim",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736602f8217f5831111ead3680",
-    "Album": "Ai Bebê",
-    "Duration": "2:13",
-    "Popularity": 75,
-    "ReleaseDate": "2026-11-11",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz",
     "Platform": "apple_music",
@@ -2650,11 +2135,11 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz",
-    "SpotifyTrackID": "1tBccUSs900N2FRmoYXchz",
     "ISRC": "BKZZW2600024",
-    "TemporarySongID": "spotify:1tBccUSs900N2FRmoYXchz"
+    "SpotifyTrackID": "1tBccUSs900N2FRmoYXchz",
+    "CoverSourceURL": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz",
+    "TemporarySongID": "spotify:1tBccUSs900N2FRmoYXchz",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 130782,
@@ -2684,12 +2169,12 @@
   {
     "SongID": 1274837542,
     "Position": 87,
-    "Title": "Eu Não Sou Terapia - Ao Vivo",
+    "Title": "Eu Não Sou Terapia (Ao Vivo)",
     "Artist": "Danilo e Davi",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732252528ee6668a8905710599",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273867df5a2716b08bccb4a6666",
     "Album": "Aliança - Vol.2 (Ao Vivo)",
     "Duration": "2:42",
-    "Popularity": 64,
+    "Popularity": 86,
     "ReleaseDate": "2026-05-14",
     "Genre": "sertanejo, agronejo, sertanejo universitário",
     "Spotify_URL": "https://open.spotify.com/track/43M2EwcFfSxthlO3E58Men",
@@ -2714,7 +2199,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
     "Album": "Thriller",
     "Duration": "4:53",
-    "Popularity": 93,
+    "Popularity": 92,
     "ReleaseDate": "1982-11-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
@@ -2734,12 +2219,12 @@
   {
     "SongID": 1274845647,
     "Position": 89,
-    "Title": "Moça Pra Casar - Ao Vivo",
+    "Title": "Moça Pra Casar (Ao Vivo)",
     "Artist": "Diego & Victor Hugo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef7843643ea875e074e3e98a",
     "Album": "Moça Pra Casar (Ao Vivo)",
     "Duration": "2:41",
-    "Popularity": 75,
+    "Popularity": 77,
     "ReleaseDate": "2026-06-18",
     "Genre": "sertanejo, sertanejo universitário, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/6xawCc1ihv2XbURFL9bJLs",
@@ -2759,11 +2244,11 @@
   {
     "SongID": 131,
     "Position": 90,
-    "Title": "Everybody Wants To Rule The World",
-    "Artist": "Tears For Fears",
+    "Title": "Everybody Wants to Rule the World",
+    "Artist": "Tears for Fears",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27322463d6939fec9e17b2a6235",
     "Album": "Songs From The Big Chair (Super Deluxe Edition)",
-    "Duration": "04:11",
+    "Duration": "4:11",
     "Popularity": 86,
     "ReleaseDate": "1985-02-25",
     "Genre": "new romantic, new wave, new wave pop, permanent wave, rock, sophisti-pop, synthpop",
@@ -2779,13 +2264,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Tears For Fears",
-        "SpotifyURL": "https://open.spotify.com/artist/4bthk9UfsYUYdcFyqxmSUU"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274819447,
@@ -2795,7 +2274,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738173497b91977fea7e2937cc",
     "Album": "EQUILIBRIVM",
     "Duration": "2:50",
-    "Popularity": 70,
+    "Popularity": 69,
     "ReleaseDate": "2026-04-17",
     "Genre": "brazilian pop, funk pop, funk carioca, brazilian funk",
     "Spotify_URL": "https://open.spotify.com/track/7kLZlMAsV9Kx7RynqQaTiG",
@@ -2817,13 +2296,13 @@
     "Position": 92,
     "Title": "Bi Festinha",
     "Artist": "LUDMILLA, HITMAKER & Puterrier",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737df0acee61252cbf9d840682",
-    "Album": "Bi Festinha",
-    "Duration": "2:28",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/4TODvJGQ6l1HmtpgyPrGbl",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -2834,10 +2313,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:4TODvJGQ6l1HmtpgyPrGbl",
-    "SpotifyTrackID": "4TODvJGQ6l1HmtpgyPrGbl",
-    "ISRC": "BKSQE2600035"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272666,
@@ -2846,8 +2322,8 @@
     "Artist": "Olivia Dean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
     "Album": "Man I Need",
-    "Duration": "03:04",
-    "Popularity": 94,
+    "Duration": "3:04",
+    "Popularity": 95,
     "ReleaseDate": "2025-08-15",
     "Genre": "pop soul",
     "Spotify_URL": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
@@ -2867,12 +2343,12 @@
   {
     "SongID": 1274807566,
     "Position": 94,
-    "Title": "Eu Duvido - Ao Vivo",
-    "Artist": "Guilherme & Benuto, Panda",
+    "Title": "Eu Duvido (Ao Vivo)",
+    "Artist": "Guilherme & Benuto & Panda",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f13a6db4ec8bfbf64ab21acc",
     "Album": "Eu Duvido (Ao Vivo)",
     "Duration": "2:50",
-    "Popularity": 63,
+    "Popularity": 79,
     "ReleaseDate": "2026-03-26",
     "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha, piseiro",
     "Spotify_URL": "https://open.spotify.com/track/2NKgvPdAy8FUC5p1l0YnKg",
@@ -2887,17 +2363,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Guilherme & Benuto",
-        "SpotifyURL": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
-      },
-      {
-        "Artist": "Panda",
-        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1239018,
@@ -2906,8 +2372,8 @@
     "Artist": "Charlie Brown Jr.",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f066003f5c78d52a42bb25b1",
     "Album": "Camisa 10 joga bola até na chuva",
-    "Duration": "03:30",
-    "Popularity": 73,
+    "Duration": "3:30",
+    "Popularity": 76,
     "ReleaseDate": "2009-09-16",
     "Genre": "brazilian rock, mpb, brazilian pop",
     "Spotify_URL": "https://open.spotify.com/track/3nI0piSOxAik2RCpHGloB7",
@@ -2928,7 +2394,7 @@
     "SongID": 274,
     "Position": 96,
     "Title": "Numb",
-    "Artist": "Linkin Park",
+    "Artist": "LINKIN PARK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27310b4bd659193bc34476e066f",
     "Album": "Meteora (Bonus Edition)",
     "Duration": "3:07",
@@ -2947,19 +2413,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Linkin Park",
-        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848083,
     "Position": 97,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline, rusowsky",
+    "Artist": "KAROL G, Judeline & rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -2978,21 +2438,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "KAROL G",
-        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-      },
-      {
-        "Artist": "Judeline",
-        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
-      },
-      {
-        "Artist": "rusowsky",
-        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 106,
@@ -3026,9 +2472,9 @@
     "Artist": "The Goo Goo Dolls",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
     "Album": "Dizzy up the Girl",
-    "Duration": "04:49",
-    "Popularity": 86,
-    "ReleaseDate": "1998-09-11",
+    "Duration": "4:49",
+    "Popularity": 95,
+    "ReleaseDate": "1998",
     "Genre": "neo mellow, permanent wave, pop rock, post-grunge",
     "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "SpotifyTrackID": "6Qyc6fS4DsZjB2mRW9DsQs",
@@ -3098,11 +2544,11 @@
     "SongID": 1274819449,
     "Position": 102,
     "Title": "Mandinga",
-    "Artist": "Anitta, Marina Sena",
+    "Artist": "Anitta & Marina Sena",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738173497b91977fea7e2937cc",
     "Album": "EQUILIBRIVM",
     "Duration": "3:06",
-    "Popularity": 69,
+    "Popularity": 68,
     "ReleaseDate": "2026-04-17",
     "Genre": "brazilian pop, funk pop, funk carioca, brazilian funk, new mpb, mpb",
     "Spotify_URL": "https://open.spotify.com/track/0U8Wcq8R6kzY5PNlon3nbJ",
@@ -3117,17 +2563,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "Marina Sena",
-        "SpotifyURL": "https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274842104,
@@ -3162,7 +2598,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f8790ed72296c2614607575",
     "Album": "Radical Optimism",
     "Duration": "3:29",
-    "Popularity": 91,
+    "Popularity": 90,
     "ReleaseDate": "2024-05-03",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
@@ -3182,12 +2618,12 @@
   {
     "SongID": 293,
     "Position": 105,
-    "Title": "Livin' On A Prayer",
+    "Title": "Livin' On a Prayer",
     "Artist": "Bon Jovi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731336b31b6a1799f0de5807ac",
     "Album": "Slippery When Wet",
     "Duration": "4:09",
-    "Popularity": 86,
+    "Popularity": 84,
     "ReleaseDate": "1986-08-16",
     "Genre": "glam metal",
     "Spotify_URL": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF",
@@ -3212,7 +2648,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7b2b714340ce4e69cabefb5",
     "Album": "Feito À Mão",
     "Duration": "2:26",
-    "Popularity": 71,
+    "Popularity": 70,
     "ReleaseDate": "2026-03-05",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo, piseiro, forró",
     "Spotify_URL": "https://open.spotify.com/track/1f3IKtD2BBmy1mrVPtGYbF",
@@ -3236,8 +2672,8 @@
     "Artist": "Olivia Dean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
     "Album": "The Art of Loving",
-    "Duration": "02:49",
-    "Popularity": 94,
+    "Duration": "2:49",
+    "Popularity": 93,
     "ReleaseDate": "2025-09-26",
     "Genre": "pop soul",
     "Spotify_URL": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
@@ -3257,12 +2693,12 @@
   {
     "SongID": 204882,
     "Position": 108,
-    "Title": "Cidade Vizinha - Ao Vivo",
+    "Title": "Cidade Vizinha (Ao Vivo)",
     "Artist": "Henrique & Juliano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273908c9364b91953b3d9a8a4b7",
     "Album": "Menos É Mais (Ao Vivo)",
     "Duration": "2:58",
-    "Popularity": 73,
+    "Popularity": 4,
     "ReleaseDate": "2018-10-05",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/1pjpPXl66t4FeQaFscpG73",
@@ -3298,8 +2734,8 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-5",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -3311,8 +2747,8 @@
     "Artist": "Som De Chuva e Trovoadas",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f3418f37ae7d9acd1240bf6",
     "Album": "Chuva e Trovoadas",
-    "Duration": "01:08",
-    "Popularity": 3,
+    "Duration": "1:08",
+    "Popularity": 7,
     "ReleaseDate": "2019-09-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5WavbVXuXzJOQmCtiN1xu2",
@@ -3333,11 +2769,11 @@
     "SongID": 1274836725,
     "Position": 111,
     "Title": "Dai Dai",
-    "Artist": "Shakira, Burna Boy",
+    "Artist": "Shakira & Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
-    "Popularity": 95,
+    "Popularity": 93,
     "ReleaseDate": "2026-05-14",
     "Genre": "latin pop, afrobeats, afrobeat, afropop, dancehall, afroswing, afropiano",
     "Spotify_URL": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
@@ -3352,17 +2788,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Shakira",
-        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-      },
-      {
-        "Artist": "Burna Boy",
-        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1273311,
@@ -3371,8 +2797,8 @@
     "Artist": "Ella Langley",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
     "Album": "Choosin' Texas",
-    "Duration": "03:52",
-    "Popularity": 83,
+    "Duration": "3:52",
+    "Popularity": 89,
     "ReleaseDate": "2025-10-17",
     "Genre": "country",
     "Spotify_URL": "https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc",
@@ -3392,12 +2818,12 @@
   {
     "SongID": 198183,
     "Position": 113,
-    "Title": "Propaganda - Ao Vivo",
+    "Title": "Propaganda (Ao Vivo)",
     "Artist": "Jorge & Mateus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27391830c6fb0e76c6aa3427f30",
     "Album": "Terra Sem Cep (Ao Vivo)",
     "Duration": "2:21",
-    "Popularity": 67,
+    "Popularity": 69,
     "ReleaseDate": "2018-02-23",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/74n5d5M21JnC4WJ6gdkggK",
@@ -3418,7 +2844,7 @@
     "SongID": 1274843482,
     "Position": 114,
     "Title": "Carnívoro",
-    "Artist": "Mc Jacaré, Mc Lele JP, Mc Negão Original, DJ Japa NK",
+    "Artist": "Mc Jacaré, Mc Lele JP, Mc Negão Original & DJ Japa NK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735c67607fd2c208c66670703e",
     "Album": "Carnívoro",
     "Duration": "3:36",
@@ -3437,25 +2863,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Mc Jacaré",
-        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
-      },
-      {
-        "Artist": "Mc Lele JP",
-        "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-      },
-      {
-        "Artist": "Mc Negão Original",
-        "SpotifyURL": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
-      },
-      {
-        "Artist": "DJ Japa NK",
-        "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 12959,
@@ -3490,7 +2898,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ce362511fb3d9dda6578ee",
     "Album": "Harry's House",
     "Duration": "2:47",
-    "Popularity": 92,
+    "Popularity": 91,
     "ReleaseDate": "2022-05-20",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e",
@@ -3564,7 +2972,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd8d7a8d96871e791cb1f626",
     "Album": "Short n' Sweet",
     "Duration": "2:55",
-    "Popularity": 85,
+    "Popularity": 86,
     "ReleaseDate": "2024-08-23",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2HRqTpkrJO5ggZyyK6NPWz",
@@ -3589,7 +2997,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c25b53f0a34aa1bb4f77cb3e",
     "Album": "drop dead",
     "Duration": "3:44",
-    "Popularity": 87,
+    "Popularity": 83,
     "ReleaseDate": "2026-04-17",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
@@ -3614,7 +3022,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738baf677ee2d8dda6cc9fcbd7",
     "Album": "petal",
     "Duration": "3:04",
-    "Popularity": 95,
+    "Popularity": 87,
     "ReleaseDate": "2026-07-31",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e",
@@ -3636,13 +3044,13 @@
     "Position": 122,
     "Title": "Fala Pra Sua Saudade (Ao Vivo)",
     "Artist": "Felipe e Rodrigo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a59608eb6c89f0f618b4e128",
-    "Album": "No Sentimento em Brasília Vol. 1 (Ao Vivo)",
-    "Duration": "2:48",
-    "Popularity": 83,
-    "ReleaseDate": "2026-11-05",
-    "Genre": "sertanejo, sertanejo universitário, agronejo",
-    "Spotify_URL": "https://open.spotify.com/track/3DTAv7UcST4AdKr2U8uYsU",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -3653,17 +3061,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/3DTAv7UcST4AdKr2U8uYsU",
     "SpotifyTrackID": "3DTAv7UcST4AdKr2U8uYsU",
     "TemporarySongID": "spotify:3DTAv7UcST4AdKr2U8uYsU",
-    "ISRC": "QRVEB2600073",
-    "ArtistLinks": [
-      {
-        "Artist": "Felipe e Rodrigo",
-        "SpotifyURL": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272899,
@@ -3673,7 +3073,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27339905bfc6729b13ec7a7fead",
     "Album": "Midnight Sun",
     "Duration": "3:09",
-    "Popularity": 84,
+    "Popularity": 83,
     "ReleaseDate": "2025-06-13",
     "Genre": "alternative pop, contemporary r&b, dance-pop, electropop, pop, roblox, soul, synth-pop, uk bass",
     "Spotify_URL": "https://open.spotify.com/track/37UCSVSqiPGdR1DijOFyYY",
@@ -3693,11 +3093,11 @@
   {
     "SongID": 443,
     "Position": 124,
-    "Title": "Levitating (feat. DaBaby)",
-    "Artist": "Dua Lipa, DaBaby",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4daf28d55fe4197ede848be",
+    "Title": "Levitating",
+    "Artist": "Dua Lipa",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734aa538a481e67131c214135a",
     "Album": "Future Nostalgia",
-    "Duration": "03:23",
+    "Duration": "3:23",
     "Popularity": 84,
     "ReleaseDate": "2020-03-27",
     "Genre": "dance pop, pop, uk pop",
@@ -3713,17 +3113,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Dua Lipa",
-        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
-      },
-      {
-        "Artist": "DaBaby",
-        "SpotifyURL": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 632,
@@ -3733,7 +3123,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
     "Album": "Back In Black",
     "Duration": "4:16",
-    "Popularity": 88,
+    "Popularity": 87,
     "ReleaseDate": "1980-07-25",
     "Genre": "rock, hard rock, classic rock, rock and roll",
     "Spotify_URL": "https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj",
@@ -3758,7 +3148,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cca4a9128ae58440c667876f",
     "Album": "Coisa de Acender",
     "Duration": "4:51",
-    "Popularity": 71,
+    "Popularity": 75,
     "ReleaseDate": "1992-03-25",
     "Genre": "mpb",
     "Spotify_URL": "https://open.spotify.com/track/0PgsB53yhlKs8D19LgYU4i",
@@ -3783,7 +3173,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
     "Album": "AM",
     "Duration": "4:32",
-    "Popularity": 91,
+    "Popularity": 92,
     "ReleaseDate": "2013-09-09",
     "Genre": "indie, garage rock",
     "Spotify_URL": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst",
@@ -3803,13 +3193,13 @@
   {
     "SongID": 1273949,
     "Position": 128,
-    "Title": "Every Breath You Take - Remastered 2003",
+    "Title": "Every Breath You Take (Remastered 2003)",
     "Artist": "The Police",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8e97cafeb2acb85b21a777e",
-    "Album": "Synchronicity (Remastered 2003)",
-    "Duration": "4:13",
-    "Popularity": 93,
-    "ReleaseDate": "1983-06-17",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730408dc279dd7c7354ff41014",
+    "Album": "Every Breath You Take The Classics",
+    "Duration": "4:14",
+    "Popularity": 34,
+    "ReleaseDate": "2003-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0wF2zKJmgzjPTfircPJ2jg",
     "SpotifyTrackID": "0wF2zKJmgzjPTfircPJ2jg",
@@ -3826,7 +3216,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870866,
     "Position": 129,
     "Title": "Everything On Fire",
     "Artist": "Maia Toakley",
@@ -3837,37 +3227,28 @@
     "ReleaseDate": "2026-08-21",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/004G3nON9ejsOF4Fnb5eX3",
+    "SpotifyTrackID": "004G3nON9ejsOF4Fnb5eX3",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-11",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/004G3nON9ejsOF4Fnb5eX3",
-    "SpotifyTrackID": "004G3nON9ejsOF4Fnb5eX3",
-    "TemporarySongID": "spotify:004G3nON9ejsOF4Fnb5eX3",
-    "ISRC": "AUQ9D2673739",
-    "ArtistLinks": [
-      {
-        "Artist": "Maia Toakley",
-        "SpotifyURL": "https://open.spotify.com/artist/1B1J5gTh5qjRAykIQMX8Ka"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 500,
     "Position": 130,
-    "Title": "Bring Me To Life",
+    "Title": "Bring Me to Life",
     "Artist": "Evanescence",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325f49ab23f0ec6332efef432",
     "Album": "Fallen",
-    "Duration": "03:55",
-    "Popularity": 85,
+    "Duration": "3:55",
+    "Popularity": 92,
     "ReleaseDate": "2003-03-04",
     "Genre": "alternative metal",
     "Spotify_URL": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
@@ -3912,11 +3293,11 @@
     "SongID": 1274845655,
     "Position": 132,
     "Title": "EXAGERADO",
-    "Artist": "MC Jvila, MC Meno K, Mc Rodrigo do CN, DJ Glenner",
+    "Artist": "MC Jvila, MC Meno K, Mc Rodrigo do CN & DJ Glenner",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315d9dd558b261f4aaa826c67",
     "Album": "EXAGERADO",
     "Duration": "3:50",
-    "Popularity": 72,
+    "Popularity": 80,
     "ReleaseDate": "2026-05-20",
     "Genre": "brazilian funk, trap funk, funk carioca, funk de bh, funk consciente",
     "Spotify_URL": "https://open.spotify.com/track/4rfkoY5a4JzRmQSOQHAVsr",
@@ -3931,38 +3312,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "MC Jvila",
-        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-      },
-      {
-        "Artist": "MC Meno K",
-        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-      },
-      {
-        "Artist": "Mc Rodrigo do CN",
-        "SpotifyURL": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
-      },
-      {
-        "Artist": "DJ Glenner",
-        "SpotifyURL": "https://open.spotify.com/artist/6XX6KGpomRDPmGGm7bofCK"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 133,
     "Title": "É Ele",
     "Artist": "Drops INA & Paulo Vicente",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f19b6f4c5077caf6aa7fcf68",
-    "Album": "É Ele",
-    "Duration": "8:15",
-    "Popularity": 60,
-    "ReleaseDate": "2024-08-01",
-    "Genre": "gospel, worship, devotional, brazilian gospel",
-    "Spotify_URL": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -3973,17 +3336,15 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4yEKHiUQA70cjfWnEL2m13",
     "SpotifyTrackID": "4yEKHiUQA70cjfWnEL2m13",
     "TemporarySongID": "spotify:4yEKHiUQA70cjfWnEL2m13",
-    "ISRC": "BC5LK2400002"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 11173,
     "Position": 134,
-    "Title": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo)",
-    "Artist": "Turma do Pagode, Grupo Menos É Mais",
+    "Title": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (feat. Grupo Menos É Mais) [Ao Vivo]",
+    "Artist": "Turma do Pagode",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347955b951c6a89e1e5a6777a",
     "Album": "Turma no Quintal (Ao Vivo)",
     "Duration": "3:36",
@@ -4002,23 +3363,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Turma do Pagode",
-        "SpotifyURL": "https://open.spotify.com/artist/5JG9GISYjRLQUJMH2C6iJ5"
-      },
-      {
-        "Artist": "Grupo Menos É Mais",
-        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1144,
     "Position": 135,
-    "Title": "Just Dance",
-    "Artist": "Lady Gaga, Colby O'Donis",
+    "Title": "Just Dance (feat. Colby O'Donis)",
+    "Artist": "Lady Gaga",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
     "Album": "The Fame",
     "Duration": "4:01",
@@ -4037,27 +3388,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lady Gaga",
-        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-      },
-      {
-        "Artist": "Colby O'Donis",
-        "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 205245,
     "Position": 136,
-    "Title": "O Céu Explica Tudo - Ao Vivo",
+    "Title": "O Céu Explica Tudo (Ao Vivo)",
     "Artist": "Henrique & Juliano",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399c540c0f78793fcea84a920",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bccf7bd68398aa587d3232fe",
     "Album": "O Céu Explica Tudo (Ao Vivo)",
-    "Duration": "02:26",
-    "Popularity": 58,
+    "Duration": "2:24",
+    "Popularity": 0,
     "ReleaseDate": "2017-07-07",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/2RL74ODWD3YGcHIhNeJvNN",
@@ -4082,7 +3423,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
     "Album": "Ultraviolence (Deluxe)",
     "Duration": "4:16",
-    "Popularity": 85,
+    "Popularity": 86,
     "ReleaseDate": "2014-01-01",
     "Genre": "+usa (new york:manhatten), 2010s, 2020s, alternative, alternative country, alternative pop, american, americana, art pop, ballad, chamber pop, dream pop, electronic, film soundtrack, hawaiian glam metal, indie pop, indie/dream-pop, karen, neo-psychedelia, next, pop, pop. alternative, question for the culture, remix, sad girl pop, sadcore, singer, singer-songwriter, trip hop, tumblr",
     "Spotify_URL": "https://open.spotify.com/track/5Y6nVaayzitvsD5F7nr3DV",
@@ -4107,7 +3448,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
     "Album": "SOUR",
     "Duration": "3:35",
-    "Popularity": 90,
+    "Popularity": 91,
     "ReleaseDate": "2021-05-21",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr",
@@ -4204,10 +3545,10 @@
     "Position": 142,
     "Title": "Bênçãos Que Não Têm Fim (Counting My Blessings)",
     "Artist": "Isadora Pompeo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c26c0822d566756a8a9b84e2",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bba0e561dfb44843f413d47a",
     "Album": "Bênçãos Que Não Têm Fim (Counting My Blessings)",
-    "Duration": "03:29",
-    "Popularity": 83,
+    "Duration": "3:29",
+    "Popularity": 73,
     "ReleaseDate": "2023-11-09",
     "Genre": "brazilian gospel",
     "Spotify_URL": "https://open.spotify.com/track/7dKqPh21HpsysZvRWyNeM1",
@@ -4229,13 +3570,13 @@
     "Position": 143,
     "Title": "Gilete no Box (Ao Vivo)",
     "Artist": "Grupo Menos É Mais",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a5b09835466e4549ebe833ba",
-    "Album": "Gilete no Box (Ao Vivo)",
-    "Duration": "3:19",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/3E2EQgBT9T2t2hlp1h0HzQ",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -4246,27 +3587,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:3E2EQgBT9T2t2hlp1h0HzQ",
-    "SpotifyTrackID": "3E2EQgBT9T2t2hlp1h0HzQ",
-    "ISRC": "BRRGE2601609",
-    "ArtistLinks": [
-      {
-        "Artist": "Grupo Menos É Mais",
-        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 15674,
     "Position": 144,
-    "Title": "Run Away With Me",
+    "Title": "Run Away with Me",
     "Artist": "Carly Rae Jepsen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735708b3925c13b1b8d6fac466",
-    "Album": "Emotion (Deluxe Expanded Edition)",
-    "Duration": "04:11",
-    "Popularity": 64,
-    "ReleaseDate": "2015",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aaa999f62cd7309e30fdad4",
+    "Album": "Emotion",
+    "Duration": "4:11",
+    "Popularity": 1,
+    "ReleaseDate": "2015-08-21",
     "Genre": "canadian pop, dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/5e0vgBWfwToyphURwynSXa",
     "SpotifyTrackID": "5e0vgBWfwToyphURwynSXa",
@@ -4276,8 +3608,8 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-21",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -4290,7 +3622,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326110f06ccf587b0a465f873",
     "Album": "Memórias Póstumas",
     "Duration": "3:40",
-    "Popularity": 74,
+    "Popularity": 73,
     "ReleaseDate": "2026-07-26",
     "Genre": "brazilian pop, new mpb, mpb",
     "Spotify_URL": "https://open.spotify.com/track/6PPB5jKQ257UqzP7tgmozP",
@@ -4315,7 +3647,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
     "Album": "EQUILIBRIVM II",
     "Duration": "3:32",
-    "Popularity": 72,
+    "Popularity": 70,
     "ReleaseDate": "2026-07-24",
     "Genre": "brazilian pop, funk pop, brazilian funk, funk carioca",
     "Spotify_URL": "https://open.spotify.com/track/1n4NX5BrtPNQ3hwIhdRIdG",
@@ -4340,7 +3672,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e651648db439a9b5995e065",
     "Album": "Dangerous Woman",
     "Duration": "3:55",
-    "Popularity": 70,
+    "Popularity": 69,
     "ReleaseDate": "2016-05-20",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/1OhstguCoBQ4SXT8ugSmOl",
@@ -4361,11 +3693,11 @@
     "SongID": 2781,
     "Position": 148,
     "Title": "Blame (feat. John Newman)",
-    "Artist": "Calvin Harris, John Newman",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273063c048e9ef6bd021b744756",
+    "Artist": "Calvin Harris",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738fba5806a323efd272677c4d",
     "Album": "Motion",
-    "Duration": "03:32",
-    "Popularity": 84,
+    "Duration": "3:32",
+    "Popularity": 85,
     "ReleaseDate": "2014-10-31",
     "Genre": "dance pop, edm, electro house, house, pop, progressive house, uk dance",
     "Spotify_URL": "https://open.spotify.com/track/07nH4ifBxUB4lZcsf44Brn",
@@ -4380,27 +3712,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Calvin Harris",
-        "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
-      },
-      {
-        "Artist": "John Newman",
-        "SpotifyURL": "https://open.spotify.com/artist/34v5MVKeQnIo0CWYMbbrPf"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 318,
     "Position": 149,
     "Title": "Summertime Sadness",
     "Artist": "Lana Del Rey",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ebc8cfac8b586bc475b04918",
-    "Album": "Born To Die - The Paradise Edition",
-    "Duration": "04:25",
-    "Popularity": 78,
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+    "Album": "Born To Die – Paradise Edition (Special Version)",
+    "Duration": "4:24",
+    "Popularity": 79,
     "ReleaseDate": "2012-01-01",
     "Genre": "art pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/1Ist6PR2BZR3n2z2Y5R6S1",
@@ -4425,7 +3747,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7b2b714340ce4e69cabefb5",
     "Album": "Feito À Mão",
     "Duration": "2:46",
-    "Popularity": 83,
+    "Popularity": 78,
     "ReleaseDate": "2026-03-05",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo, piseiro, forró",
     "Spotify_URL": "https://open.spotify.com/track/0vKdIvvXWdvaQ2qPVchDWB",
@@ -4445,12 +3767,12 @@
   {
     "SongID": 204834,
     "Position": 151,
-    "Title": "Aquela Pessoa - Ao Vivo",
+    "Title": "Aquela Pessoa (Ao Vivo)",
     "Artist": "Henrique & Juliano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399c540c0f78793fcea84a920",
     "Album": "O Céu Explica Tudo (Ao Vivo)",
-    "Duration": "02:46",
-    "Popularity": 78,
+    "Duration": "2:46",
+    "Popularity": 7,
     "ReleaseDate": "2017-07-07",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/5asabafNzfAzjUecDvuNES",
@@ -4475,7 +3797,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
     "Album": "Beauty Behind The Madness",
     "Duration": "3:33",
-    "Popularity": 85,
+    "Popularity": 86,
     "ReleaseDate": "2015-08-28",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/22VdIZQfgXJea34mQxlt81",
@@ -4524,7 +3846,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734847364229759ded2e392207",
     "Album": "Last Thing You Need",
     "Duration": "3:14",
-    "Popularity": 24,
+    "Popularity": 36,
     "ReleaseDate": "2026-09-22",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3kc4vpMOOofPK1C3xrou2S",
@@ -4546,11 +3868,11 @@
     "Position": 155,
     "Title": "Manchild",
     "Artist": "Sabrina Carpenter",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273062c6573009fdebd43de443b",
-    "Album": "Manchild",
-    "Duration": "03:33",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b1863bf95557ea7f357c4947",
+    "Album": "Man’s Best Friend",
+    "Duration": "3:33",
     "Popularity": 86,
-    "ReleaseDate": "2025-06-05",
+    "ReleaseDate": "2025-08-29",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2BwO5K8Q7EPAJSGze3AAh9",
     "SpotifyTrackID": "2BwO5K8Q7EPAJSGze3AAh9",
@@ -4571,13 +3893,13 @@
     "Position": 156,
     "Title": "Postura",
     "Artist": "IZA & Duquesa",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c397acb18322dc35ebc15f2e",
-    "Album": "Postura",
-    "Duration": "4:24",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/3zOxgmlmxbq0fL7ginvcBc",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -4588,20 +3910,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "TemporarySongID": "spotify:3zOxgmlmxbq0fL7ginvcBc",
-    "SpotifyTrackID": "3zOxgmlmxbq0fL7ginvcBc",
-    "ISRC": "BRWMB2601555"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274815814,
     "Position": 157,
     "Title": "Choka Choka",
-    "Artist": "Anitta, Shakira",
+    "Artist": "Anitta & Shakira",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273520e9042f58bebdfa3665d17",
     "Album": "Choka Choka",
     "Duration": "2:11",
-    "Popularity": 79,
+    "Popularity": 61,
     "ReleaseDate": "2026-04-10",
     "Genre": "brazilian pop, funk pop, funk carioca, brazilian funk, latin pop",
     "Spotify_URL": "https://open.spotify.com/track/7CBWajKPyBA0GFtxmTzLBV",
@@ -4616,27 +3935,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "Shakira",
-        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 5108,
     "Position": 158,
-    "Title": "Oi Balde - Ao Vivo",
+    "Title": "Oi Balde (Ao Vivo)",
     "Artist": "Zé Neto & Cristiano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736633bd23e871e64d262b428a",
     "Album": "Escolhas, Vol. 1 (Ao Vivo)",
     "Duration": "2:39",
-    "Popularity": 12,
+    "Popularity": 4,
     "ReleaseDate": "2023-02-16",
     "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha",
     "Spotify_URL": "https://open.spotify.com/track/3mzbab4H0iZYkHggSEj0UX",
@@ -4658,13 +3967,13 @@
     "Position": 159,
     "Title": "Quarta Cadeira (feat. Jorge & Mateus) [Ao Vivo]",
     "Artist": "Matheus & Kauan",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739135c41b1da1eecd682c4dc6",
-    "Album": "Tem Moda Pra Tudo (Ao Vivo)",
-    "Duration": "3:44",
-    "Popularity": 77,
-    "ReleaseDate": "2019-03-22",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/5q0NlM6Pm8Pp3orq7zGiRn",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -4675,25 +3984,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "5q0NlM6Pm8Pp3orq7zGiRn",
-    "ISRC": "BRUM71900081",
-    "ArtistLinks": [
-      {
-        "Artist": "Matheus & Kauan",
-        "SpotifyURL": "https://open.spotify.com/artist/2Z0lRIqr997lIUiPtrpKCr"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 204990,
     "Position": 160,
-    "Title": "Louca de Saudade - Ao Vivo",
+    "Title": "Louca de Saudade (Ao Vivo)",
     "Artist": "Jorge & Mateus",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736871f3c5c8238f18a9ba88f7",
     "Album": "Como. Sempre Feito. Nunca (Ao Vivo)",
     "Duration": "3:15",
-    "Popularity": 72,
+    "Popularity": 69,
     "ReleaseDate": "2016-02-19",
     "Genre": "sertanejo, sertanejo universitário, arrocha, agronejo",
     "Spotify_URL": "https://open.spotify.com/track/2InJDvDcA4RXEeA9njdibl",
@@ -4739,7 +4040,7 @@
     "SongID": 1290179,
     "Position": 162,
     "Title": "SET DO JAPA NK 2.0",
-    "Artist": "DJ Japa NK, MC Ryan SP, MC Meno K, Mc IG, MC LUUKY, Mc Jacaré, Mc Rodrigo do CN, MC GH do 7, Mc Lele JP, MC Jvila, Oruam",
+    "Artist": "MC Jvila, Oruam, DJ Japa NK, MC Ryan SP, MC Meno K, Mc IG, MC LUUKY, Mc Jacaré, Mc Rodrigo do CN, MC GH do 7 & Mc Lele JP",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273459936b34c47a0d6ba53b0ac",
     "Album": "SET DO JAPA NK 2.0",
     "Duration": "8:38",
@@ -4758,63 +4059,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "DJ Japa NK",
-        "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
-      },
-      {
-        "Artist": "MC Ryan SP",
-        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
-      },
-      {
-        "Artist": "MC Meno K",
-        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-      },
-      {
-        "Artist": "Mc IG",
-        "SpotifyURL": "https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN"
-      },
-      {
-        "Artist": "MC LUUKY",
-        "SpotifyURL": "https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7"
-      },
-      {
-        "Artist": "Mc Jacaré",
-        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
-      },
-      {
-        "Artist": "Mc Rodrigo do CN",
-        "SpotifyURL": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
-      },
-      {
-        "Artist": "MC GH do 7",
-        "SpotifyURL": "https://open.spotify.com/artist/5XUMgbLR3zyRPesnTQY31C"
-      },
-      {
-        "Artist": "Mc Lele JP",
-        "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-      },
-      {
-        "Artist": "MC Jvila",
-        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-      },
-      {
-        "Artist": "Oruam",
-        "SpotifyURL": "https://open.spotify.com/artist/4yGgbQJMq9orWypwqtdzYT"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274849963,
     "Position": 163,
-    "Title": "Okê",
-    "Artist": "Anitta, Brô MC's, Katu Mirim",
+    "Title": "Oke",
+    "Artist": "Anitta, Brô MC's & Katu Mirim",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc561bc173dc5cf4a08e0ab7",
     "Album": "EQUILIBRIVM II",
     "Duration": "2:42",
-    "Popularity": 73,
+    "Popularity": 71,
     "ReleaseDate": "2026-07-24",
     "Genre": "brazilian pop, funk pop, brazilian funk, funk carioca",
     "Spotify_URL": "https://open.spotify.com/track/7cLbmv2MDKM8r8EKqOMkSM",
@@ -4829,32 +4084,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      },
-      {
-        "Artist": "Brô MC's",
-        "SpotifyURL": "https://open.spotify.com/artist/5nwwplsLg8wQ93qamvX4Pq"
-      },
-      {
-        "Artist": "Katu Mirim",
-        "SpotifyURL": "https://open.spotify.com/artist/0yWiR1yDhEOBiiYDwwuZEN"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 3325,
     "Position": 164,
     "Title": "Somewhere I Belong",
-    "Artist": "Linkin Park",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27389a8fab8bf8cd2b77da1fd17",
-    "Album": "Meteora (Bonus Edition)",
-    "Duration": "03:33",
-    "Popularity": 77,
-    "ReleaseDate": "2003-03-24",
+    "Artist": "LINKIN PARK",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f1f51d14e8bea89484ecd1b",
+    "Album": "Meteora",
+    "Duration": "3:33",
+    "Popularity": 81,
+    "ReleaseDate": "2003-03-25",
     "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
     "Spotify_URL": "https://open.spotify.com/track/3agtg0x11wPvLIWkYR39nZ",
     "SpotifyTrackID": "3agtg0x11wPvLIWkYR39nZ",
@@ -4868,13 +4109,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Linkin Park",
-        "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 113457,
@@ -4884,7 +4119,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de",
     "Album": "Purpose (Deluxe)",
     "Duration": "3:25",
-    "Popularity": 84,
+    "Popularity": 85,
     "ReleaseDate": "2015-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4B0JvthVoAAuygILe3n4Bs",
@@ -4904,7 +4139,7 @@
   {
     "SongID": 1491,
     "Position": 166,
-    "Title": "Oops!...I Did It Again",
+    "Title": "Oops!…I Did It Again",
     "Artist": "Britney Spears",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c50b7d96737041f4bfd844d6",
     "Album": "Oops!... I Did It Again",
@@ -4913,32 +4148,24 @@
     "ReleaseDate": "2000-05-16",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ",
+    "SpotifyTrackID": "6naxalmIoLFWR0siv8dnQQ",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-12",
-    "SongIDSource": "master_verified_spotify_recording",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ",
-    "SpotifyTrackID": "6naxalmIoLFWR0siv8dnQQ",
-    "ISRC": "USJI10000100",
-    "ArtistLinks": [
-      {
-        "Artist": "Britney Spears",
-        "SpotifyURL": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1161885,
     "Position": 167,
-    "Title": "Baqueado - Ao Vivo",
-    "Artist": "Panda, Ícaro e Gilmar, MJ Records",
+    "Title": "Baqueado (Ao Vivo)",
+    "Artist": "Panda & Ícaro e Gilmar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325bbba1d86fca54672a86c5b",
     "Album": "Panda Sem Moderação (Ao Vivo)",
     "Duration": "2:26",
@@ -4957,21 +4184,7 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Panda",
-        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
-      },
-      {
-        "Artist": "Ícaro e Gilmar",
-        "SpotifyURL": "https://open.spotify.com/artist/6Wlvsn3IPHiZwAv02lB5eC"
-      },
-      {
-        "Artist": "MJ Records",
-        "SpotifyURL": "https://open.spotify.com/artist/0oAZhL6hFrM3YRr6QzjlOf"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 298,
@@ -5006,7 +4219,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f066003f5c78d52a42bb25b1",
     "Album": "Camisa 10 joga bola até na chuva",
     "Duration": "3:31",
-    "Popularity": 73,
+    "Popularity": 74,
     "ReleaseDate": "2009-09-16",
     "Genre": "brazilian rock, mpb, brazilian pop",
     "Spotify_URL": "https://open.spotify.com/track/5yEais1zgeW1MjLrx7tsie",
@@ -5028,11 +4241,11 @@
     "Position": 170,
     "Title": "Your Love",
     "Artist": "The Outfield",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd7e670a91d0263d2ee1d8a7",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27378e1b6e2578374a658fadd19",
     "Album": "Play Deep",
-    "Duration": "03:36",
-    "Popularity": 88,
-    "ReleaseDate": "1985-06-29",
+    "Duration": "3:36",
+    "Popularity": 3,
+    "ReleaseDate": "1985",
     "Genre": "album rock, power pop",
     "Spotify_URL": "https://open.spotify.com/track/2jPCbFrFlyGbKgblxub8Lm",
     "SpotifyTrackID": "2jPCbFrFlyGbKgblxub8Lm",
@@ -5076,8 +4289,8 @@
   {
     "SongID": 1274802237,
     "Position": 172,
-    "Title": "Telephone",
-    "Artist": "Lady Gaga, Beyoncé",
+    "Title": "Telephone (feat. Beyoncé)",
+    "Artist": "Lady Gaga",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735c9890c0456a3719eeecd8aa",
     "Album": "The Fame Monster (Deluxe Edition)",
     "Duration": "3:40",
@@ -5096,17 +4309,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lady Gaga",
-        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-      },
-      {
-        "Artist": "Beyoncé",
-        "SpotifyURL": "https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 131267,
@@ -5138,10 +4341,10 @@
     "Position": 174,
     "Title": "Flor E O Beija-Flor",
     "Artist": "Marília Mendonça",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef7c57e758a8db5c42aca11b",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732644e20dc3eaaa8a41780515",
     "Album": "Flor E O Beija-Flor",
-    "Duration": "03:22",
-    "Popularity": 63,
+    "Duration": "3:22",
+    "Popularity": 54,
     "ReleaseDate": "2023-07-27",
     "Genre": "arrocha, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/66N2SB1lgHPgJXVCjg6GXH",
@@ -5163,11 +4366,11 @@
     "Position": 175,
     "Title": "Numa Ilha",
     "Artist": "Marina Sena",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349243c0b0081742a5c75e4de",
-    "Album": "Numa Ilha",
-    "Duration": "04:09",
-    "Popularity": 0,
-    "ReleaseDate": "2024-12-04",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737ae4d78852e406eff2f4eef6",
+    "Album": "Coisas Naturais",
+    "Duration": "4:09",
+    "Popularity": 72,
+    "ReleaseDate": "2025-03-31",
     "Genre": "pop lgbtq+ brasileira",
     "Spotify_URL": "https://open.spotify.com/track/5EMdMjFDucmNsD80Y0mjEI",
     "SpotifyTrackID": "5EMdMjFDucmNsD80Y0mjEI",
@@ -5191,7 +4394,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
     "Album": "Kiss All The Time. Disco, Occasionally.",
     "Duration": "4:08",
-    "Popularity": 89,
+    "Popularity": 92,
     "ReleaseDate": "2026-03-06",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
@@ -5211,7 +4414,7 @@
   {
     "SongID": 115,
     "Position": 177,
-    "Title": "Locked out of Heaven",
+    "Title": "Locked Out of Heaven",
     "Artist": "Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349055dce3554e72e82082980",
     "Album": "Unorthodox Jukebox",
@@ -5266,7 +4469,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d085bdb7982ee883d6f66852",
     "Album": "A Melhor Banda De Todos Os Tempos Da Última Semana",
     "Duration": "2:55",
-    "Popularity": 72,
+    "Popularity": 73,
     "ReleaseDate": "2001-04-04",
     "Genre": "brazilian rock, mpb, brazilian pop",
     "Spotify_URL": "https://open.spotify.com/track/35J9vakuC3f18QTolNAQ6E",
@@ -5358,50 +4561,34 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": 1274863066,
+    "SongID": null,
     "Position": 183,
-    "Title": "Pot-Pourri: Amor Perfeito / Tô Fazendo Falta / As Quatro Estações - Ao Vivo",
-    "Artist": "Hugo & Guilherme, Marília Mendonça, Henrique & Juliano",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e6b330ecbaa177b6017a996",
-    "Album": "No Pelo Em Campo Grande (ao Vivo)",
-    "Duration": "4:30",
+    "Title": "Pot-Pourri: Amor Perfeito / Tô Fazendo Falta / As Quatro Estações (feat. Marília Mendonça & Henrique & Juliano) [Ao Vivo]",
+    "Artist": "Hugo & Guilherme",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/02ZKDw25OeDJ4WDU7pOZso",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
-    "SongIDSource": "master_verified_spotify_recording",
+    "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "02ZKDw25OeDJ4WDU7pOZso",
-    "ISRC": "BRWNV1900133",
-    "ArtistLinks": [
-      {
-        "Artist": "Hugo & Guilherme",
-        "SpotifyURL": "https://open.spotify.com/artist/1LIuN7ov1IBQDdLsU83ojl"
-      },
-      {
-        "Artist": "Marília Mendonça",
-        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
-      },
-      {
-        "Artist": "Henrique & Juliano",
-        "SpotifyURL": "https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 22054,
     "Position": 184,
-    "Title": "Starboy",
-    "Artist": "The Weeknd, Daft Punk",
+    "Title": "Starboy (feat. Daft Punk)",
+    "Artist": "The Weeknd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -5420,17 +4607,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "The Weeknd",
-        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-      },
-      {
-        "Artist": "Daft Punk",
-        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274815205,
@@ -5440,7 +4617,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d09f96d82310d4d77c14c108",
     "Album": "One Kiss (with Dua Lipa)",
     "Duration": "3:34",
-    "Popularity": 82,
+    "Popularity": 81,
     "ReleaseDate": "2018-04-06",
     "Genre": "edm, pop",
     "Spotify_URL": "https://open.spotify.com/track/7ef4DlsgrMEH11cDZd32M6",
@@ -5465,7 +4642,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1e05e1048e2cf2737adf742",
     "Album": "Hot Space (Deluxe Remastered Version)",
     "Duration": "4:08",
-    "Popularity": 87,
+    "Popularity": 47,
     "ReleaseDate": "1982-05-03",
     "Genre": "classic rock, rock, glam rock, art rock",
     "Spotify_URL": "https://open.spotify.com/track/11IzgLRXV7Cgek3tEgGgjw",
@@ -5487,14 +4664,14 @@
     "Position": 187,
     "Title": "Yellow",
     "Artist": "Coldplay",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739164bafe9aaa168d93f4816a",
-    "Album": "Parachutes",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
+    "Album": "Románticas en Inglés",
     "Duration": "4:26",
-    "Popularity": 93,
-    "ReleaseDate": "2000-07-10",
+    "Popularity": 32,
+    "ReleaseDate": "2023-08-11",
     "Genre": "alternative rock, ambient pop, art pop, big music, britannique, british, britpop, chapel, dream pop, english, indie pop, indie rock, parlophone, piano pop, piano rock, pop, pop rock, pop/rock, post-britpop, rock, rock and indie, uk",
-    "Spotify_URL": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
-    "SpotifyTrackID": "3AJwUDP919kvQ9QcozQPxg",
+    "Spotify_URL": "https://open.spotify.com/track/7ccfeFLxCgfy6gMUHvEeEy",
+    "SpotifyTrackID": "7ccfeFLxCgfy6gMUHvEeEy",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
@@ -5505,19 +4682,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ISRC": "GBAYE0000267"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 27,
     "Position": 188,
     "Title": "Beautiful Things",
     "Artist": "Benson Boone",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2a919d3fa0f2b2593c92d19",
-    "Album": "Beautiful Things",
-    "Duration": "03:00",
-    "Popularity": 89,
-    "ReleaseDate": "2024-01-18",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb5ef742da4b87b5bff099ad",
+    "Album": "Clean Pop Hits 2025",
+    "Duration": "3:00",
+    "Popularity": 24,
+    "ReleaseDate": "2025-02-14",
     "Genre": "singer-songwriter pop",
     "Spotify_URL": "https://open.spotify.com/track/709Ci3ifU8Fqg7IXS7drfS",
     "SpotifyTrackID": "709Ci3ifU8Fqg7IXS7drfS",
@@ -5536,8 +4712,8 @@
   {
     "SongID": 360,
     "Position": 189,
-    "Title": "Lapada Dela - Ao Vivo",
-    "Artist": "Grupo Menos É Mais, Matheus Fernandes",
+    "Title": "Lapada Dela (Ao Vivo)",
+    "Artist": "Grupo Menos É Mais & Matheus Fernandes",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27309b716849855b3040d457dfa",
     "Album": "Confia (Ao Vivo)",
     "Duration": "2:39",
@@ -5556,28 +4732,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Grupo Menos É Mais",
-        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-      },
-      {
-        "Artist": "Matheus Fernandes",
-        "SpotifyURL": "https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 972657,
     "Position": 190,
     "Title": "Sports car",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27318a681e1e525405b2f909032",
-    "Album": "Sports car",
-    "Duration": "02:45",
-    "Popularity": 79,
-    "ReleaseDate": "2025-01-24",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c691022744f42565f6b546e",
+    "Album": "So Close To What",
+    "Duration": "2:45",
+    "Popularity": 87,
+    "ReleaseDate": "2025-02-20",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/5UJbgR4XF4y1DvbkxEqe8S",
     "SpotifyTrackID": "5UJbgR4XF4y1DvbkxEqe8S",
@@ -5646,7 +4812,7 @@
   {
     "SongID": 3083,
     "Position": 193,
-    "Title": "Born To Die",
+    "Title": "Born to Die",
     "Artist": "Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
     "Album": "Born To Die – Paradise Edition (Special Version)",
@@ -5701,7 +4867,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f6a2a40bb692936879db730",
     "Album": "My Dear Melancholy,",
     "Duration": "3:48",
-    "Popularity": 86,
+    "Popularity": 87,
     "ReleaseDate": "2018-03-30",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/09mEdoA6zrmBPgTEN5qXmN",
@@ -5721,12 +4887,12 @@
   {
     "SongID": 605272,
     "Position": 196,
-    "Title": "Let Me Love You",
-    "Artist": "DJ Snake, Justin Bieber",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273212d776c31027c511f0ee3bc",
+    "Title": "Let Me Love You (feat. Justin Bieber)",
+    "Artist": "DJ Snake",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735045de6786e0af096de73ed4",
     "Album": "Encore",
-    "Duration": "03:25",
-    "Popularity": 90,
+    "Duration": "3:25",
+    "Popularity": 4,
     "ReleaseDate": "2016-08-05",
     "Genre": "dance pop, edm, electronic trap, pop, pop dance",
     "Spotify_URL": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
@@ -5741,23 +4907,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "DJ Snake",
-        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4"
-      },
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274808471,
     "Position": 197,
-    "Title": "Side To Side",
-    "Artist": "Ariana Grande, Nicki Minaj",
+    "Title": "Side To Side (feat. Nicki Minaj)",
+    "Artist": "Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e651648db439a9b5995e065",
     "Album": "Dangerous Woman",
     "Duration": "3:46",
@@ -5776,17 +4932,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Ariana Grande",
-        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-      },
-      {
-        "Artist": "Nicki Minaj",
-        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 309,
@@ -5841,11 +4987,11 @@
   {
     "SongID": 544587,
     "Position": 200,
-    "Title": "Baby",
-    "Artist": "Justin Bieber, Ludacris",
+    "Title": "Baby (feat. Ludacris)",
+    "Artist": "Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
-    "Duration": "03:34",
+    "Duration": "3:34",
     "Popularity": 89,
     "ReleaseDate": "2010-01-01",
     "Genre": "canadian pop, pop",
@@ -5861,16 +5007,6 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      },
-      {
-        "Artist": "Ludacris",
-        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
-      }
-    ]
+    "PlatformCode": "apple_music"
   }
 ]

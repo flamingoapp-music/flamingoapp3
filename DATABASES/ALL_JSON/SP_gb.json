@@ -61,19 +61,11 @@
     "TotalStreams": 243275345,
     "KworbLink": "https://kworb.net/spotify/track/2FRnf9qhLbvw8fu4IBXx78.html",
     "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 716,
-        "Artist": "Wham!",
-        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-      }
-    ],
-    "ISRC": "GBBBM8400019"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1281434,
@@ -175,34 +167,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "ArtistID": 3433,
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "ArtistID": 94948,
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "ArtistID": 41,
-        "Artist": "SZA",
-        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-      },
-      {
-        "ArtistID": 101085,
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      },
-      {
-        "ArtistID": 69880,
-        "Artist": "King Gizzard & The Lizard Wizard",
-        "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1271,
@@ -214,7 +179,7 @@
     "Duration": "3:49",
     "Popularity": 88,
     "ReleaseDate": "2013-10-25",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -247,7 +212,7 @@
     "Duration": "5:39",
     "Popularity": 90,
     "ReleaseDate": "2025-12-05",
-    "Genre": "alternative, indie",
+    "Genre": "alternative rock, heartland rock, indie rock, pop soul",
     "Spotify_URL": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -450,7 +415,7 @@
     "Duration": "2:10",
     "Popularity": 90,
     "ReleaseDate": "1957-12-02",
-    "Genre": "christmas, villancicos",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -476,14 +441,14 @@
   {
     "SongID": 605514,
     "Position": 14,
-    "Title": "Fairytale of New York (feat. Kirsty MacColl)",
+    "Title": "Fairytale of New York",
     "Artist": "The Pogues, Kirsty MacColl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d78a4f4946cd9081bd6b57b5",
     "Album": "If I Should Fall from Grace with God (Expanded Edition)",
     "Duration": "4:32",
     "Popularity": 77,
     "ReleaseDate": "1988-09-05",
-    "Genre": "celtic punk, celtic rock, folk punk, punk",
+    "Genre": "celtic punk, celtic rock, christmas, folk punk, celtic",
     "Spotify_URL": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -505,17 +470,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "The Pogues",
-        "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
-      },
-      {
-        "Artist": "Kirsty MacColl",
-        "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 15674,
@@ -527,7 +482,7 @@
     "Duration": "4:11",
     "Popularity": 1,
     "ReleaseDate": "2015-08-21",
-    "Genre": "canadian pop, dance pop, pop",
+    "Genre": "2010s, 2020s, chillwave, dance, dance-pop, disco, electropop, folk, pop, pop rock, synth-pop, synthpop, teen pop",
     "Spotify_URL": "https://open.spotify.com/track/5e0vgBWfwToyphURwynSXa",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -544,8 +499,8 @@
     "TotalStreams": 2314277,
     "KworbLink": "https://kworb.net/spotify/track/5e0vgBWfwToyphURwynSXa.html",
     "SpotifyTrackID": "5e0vgBWfwToyphURwynSXa",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -614,9 +569,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:30YpKShBDGUAGfUx2BfVIb",
-    "ISRC": "USAT22608418"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274845604,
@@ -661,7 +615,7 @@
     "Duration": "1:57",
     "Popularity": 90,
     "ReleaseDate": "1959-01-01",
-    "Genre": "adult standards, easy listening, lounge, vocal jazz",
+    "Genre": "christmas, adult standards, big band, swing music",
     "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -829,7 +783,7 @@
     "Duration": "2:31",
     "Popularity": 61,
     "ReleaseDate": "1963",
-    "Genre": "k-pop",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -995,7 +949,7 @@
     "Duration": "3:40",
     "Popularity": 85,
     "ReleaseDate": "1991-11-25",
-    "Genre": "classic uk pop, rockabilly",
+    "Genre": "christmas, rockabilly",
     "Spotify_URL": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1029,7 +983,7 @@
     "Duration": "3:01",
     "Popularity": 79,
     "ReleaseDate": "2020-12-04",
-    "Genre": "brill building pop, classic girl group, motown, rock-and-roll",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1062,7 +1016,7 @@
     "Duration": "3:47",
     "Popularity": 85,
     "ReleaseDate": "1980-05-16",
-    "Genre": "classic rock, mellow gold, rock, soft rock",
+    "Genre": "00s, 60s, 70s, 80s, 90s, british, classic pop and rock, classical, composer, english, folk, grammy winner, male vocalists, pop, pop rock, pop soul, pop/rock, rock, rock & roll, rock and roll, singer-songwriter, singer/songwriter, soft rock, standards, synthpop, the beatles, uk, united kingdom, western classical music",
     "Spotify_URL": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1096,7 +1050,7 @@
     "Duration": "3:42",
     "Popularity": 82,
     "ReleaseDate": "1984-11-25",
-    "Genre": "musical advocacy",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1195,7 +1149,7 @@
     "Duration": "1:59",
     "Popularity": 82,
     "ReleaseDate": "2011-10-24",
-    "Genre": "adult standards, canadian pop, jazz pop, lounge",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1219,7 +1173,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870651,
     "Position": 36,
     "Title": "My Body Isn't Ready - Orchestral Version from Sound City",
     "Artist": "sombr",
@@ -1245,19 +1199,11 @@
     "TotalStreams": 2839224,
     "KworbLink": "https://kworb.net/spotify/track/5wA2qmCu9hcu6KAqNE4FOC.html",
     "SpotifyTrackID": "5wA2qmCu9hcu6KAqNE4FOC",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:5wA2qmCu9hcu6KAqNE4FOC",
-    "ISRC": "USWB12605377",
-    "ArtistLinks": [
-      {
-        "Artist": "sombr",
-        "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1188,
@@ -1269,7 +1215,7 @@
     "Duration": "4:32",
     "Popularity": 69,
     "ReleaseDate": "1974-06-28",
-    "Genre": "glam rock, mellow gold, piano rock, rock",
+    "Genre": "2008 universal fire victim, adult contemporary, barcode:0602507159085, british, classic pop and rock, classic rock, elton-john, english, glam rock, piano rock, pop, pop rock, pop/rock, rock, rock and roll, singer-songwriter, singer/songwriter, soft rock, uk",
     "Spotify_URL": "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1302,7 +1248,7 @@
     "Duration": "3:34",
     "Popularity": 86,
     "ReleaseDate": "2010-10-05",
-    "Genre": "beatlesque, classic rock, rock",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1324,19 +1270,7 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "John Lennon",
-        "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
-        "ArtistID": 2314
-      },
-      {
-        "Artist": "Yoko Ono",
-        "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ",
-        "ArtistID": 69075
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274813184,
@@ -1381,7 +1315,7 @@
     "Duration": "4:01",
     "Popularity": 77,
     "ReleaseDate": "1987-08-02",
-    "Genre": "soft rock, sophisti-pop",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1680,7 +1614,7 @@
     "Duration": "3:34",
     "Popularity": 91,
     "ReleaseDate": "1999-02-23",
-    "Genre": "atl hip hop, contemporary r&b, dance pop, girl group, hip pop, r&b, urban contemporary",
+    "Genre": "contemporary r&b, crunk, hip hop rnb and dance hall, new jack swing, pop, pop rap",
     "Spotify_URL": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1740,14 +1674,14 @@
   {
     "SongID": 123842,
     "Position": 51,
-    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+    "Title": "Just Give Me a Reason",
     "Artist": "P!nk, Nate Ruess",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
     "Duration": "4:02",
     "Popularity": 94,
     "ReleaseDate": "2012-09-18",
-    "Genre": "dance pop, pop",
+    "Genre": "indie pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1780,7 +1714,7 @@
     "Duration": "3:41",
     "Popularity": 82,
     "ReleaseDate": "2024-08-23",
-    "Genre": "crank wave, irish indie rock, irish post-punk",
+    "Genre": "post-punk",
     "Spotify_URL": "https://open.spotify.com/track/09ttHg3ZNVgDlYBZa1ZBw0",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1847,7 +1781,7 @@
     "Duration": "1:25",
     "Popularity": 85,
     "ReleaseDate": "1990",
-    "Genre": "post-romantic era, ukrainian classical",
+    "Genre": "soundtrack, score",
     "Spotify_URL": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -1868,19 +1802,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Mykola Dmytrovych Leontovych",
-        "ArtistID": 49639,
-        "SpotifyURL": "https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF"
-      },
-      {
-        "Artist": "John Williams",
-        "SpotifyURL": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb",
-        "ArtistID": 856
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1287748,
@@ -1993,7 +1915,7 @@
     "Duration": "3:11",
     "Popularity": 55,
     "ReleaseDate": "2009-01-01",
-    "Genre": "adult standards, easy listening, lounge, soul, swing, vocal jazz",
+    "Genre": "christmas, adult standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2060,7 +1982,7 @@
     "Duration": "4:49",
     "Popularity": 95,
     "ReleaseDate": "1998",
-    "Genre": "neo mellow, permanent wave, pop rock, post-grunge",
+    "Genre": "', acoustic rock, alternative rock, classic pop and rock, electropop, hardcore punk, jangle pop, pop punk, pop rock, post-grunge, power pop, punk rock, rock, soft rock, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2127,7 +2049,7 @@
     "Duration": "4:38",
     "Popularity": 75,
     "ReleaseDate": "2007-11-19",
-    "Genre": "glam rock",
+    "Genre": "christmas, glam rock",
     "Spotify_URL": "https://open.spotify.com/track/1mH6tZC6iXIHPI6EixCwxw",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2181,9 +2103,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:7koaKeYj2Xkw1vItkRUlX4",
-    "ISRC": "USAT22608297"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -2215,9 +2136,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4MXFcXnEb4JzG6h4vpiUWB",
-    "ISRC": "QZQAY2697061"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274843745,
@@ -2262,7 +2182,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, rock and indie",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2329,7 +2249,7 @@
     "Duration": "4:02",
     "Popularity": 83,
     "ReleaseDate": "2021-10-15",
-    "Genre": "dance pop, pop, talent show",
+    "Genre": "christmas, pop",
     "Spotify_URL": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2346,8 +2266,8 @@
     "TotalStreams": 26294335,
     "KworbLink": "https://kworb.net/spotify/track/2O3MQ6H3gjrIWDcpeTrikT.html",
     "SpotifyTrackID": "2O3MQ6H3gjrIWDcpeTrikT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -2562,7 +2482,7 @@
     "Duration": "4:27",
     "Popularity": 88,
     "ReleaseDate": "2006-01-01",
-    "Genre": "irish rock, modern rock, neo mellow, permanent wave, pop rock",
+    "Genre": "alternative rock, british, britpop, indie pop, indie rock, lo-fi indie, noise pop, northern irish, pop and chart, pop rock, post-britpop, power pop, scottish, uk",
     "Spotify_URL": "https://open.spotify.com/track/5hnyJvgoWiQUYZttV4wXy6",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2729,7 +2649,7 @@
     "Duration": "5:05",
     "Popularity": 82,
     "ReleaseDate": "2022-04-22",
-    "Genre": "crank wave, irish indie rock, irish post-punk",
+    "Genre": "post-punk",
     "Spotify_URL": "https://open.spotify.com/track/5XhMgAWzou6EjDmQtoyoZE",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2921,14 +2841,14 @@
   {
     "SongID": 1274862445,
     "Position": 86,
-    "Title": "Lies (feat. Lana Del Rey)",
+    "Title": "Lies",
     "Artist": "Zach Bryan, Lana Del Rey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c6962d2073c0378348cac37",
     "Album": "Lies (feat. Lana Del Rey)",
     "Duration": "3:40",
     "Popularity": 88,
     "ReleaseDate": "2026-10-15",
-    "Genre": "country, red dirt",
+    "Genre": "country, red dirt, +usa (new york:manhatten), 2010s, 2020s, alternative, alternative country, alternative pop, american, americana, art pop, ballad, chamber pop, dream pop, electronic, film soundtrack, hawaiian glam metal, indie pop, indie/dream-pop, karen, neo-psychedelia, next, pop, pop. alternative, question for the culture, remix, sad girl pop, sadcore, singer, singer-songwriter, trip hop, tumblr",
     "Spotify_URL": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -2949,8 +2869,7 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ISRC": "USWB12604723"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -2983,15 +2902,14 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:4h3tY2zV4easaHEAbHVmgj",
-    "ISRC": "USAT22608006"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274816867,
     "Position": 88,
     "Title": "Free Your Mind",
-    "Artist": "Prospa, Cloonee, Sybil",
+    "Artist": "Prospa, Cloonee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273769df37ccc6cc044169ea2f7",
     "Album": "Free Your Mind",
     "Duration": "3:21",
@@ -3018,21 +2936,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Prospa",
-        "SpotifyURL": "https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb"
-      },
-      {
-        "Artist": "Cloonee",
-        "SpotifyURL": "https://open.spotify.com/artist/7MdlXmq2HViAJWo9cf30sR"
-      },
-      {
-        "Artist": "Sybil",
-        "SpotifyURL": "https://open.spotify.com/artist/1EbIfIjVcauDatNO4vagL1"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 108650,
@@ -3236,7 +3140,7 @@
   {
     "SongID": 1274863164,
     "Position": 95,
-    "Title": "expectations (feat. Chappell Roan)",
+    "Title": "expectations",
     "Artist": "Olivia Rodrigo, Chappell Roan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273706ab55cf3e8cb64efb0ccba",
     "Album": "expectations (feat. Chappell Roan)",
@@ -3402,7 +3306,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870652,
     "Position": 100,
     "Title": "My Moon My Man",
     "Artist": "FINNEAS",
@@ -3428,20 +3332,11 @@
     "TotalStreams": 176804,
     "KworbLink": "https://kworb.net/spotify/track/3VYSKGBdjbGC4owpHULCPe.html",
     "SpotifyTrackID": "3VYSKGBdjbGC4owpHULCPe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:3VYSKGBdjbGC4owpHULCPe",
-    "ArtistLinks": [
-      {
-        "Artist": "FINNEAS",
-        "SpotifyURL": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
-        "ArtistID": 6492
-      }
-    ],
-    "ISRC": "USUG12609412"
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 435,
@@ -3477,7 +3372,7 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274870657,
     "Position": 102,
     "Title": "take me home (4 christmas)",
     "Artist": "Olivia Rodrigo",
@@ -3503,19 +3398,11 @@
     "TotalStreams": 2287582,
     "KworbLink": "https://kworb.net/spotify/track/4UjYZS6Jbt3lee27qmiNOu.html",
     "SpotifyTrackID": "4UjYZS6Jbt3lee27qmiNOu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:4UjYZS6Jbt3lee27qmiNOu",
-    "ISRC": "USUG12605876",
-    "ArtistLinks": [
-      {
-        "Artist": "Olivia Rodrigo",
-        "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274867139,
@@ -3725,7 +3612,7 @@
     "Duration": "2:12",
     "Popularity": 31,
     "ReleaseDate": "2025-11-05",
-    "Genre": "gen z singer-songwriter",
+    "Genre": "bossa nova, easy listening, jazz, jazz pop, singer-songwriter, traditional pop, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/6eODMWDVi22dpEZJoqg5h7",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -3757,7 +3644,7 @@
     "Duration": "4:45",
     "Popularity": 81,
     "ReleaseDate": "2010-01-01",
-    "Genre": "dance pop, electropop, neo-synthpop, scandipop, swedish electropop, swedish pop",
+    "Genre": "swedish pop",
     "Spotify_URL": "https://open.spotify.com/track/6aqNCrRA7vs7v6QvRpI50t",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -3823,7 +3710,7 @@
     "Duration": "4:18",
     "Popularity": 85,
     "ReleaseDate": "1995-10-02",
-    "Genre": "beatlesque, britpop, madchester, permanent wave, rock",
+    "Genre": "britpop",
     "Spotify_URL": "https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -3892,7 +3779,7 @@
     "Duration": "1:08",
     "Popularity": 74,
     "ReleaseDate": "2025-10-17",
-    "Genre": "adult standards, lounge, soul, swing, vocal jazz",
+    "Genre": "christmas, adult standards, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -3992,7 +3879,7 @@
     "Duration": "4:13",
     "Popularity": 85,
     "ReleaseDate": "2007-04-24",
-    "Genre": "garage rock, modern rock, permanent wave, rock, sheffield indie",
+    "Genre": "indie, garage rock",
     "Spotify_URL": "https://open.spotify.com/track/58ge6dfP91o9oXMzq3XkIS",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4025,7 +3912,7 @@
     "Duration": "3:47",
     "Popularity": 42,
     "ReleaseDate": "1987",
-    "Genre": "album rock, classic rock, rock, soft rock, yacht rock",
+    "Genre": "yacht rock, classic rock, soft rock",
     "Spotify_URL": "https://open.spotify.com/track/38iKuyifRL4mQ36F2hIxmF",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4091,7 +3978,7 @@
     "Duration": "4:10",
     "Popularity": 89,
     "ReleaseDate": "1997-05-20",
-    "Genre": "alternative metal, alternative rock, modern rock, permanent wave, post-grunge, rock",
+    "Genre": "post-grunge, rock, alternative rock, grunge",
     "Spotify_URL": "https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4124,7 +4011,7 @@
     "Duration": "3:59",
     "Popularity": 76,
     "ReleaseDate": "2013-12-02",
-    "Genre": "british soul, dance pop, pop, talent show",
+    "Genre": "british, contemporary r&b, dance-pop, electropop, english, pop, pop and chart, uk, x factor",
     "Spotify_URL": "https://open.spotify.com/track/78pn8k7RogKo2oxl0DyX6d",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4184,14 +4071,14 @@
   {
     "SongID": 11272,
     "Position": 123,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
+    "Title": "Cinderella",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e92f776279eaf45d14a33fd",
     "Album": "The Divine Feminine",
     "Duration": "8:00",
     "Popularity": 92,
     "ReleaseDate": "2016-09-16",
-    "Genre": "hip hop, pittsburgh rap, rap",
+    "Genre": "accordion, french, jazz, trap soul",
     "Spotify_URL": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4325,7 +4212,7 @@
     "Duration": "4:18",
     "Popularity": 83,
     "ReleaseDate": "2023-09-21",
-    "Genre": "indie pop, pov: indie",
+    "Genre": "alternative pop, dance-pop, electropop, gay pop, indie pop, pop, pop rock, queer, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6393yGahSJ9slVdOwSxOVR",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4408,7 +4295,7 @@
     "TotalStreams": 1659917,
     "KworbLink": "https://kworb.net/spotify/track/0BK6ACxpzK8nkWa3YKuunX.html",
     "SpotifyTrackID": "0BK6ACxpzK8nkWa3YKuunX",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -4457,7 +4344,7 @@
     "Duration": "4:57",
     "Popularity": 76,
     "ReleaseDate": "2021-10-08",
-    "Genre": "modern rock, north east england indie",
+    "Genre": "alternative rock, heartland rock, indie rock",
     "Spotify_URL": "https://open.spotify.com/track/5rF6YUIlgiat22OT1lWspJ",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4524,7 +4411,7 @@
     "Duration": "2:35",
     "Popularity": 84,
     "ReleaseDate": "1999-08-23",
-    "Genre": "adult standards, easy listening, lounge",
+    "Genre": "christmas, adult standards",
     "Spotify_URL": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4544,24 +4431,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Perry Como",
-        "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
-        "ArtistID": 959
-      },
-      {
-        "Artist": "The Fontane Sisters",
-        "SpotifyURL": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15",
-        "ArtistID": 13539
-      },
-      {
-        "Artist": "Mitchell Ayres & His Orchestra",
-        "SpotifyURL": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5",
-        "ArtistID": 10586
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 131,
@@ -4573,7 +4443,7 @@
     "Duration": "4:11",
     "Popularity": 86,
     "ReleaseDate": "1985-02-25",
-    "Genre": "new romantic, new wave, new wave pop, permanent wave, rock, sophisti-pop, synthpop",
+    "Genre": "new wave, synthpop",
     "Spotify_URL": "https://open.spotify.com/track/4RvWPyQ5RL0ao9LPZeSouE",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4673,7 +4543,7 @@
     "Duration": "4:09",
     "Popularity": 81,
     "ReleaseDate": "2004-03-15",
-    "Genre": "dance pop, r&b, southern hip hop, urban contemporary",
+    "Genre": "r&b",
     "Spotify_URL": "https://open.spotify.com/track/7GaFYUqP2WdR4KTPk7cXoP",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4706,7 +4576,7 @@
     "Duration": "4:27",
     "Popularity": 81,
     "ReleaseDate": "1981",
-    "Genre": "heartland rock, mellow gold, permanent wave, rock, singer-songwriter",
+    "Genre": "alternative folk, american, americana, américain, aor, big music, classic pop and rock, classic rock, contemporary folk, cotm, englisch, english, estados unidos, folk, folk rock, grammy winner, heartland rock, messiah of rock and roll, pop rock, pop/rock, rock, rock and roll, singer-songwriter, singer/songwriter, soft rock, swinger-songwriter, usa",
     "Spotify_URL": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4805,7 +4675,7 @@
     "Duration": "3:43",
     "Popularity": 19,
     "ReleaseDate": "1973-11-07",
-    "Genre": "glam rock",
+    "Genre": "glam rock, christmas",
     "Spotify_URL": "https://open.spotify.com/track/0z5jr9YE1siursT3dJUwDV",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4825,13 +4695,7 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "Slade",
-        "SpotifyURL": "https://open.spotify.com/artist/10n5lhNDoSMUHWLlnST1yw"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1566,
@@ -4910,7 +4774,7 @@
     "Duration": "2:43",
     "Popularity": 90,
     "ReleaseDate": "2025-06-06",
-    "Genre": "stutter house",
+    "Genre": "stutter house, alternative r&b",
     "Spotify_URL": "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -4978,7 +4842,7 @@
     "Duration": "4:01",
     "Popularity": 89,
     "ReleaseDate": "2008-07-14",
-    "Genre": "celtic rock, pop",
+    "Genre": "breakeven, pop rock, soft rock",
     "Spotify_URL": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5112,7 +4976,7 @@
     "Duration": "2:57",
     "Popularity": 83,
     "ReleaseDate": "1978-11-27",
-    "Genre": "album rock, classic rock, heartland rock, mellow gold, rock, soft rock, yacht rock",
+    "Genre": "classic rock, yacht rock, soft rock",
     "Spotify_URL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5300,23 +5164,8 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
     "ProvisionalSongID": "spotify:1akuT1qSIAoOhpPhUxGpyR",
-    "ArtistLinks": [
-      {
-        "Artist": "Justice",
-        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "Artist": "Michael McDonald",
-        "SpotifyURL": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy",
-        "ArtistID": 97377
-      },
-      {
-        "Artist": "Grand Theft Auto VI",
-        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": null,
@@ -5350,8 +5199,8 @@
     "VersionType": "remaster",
     "VersionText": "remaster",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ProvisionalSongID": "spotify:1TDzHrMyt99Ey8IB72i7u9"
+    "ProvisionalSongID": "spotify:1TDzHrMyt99Ey8IB72i7u9",
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 1274819857,
@@ -5397,7 +5246,7 @@
     "Duration": "3:23",
     "Popularity": 78,
     "ReleaseDate": "2006-01-01",
-    "Genre": "brighton indie, garage rock, modern rock, rock",
+    "Genre": "indie, indie rock",
     "Spotify_URL": "https://open.spotify.com/track/7BHPGtpuuWWsvE7cCaMuEU",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5480,7 +5329,7 @@
     "TotalStreams": 108294383,
     "KworbLink": "https://kworb.net/spotify/track/2gam98EZKrF9XuOkU13ApN.html",
     "SpotifyTrackID": "2gam98EZKrF9XuOkU13ApN",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -5595,7 +5444,7 @@
     "Duration": "4:32",
     "Popularity": 86,
     "ReleaseDate": "2023-02-03",
-    "Genre": "uk contemporary r&b, uk pop",
+    "Genre": "alternative r&b, contemporary r&b, dance, dance-pop, english, pop, r&b, singer/songwriter, vocalist, 2010s, 2020s, alternative hip hop, cloud rap, experimental hip hop, poggers",
     "Spotify_URL": "https://open.spotify.com/track/5mHdCZtVyb4DcJw8799hZp",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5662,7 +5511,7 @@
     "Duration": "4:01",
     "Popularity": 86,
     "ReleaseDate": "2014-09-19",
-    "Genre": "irish singer-songwriter, modern rock, pop, pov: indie",
+    "Genre": "blues, blues rock, chamber pop, folk rock, indie rock, pop rock, pop soul, rock, singer-songwriter, soul",
     "Spotify_URL": "https://open.spotify.com/track/3dYD57lRAUcMHufyqn9GcI",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5696,7 +5545,7 @@
     "Duration": "4:01",
     "Popularity": 87,
     "ReleaseDate": "1999-02-15",
-    "Genre": "pop rock",
+    "Genre": "alternative rock, pop and chart, pop rock, power pop, rock",
     "Spotify_URL": "https://open.spotify.com/track/25FTMokYEbEWHEdss5JLZS",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5790,7 +5639,7 @@
     "SongID": 1284108,
     "Position": 170,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
     "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
     "Duration": "3:14",
@@ -5814,33 +5663,11 @@
     "TotalStreams": 118498193,
     "KworbLink": "https://kworb.net/spotify/track/1CPZ5BxNNd0n0nF4Orb9JS.html",
     "SpotifyTrackID": "1CPZ5BxNNd0n0nF4Orb9JS",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "HUNTR/X",
-        "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
-      },
-      {
-        "Artist": "EJAE",
-        "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
-      },
-      {
-        "Artist": "AUDREY NUNA",
-        "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
-      },
-      {
-        "Artist": "REI AMI",
-        "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
-      },
-      {
-        "Artist": "KPop Demon Hunters Cast",
-        "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 624103,
@@ -5918,7 +5745,7 @@
     "Duration": "3:11",
     "Popularity": 82,
     "ReleaseDate": "2026-06-12",
-    "Genre": "house, tech house",
+    "Genre": "house, retro soul",
     "Spotify_URL": "https://open.spotify.com/track/0eUP3XYOCAj7lGoz4LOhyQ",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -5939,18 +5766,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify",
-    "ArtistLinks": [
-      {
-        "Artist": "ANOTR",
-        "SpotifyURL": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
-      },
-      {
-        "Artist": "54 Ultra",
-        "SpotifyURL": "https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ",
-        "ArtistID": 67014
-      }
-    ]
+    "PlatformCode": "spotify"
   },
   {
     "SongID": 615046,
@@ -5962,7 +5778,7 @@
     "Duration": "4:16",
     "Popularity": 74,
     "ReleaseDate": "2024-08-23",
-    "Genre": "crank wave, irish indie rock, irish post-punk",
+    "Genre": "post-punk",
     "Spotify_URL": "https://open.spotify.com/track/27w0RH5IDt6xU3B2j7QOuy",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6228,7 +6044,7 @@
     "Duration": "3:39",
     "Popularity": 84,
     "ReleaseDate": "2007-04-16",
-    "Genre": "pop soul",
+    "Genre": "alternative rock, dance, dance-pop, electropop, english, funk, hip hop, hip-hop, jazz pop, nu disco, pop, pop and chart, pop soul, rock, soul, synth funk, synth-pop, united kingdom, 27 club, blues, british, contemporary r&b, crossover jazz, death by drug overdose, death by overdose, easy listening, frank, i heard love is blind, jazz, jazz and blues, neo soul, neo-soul, r&b, rhythm & blues, uk, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/6kopmMZiyLmw7h66uXcXR7",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6293,7 +6109,7 @@
     "Duration": "4:52",
     "Popularity": 89,
     "ReleaseDate": "2014-12-09",
-    "Genre": "conscious hip hop, hip hop, north carolina hip hop, rap",
+    "Genre": "rap",
     "Spotify_URL": "https://open.spotify.com/track/68Dni7IE4VyPkTOH9mRWHr",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6326,7 +6142,7 @@
     "Duration": "4:28",
     "Popularity": 74,
     "ReleaseDate": "2016-10-21",
-    "Genre": "a cappella, viral pop",
+    "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6358,7 +6174,7 @@
     "Duration": "3:00",
     "Popularity": 89,
     "ReleaseDate": "2024-04-05",
-    "Genre": "singer-songwriter pop",
+    "Genre": "opm, p-pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/3xkHsmpQCBMytMJNiDf3Ii",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6425,7 +6241,7 @@
     "Duration": "3:26",
     "Popularity": 86,
     "ReleaseDate": "2005",
-    "Genre": "detroit hip hop, gangster rap, hip hop, pop rap, rap, southern hip hop, trap",
+    "Genre": "west coast hip hop, old school hip hop, gangster rap, hip hop, east coast hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2wGSgTmgSF3xjRrHkTc25R",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6491,7 +6307,7 @@
     "Duration": "5:04",
     "Popularity": 73,
     "ReleaseDate": "2025-02-21",
-    "Genre": "modern rock, north east england indie",
+    "Genre": "alternative rock, heartland rock, indie rock",
     "Spotify_URL": "https://open.spotify.com/track/6gBjUipB0ZxHd1BvwdJTDQ",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6524,7 +6340,7 @@
     "Duration": "3:36",
     "Popularity": 92,
     "ReleaseDate": "2000-10-24",
-    "Genre": "alternative metal, nu metal, post-grunge, rap metal, rock",
+    "Genre": "nu metal, rap metal, rock, alternative metal",
     "Spotify_URL": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6557,7 +6373,7 @@
     "Duration": "3:58",
     "Popularity": 85,
     "ReleaseDate": "2014-09-24",
-    "Genre": "metropopolis, pop, swedish electropop, swedish pop, swedish synthpop",
+    "Genre": "alternative pop, contemporary r&b, dance-pop, electronic, electropop, female vocals, indie pop, pop, top 40",
     "Spotify_URL": "https://open.spotify.com/track/7cgu4JBW3hq1GwTM1ilkKQ",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6624,7 +6440,7 @@
     "Duration": "2:45",
     "Popularity": 77,
     "ReleaseDate": "1986-01-01",
-    "Genre": "northern soul, philly soul, classic soul, soul",
+    "Genre": "rockabilly, rock and roll",
     "Spotify_URL": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6656,7 +6472,7 @@
     "Duration": "3:04",
     "Popularity": 90,
     "ReleaseDate": "2025-10-10",
-    "Genre": "bedroom pop",
+    "Genre": "bedroom pop, alternative pop, contemporary r&b, dance-pop, electropop, pop, roblox, soul, synth-pop, uk bass",
     "Spotify_URL": "https://open.spotify.com/track/1DwscornXpj8fmOmYVlqZt",
     "Platform": "spotify",
     "CountryName": "United Kingdom",
@@ -6674,7 +6490,7 @@
     "TotalStreams": 61789191,
     "KworbLink": "https://kworb.net/spotify/track/1DwscornXpj8fmOmYVlqZt.html",
     "SpotifyTrackID": "1DwscornXpj8fmOmYVlqZt",
-    "SongIDSource": "spotify_api_title_artist",
+    "SongIDSource": "verified_local_recording_queue",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
@@ -6787,7 +6603,7 @@
     "Duration": "3:35",
     "Popularity": 65,
     "ReleaseDate": "2011-01-01",
-    "Genre": "edm",
+    "Genre": "barbade, barbadian, barbadien, barbados, contemporary r b, contemporary r&b, dance, dance-pop, dancehall, electro house, electropop, female vocal, hip hop, icon, influential pop star, pop, pop and chart, pop culture, pop soul, pop star, r&b, reggae, rehab, rihanna, rnb, edm",
     "Spotify_URL": "https://open.spotify.com/track/1zv3WFUbZ5vPxFq9I2jAU1",
     "Platform": "spotify",
     "CountryName": "United Kingdom",

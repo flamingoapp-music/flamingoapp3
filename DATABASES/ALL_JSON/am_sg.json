@@ -1,6 +1,6 @@
 [
   {
-    "SongID": null,
+    "SongID": 1274871258,
     "Position": 1,
     "Title": "Hong Kong (feat. 王菲季候風)",
     "Artist": "The Weeknd",
@@ -9,32 +9,30 @@
     "Duration": "3:36",
     "Popularity": 80,
     "ReleaseDate": "2026-10-31",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
+    "Spotify_URL": "https://open.spotify.com/track/1824ElVTa8XiWOjOlujl81",
+    "SpotifyTrackID": "1824ElVTa8XiWOjOlujl81",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1824ElVTa8XiWOjOlujl81",
-    "SpotifyTrackID": "1824ElVTa8XiWOjOlujl81",
-    "TemporarySongID": "spotify:1824ElVTa8XiWOjOlujl81"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861091,
     "Position": 2,
     "Title": "Housewife",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c6236a76fbcee4f1b8ace08",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
     "Album": "Housewife",
     "Duration": "3:28",
-    "Popularity": 86,
+    "Popularity": 99,
     "ReleaseDate": "2026-10-15",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
@@ -63,6 +61,7 @@
     "ReleaseDate": "2026-10-15",
     "Genre": "french house, new rave, neo-psychedelic, indie, r&b, psychedelic rock, acid rock",
     "Spotify_URL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+    "SpotifyTrackID": "4HCOHRCSQelz2GPX8iTamO",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
@@ -73,12 +72,11 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-    "AppleMusicReferenceURL": "https://music.apple.com/us/song/6819802968"
+    "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870835,
     "Position": 4,
     "Title": "GiiiRIP",
     "Artist": "BIGBANG",
@@ -89,33 +87,25 @@
     "ReleaseDate": "2026-11-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
+    "SpotifyTrackID": "4i115Ijs5MbfNBYpNsM0Sq",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "CoverSourceURL": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
-    "SpotifyTrackID": "4i115Ijs5MbfNBYpNsM0Sq",
-    "TemporarySongID": "spotify:4i115Ijs5MbfNBYpNsM0Sq",
-    "ISRC": "KRA402600062",
-    "ArtistLinks": [
-      {
-        "Artist": "BIGBANG",
-        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274861387,
     "Position": 5,
     "Title": "NEON",
-    "Artist": "A2O LITE, A2O",
+    "Artist": "A2O & A2O LITE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -134,17 +124,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
     "ArtistLinks": [
-      {
-        "Artist": "A2O LITE",
-        "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
-      },
       {
         "Artist": "A2O",
         "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
+      },
+      {
+        "Artist": "A2O LITE",
+        "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
       }
-    ]
+    ],
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274845596,
@@ -154,7 +144,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
     "Album": "you seem pretty sad for a girl so in love",
     "Duration": "3:29",
-    "Popularity": 96,
+    "Popularity": 90,
     "ReleaseDate": "2026-06-12",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4",
@@ -179,7 +169,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
     "Album": "PRIMA",
     "Duration": "3:01",
-    "Popularity": 52,
+    "Popularity": 98,
     "ReleaseDate": "2026-09-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
@@ -228,7 +218,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a",
     "Album": "the cure",
     "Duration": "4:57",
-    "Popularity": 91,
+    "Popularity": 88,
     "ReleaseDate": "2026-05-22",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96",
@@ -253,7 +243,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ffffd73723e720ebc9117046",
     "Album": "Love Options",
     "Duration": "3:14",
-    "Popularity": 68,
+    "Popularity": 85,
     "ReleaseDate": "2013-10-17",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
@@ -268,6 +258,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "BESTie",
+        "SpotifyURL": "https://open.spotify.com/artist/1HiZjIv6iLp9cs5vX0AJKo"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
@@ -278,7 +274,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
     "Album": "Ain't In LA",
     "Duration": "3:04",
-    "Popularity": 93,
+    "Popularity": 91,
     "ReleaseDate": "2026-07-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj",
@@ -314,10 +310,16 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "ILLIT",
+        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
@@ -353,7 +355,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
     "Album": "Stop The Wedding!",
     "Duration": "3:18",
-    "Popularity": 85,
+    "Popularity": 94,
     "ReleaseDate": "2026-08-07",
     "Genre": "indie folk, pop",
     "Spotify_URL": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T",
@@ -402,8 +404,8 @@
     "Artist": "Mariah Carey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
     "Album": "Merry Christmas",
-    "Duration": "04:01",
-    "Popularity": 98,
+    "Duration": "4:01",
+    "Popularity": 95,
     "ReleaseDate": "1994-10-28",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
@@ -453,7 +455,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c25b53f0a34aa1bb4f77cb3e",
     "Album": "drop dead",
     "Duration": "3:44",
-    "Popularity": 87,
+    "Popularity": 83,
     "ReleaseDate": "2026-04-17",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
@@ -474,12 +476,12 @@
     "SongID": 1284108,
     "Position": 19,
     "Title": "Golden",
-    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
-    "Album": "Golden (from the Netflix film KPop Demon Hunters)",
-    "Duration": "03:14",
-    "Popularity": 81,
-    "ReleaseDate": "2025-06-19",
+    "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+    "Duration": "3:14",
+    "Popularity": 90,
+    "ReleaseDate": "2025-06-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
     "SpotifyTrackID": "1CPZ5BxNNd0n0nF4Orb9JS",
@@ -493,8 +495,6 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
     "ArtistLinks": [
       {
         "Artist": "HUNTR/X",
@@ -516,7 +516,9 @@
         "Artist": "KPop Demon Hunters Cast",
         "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
       }
-    ]
+    ],
+    "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 106,
@@ -547,11 +549,11 @@
     "SongID": 600127,
     "Position": 21,
     "Title": "APT.",
-    "Artist": "ROSÉ, Bruno Mars",
+    "Artist": "ROSÉ & Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a",
     "Album": "APT.",
     "Duration": "2:49",
-    "Popularity": 87,
+    "Popularity": 86,
     "ReleaseDate": "2024-10-18",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/5vNRhkKd0yEAg8suGBpjeY",
@@ -566,17 +568,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "ROSÉ",
-        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
-      },
-      {
-        "Artist": "Bruno Mars",
-        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1261361,
@@ -606,12 +598,12 @@
   {
     "SongID": 108652,
     "Position": 23,
-    "Title": "Beauty And A Beat",
-    "Artist": "Justin Bieber, Nicki Minaj",
+    "Title": "Beauty and a Beat (feat. Nicki Minaj)",
+    "Artist": "Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c20c4638a558132ba95bc39",
     "Album": "Believe (Deluxe Edition)",
     "Duration": "3:47",
-    "Popularity": 91,
+    "Popularity": 88,
     "ReleaseDate": "2012-06-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/190jyVPHYjAqEaOGmMzdyk",
@@ -626,26 +618,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      },
-      {
-        "Artist": "Nicki Minaj",
-        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1228578,
     "Position": 24,
     "Title": "Die With A Smile",
-    "Artist": "Lady Gaga, Bruno Mars",
+    "Artist": "Lady Gaga & Bruno Mars",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
     "Album": "Die With A Smile",
-    "Duration": "04:11",
+    "Duration": "4:11",
     "Popularity": 90,
     "ReleaseDate": "2024-08-16",
     "Genre": "art pop, pop",
@@ -661,23 +643,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Lady Gaga",
-        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-      },
-      {
-        "Artist": "Bruno Mars",
-        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848083,
     "Position": 25,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline, rusowsky",
+    "Artist": "KAROL G, Judeline & rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -696,21 +668,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "KAROL G",
-        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-      },
-      {
-        "Artist": "Judeline",
-        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
-      },
-      {
-        "Artist": "rusowsky",
-        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274808634,
@@ -731,8 +689,8 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-7",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -745,7 +703,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324ace1518851b27e9983f739",
     "Album": "REDRED",
     "Duration": "2:43",
-    "Popularity": 0,
+    "Popularity": 83,
     "ReleaseDate": "2026-04-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/2fCwv2ppU5nTRTckomIGsd",
@@ -760,6 +718,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "CORTIS",
+        "SpotifyURL": "https://open.spotify.com/artist/1ebt9HnXdyYA6KgLXr1n4P"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
@@ -770,7 +734,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
     "Album": "After Hours",
     "Duration": "3:20",
-    "Popularity": 91,
+    "Popularity": 92,
     "ReleaseDate": "2020-03-20",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
@@ -795,7 +759,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6836b7998a5f810ef950610",
     "Album": "Jay Chou's Bedtime Stories",
     "Duration": "3:35",
-    "Popularity": 8,
+    "Popularity": 46,
     "ReleaseDate": "2016-06-24",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/64Ck9bvcKeLPoMw0AFPTK6",
@@ -868,7 +832,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
     "Album": "Kiss All The Time. Disco, Occasionally.",
     "Duration": "4:08",
-    "Popularity": 89,
+    "Popularity": 92,
     "ReleaseDate": "2026-03-06",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
@@ -893,7 +857,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3c02e11cff22ec7840297c9",
     "Album": "Yeh, Hwei-Mei",
     "Duration": "4:29",
-    "Popularity": 6,
+    "Popularity": 14,
     "ReleaseDate": "2003-07-29",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/1xZcTsGuiKXCXpylex2vBA",
@@ -913,8 +877,8 @@
   {
     "SongID": 22054,
     "Position": 34,
-    "Title": "Starboy",
-    "Artist": "The Weeknd, Daft Punk",
+    "Title": "Starboy (feat. Daft Punk)",
+    "Artist": "The Weeknd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -933,17 +897,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "The Weeknd",
-        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-      },
-      {
-        "Artist": "Daft Punk",
-        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1272684,
@@ -952,8 +906,8 @@
     "Artist": "Olivia Dean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
     "Album": "The Art of Loving",
-    "Duration": "02:49",
-    "Popularity": 94,
+    "Duration": "2:49",
+    "Popularity": 93,
     "ReleaseDate": "2025-09-26",
     "Genre": "pop soul",
     "Spotify_URL": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
@@ -1028,7 +982,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361eea484e31bca065904f1c6",
     "Album": "MAMIHLAPINATAPAI",
     "Duration": "2:18",
-    "Popularity": 87,
+    "Popularity": 88,
     "ReleaseDate": "2026-04-30",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1D5L58KLBbceOynTP4DQnY",
@@ -1043,17 +997,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "ILLIT",
+        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274844705,
     "Position": 39,
-    "Title": "Shouldn't Be",
-    "Artist": "Jay Chou, A-Mei Chang",
+    "Title": "Shouldn't Be (feat. a-mei)",
+    "Artist": "Jay Chou",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6836b7998a5f810ef950610",
     "Album": "Jay Chou's Bedtime Stories",
     "Duration": "4:51",
-    "Popularity": 6,
+    "Popularity": 45,
     "ReleaseDate": "2016-06-24",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/6H3GGvL1F4B3FuHnNoT9IW",
@@ -1068,17 +1028,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Jay Chou",
-        "SpotifyURL": "https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql"
-      },
-      {
-        "Artist": "A-Mei Chang",
-        "SpotifyURL": "https://open.spotify.com/artist/6noxsCszBEEK04kCehugOp"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 13005,
@@ -1088,7 +1038,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
     "Album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
     "Duration": "2:10",
-    "Popularity": 71,
+    "Popularity": 90,
     "ReleaseDate": "1957-12-02",
     "Genre": "christmas, villancicos",
     "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
@@ -1138,7 +1088,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
     "Album": "÷ (Deluxe)",
     "Duration": "3:53",
-    "Popularity": 56,
+    "Popularity": 91,
     "ReleaseDate": "2017-03-03",
     "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
@@ -1160,11 +1110,11 @@
     "Position": 43,
     "Title": "Underneath the Tree",
     "Artist": "Kelly Clarkson",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739fd0d700bdf33c9ebc42f429",
-    "Album": "Wrapped In Red",
-    "Duration": "03:49",
-    "Popularity": 82,
-    "ReleaseDate": "2013-10-25",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+    "Album": "Wrapped In Red (Deluxe Version)",
+    "Duration": "3:49",
+    "Popularity": 56,
+    "ReleaseDate": "2013-10-29",
     "Genre": "dance pop, pop, talent show",
     "Spotify_URL": "https://open.spotify.com/track/2mQeI6pqrBgBvBvqyOgXcN",
     "SpotifyTrackID": "2mQeI6pqrBgBvBvqyOgXcN",
@@ -1213,7 +1163,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f8790ed72296c2614607575",
     "Album": "Radical Optimism",
     "Duration": "3:29",
-    "Popularity": 91,
+    "Popularity": 90,
     "ReleaseDate": "2024-05-03",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
@@ -1262,8 +1212,8 @@
     "Artist": "Faouzia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
     "Album": "UNETHICAL",
-    "Duration": "03:39",
-    "Popularity": 65,
+    "Duration": "3:39",
+    "Popularity": 88,
     "ReleaseDate": "2025-08-01",
     "Genre": "ballad, dance-pop, downtempo, electronic, oriental, oriental ballad, pop",
     "Spotify_URL": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs",
@@ -1283,13 +1233,13 @@
   {
     "SongID": 1282823,
     "Position": 48,
-    "Title": "It's Beginning to Look a Lot like Christmas",
+    "Title": "It's Beginning To Look a Lot Like Christmas",
     "Artist": "Michael Bublé",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb760f483d31372071a23247",
-    "Album": "Christmas (Deluxe 10th Anniversary Edition)",
-    "Duration": "03:27",
-    "Popularity": 91,
-    "ReleaseDate": "2024-12-05",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+    "Album": "Christmas",
+    "Duration": "3:26",
+    "Popularity": 83,
+    "ReleaseDate": "2011-10-24",
     "Genre": "christmas",
     "Spotify_URL": "https://open.spotify.com/track/0lLdorYw7lVrJydTINhWdI",
     "SpotifyTrackID": "0lLdorYw7lVrJydTINhWdI",
@@ -1409,11 +1359,11 @@
     "Position": 53,
     "Title": "BANG BANG BANG",
     "Artist": "BIGBANG",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd0d9a33127c1d3f58ba3504",
-    "Album": "MADE",
-    "Duration": "03:40",
-    "Popularity": 69,
-    "ReleaseDate": "2016-12-13",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b314703330d32200594c8e38",
+    "Album": "A",
+    "Duration": "3:40",
+    "Popularity": 0,
+    "ReleaseDate": "2015-06-01",
     "Genre": "k-pop, k-pop boy group",
     "Spotify_URL": "https://open.spotify.com/track/0BU2OFDU7NvV7zza77F2YN",
     "SpotifyTrackID": "0BU2OFDU7NvV7zza77F2YN",
@@ -1437,7 +1387,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d02d148d2ae249bdd2991e3",
     "Album": "BiiiG",
     "Duration": "2:44",
-    "Popularity": 80,
+    "Popularity": 74,
     "ReleaseDate": "2026-08-19",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/4pZi0VxU2C8zuxCYfEtFuL",
@@ -1462,7 +1412,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399462ab209d099badd837f3e",
     "Album": "Fantasy",
     "Duration": "5:34",
-    "Popularity": 5,
+    "Popularity": 16,
     "ReleaseDate": "2001-12-31",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/2r77DmJU7CPzm7p6CujZeX",
@@ -1512,7 +1462,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329c909f6216434515f2ab438",
     "Album": "DESERVE",
     "Duration": "3:09",
-    "Popularity": 66,
+    "Popularity": 82,
     "ReleaseDate": "2026-10-23",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/7It5Iy4mnJWMhESt7qfipt",
@@ -1537,7 +1487,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
     "Album": "Santa Tell Me",
     "Duration": "3:24",
-    "Popularity": 74,
+    "Popularity": 91,
     "ReleaseDate": "2014-11-24",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
@@ -1562,7 +1512,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730fbcc1d9dc6a647af4ebdfee",
     "Album": "춤 (CHOOM)",
     "Duration": "2:58",
-    "Popularity": 0,
+    "Popularity": 79,
     "ReleaseDate": "2026-05-04",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/4cox7ONwuCwUvfZ9fsGDVu",
@@ -1611,7 +1561,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273956623ff7d5d7a50fbcbc25c",
     "Album": "Jay Chou On The Run",
     "Duration": "3:55",
-    "Popularity": 6,
+    "Popularity": 7,
     "ReleaseDate": "2007-11-02",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/3WdennIgkZgcKFBKrgcEol",
@@ -1636,7 +1586,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eb8dc748f7efb1470f74395",
     "Album": "The Romantic",
     "Duration": "3:24",
-    "Popularity": 95,
+    "Popularity": 92,
     "ReleaseDate": "2026-02-27",
     "Genre": "2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
     "Spotify_URL": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
@@ -1686,7 +1636,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735966dfc026a261d899bc9d54",
     "Album": "Dua Lipa (Deluxe)",
     "Duration": "3:29",
-    "Popularity": 80,
+    "Popularity": 78,
     "ReleaseDate": "2017-06-02",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2ekn2ttSfGqwhhate0LSR0",
@@ -1706,13 +1656,13 @@
   {
     "SongID": 15674,
     "Position": 65,
-    "Title": "Run Away With Me",
+    "Title": "Run Away with Me",
     "Artist": "Carly Rae Jepsen",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735708b3925c13b1b8d6fac466",
-    "Album": "Emotion (Deluxe Expanded Edition)",
-    "Duration": "04:11",
-    "Popularity": 64,
-    "ReleaseDate": "2015",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aaa999f62cd7309e30fdad4",
+    "Album": "Emotion",
+    "Duration": "4:11",
+    "Popularity": 1,
+    "ReleaseDate": "2015-08-21",
     "Genre": "canadian pop, dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/5e0vgBWfwToyphURwynSXa",
     "SpotifyTrackID": "5e0vgBWfwToyphURwynSXa",
@@ -1722,8 +1672,8 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+5",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -1731,12 +1681,12 @@
   {
     "SongID": 1274844711,
     "Position": 66,
-    "Title": "Coral Sea",
-    "Artist": "Jay Chou, Lara Liang",
+    "Title": "Coral Sea (feat. Lara Veronin)",
+    "Artist": "Jay Chou",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733e61091a8c5082cdd4ce1e6c",
     "Album": "November's Chopin",
     "Duration": "4:16",
-    "Popularity": 8,
+    "Popularity": 7,
     "ReleaseDate": "2005-11-11",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/16VCNIOpD0Acuoh1eqW8rM",
@@ -1751,17 +1701,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Jay Chou",
-        "SpotifyURL": "https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql"
-      },
-      {
-        "Artist": "Lara Liang",
-        "SpotifyURL": "https://open.spotify.com/artist/4VgfrD5wuAoN428fBZNSyW"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -1795,7 +1735,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
     "Album": "SOUR",
     "Duration": "3:35",
-    "Popularity": 90,
+    "Popularity": 91,
     "ReleaseDate": "2021-05-21",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr",
@@ -1842,11 +1782,11 @@
     "Position": 70,
     "Title": "Viva La Vida",
     "Artist": "Coldplay",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e21cc1db05580b6f2d2a3b6e",
-    "Album": "Viva La Vida or Death and All His Friends",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c8b5698137791e36e19a6a6",
+    "Album": "Viva La Vida",
     "Duration": "4:02",
-    "Popularity": 89,
-    "ReleaseDate": "2008-06-06",
+    "Popularity": 59,
+    "ReleaseDate": "2008-06-12",
     "Genre": "alternative rock, ambient pop, art pop, big music, britannique, british, britpop, chapel, dream pop, english, indie pop, indie rock, parlophone, piano pop, piano rock, pop, pop rock, pop/rock, post-britpop, rock, rock and indie, uk",
     "Spotify_URL": "https://open.spotify.com/track/6WrUT7FOAlDscRWU7ndmyd",
     "SpotifyTrackID": "6WrUT7FOAlDscRWU7ndmyd",
@@ -1866,7 +1806,7 @@
     "SongID": 502085,
     "Position": 71,
     "Title": "Something Just Like This",
-    "Artist": "The Chainsmokers, Coldplay",
+    "Artist": "The Chainsmokers & Coldplay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c13d3d5a503c84fcc60ae94",
     "Album": "Memories...Do Not Open",
     "Duration": "4:07",
@@ -1885,17 +1825,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "The Chainsmokers",
-        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
-      },
-      {
-        "Artist": "Coldplay",
-        "SpotifyURL": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 158903,
@@ -1904,8 +1834,8 @@
     "Artist": "The 1975",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f44db452a68e229650a302c",
     "Album": "Being Funny In A Foreign Language",
-    "Duration": "05:26",
-    "Popularity": 80,
+    "Duration": "5:26",
+    "Popularity": 12,
     "ReleaseDate": "2022-10-14",
     "Genre": "modern alternative rock, modern rock, pop, pov: indie, rock",
     "Spotify_URL": "https://open.spotify.com/track/1fDFHXcykq4iw8Gg7s5hG9",
@@ -1925,11 +1855,11 @@
   {
     "SongID": 443,
     "Position": 73,
-    "Title": "Levitating (feat. DaBaby)",
-    "Artist": "Dua Lipa, DaBaby",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4daf28d55fe4197ede848be",
+    "Title": "Levitating",
+    "Artist": "Dua Lipa",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734aa538a481e67131c214135a",
     "Album": "Future Nostalgia",
-    "Duration": "03:23",
+    "Duration": "3:23",
     "Popularity": 84,
     "ReleaseDate": "2020-03-27",
     "Genre": "dance pop, pop, uk pop",
@@ -1945,17 +1875,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Dua Lipa",
-        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
-      },
-      {
-        "Artist": "DaBaby",
-        "SpotifyURL": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274848776,
@@ -1965,7 +1885,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373ae1df692b540f56d14617e",
     "Album": "SaWaDiKa",
     "Duration": "3:08",
-    "Popularity": 90,
+    "Popularity": 89,
     "ReleaseDate": "2026-09-02",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa",
@@ -1989,8 +1909,8 @@
     "Artist": "OneRepublic",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739e2f95ae77cf436017ada9cb",
     "Album": "Native",
-    "Duration": "04:17",
-    "Popularity": 90,
+    "Duration": "4:17",
+    "Popularity": 91,
     "ReleaseDate": "2013-01-01",
     "Genre": "piano rock, pop",
     "Spotify_URL": "https://open.spotify.com/track/2tpWsVSb9UEmDRxAl1zhX1",
@@ -2012,10 +1932,10 @@
     "Position": 76,
     "Title": "Just Keep Watching",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27396e4cfdd4c3aa8088685b262",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a23d1b3449fb415346735a08",
     "Album": "Just Keep Watching (From F1® The Movie)",
-    "Duration": "02:22",
-    "Popularity": 87,
+    "Duration": "2:22",
+    "Popularity": 88,
     "ReleaseDate": "2025-05-30",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/2yWlGEgEfPot0lv3OAjuG3",
@@ -2035,12 +1955,12 @@
   {
     "SongID": 1136907,
     "Position": 77,
-    "Title": "像晴天像雨天（电视剧《难哄》心动曲）",
+    "Title": "像晴天像雨天(电视剧《难哄》心动曲)",
     "Artist": "Silence Wang",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e315e968f364d79e460d8f62",
     "Album": "电视剧《难哄》影视原声带·只喜欢你Love Moments",
-    "Duration": "03:56",
-    "Popularity": 67,
+    "Duration": "3:56",
+    "Popularity": 71,
     "ReleaseDate": "2025-02-18",
     "Genre": "c-pop, mandopop, gufeng, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/298LjjcBvuQCAlwUWb9dKb",
@@ -2090,7 +2010,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3af0c2355c24ed7023cd394",
     "Album": "Sweetener",
     "Duration": "3:25",
-    "Popularity": 81,
+    "Popularity": 82,
     "ReleaseDate": "2018-08-17",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2qT1uLXPVPzGgFOx4jtEuo",
@@ -2115,7 +2035,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a86f1fb3bcb51ffb3a3baa6",
     "Album": "Aiyo, Not Bad",
     "Duration": "4:39",
-    "Popularity": 5,
+    "Popularity": 36,
     "ReleaseDate": "2014-12-26",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/4jJxMxU815wUECWbKPFIDW",
@@ -2137,10 +2057,10 @@
     "Position": 81,
     "Title": "back to friends",
     "Artist": "sombr",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d24f74c1e2d8a12b1e591ec",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fd4049ad3b037358cf809ef",
     "Album": "back to friends",
-    "Duration": "03:19",
-    "Popularity": 92,
+    "Duration": "3:19",
+    "Popularity": 88,
     "ReleaseDate": "2024-12-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6",
@@ -2165,7 +2085,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dac3694b3289cd903cb3acf",
     "Album": "The Secret of Us (Deluxe)",
     "Duration": "2:46",
-    "Popularity": 90,
+    "Popularity": 91,
     "ReleaseDate": "2024-10-18",
     "Genre": "bedroom pop, folk pop, nepo baby, pop, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/7ne4VBA60CxGM75vw0EYad",
@@ -2189,8 +2109,8 @@
     "Artist": "JJ Lin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731e7c1f167d1a6fdd2d8cab10",
     "Album": "她說",
-    "Duration": "05:18",
-    "Popularity": 59,
+    "Duration": "5:18",
+    "Popularity": 65,
     "ReleaseDate": "2010-12-08",
     "Genre": "mandopop, singaporean mandopop, singaporean pop",
     "Spotify_URL": "https://open.spotify.com/track/632VyMrvhsHIsO4zq9khts",
@@ -2210,8 +2130,8 @@
   {
     "SongID": 1295786,
     "Position": 84,
-    "Title": "Sunflower - Spider-Man: Into the Spider-Verse",
-    "Artist": "Post Malone, Swae Lee",
+    "Title": "Sunflower (Spider-Man: Into the Spider-Verse)",
+    "Artist": "Post Malone & Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739478c87599550dd73bfa7e02",
     "Album": "Hollywood's Bleeding",
     "Duration": "2:37",
@@ -2230,27 +2150,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Post Malone",
-        "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-      },
-      {
-        "Artist": "Swae Lee",
-        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1228582,
     "Position": 85,
     "Title": "like JENNIE",
     "Artist": "JENNIE",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a43918ea90bf1e44b7bdcfd",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dcf27dec5e479b2e39c4c993",
     "Album": "Ruby",
-    "Duration": "02:03",
-    "Popularity": 94,
+    "Duration": "2:03",
+    "Popularity": 85,
     "ReleaseDate": "2025-03-07",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/0fK7ie6XwGxQTIkpFoWkd1",
@@ -2300,7 +2210,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273937af329667311f4b2831616",
     "Album": "Teenage Dream: The Complete Confection",
     "Duration": "3:47",
-    "Popularity": 79,
+    "Popularity": 85,
     "ReleaseDate": "2012-03-12",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/3oL3XRtkP1WVbMxf7dtTdu",
@@ -2324,8 +2234,8 @@
     "Artist": "Olivia Dean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
     "Album": "Man I Need",
-    "Duration": "03:04",
-    "Popularity": 94,
+    "Duration": "3:04",
+    "Popularity": 95,
     "ReleaseDate": "2025-08-15",
     "Genre": "pop soul",
     "Spotify_URL": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
@@ -2349,8 +2259,8 @@
     "Artist": "The Weeknd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f0e9b93cadbeb4d0227a59eb",
     "Album": "Dancing In The Flames",
-    "Duration": "03:40",
-    "Popularity": 76,
+    "Duration": "3:40",
+    "Popularity": 77,
     "ReleaseDate": "2024-09-13",
     "Genre": "canadian contemporary r&b, canadian pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/7z7kvUQGwlC6iOl7vMuAr9",
@@ -2397,11 +2307,11 @@
     "Position": 91,
     "Title": "Someone You Loved",
     "Artist": "Lewis Capaldi",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c617dbdcbf06a7fb16748659",
-    "Album": "Acoustic Guitar Covers Summer 2020",
-    "Duration": "03:25",
-    "Popularity": 0,
-    "ReleaseDate": "2020-06-21",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc2101e6889d6ce9025f85f2",
+    "Album": "Divinely Uninspired To A Hellish Extent",
+    "Duration": "3:02",
+    "Popularity": 89,
+    "ReleaseDate": "2019-05-17",
     "Genre": "pop, uk pop",
     "Spotify_URL": "https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf",
     "SpotifyTrackID": "7qEHsqek33rTcFNT9PFqLf",
@@ -2420,12 +2330,12 @@
   {
     "SongID": 1227592,
     "Position": 92,
-    "Title": "Timeless (feat Playboi Carti)",
-    "Artist": "The Weeknd, Playboi Carti",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273982320da137d0de34410df61",
+    "Title": "Timeless",
+    "Artist": "The Weeknd & Playboi Carti",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
     "Album": "Hurry Up Tomorrow",
-    "Duration": "04:16",
-    "Popularity": 95,
+    "Duration": "4:16",
+    "Popularity": 90,
     "ReleaseDate": "2025-01-31",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop, rage rap",
     "Spotify_URL": "https://open.spotify.com/track/0FIDCNYYjNvPVimz5icugS",
@@ -2440,17 +2350,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "The Weeknd",
-        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-      },
-      {
-        "Artist": "Playboi Carti",
-        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 113457,
@@ -2460,7 +2360,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de",
     "Album": "Purpose (Deluxe)",
     "Duration": "3:25",
-    "Popularity": 84,
+    "Popularity": 85,
     "ReleaseDate": "2015-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4B0JvthVoAAuygILe3n4Bs",
@@ -2482,14 +2382,14 @@
     "Position": 94,
     "Title": "Yellow",
     "Artist": "Coldplay",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739164bafe9aaa168d93f4816a",
-    "Album": "Parachutes",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
+    "Album": "Románticas en Inglés",
     "Duration": "4:26",
-    "Popularity": 93,
-    "ReleaseDate": "2000-07-10",
+    "Popularity": 32,
+    "ReleaseDate": "2023-08-11",
     "Genre": "alternative rock, ambient pop, art pop, big music, britannique, british, britpop, chapel, dream pop, english, indie pop, indie rock, parlophone, piano pop, piano rock, pop, pop rock, pop/rock, post-britpop, rock, rock and indie, uk",
-    "Spotify_URL": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
-    "SpotifyTrackID": "3AJwUDP919kvQ9QcozQPxg",
+    "Spotify_URL": "https://open.spotify.com/track/7ccfeFLxCgfy6gMUHvEeEy",
+    "SpotifyTrackID": "7ccfeFLxCgfy6gMUHvEeEy",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
@@ -2500,18 +2400,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ISRC": "GBAYE0000267"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274844010,
     "Position": 95,
-    "Title": "I Knew It, I Knew You - From \"Toy Story 5\"",
+    "Title": "I Knew It, I Knew You (From \"Toy Story 5\")",
     "Artist": "Taylor Swift",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a35a1d4983e2b4fd0094f910",
-    "Album": "I Knew It, I Knew You",
+    "Album": "I Knew It, I Knew You (From \"Toy Story 5\")",
     "Duration": "2:58",
-    "Popularity": 90,
+    "Popularity": 86,
     "ReleaseDate": "2026-06-05",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5uPaqMMt59KGrdKIitDRqa",
@@ -2561,7 +2460,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
     "Album": "ARIRANG",
     "Duration": "3:01",
-    "Popularity": 94,
+    "Popularity": 88,
     "ReleaseDate": "2026-03-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/4B4Q7zfd0aHcuhQBfCRnH5",
@@ -2586,7 +2485,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd8d7a8d96871e791cb1f626",
     "Album": "Short n' Sweet",
     "Duration": "2:55",
-    "Popularity": 85,
+    "Popularity": 86,
     "ReleaseDate": "2024-08-23",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2HRqTpkrJO5ggZyyK6NPWz",
@@ -2636,7 +2535,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
     "Album": "x (Deluxe Edition)",
     "Duration": "4:18",
-    "Popularity": 87,
+    "Popularity": 88,
     "ReleaseDate": "2014-06-21",
     "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/1HNkqx9Ahdgi1Ixy2xkKkL",
@@ -2657,11 +2556,11 @@
     "SongID": 1274845597,
     "Position": 101,
     "Title": "ICONIC BY MISTAKE",
-    "Artist": "LE SSERAFIM, ILLIT, KATSEYE",
+    "Artist": "LE SSERAFIM, ILLIT & KATSEYE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355886e2f0784a2b7b62b7fe7",
     "Album": "ICONIC BY MISTAKE",
     "Duration": "2:57",
-    "Popularity": 92,
+    "Popularity": 87,
     "ReleaseDate": "2026-06-12",
     "Genre": "k-pop, dance-pop, girl group, pop",
     "Spotify_URL": "https://open.spotify.com/track/6fl4Gu0lJm5hc8FM5JzCZD",
@@ -2676,21 +2575,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "LE SSERAFIM",
-        "SpotifyURL": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p"
-      },
-      {
-        "Artist": "ILLIT",
-        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
-      },
-      {
-        "Artist": "KATSEYE",
-        "SpotifyURL": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 13630,
@@ -2699,8 +2584,8 @@
     "Artist": "ILLIT",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f037c5fb9de6c78726cb8e2c",
     "Album": "SUPER REAL ME",
-    "Duration": "02:40",
-    "Popularity": 84,
+    "Duration": "2:40",
+    "Popularity": 85,
     "ReleaseDate": "2024-03-25",
     "Genre": "5th gen k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1aKvZDoLGkNMxoRYgkckZG",
@@ -2715,10 +2600,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "ILLIT",
+        "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870926,
     "Position": 103,
     "Title": "Angel Bite",
     "Artist": "TOMORROW X TOGETHER",
@@ -2729,27 +2620,18 @@
     "ReleaseDate": "2026-11-23",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1Xj3PFuCJM9kZezAg4oxnZ",
+    "SpotifyTrackID": "1Xj3PFuCJM9kZezAg4oxnZ",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-19",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/1Xj3PFuCJM9kZezAg4oxnZ",
-    "SpotifyTrackID": "1Xj3PFuCJM9kZezAg4oxnZ",
-    "TemporarySongID": "spotify:1Xj3PFuCJM9kZezAg4oxnZ",
-    "ISRC": "USA2P2660707",
-    "ArtistLinks": [
-      {
-        "Artist": "TOMORROW X TOGETHER",
-        "SpotifyURL": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274864330,
@@ -2759,7 +2641,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273761f1b46b99f5b8407b4fb20",
     "Album": "Drip",
     "Duration": "3:01",
-    "Popularity": 69,
+    "Popularity": 82,
     "ReleaseDate": "2026-10-23",
     "Genre": "k-pop, noise music",
     "Spotify_URL": "https://open.spotify.com/track/5JaMKAodzzLdFM2ARRTXb9",
@@ -2781,10 +2663,10 @@
     "Position": 105,
     "Title": "DRIP",
     "Artist": "BABYMONSTER",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273119800c5fc88785ee3ed1524",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c1cfac545157794ca081f33",
     "Album": "DRIP",
-    "Duration": "03:00",
-    "Popularity": 82,
+    "Duration": "3:00",
+    "Popularity": 65,
     "ReleaseDate": "2024-11-01",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1MUZitHRpmng5NevrvNx4T",
@@ -2856,10 +2738,10 @@
     "Position": 108,
     "Title": "明明就",
     "Artist": "Jay Chou",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734fe242989071952f392b53ab",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27372d544c36a037525f17c7fb4",
     "Album": "十二新作",
-    "Duration": "04:20",
-    "Popularity": 57,
+    "Duration": "4:20",
+    "Popularity": 1,
     "ReleaseDate": "2012-12-28",
     "Genre": "c-pop, mandopop, taiwan pop, zhongguo feng",
     "Spotify_URL": "https://open.spotify.com/track/04x6DpeFQ72efXsD0DmWPQ",
@@ -2881,10 +2763,10 @@
     "Position": 109,
     "Title": "Cry For Me",
     "Artist": "The Weeknd",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273982320da137d0de34410df61",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
     "Album": "Hurry Up Tomorrow",
     "Duration": "3:44",
-    "Popularity": 82,
+    "Popularity": 83,
     "ReleaseDate": "2025-01-31",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/3AWDeHLc88XogCaCnZQLVI",
@@ -2931,11 +2813,11 @@
     "Position": 111,
     "Title": "One Last Time",
     "Artist": "Ariana Grande",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27320f27308a6b4fb90342d3dc0",
-    "Album": "Kendji",
-    "Duration": "03:14",
-    "Popularity": 20,
-    "ReleaseDate": "2015-05-04",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273be58cd5a2dbe92c2b43cc713",
+    "Album": "My Everything (Deluxe)",
+    "Duration": "3:17",
+    "Popularity": 2,
+    "ReleaseDate": "2014-08-22",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/2OlWBmSjf1aUPGLNf0UI5A",
     "SpotifyTrackID": "2OlWBmSjf1aUPGLNf0UI5A",
@@ -2958,8 +2840,8 @@
     "Artist": "Jonas Brothers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e393950ed26cf61970d1e798",
     "Album": "Like It's Christmas",
-    "Duration": "03:20",
-    "Popularity": 59,
+    "Duration": "3:20",
+    "Popularity": 80,
     "ReleaseDate": "2019-11-08",
     "Genre": "emo-pop, pop and chart, pop rock, post-emo, teen pop",
     "Spotify_URL": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv",
@@ -2981,11 +2863,11 @@
     "Position": 113,
     "Title": "Lover",
     "Artist": "Taylor Swift",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27359457bdb1edb5c6417f3baa2",
-    "Album": "Lover (Remix) [feat. Shawn Mendes]",
-    "Duration": "03:41",
-    "Popularity": 73,
-    "ReleaseDate": "2019-11-13",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e787cffec20aa2a396a61647",
+    "Album": "Lover",
+    "Duration": "3:41",
+    "Popularity": 84,
+    "ReleaseDate": "2019-08-23",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/1dGr1c8CrMLDpV6mPbImSI",
     "SpotifyTrackID": "1dGr1c8CrMLDpV6mPbImSI",
@@ -3006,11 +2888,11 @@
     "Position": 114,
     "Title": "Love Me Like You Do",
     "Artist": "Ellie Goulding",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bdee14242f244d9d6ddf2fd",
-    "Album": "Delirium (Deluxe)",
-    "Duration": "04:12",
-    "Popularity": 80,
-    "ReleaseDate": "2015-11-06",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e3e34dcefc6f62b01b7d3f0",
+    "Album": "Love Me Like You Do (From \"Fifty Shades Of Grey\")",
+    "Duration": "4:12",
+    "Popularity": 1,
+    "ReleaseDate": "2015-01-07",
     "Genre": "indietronica, metropopolis, pop, uk pop",
     "Spotify_URL": "https://open.spotify.com/track/7y2YUIyCuVhBidENVT0068",
     "SpotifyTrackID": "7y2YUIyCuVhBidENVT0068",
@@ -3033,8 +2915,8 @@
     "Artist": "BIGBANG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273256b86508bfdc54899e4685e",
     "Album": "Stand Up",
-    "Duration": "04:16",
-    "Popularity": 69,
+    "Duration": "4:16",
+    "Popularity": 74,
     "ReleaseDate": "2008-08-08",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1L4d2lafz1odpIMe8va21X",
@@ -3054,8 +2936,8 @@
   {
     "SongID": 1229249,
     "Position": 116,
-    "Title": "Closer",
-    "Artist": "The Chainsmokers, Halsey",
+    "Title": "Closer (feat. Halsey)",
+    "Artist": "The Chainsmokers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273495ce6da9aeb159e94eaa453",
     "Album": "Closer",
     "Duration": "4:04",
@@ -3074,17 +2956,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "The Chainsmokers",
-        "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
-      },
-      {
-        "Artist": "Halsey",
-        "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -3141,12 +3013,12 @@
     "Title": "Go Easy",
     "Artist": "Dua Lipa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8b29eb380509bdaee35e15c",
-    "Album": "Go Easy (from GTAVI: The Album)",
-    "Duration": "3:11",
-    "Popularity": 80,
-    "ReleaseDate": "2026-11-19",
-    "Genre": "pop",
-    "Spotify_URL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
@@ -3157,23 +3029,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
     "ArtistLinks": [
       {
         "Artist": "Dua Lipa",
         "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
       }
-    ]
+    ],
+    "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
     "Position": 120,
     "Title": "Last Christmas (Single Version)",
     "Artist": "Wham!",
-    "CoverImage": "",
+    "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/600x600bb.jpg",
     "Album": "",
-    "Duration": "",
+    "Duration": "4:22",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
@@ -3188,6 +3060,7 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
+    "CoverSourceURL": "https://music.apple.com/kr/album/last-christmas-single-version/202117886?i=202117984",
     "PlatformCode": "apple_music"
   },
   {
@@ -3198,7 +3071,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27360cb9332e8c8c7d8e50854b3",
     "Album": "Fearless (Big Machine Radio Release Special)",
     "Duration": "3:56",
-    "Popularity": 79,
+    "Popularity": 75,
     "ReleaseDate": "2008-11-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1D4PL9B8gOg78jiHg3FvBb",
@@ -3269,11 +3142,11 @@
     "SongID": 123842,
     "Position": 124,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk, Nate Ruess",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739d0f0d226987b449808e7b6f",
+    "Artist": "P!nk",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "The Truth About Love",
-    "Duration": "04:02",
-    "Popularity": 84,
+    "Duration": "4:02",
+    "Popularity": 94,
     "ReleaseDate": "2012-09-18",
     "Genre": "dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
@@ -3288,27 +3161,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "P!nk",
-        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
-      },
-      {
-        "Artist": "Nate Ruess",
-        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 528,
     "Position": 125,
-    "Title": "Payphone",
-    "Artist": "Maroon 5, Wiz Khalifa",
+    "Title": "Payphone (feat. Wiz Khalifa)",
+    "Artist": "Maroon 5",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733119f490f02fcee6514e8604",
     "Album": "Overexposed",
     "Duration": "3:51",
-    "Popularity": 72,
+    "Popularity": 71,
     "ReleaseDate": "2021-06-20",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/1LmN9SSHISbtp9LoaR5ZVJ",
@@ -3323,27 +3186,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Maroon 5",
-        "SpotifyURL": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
-      },
-      {
-        "Artist": "Wiz Khalifa",
-        "SpotifyURL": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274804259,
     "Position": 126,
-    "Title": "Too Good At Goodbyes",
+    "Title": "Too Good at Goodbyes",
     "Artist": "Sam Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005cd7d0ae87b081601f6cca",
     "Album": "The Thrill Of It All (Special Edition)",
-    "Duration": "03:21",
-    "Popularity": 83,
+    "Duration": "3:21",
+    "Popularity": 85,
     "ReleaseDate": "2017-11-03",
     "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/1mXVgsBdtIVeCLJnSnmtdV",
@@ -3392,7 +3245,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ce362511fb3d9dda6578ee",
     "Album": "Harry's House",
     "Duration": "2:47",
-    "Popularity": 92,
+    "Popularity": 91,
     "ReleaseDate": "2022-05-20",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e",
@@ -3417,7 +3270,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
     "Album": "you seem pretty sad for a girl so in love",
     "Duration": "3:41",
-    "Popularity": 85,
+    "Popularity": 84,
     "ReleaseDate": "2026-06-12",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/25nbeJzxF3dwvtTq57QKZi",
@@ -3437,11 +3290,11 @@
   {
     "SongID": 544587,
     "Position": 130,
-    "Title": "Baby",
-    "Artist": "Justin Bieber, Ludacris",
+    "Title": "Baby (feat. Ludacris)",
+    "Artist": "Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
-    "Duration": "03:34",
+    "Duration": "3:34",
     "Popularity": 89,
     "ReleaseDate": "2010-01-01",
     "Genre": "canadian pop, pop",
@@ -3457,17 +3310,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      },
-      {
-        "Artist": "Ludacris",
-        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -3518,7 +3361,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870836,
     "Position": 133,
     "Title": "季候風",
     "Artist": "Faye Wong",
@@ -3529,27 +3372,18 @@
     "ReleaseDate": "1993",
     "Genre": "cantopop, mandopop, c-pop, taiwanese pop, chinese indie",
     "Spotify_URL": "https://open.spotify.com/track/2ACZ3Gr66MoMzMr6QeXIFG",
+    "SpotifyTrackID": "2ACZ3Gr66MoMzMr6QeXIFG",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/2ACZ3Gr66MoMzMr6QeXIFG",
-    "SpotifyTrackID": "2ACZ3Gr66MoMzMr6QeXIFG",
-    "TemporarySongID": "spotify:2ACZ3Gr66MoMzMr6QeXIFG",
-    "ISRC": "HKG079900355",
-    "ArtistLinks": [
-      {
-        "Artist": "Faye Wong",
-        "SpotifyURL": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1273311,
@@ -3558,8 +3392,8 @@
     "Artist": "Ella Langley",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
     "Album": "Choosin' Texas",
-    "Duration": "03:52",
-    "Popularity": 83,
+    "Duration": "3:52",
+    "Popularity": 89,
     "ReleaseDate": "2025-10-17",
     "Genre": "country",
     "Spotify_URL": "https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc",
@@ -3608,8 +3442,8 @@
     "Artist": "Malcolm Todd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
     "Album": "Sweet Boy",
-    "Duration": "02:31",
-    "Popularity": 81,
+    "Duration": "2:31",
+    "Popularity": 96,
     "ReleaseDate": "2024-04-05",
     "Genre": "00s, 10s, 70s, 80s, 90s, arranger, art pop, art rock, blue-eyed soul, classic pop and rock, composer, crossover prog, electronic, engineer, experimental, experimental rock, guitar, keyboardist, male vocalists, multi-instrumentalist, musician, pop, pop rock, power pop, producer, progressive pop, progressive rock, psychedelic pop, psychedelic rock, rock, singer-songwriter, songwriter, soul, vocalist",
     "Spotify_URL": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
@@ -3634,8 +3468,8 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f6a38e4bb9c2f824c215e58",
     "Album": "Xposed",
     "Duration": "4:18",
-    "Popularity": 66,
-    "ReleaseDate": "2012-06-27",
+    "Popularity": 15,
+    "ReleaseDate": "2012-07-05",
     "Genre": "mandopop, c-pop, cantopop, taiwanese pop, gufeng, malay pop",
     "Spotify_URL": "https://open.spotify.com/track/2IfSPLPDW6RGosdB5huwAA",
     "SpotifyTrackID": "2IfSPLPDW6RGosdB5huwAA",
@@ -3659,7 +3493,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b561e8f785c92e136f37cd08",
     "Album": "初学者",
     "Duration": "4:21",
-    "Popularity": 67,
+    "Popularity": 69,
     "ReleaseDate": "2016-07-18",
     "Genre": "mandopop, c-pop, taiwanese pop, malay pop",
     "Spotify_URL": "https://open.spotify.com/track/5Sib99jpYybZAicUMETb3h",
@@ -3708,7 +3542,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321ebf49b3292c3f0f575f0f5",
     "Album": "Appetite For Destruction",
     "Duration": "5:56",
-    "Popularity": 90,
+    "Popularity": 91,
     "ReleaseDate": "1987-07-21",
     "Genre": "rock, glam metal, hard rock",
     "Spotify_URL": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW",
@@ -3733,7 +3567,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
     "Album": "ARIRANG",
     "Duration": "3:09",
-    "Popularity": 96,
+    "Popularity": 88,
     "ReleaseDate": "2026-03-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/2rKkfc4VZ74FQDc1FF1Zo6",
@@ -3755,11 +3589,11 @@
     "Position": 142,
     "Title": "Ordinary",
     "Artist": "Alex Warren",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342fe69c0e7e5c92f01ece8ce",
-    "Album": "You'll Be Alright, Kid (Chapter 1)",
-    "Duration": "03:06",
-    "Popularity": 91,
-    "ReleaseDate": "2024-09-26",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273457cfd5a54720ab3b0820064",
+    "Album": "Ordinary",
+    "Duration": "3:06",
+    "Popularity": 87,
+    "ReleaseDate": "2025-02-07",
     "Genre": "film composer, composer",
     "Spotify_URL": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe",
     "SpotifyTrackID": "6qqrTXSdwiJaq8SO0X2lSe",
@@ -3780,11 +3614,11 @@
     "Position": 143,
     "Title": "A Sky Full of Stars",
     "Artist": "Coldplay",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e5a95573f1b91234630fd2cf",
-    "Album": "Ghost Stories",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d16ee0b4fef011c59bcfb2f1",
+    "Album": "A Sky Full of Stars",
     "Duration": "4:27",
-    "Popularity": 89,
-    "ReleaseDate": "2014-05-16",
+    "Popularity": 58,
+    "ReleaseDate": "2014-05-02",
     "Genre": "alternative rock, ambient pop, art pop, big music, britannique, british, britpop, chapel, dream pop, english, indie pop, indie rock, parlophone, piano pop, piano rock, pop, pop rock, pop/rock, post-britpop, rock, rock and indie, uk",
     "Spotify_URL": "https://open.spotify.com/track/6HFbq7cewJ7rPiffV0ciil",
     "SpotifyTrackID": "6HFbq7cewJ7rPiffV0ciil",
@@ -3805,11 +3639,11 @@
     "Position": 144,
     "Title": "Love Me Not",
     "Artist": "Ravyn Lenae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef985ba96e76a9574cc68a30",
-    "Album": "Bird's Eye",
-    "Duration": "03:33",
-    "Popularity": 91,
-    "ReleaseDate": "2024-08-09",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bd4f5de6e2f93c01590176f",
+    "Album": "Great Music - Good Songs",
+    "Duration": "3:33",
+    "Popularity": 55,
+    "ReleaseDate": "2024-05-25",
     "Genre": "alternative r&b, indie soul",
     "Spotify_URL": "https://open.spotify.com/track/0QvtZQoFzIWkqzaDCkhURH",
     "SpotifyTrackID": "0QvtZQoFzIWkqzaDCkhURH",
@@ -3833,7 +3667,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
     "Album": "Thriller",
     "Duration": "4:53",
-    "Popularity": 93,
+    "Popularity": 92,
     "ReleaseDate": "1982-11-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
@@ -3907,7 +3741,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
     "Album": "ARIRANG",
     "Duration": "3:02",
-    "Popularity": 95,
+    "Popularity": 88,
     "ReleaseDate": "2026-03-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/20dAJsyno9ZoBLJtqgQnUI",
@@ -3931,8 +3765,8 @@
     "Artist": "BABYMONSTER",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738fbb6ffdf0fad1623c8e95f8",
     "Album": "WE GO UP",
-    "Duration": "03:06",
-    "Popularity": 80,
+    "Duration": "3:06",
+    "Popularity": 76,
     "ReleaseDate": "2025-10-10",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/49DTiFx70EuJLV7hDsCo6z",
@@ -3956,8 +3790,8 @@
     "Artist": "The Script",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f33a9f529c12f79b116eb218",
     "Album": "The Script",
-    "Duration": "04:01",
-    "Popularity": 76,
+    "Duration": "4:01",
+    "Popularity": 89,
     "ReleaseDate": "2008-07-14",
     "Genre": "celtic rock, pop",
     "Spotify_URL": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
@@ -3981,8 +3815,8 @@
     "Artist": "Sia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
     "Album": "Everyday Is Christmas (Deluxe Edition)",
-    "Duration": "02:45",
-    "Popularity": 79,
+    "Duration": "2:45",
+    "Popularity": 92,
     "ReleaseDate": "2018-11-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
@@ -4004,11 +3838,11 @@
     "Position": 152,
     "Title": "Shivers",
     "Artist": "Ed Sheeran",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379d0b30540a7ae4be57d113c",
-    "Album": "Shivers (Dillon Francis Remix)",
-    "Duration": "02:07",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dc806722f6802a8ea9953c89",
+    "Album": "=",
+    "Duration": "3:27",
     "Popularity": 85,
-    "ReleaseDate": "2021-10-27",
+    "ReleaseDate": "2021-10-25",
     "Genre": "pop, singer-songwriter pop, uk pop",
     "Spotify_URL": "https://open.spotify.com/track/50nfwKoDiSYg8zOCREWAm5",
     "SpotifyTrackID": "50nfwKoDiSYg8zOCREWAm5",
@@ -4029,11 +3863,11 @@
     "Position": 153,
     "Title": "Just the Way You Are",
     "Artist": "Bruno Mars",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f6b55ca93bd33211227b502b",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737039c1c841fc3dfa2ad8a0d8",
     "Album": "Doo-Wops & Hooligans",
-    "Duration": "03:40",
-    "Popularity": 86,
-    "ReleaseDate": "2010-10-05",
+    "Duration": "3:40",
+    "Popularity": 88,
+    "ReleaseDate": "2010-05-11",
     "Genre": "dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/7BqBn9nzAq8spo5e7cZ0dJ",
     "SpotifyTrackID": "7BqBn9nzAq8spo5e7cZ0dJ",
@@ -4106,7 +3940,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
     "Album": "Harry Styles",
     "Duration": "5:40",
-    "Popularity": 91,
+    "Popularity": 93,
     "ReleaseDate": "2017-05-12",
     "Genre": "death metal, black metal",
     "Spotify_URL": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
@@ -4126,12 +3960,12 @@
   {
     "SongID": 600502,
     "Position": 157,
-    "Title": "São Paulo (feat. Anitta)",
-    "Artist": "The Weeknd, Anitta",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273935a1712f56a9ee9d51ffd6e",
+    "Title": "São Paulo",
+    "Artist": "The Weeknd & Anitta",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730f7761c6df5822925daf3738",
     "Album": "São Paulo",
-    "Duration": "05:01",
-    "Popularity": 77,
+    "Duration": "5:01",
+    "Popularity": 8,
     "ReleaseDate": "2024-10-31",
     "Genre": "canadian contemporary r&b, canadian pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/0xGQTpN4ESETtl1Sp6rzd2",
@@ -4146,28 +3980,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "The Weeknd",
-        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-      },
-      {
-        "Artist": "Anitta",
-        "SpotifyURL": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 972657,
     "Position": 158,
     "Title": "Sports car",
     "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27318a681e1e525405b2f909032",
-    "Album": "Sports car",
-    "Duration": "02:45",
-    "Popularity": 79,
-    "ReleaseDate": "2025-01-24",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c691022744f42565f6b546e",
+    "Album": "So Close To What",
+    "Duration": "2:45",
+    "Popularity": 87,
+    "ReleaseDate": "2025-02-20",
     "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
     "Spotify_URL": "https://open.spotify.com/track/5UJbgR4XF4y1DvbkxEqe8S",
     "SpotifyTrackID": "5UJbgR4XF4y1DvbkxEqe8S",
@@ -4211,12 +4035,12 @@
   {
     "SongID": 1274819634,
     "Position": 160,
-    "Title": "We Don’t Talk Anymore",
-    "Artist": "Charlie Puth, Selena Gomez",
+    "Title": "We Don’t Talk Anymore (feat. Selena Gomez)",
+    "Artist": "Charlie Puth",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c42c0987ec9aa8cc0a033e6",
     "Album": "Románticas en Inglés",
     "Duration": "3:37",
-    "Popularity": 48,
+    "Popularity": 50,
     "ReleaseDate": "2023-08-11",
     "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/5mSLRErB9D6gHo9C7Uh9Z6",
@@ -4231,17 +4055,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Charlie Puth",
-        "SpotifyURL": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
-      },
-      {
-        "Artist": "Selena Gomez",
-        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 108662,
@@ -4251,7 +4065,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f6a2a40bb692936879db730",
     "Album": "My Dear Melancholy,",
     "Duration": "3:48",
-    "Popularity": 86,
+    "Popularity": 87,
     "ReleaseDate": "2018-03-30",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/09mEdoA6zrmBPgTEN5qXmN",
@@ -4300,7 +4114,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
     "Album": "ARIRANG",
     "Duration": "2:49",
-    "Popularity": 95,
+    "Popularity": 87,
     "ReleaseDate": "2026-03-20",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/3bmpXHVie1GTy37OkXJ7Vc",
@@ -4324,8 +4138,8 @@
     "Artist": "Dean Martin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
     "Album": "A Winter Romance",
-    "Duration": "01:57",
-    "Popularity": 85,
+    "Duration": "1:57",
+    "Popularity": 90,
     "ReleaseDate": "1959-01-01",
     "Genre": "adult standards, easy listening, lounge, vocal jazz",
     "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
@@ -4347,13 +4161,13 @@
     "Position": 165,
     "Title": "The Christmas Song (Merry Christmas to You)",
     "Artist": "Nat \"King\" Cole",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
-    "Album": "The Christmas Song (Expanded Edition)",
-    "Duration": "3:12",
-    "Popularity": 86,
-    "ReleaseDate": "2018-09-21",
-    "Genre": "christmas, adult standards, vocal jazz",
-    "Spotify_URL": "https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
@@ -4364,17 +4178,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON",
     "SpotifyTrackID": "4PS1e8f2LvuTFgUs1Cn3ON",
     "TemporarySongID": "spotify:4PS1e8f2LvuTFgUs1Cn3ON",
-    "ISRC": "USCA29900551",
-    "ArtistLinks": [
-      {
-        "Artist": "Nat \"King\" Cole",
-        "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274864495,
@@ -4384,7 +4190,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273389fd00ce79c90f9cc96a420",
     "Album": "Looks Can Kill",
     "Duration": "3:15",
-    "Popularity": 59,
+    "Popularity": 67,
     "ReleaseDate": "2026-10-19",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/6DCc1MCY8fjkDPR9pMtJaN",
@@ -4399,6 +4205,12 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "IVE",
+        "SpotifyURL": "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
@@ -4409,7 +4221,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a86f1fb3bcb51ffb3a3baa6",
     "Album": "Aiyo, Not Bad",
     "Duration": "4:48",
-    "Popularity": 5,
+    "Popularity": 35,
     "ReleaseDate": "2014-12-26",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/2V9Zgf7G8HsvWosVnwnhMF",
@@ -4481,11 +4293,11 @@
     "Position": 170,
     "Title": "Dracula (with JENNIE)",
     "Artist": "Tame Impala",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
-    "Album": "Deadbeat",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734806a1c10aa685b1b936158b",
+    "Album": "Dracula",
     "Duration": "3:25",
-    "Popularity": 88,
-    "ReleaseDate": "2025-10-17",
+    "Popularity": 84,
+    "ReleaseDate": "2025-09-26",
     "Genre": "neo-psychedelic, indie",
     "Spotify_URL": "https://open.spotify.com/track/709ZIqPHyFOpx2QdjmeWAM",
     "SpotifyTrackID": "709ZIqPHyFOpx2QdjmeWAM",
@@ -4506,10 +4318,10 @@
     "Position": 171,
     "Title": "Dynamite",
     "Artist": "BTS",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c07d5d2fdc02ae252fcd07e5",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733deb4b0115410a85afe31c29",
     "Album": "BE",
-    "Duration": "03:19",
-    "Popularity": 83,
+    "Duration": "3:19",
+    "Popularity": 4,
     "ReleaseDate": "2020-11-20",
     "Genre": "k-pop, k-pop boy group, pop",
     "Spotify_URL": "https://open.spotify.com/track/4saklk6nie3yiGePpBwUoc",
@@ -4581,11 +4393,11 @@
     "Position": 174,
     "Title": "Good Luck, Babe!",
     "Artist": "Chappell Roan",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27391b4bc7c88d91a42e0f3a8b7",
-    "Album": "Good Luck, Babe!",
-    "Duration": "03:38",
-    "Popularity": 89,
-    "ReleaseDate": "2024-04-05",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f304f9e2a3fe46bcd760d988",
+    "Album": "Arbeitsmusik 2025",
+    "Duration": "3:38",
+    "Popularity": 23,
+    "ReleaseDate": "2024-11-22",
     "Genre": "indie pop, pov: indie, springfield mo indie",
     "Spotify_URL": "https://open.spotify.com/track/5sHuDRO059ES5fCMaP5Yql",
     "SpotifyTrackID": "5sHuDRO059ES5fCMaP5Yql",
@@ -4608,9 +4420,9 @@
     "Artist": "The Goo Goo Dolls",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
     "Album": "Dizzy up the Girl",
-    "Duration": "04:49",
-    "Popularity": 86,
-    "ReleaseDate": "1998-09-11",
+    "Duration": "4:49",
+    "Popularity": 95,
+    "ReleaseDate": "1998",
     "Genre": "neo mellow, permanent wave, pop rock, post-grunge",
     "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "SpotifyTrackID": "6Qyc6fS4DsZjB2mRW9DsQs",
@@ -4684,7 +4496,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273536184c00d00f0b1deaef30e",
     "Album": "Common Jasmine Orange",
     "Duration": "3:58",
-    "Popularity": 7,
+    "Popularity": 6,
     "ReleaseDate": "2004-08-03",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/4A8FJ28fkRgJNUHxOzibUP",
@@ -4708,8 +4520,8 @@
     "Artist": "Swedish House Mafia & The Weeknd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bd6f8ac82dc5fe1028c14f7d",
     "Album": "Paradise Again",
-    "Duration": "03:54",
-    "Popularity": 84,
+    "Duration": "3:54",
+    "Popularity": 86,
     "ReleaseDate": "2022-04-15",
     "Genre": "edm",
     "Spotify_URL": "https://open.spotify.com/track/0VO8gYVDSwM1Qdd2GsMoYK",
@@ -4729,8 +4541,8 @@
   {
     "SongID": 4498,
     "Position": 180,
-    "Title": "Intentions",
-    "Artist": "Justin Bieber, Quavo",
+    "Title": "Intentions (feat. Quavo)",
+    "Artist": "Justin Bieber",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308e30ab6a058429303d75876",
     "Album": "Intentions",
     "Duration": "3:32",
@@ -4749,17 +4561,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Justin Bieber",
-        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-      },
-      {
-        "Artist": "Quavo",
-        "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274839314,
@@ -4769,7 +4571,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c46c378df1e1bf3ecb370e9",
     "Album": "LEMONADE - The 2nd Album (KARINA Special Version)",
     "Duration": "3:07",
-    "Popularity": 0,
+    "Popularity": 39,
     "ReleaseDate": "2026-05-28",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/40tqYMTWs6E1FKEDMTWRFB",
@@ -4784,6 +4586,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
+    "ArtistLinks": [
+      {
+        "Artist": "aespa",
+        "SpotifyURL": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+      }
+    ],
     "PlatformCode": "apple_music"
   },
   {
@@ -4794,7 +4602,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
     "Album": "you seem pretty sad for a girl so in love",
     "Duration": "5:40",
-    "Popularity": 91,
+    "Popularity": 88,
     "ReleaseDate": "2026-06-12",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/0e4u0sFRGxHL4U2iFBrUvZ",
@@ -4819,7 +4627,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6a5bd7ec690d91a384245d",
     "Album": "Fancy That",
     "Duration": "2:48",
-    "Popularity": 77,
+    "Popularity": 72,
     "ReleaseDate": "2025-05-09",
     "Genre": "bedroom pop",
     "Spotify_URL": "https://open.spotify.com/track/5UBfLYnkImP1RKMMy4TGs8",
@@ -4839,12 +4647,12 @@
   {
     "SongID": 1239394,
     "Position": 184,
-    "Title": "Thinking out Loud",
+    "Title": "Thinking Out Loud",
     "Artist": "Ed Sheeran",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
     "Album": "x (Deluxe Edition)",
     "Duration": "4:41",
-    "Popularity": 86,
+    "Popularity": 87,
     "ReleaseDate": "2014-06-21",
     "Genre": "soft pop",
     "Spotify_URL": "https://open.spotify.com/track/34gCuhDGsG4bRPIf9bb02f",
@@ -4866,10 +4674,10 @@
     "Position": 185,
     "Title": "Die On This Hill",
     "Artist": "SIENNA SPIRO",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec4833919808083d733ca9af",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f20b14e6ef58c5153e62cd48",
     "Album": "Die On This Hill",
-    "Duration": "03:37",
-    "Popularity": 81,
+    "Duration": "3:37",
+    "Popularity": 1,
     "ReleaseDate": "2025-10-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0l72HGRQkAR0imHxvpLi8a",
@@ -4912,7 +4720,7 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274870927,
     "Position": 187,
     "Title": "DEPENDS",
     "Artist": "XG",
@@ -4923,27 +4731,18 @@
     "ReleaseDate": "2026-11-06",
     "Genre": "k-pop",
     "Spotify_URL": "https://open.spotify.com/track/23rcMbTChRPIwtCycyb3E4",
+    "SpotifyTrackID": "23rcMbTChRPIwtCycyb3E4",
     "Platform": "apple_music",
     "CountryName": "Singapore",
     "CountryCode": "sg",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-29",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_local_recording_queue",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "CoverSourceURL": "https://open.spotify.com/track/23rcMbTChRPIwtCycyb3E4",
-    "SpotifyTrackID": "23rcMbTChRPIwtCycyb3E4",
-    "TemporarySongID": "spotify:23rcMbTChRPIwtCycyb3E4",
-    "ISRC": "JPB602602723",
-    "ArtistLinks": [
-      {
-        "Artist": "XG",
-        "SpotifyURL": "https://open.spotify.com/artist/0LOK81e9H5lr61HlGGHqwA"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 33284,
@@ -4952,8 +4751,8 @@
     "Artist": "BABYMONSTER",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f6afc385052250c766a5683",
     "Album": "BABYMONS7ER",
-    "Duration": "02:50",
-    "Popularity": 88,
+    "Duration": "2:50",
+    "Popularity": 78,
     "ReleaseDate": "2024-04-01",
     "Genre": "5th gen k-pop",
     "Spotify_URL": "https://open.spotify.com/track/1njlnn8ZKHI77Pe9szIONR",
@@ -4978,7 +4777,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa",
     "Album": "how i'm feeling now",
     "Duration": "4:56",
-    "Popularity": 85,
+    "Popularity": 84,
     "ReleaseDate": "2020-05-15",
     "Genre": "hyperpop, art pop",
     "Spotify_URL": "https://open.spotify.com/track/2RdEC8Ff83WkX7kDVCHseE",
@@ -5028,7 +4827,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
     "Album": "After Hours",
     "Duration": "6:01",
-    "Popularity": 85,
+    "Popularity": 86,
     "ReleaseDate": "2020-03-20",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/2p8IUWQDrpjuFltbdgLOag",
@@ -5049,11 +4848,11 @@
     "SongID": 1274836725,
     "Position": 192,
     "Title": "Dai Dai",
-    "Artist": "Shakira, Burna Boy",
+    "Artist": "Shakira & Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
     "Album": "Dai Dai",
     "Duration": "3:43",
-    "Popularity": 95,
+    "Popularity": 93,
     "ReleaseDate": "2026-05-14",
     "Genre": "latin pop, afrobeats, afrobeat, afropop, dancehall, afroswing, afropiano",
     "Spotify_URL": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
@@ -5068,17 +4867,7 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music",
-    "ArtistLinks": [
-      {
-        "Artist": "Shakira",
-        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-      },
-      {
-        "Artist": "Burna Boy",
-        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
-      }
-    ]
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 224003,
@@ -5087,8 +4876,8 @@
     "Artist": "Eason Chan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273822b40ed87abd5054b48f0aa",
     "Album": "黑·白·灰",
-    "Duration": "03:25",
-    "Popularity": 61,
+    "Duration": "3:25",
+    "Popularity": 64,
     "ReleaseDate": "2003-04-15",
     "Genre": "c-pop, cantopop, mandopop",
     "Spotify_URL": "https://open.spotify.com/track/25pWemriUQVrZ3yIiS2IBf",
@@ -5113,7 +4902,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
     "Album": "Beauty Behind The Madness",
     "Duration": "3:33",
-    "Popularity": 85,
+    "Popularity": 86,
     "ReleaseDate": "2015-08-28",
     "Genre": "2010s, 2020s, alternative r&b, contemporary r&b, dance-pop, hypnagogic pop, pbr&b, pop, r&b, rnb, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/22VdIZQfgXJea34mQxlt81",
@@ -5138,7 +4927,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
     "Album": "you seem pretty sad for a girl so in love",
     "Duration": "4:07",
-    "Popularity": 93,
+    "Popularity": 86,
     "ReleaseDate": "2026-06-12",
     "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
     "Spotify_URL": "https://open.spotify.com/track/6Hdc3IQeyCxG5d14uAcwQW",
@@ -5187,7 +4976,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273956623ff7d5d7a50fbcbc25c",
     "Album": "Jay Chou On The Run",
     "Duration": "3:59",
-    "Popularity": 2,
+    "Popularity": 25,
     "ReleaseDate": "2007-11-02",
     "Genre": "mandopop, c-pop, taiwanese pop, gufeng, malay pop, cantopop, chinese r&b",
     "Spotify_URL": "https://open.spotify.com/track/36aIIYWNhKKQ8SKEFUt6Gu",
@@ -5212,7 +5001,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
     "Album": "Under The Mistletoe (Deluxe Edition)",
     "Duration": "3:02",
-    "Popularity": 70,
+    "Popularity": 87,
     "ReleaseDate": "2011-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
@@ -5239,7 +5028,7 @@
     "Duration": "4:26",
     "Popularity": 63,
     "ReleaseDate": "2015-07-10",
-    "Genre": "mandopop, c-pop, taiwanese pop, malay pop",
+    "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1ZeVIrCWzEmsJexkrgvjFv",
     "SpotifyTrackID": "1ZeVIrCWzEmsJexkrgvjFv",
     "Platform": "apple_music",
@@ -5259,11 +5048,11 @@
     "Position": 200,
     "Title": "IF YOU",
     "Artist": "BIGBANG",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd0d9a33127c1d3f58ba3504",
-    "Album": "MADE",
-    "Duration": "04:24",
-    "Popularity": 62,
-    "ReleaseDate": "2016-12-13",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27365fcac4708f8719ea408bc8b",
+    "Album": "D",
+    "Duration": "4:24",
+    "Popularity": 0,
+    "ReleaseDate": "2015-07-01",
     "Genre": "k-pop, k-pop boy group",
     "Spotify_URL": "https://open.spotify.com/track/77IZ5gbHrUR6lp9gE9QqYb",
     "SpotifyTrackID": "77IZ5gbHrUR6lp9gE9QqYb",
