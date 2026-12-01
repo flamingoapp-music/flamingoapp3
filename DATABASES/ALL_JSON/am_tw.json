@@ -34,7 +34,7 @@
     "SongID": 1274861387,
     "Position": 2,
     "Title": "NEON",
-    "Artist": "A2O & A2O LITE",
+    "Artist": "A2O LITE, A2O",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
     "Album": "NEON",
     "Duration": "3:28",
@@ -55,12 +55,12 @@
     "IsRemix": 0,
     "ArtistLinks": [
       {
-        "Artist": "A2O",
-        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
-      },
-      {
         "Artist": "A2O LITE",
         "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+      },
+      {
+        "Artist": "A2O",
+        "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ],
     "PlatformCode": "apple_music"
@@ -287,7 +287,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HWASA",
+        "SpotifyURL": "https://open.spotify.com/artist/7bmYpVgQub656uNTu6qGNQ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -384,7 +390,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ATEEZ",
+        "SpotifyURL": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+      }
+    ]
   },
   {
     "SongID": 1274859416,
@@ -434,7 +446,13 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274870835,
@@ -460,7 +478,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -855,7 +879,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/6GNvsmhrkdPp5skYLq42nY",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RESCENE",
+        "SpotifyURL": "https://open.spotify.com/artist/5deOsjuFTKrNMJW3rKuL8S"
+      }
+    ]
   },
   {
     "SongID": 1274838841,
@@ -880,13 +910,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gareth.T",
+        "SpotifyURL": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+      }
+    ]
   },
   {
     "SongID": 1274854983,
     "Position": 36,
     "Title": "I’m gonna TOESA (feat. Kian84)",
-    "Artist": "SOYEON",
+    "Artist": "SOYEON, Kian84",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733ee7db81d609ce64648a46cc",
     "Album": "What a Wonderful Life",
     "Duration": "3:31",
@@ -905,7 +941,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SOYEON",
+        "SpotifyURL": "https://open.spotify.com/artist/6Xg22wJOAcnvPUfk5WvODH"
+      },
+      {
+        "Artist": "Kian84",
+        "SpotifyURL": "https://open.spotify.com/artist/6k7QlVYJwMX0zFpjV467B0"
+      }
+    ]
   },
   {
     "SongID": 1274864495,
@@ -1033,7 +1079,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tate McRae",
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+      }
+    ]
   },
   {
     "SongID": 1274848762,
@@ -1058,7 +1110,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ADÉLA",
+        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1236,7 +1294,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A-Lin",
+        "SpotifyURL": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1533,7 +1597,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": 1295712,
@@ -1558,7 +1628,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hearts2Hearts",
+        "SpotifyURL": "https://open.spotify.com/artist/1ZLU77nRzQIaP23mVSYpCQ"
+      }
+    ]
   },
   {
     "SongID": 14985,
@@ -1583,7 +1659,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A-Lin",
+        "SpotifyURL": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
+      }
+    ]
   },
   {
     "SongID": 1274864494,
@@ -1608,7 +1690,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BABYMONSTER",
+        "SpotifyURL": "https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1681,7 +1769,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "JENNIE",
+        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1809,7 +1903,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": 251769,
@@ -1907,7 +2007,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2011,7 +2117,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "理想混蛋",
+        "SpotifyURL": "https://open.spotify.com/artist/0Awqm7GXGiBp8fJNGvywra"
+      }
+    ]
   },
   {
     "SongID": 1274871187,
@@ -2036,7 +2148,13 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "陳華",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um"
+      }
+    ]
   },
   {
     "SongID": 600277,
@@ -2140,7 +2258,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Olivia Rodrigo",
+        "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+      }
+    ]
   },
   {
     "SongID": 537961,
@@ -2165,7 +2289,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Karencici",
+        "SpotifyURL": "https://open.spotify.com/artist/6v6qfXRvTRGGsmGfDvtMIK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2213,7 +2343,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LBI利比",
+        "SpotifyURL": "https://open.spotify.com/artist/1xMn0bhYRWHDV01mU8gP1J"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2262,7 +2398,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BABYMONSTER",
+        "SpotifyURL": "https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2383,7 +2525,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A-Lin",
+        "SpotifyURL": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
+      }
+    ]
   },
   {
     "SongID": 1274870834,
@@ -2408,7 +2556,13 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gareth.T",
+        "SpotifyURL": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2603,7 +2757,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "告五人",
+        "SpotifyURL": "https://open.spotify.com/artist/6xErgeZYatiaQ36SB5bvi8"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2700,7 +2860,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "黃奇斌",
+        "SpotifyURL": "https://open.spotify.com/artist/7td0pZH6CpEX2f36bU1H2D"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2797,7 +2963,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BABYMONSTER",
+        "SpotifyURL": "https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS"
+      }
+    ]
   },
   {
     "SongID": 12004,
@@ -2822,7 +2994,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "告五人",
+        "SpotifyURL": "https://open.spotify.com/artist/6xErgeZYatiaQ36SB5bvi8"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2943,7 +3121,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ATEEZ",
+        "SpotifyURL": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+      }
+    ]
   },
   {
     "SongID": 9823,
@@ -2968,7 +3152,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3114,7 +3304,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3308,7 +3504,13 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TOMORROW X TOGETHER",
+        "SpotifyURL": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -3414,7 +3616,7 @@
     "Position": 137,
     "Title": "Insomnia",
     "Artist": "RIIZE",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273beca8928729613742ac0246f",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -3431,7 +3633,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RIIZE",
+        "SpotifyURL": "https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3655,7 +3863,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "告五人",
+        "SpotifyURL": "https://open.spotify.com/artist/6xErgeZYatiaQ36SB5bvi8"
+      }
+    ]
   },
   {
     "SongID": 18248,
@@ -3680,7 +3894,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": 10344,
@@ -3705,7 +3925,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "陳華",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um"
+      }
+    ]
   },
   {
     "SongID": 1274840463,
@@ -3730,7 +3956,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RESCENE",
+        "SpotifyURL": "https://open.spotify.com/artist/5deOsjuFTKrNMJW3rKuL8S"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3802,7 +4034,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "張遠",
+        "SpotifyURL": "https://open.spotify.com/artist/4TfiBmwTbweJlui16UmUec"
+      }
+    ]
   },
   {
     "SongID": 1274848409,
@@ -3827,13 +4065,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TUIDE",
+        "SpotifyURL": "https://open.spotify.com/artist/2uxeKIw5ancTu92x28Ctkf"
+      }
+    ]
   },
   {
     "SongID": 544587,
     "Position": 154,
-    "Title": "Baby (feat. Ludacris)",
-    "Artist": "Justin Bieber",
+    "Title": "Baby",
+    "Artist": "Justin Bieber, Ludacris",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273629dc9e2e3bc20bbd7d92e4a",
     "Album": "My World 2.0",
     "Duration": "3:34",
@@ -3852,7 +4096,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Ludacris",
+        "SpotifyURL": "https://open.spotify.com/artist/3ipn9JLAPI5GUEo4y4jcoi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3925,7 +4179,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      }
+    ]
   },
   {
     "SongID": 1274864498,
@@ -3950,7 +4210,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "NMIXX",
+        "SpotifyURL": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4070,14 +4336,20 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "莫文蔚",
+        "SpotifyURL": "https://open.spotify.com/artist/6z5uxYc50ozijRjyFllgRa"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 164,
     "Title": "Bananas",
     "Artist": "LNGSHOT",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313fe1cd187180b2fd1926bf5",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -4094,7 +4366,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "LNGSHOT",
+        "SpotifyURL": "https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6"
+      }
+    ]
   },
   {
     "SongID": 1287434,
@@ -4119,7 +4397,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A-Lin",
+        "SpotifyURL": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
+      }
+    ]
   },
   {
     "SongID": 153804,
@@ -4144,7 +4428,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hikaru Utada",
+        "SpotifyURL": "https://open.spotify.com/artist/7lbSsjYACZHn1MSDXPxNF2"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4193,7 +4483,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "icyball 冰球樂團",
+        "SpotifyURL": "https://open.spotify.com/artist/4GsjZQZJ3viOq4Uw8wZDbW"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4223,7 +4519,7 @@
     "SongID": 618625,
     "Position": 170,
     "Title": "HOME SWEET HOME (feat. TAEYANG & DAESUNG)",
-    "Artist": "G-DRAGON",
+    "Artist": "G-DRAGON, TAEYANG, DAESUNG",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bcacb16531b21146ed9dc2a0",
     "Album": "HOME SWEET HOME (feat. TAEYANG & DAESUNG)",
     "Duration": "3:31",
@@ -4242,7 +4538,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "G-DRAGON",
+        "SpotifyURL": "https://open.spotify.com/artist/30b9WulBM8sFuBo17nNq9c"
+      },
+      {
+        "Artist": "TAEYANG",
+        "SpotifyURL": "https://open.spotify.com/artist/6udveWUgX4vu75FF0DTrXV"
+      },
+      {
+        "Artist": "DAESUNG",
+        "SpotifyURL": "https://open.spotify.com/artist/1OQxmfKN9UG5C7nr4MkasO"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4316,7 +4626,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gareth.T",
+        "SpotifyURL": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4365,7 +4681,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Taylor Swift",
+        "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4414,7 +4736,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+      }
+    ]
   },
   {
     "SongID": 113466,
@@ -4439,7 +4767,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      }
+    ]
   },
   {
     "SongID": 1272902,
@@ -4464,7 +4798,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BLACKPINK",
+        "SpotifyURL": "https://open.spotify.com/artist/41MozSoPIsD1dJM0CLPjZF"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4488,7 +4828,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "玖壹壹",
+        "SpotifyURL": "https://open.spotify.com/artist/3w8fdvgPp2aKgy125EBgVg"
+      }
+    ]
   },
   {
     "SongID": 651,
@@ -4513,7 +4859,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "NewJeans",
+        "SpotifyURL": "https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4562,7 +4914,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "i-dle",
+        "SpotifyURL": "https://open.spotify.com/artist/2AfmfGFbe0A0WsTYm0SDTx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4611,7 +4969,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "NewJeans",
+        "SpotifyURL": "https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4642,7 +5006,7 @@
     "Position": 187,
     "Title": "UP",
     "Artist": "ATEEZ",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f69b1e29cd8a05310d40da38",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -4659,7 +5023,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ATEEZ",
+        "SpotifyURL": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4708,7 +5078,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cat'sMelody",
+        "SpotifyURL": "https://open.spotify.com/artist/121bVNANwJxwds68W90642"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4806,7 +5182,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "IVE",
+        "SpotifyURL": "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+      }
+    ]
   },
   {
     "SongID": 1228582,
@@ -4831,13 +5213,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "JENNIE",
+        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+      }
+    ]
   },
   {
     "SongID": 1274814796,
     "Position": 195,
-    "Title": "Peaches (feat. Daniel Caesar & GIVĒON)",
-    "Artist": "Justin Bieber",
+    "Title": "Peaches (feat. Daniel Caesar & Giveon)",
+    "Artist": "Justin Bieber, Daniel Caesar, GIVĒON",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6f407c7f3a0ec98845e4431",
     "Album": "Justice",
     "Duration": "3:18",
@@ -4856,7 +5244,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Daniel Caesar",
+        "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      },
+      {
+        "Artist": "GIVĒON",
+        "SpotifyURL": "https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4905,7 +5307,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": 1291570,
@@ -4930,7 +5338,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "IVE",
+        "SpotifyURL": "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4979,6 +5393,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "YOASOBI",
+        "SpotifyURL": "https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj"
+      }
+    ]
   }
 ]

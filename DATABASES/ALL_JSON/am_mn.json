@@ -22,7 +22,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ADÉLA",
+        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+      }
+    ]
   },
   {
     "SongID": 1274850480,
@@ -47,7 +53,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -71,7 +83,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -96,7 +114,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tate McRae",
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+      }
+    ]
   },
   {
     "SongID": 1274871258,
@@ -121,7 +145,13 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -170,14 +200,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 8,
     "Title": "Buruu gazar zuv tsagt (feat. youngsub, Cili, B tamir, Wolfizm, Thunderz & Spyder) [Remix]",
     "Artist": "Click Click Boom",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738957631c0c854faaabc16ae2",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -195,7 +231,13 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Click Click Boom",
+        "SpotifyURL": "https://open.spotify.com/artist/2RHD8cXqElfFm1bMjd77WX"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -224,8 +266,8 @@
   {
     "SongID": 1274800883,
     "Position": 10,
-    "Title": "Bluess (feat. Jagyze)",
-    "Artist": "Gangaa",
+    "Title": "Bluess",
+    "Artist": "Gangaa, Jagyze",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736ebb62cd2f2614f9519645e2",
     "Album": "Bluess",
     "Duration": "3:47",
@@ -244,7 +286,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      },
+      {
+        "Artist": "Jagyze",
+        "SpotifyURL": "https://open.spotify.com/artist/5tNtTwyXuSj7dA6BaTrxox"
+      }
+    ]
   },
   {
     "SongID": 1274799236,
@@ -269,13 +321,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 1274802592,
     "Position": 12,
-    "Title": "Rich Mongol (feat. Ginjin & Cili)",
-    "Artist": "MagGod",
+    "Title": "Rich Mongol",
+    "Artist": "MagGod, Ginjin, Cili",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db563e0fa80dedf0cde2936e",
     "Album": "Rich Mongol",
     "Duration": "3:01",
@@ -294,7 +352,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MagGod",
+        "SpotifyURL": "https://open.spotify.com/artist/63rPvNiTTwFESjUvgrBJXq"
+      },
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "Cili",
+        "SpotifyURL": "https://open.spotify.com/artist/20ZtUxSvw3p71FiD4u9iEx"
+      }
+    ]
   },
   {
     "SongID": 1274850481,
@@ -319,7 +391,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "XUG",
+        "SpotifyURL": "https://open.spotify.com/artist/1fCVeqoR6AT01Jo86FyVlb"
+      }
+    ]
   },
   {
     "SongID": 1274800880,
@@ -344,13 +422,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 1274800885,
     "Position": 15,
-    "Title": "5AMINMYSOUL (feat. Sai)",
-    "Artist": "Gangaa",
+    "Title": "5AMINMYSOUL",
+    "Artist": "Gangaa, Sai",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adcdc2691462c8d18cb3cc47",
     "Album": "5AMINMYSOUL",
     "Duration": "2:57",
@@ -369,7 +453,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      },
+      {
+        "Artist": "Sai",
+        "SpotifyURL": "https://open.spotify.com/artist/0tD9OTANGn1TtYXLlYhgIC"
+      }
+    ]
   },
   {
     "SongID": 1274799232,
@@ -394,7 +488,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -423,8 +523,8 @@
   {
     "SongID": 1274805056,
     "Position": 18,
-    "Title": "Ce Soir (feat. Lumièrre, Euphoric State & B Tamir)",
-    "Artist": "Tjei Manas",
+    "Title": "Ce Soir",
+    "Artist": "TJEI MANAS, LUMIÈRRE, Euphoric State, B Tamir",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c5490c16a178524aeee07a1",
     "Album": "Ce Soir",
     "Duration": "3:39",
@@ -443,7 +543,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TJEI MANAS",
+        "SpotifyURL": "https://open.spotify.com/artist/0KBX2y9xJ3YZZLvnztr9N0"
+      },
+      {
+        "Artist": "LUMIÈRRE",
+        "SpotifyURL": "https://open.spotify.com/artist/3g7dfcxEETZ6Ew1TtcHtvg"
+      },
+      {
+        "Artist": "Euphoric State",
+        "SpotifyURL": "https://open.spotify.com/artist/4TrWhKevrRa3LYlwigUSYO"
+      },
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -474,8 +592,8 @@
   {
     "SongID": 1274804963,
     "Position": 20,
-    "Title": "Tsagiin Oyo (feat. Enerel)",
-    "Artist": "The Compass",
+    "Title": "Tsagiin Oyo",
+    "Artist": "The Compass, Enerel",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2488c2e358eb394c2f18d9d",
     "Album": "Tsagiin Oyo",
     "Duration": "6:12",
@@ -494,7 +612,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Compass",
+        "SpotifyURL": "https://open.spotify.com/artist/5zdqwPBtBsXaC5jKKOuzSO"
+      },
+      {
+        "Artist": "Enerel",
+        "SpotifyURL": "https://open.spotify.com/artist/26eXH6rgtZBfSVsvlAvHKn"
+      }
+    ]
   },
   {
     "SongID": 1274804982,
@@ -519,7 +647,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Royal Heartaches",
+        "SpotifyURL": "https://open.spotify.com/artist/7q9ZLGMbizhvL8ypoLRN89"
+      }
+    ]
   },
   {
     "SongID": 1274858617,
@@ -544,14 +678,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Colors Mongolia",
+        "SpotifyURL": "https://open.spotify.com/artist/15vPdjmuSigxjrRvYLTtpl"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 23,
     "Title": "3AMINMYSOUL",
     "Artist": "Gangaa",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273876703a69d64efa8818db1cf",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -568,7 +708,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -592,7 +738,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cili",
+        "SpotifyURL": "https://open.spotify.com/artist/20ZtUxSvw3p71FiD4u9iEx"
+      }
+    ]
   },
   {
     "SongID": 1287702,
@@ -642,7 +794,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ADÉLA",
+        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -670,7 +828,17 @@
     "SpotifyTrackID": "15aQnzJcKnKuHPmF3hIdGB",
     "CoverSourceURL": "https://open.spotify.com/track/15aQnzJcKnKuHPmF3hIdGB",
     "TemporarySongID": "spotify:15aQnzJcKnKuHPmF3hIdGB",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mac Miller",
+        "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -719,7 +887,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tatar",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZVEUqY46BGbTRFuO8AWhy"
+      },
+      {
+        "Artist": "Becca",
+        "SpotifyURL": "https://open.spotify.com/artist/2jY1JeM75Qash5HI5n8CdS"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -768,13 +946,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bold",
+        "SpotifyURL": "https://open.spotify.com/artist/0koAqXm6RYw0JyOt50T0al"
+      }
+    ]
   },
   {
     "SongID": 1274804332,
     "Position": 32,
-    "Title": "Gegee (feat. Vande)",
-    "Artist": "Sash.",
+    "Title": "Gegee",
+    "Artist": "Sash., Vande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347e5cf8b5cea6ae9fd2bad9d",
     "Album": "Gegee",
     "Duration": "3:50",
@@ -793,7 +977,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sash.",
+        "SpotifyURL": "https://open.spotify.com/artist/2JlNa2AsGUwg9irLh71Ugk"
+      },
+      {
+        "Artist": "Vande",
+        "SpotifyURL": "https://open.spotify.com/artist/6BaINYf5aGg4bvW5AjNzHg"
+      }
+    ]
   },
   {
     "SongID": 1274804971,
@@ -818,7 +1012,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Lemons ",
+        "SpotifyURL": "https://open.spotify.com/artist/2GqcHtzsQEsltA522OxYyM"
+      }
+    ]
   },
   {
     "SongID": 503594,
@@ -843,7 +1043,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274803184,
@@ -873,8 +1079,8 @@
   {
     "SongID": 1274800884,
     "Position": 36,
-    "Title": "Red Hoodie (feat. Minayu)",
-    "Artist": "Gangaa",
+    "Title": "Red Hoodie",
+    "Artist": "Gangaa, Minayu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737341254a0123e32ca9e3573e",
     "Album": "Red Hoodie",
     "Duration": "3:04",
@@ -893,13 +1099,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      },
+      {
+        "Artist": "Minayu",
+        "SpotifyURL": "https://open.spotify.com/artist/3AvWfKQW57CFOP7kGfTNkv"
+      }
+    ]
   },
   {
     "SongID": 1484,
     "Position": 37,
-    "Title": "Money Trees (feat. Jay Rock)",
-    "Artist": "Kendrick Lamar",
+    "Title": "Money Trees",
+    "Artist": "Kendrick Lamar, Jay Rock",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d28d2ebdedb220e479743797",
     "Album": "good kid, m.A.A.d city",
     "Duration": "6:26",
@@ -918,7 +1134,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      },
+      {
+        "Artist": "Jay Rock",
+        "SpotifyURL": "https://open.spotify.com/artist/28ExwzUQsvgJooOI0X1mr3"
+      }
+    ]
   },
   {
     "SongID": 1274848083,
@@ -943,7 +1169,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -967,7 +1207,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tsetse",
+        "SpotifyURL": "https://open.spotify.com/artist/0419eFFK6N2uq0MeysXYGi"
+      }
+    ]
   },
   {
     "SongID": 1274805251,
@@ -992,13 +1238,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      }
+    ]
   },
   {
     "SongID": 1274805254,
     "Position": 41,
-    "Title": "Chinii Nudeer (feat. Anir)",
-    "Artist": "Vandebo",
+    "Title": "Chinii Nudeer",
+    "Artist": "Vandebo, Anir",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273309ad44293fbeba6ecddb54d",
     "Album": "Bayarlalaa",
     "Duration": "3:24",
@@ -1017,7 +1269,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      },
+      {
+        "Artist": "Anir",
+        "SpotifyURL": "https://open.spotify.com/artist/3LeQoHQGXwBx7TRq15Ja2x"
+      }
+    ]
   },
   {
     "SongID": 1274870835,
@@ -1043,7 +1305,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": 1274829246,
@@ -1068,7 +1336,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fruitybaachka",
+        "SpotifyURL": "https://open.spotify.com/artist/3CyeqPmuG1Oyp8yTzXAMtO"
+      },
+      {
+        "Artist": "Bektor Petrovic",
+        "SpotifyURL": "https://open.spotify.com/artist/0nO2SJNFQocCh9Hjgp6vJa"
+      }
+    ]
   },
   {
     "SongID": 1274799234,
@@ -1093,7 +1371,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 1274842292,
@@ -1143,7 +1427,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cili",
+        "SpotifyURL": "https://open.spotify.com/artist/20ZtUxSvw3p71FiD4u9iEx"
+      }
+    ]
   },
   {
     "SongID": 540577,
@@ -1168,7 +1458,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1274804984,
@@ -1193,7 +1489,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Royal Heartaches",
+        "SpotifyURL": "https://open.spotify.com/artist/7q9ZLGMbizhvL8ypoLRN89"
+      }
+    ]
   },
   {
     "SongID": 1274805001,
@@ -1218,13 +1520,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 200,
     "Position": 50,
-    "Title": "Flashing Lights (feat. Dwele)",
-    "Artist": "Kanye West",
+    "Title": "Flashing Lights",
+    "Artist": "Kanye West, Dwele",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
     "Album": "Graduation",
     "Duration": "3:57",
@@ -1243,7 +1551,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      },
+      {
+        "Artist": "Dwele",
+        "SpotifyURL": "https://open.spotify.com/artist/7u6LfVyYpEzMpHLL7jTyvU"
+      }
+    ]
   },
   {
     "SongID": 113593,
@@ -1268,7 +1586,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274800827,
@@ -1293,13 +1617,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fruitybaachka",
+        "SpotifyURL": "https://open.spotify.com/artist/3CyeqPmuG1Oyp8yTzXAMtO"
+      },
+      {
+        "Artist": "Bektor Petrovic",
+        "SpotifyURL": "https://open.spotify.com/artist/0nO2SJNFQocCh9Hjgp6vJa"
+      }
+    ]
   },
   {
     "SongID": 1227592,
     "Position": 53,
-    "Title": "Timeless",
-    "Artist": "The Weeknd & Playboi Carti",
+    "Title": "Timeless (feat Playboi Carti)",
+    "Artist": "The Weeknd, Playboi Carti",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
     "Album": "Hurry Up Tomorrow",
     "Duration": "4:16",
@@ -1318,7 +1652,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Playboi Carti",
+        "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+      }
+    ]
   },
   {
     "SongID": 12959,
@@ -1343,7 +1687,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Billie Eilish",
+        "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+      }
+    ]
   },
   {
     "SongID": 1274798963,
@@ -1368,7 +1718,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Amra",
+        "SpotifyURL": "https://open.spotify.com/artist/07c58rT0yQeN7Y7dt3iABz"
+      },
+      {
+        "Artist": "Man on the Moon",
+        "SpotifyURL": "https://open.spotify.com/artist/3zYLwDkAd7RzdijdWPnGJe"
+      }
+    ]
   },
   {
     "SongID": 1274801085,
@@ -1393,7 +1753,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Haranga",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ro6t8NaRWsFEKN7gOAYlJ"
+      }
+    ]
   },
   {
     "SongID": 1274850482,
@@ -1418,7 +1784,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Becca",
+        "SpotifyURL": "https://open.spotify.com/artist/2jY1JeM75Qash5HI5n8CdS"
+      }
+    ]
   },
   {
     "SongID": 1274850486,
@@ -1443,13 +1815,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fruitybaachka",
+        "SpotifyURL": "https://open.spotify.com/artist/3CyeqPmuG1Oyp8yTzXAMtO"
+      },
+      {
+        "Artist": "Bektor Petrovic",
+        "SpotifyURL": "https://open.spotify.com/artist/0nO2SJNFQocCh9Hjgp6vJa"
+      }
+    ]
   },
   {
     "SongID": 1274805255,
     "Position": 59,
-    "Title": "Ayo (feat. Bold)",
-    "Artist": "Vandebo",
+    "Title": "Ayo",
+    "Artist": "Vandebo, Bold",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fbcfe90b9f8481cd8a2bd70f",
     "Album": "Ayo",
     "Duration": "4:36",
@@ -1468,7 +1850,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      },
+      {
+        "Artist": "Bold",
+        "SpotifyURL": "https://open.spotify.com/artist/0koAqXm6RYw0JyOt50T0al"
+      }
+    ]
   },
   {
     "SongID": 1274812622,
@@ -1493,7 +1885,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Losol Boldbaatar",
+        "SpotifyURL": "https://open.spotify.com/artist/4nznImu48xdwiIvZZfjh1m"
+      }
+    ]
   },
   {
     "SongID": 1473,
@@ -1518,7 +1916,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1249892,
@@ -1568,7 +1972,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GangBay",
+        "SpotifyURL": "https://open.spotify.com/artist/2FZLmH9KLG1KBSJwzFX8o3"
+      }
+    ]
   },
   {
     "SongID": 1274800946,
@@ -1593,14 +2003,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 65,
     "Title": "Hooson",
     "Artist": "Kiwi",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b822902a8e9eb3cc71b56db7",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -1617,13 +2037,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kiwi",
+        "SpotifyURL": "https://open.spotify.com/artist/4G6RaB6Th6uQqhGfrxcz7z"
+      }
+    ]
   },
   {
     "SongID": 779149,
     "Position": 66,
-    "Title": "Be My Summer (feat. Chill With Yavuuhulan)",
-    "Artist": "290",
+    "Title": "be my summer",
+    "Artist": "290, chill with yavuuhulan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bf9b21282ede6b0e262088d7",
     "Album": "0",
     "Duration": "3:42",
@@ -1642,7 +2068,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "290",
+        "SpotifyURL": "https://open.spotify.com/artist/5oeB3GyBYM8nPpzEZB77vD"
+      },
+      {
+        "Artist": "chill with yavuuhulan",
+        "SpotifyURL": "https://open.spotify.com/artist/3NxsnOqaxbra1rHdCLY1DA"
+      }
+    ]
   },
   {
     "SongID": 1274801084,
@@ -1667,13 +2103,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Haranga",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ro6t8NaRWsFEKN7gOAYlJ"
+      }
+    ]
   },
   {
     "SongID": 1274800950,
     "Position": 68,
-    "Title": "Suvgaa Soli (feat. Mrs M)",
-    "Artist": "Ginjin",
+    "Title": "Suvgaa Soli",
+    "Artist": "Ginjin, Mrs M",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb75bdc5318f8a47b8510337",
     "Album": "Toos to Zoos",
     "Duration": "3:24",
@@ -1692,7 +2134,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "Mrs M",
+        "SpotifyURL": "https://open.spotify.com/artist/2epgpKCVQxPfBPBzR81527"
+      }
+    ]
   },
   {
     "SongID": 1274799420,
@@ -1717,7 +2169,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": 1274804985,
@@ -1742,7 +2200,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Royal Heartaches",
+        "SpotifyURL": "https://open.spotify.com/artist/7q9ZLGMbizhvL8ypoLRN89"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1791,7 +2255,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Opozit",
+        "SpotifyURL": "https://open.spotify.com/artist/371zJK4w3CB0aW3v4kdYX8"
+      }
+    ]
   },
   {
     "SongID": 1274870738,
@@ -1816,7 +2286,13 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 1274804331,
@@ -1841,7 +2317,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sash.",
+        "SpotifyURL": "https://open.spotify.com/artist/2JlNa2AsGUwg9irLh71Ugk"
+      }
+    ]
   },
   {
     "SongID": 1274800882,
@@ -1866,7 +2348,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 1274803536,
@@ -1891,7 +2379,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Opozit",
+        "SpotifyURL": "https://open.spotify.com/artist/371zJK4w3CB0aW3v4kdYX8"
+      }
+    ]
   },
   {
     "SongID": 1274803533,
@@ -1916,7 +2410,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Opozit",
+        "SpotifyURL": "https://open.spotify.com/artist/371zJK4w3CB0aW3v4kdYX8"
+      }
+    ]
   },
   {
     "SongID": 300,
@@ -1941,13 +2441,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 22054,
     "Position": 79,
-    "Title": "Starboy (feat. Daft Punk)",
-    "Artist": "The Weeknd",
+    "Title": "Starboy",
+    "Artist": "The Weeknd, Daft Punk",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
     "Album": "Starboy",
     "Duration": "3:50",
@@ -1966,7 +2472,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Daft Punk",
+        "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+      }
+    ]
   },
   {
     "SongID": 1274870489,
@@ -2022,7 +2538,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fruitybaachka",
+        "SpotifyURL": "https://open.spotify.com/artist/3CyeqPmuG1Oyp8yTzXAMtO"
+      },
+      {
+        "Artist": "Bektor Petrovic",
+        "SpotifyURL": "https://open.spotify.com/artist/0nO2SJNFQocCh9Hjgp6vJa"
+      }
+    ]
   },
   {
     "SongID": 975097,
@@ -2047,7 +2573,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274799237,
@@ -2072,13 +2604,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 1274805068,
     "Position": 84,
-    "Title": "Reves (feat. Vandebo & Noom)",
-    "Artist": "Tomm",
+    "Title": "Reves",
+    "Artist": "Tomm, Vandebo, Noom",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273207fd7a39fdd51087edb63c0",
     "Album": "Distorted",
     "Duration": "3:06",
@@ -2097,7 +2635,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tomm",
+        "SpotifyURL": "https://open.spotify.com/artist/6raWiIxejhTBWNoQYM3WqL"
+      },
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      },
+      {
+        "Artist": "Noom",
+        "SpotifyURL": "https://open.spotify.com/artist/2Hp3kBTSmdb3WxKnwkTEwz"
+      }
+    ]
   },
   {
     "SongID": 1274835960,
@@ -2122,7 +2674,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1295880,
@@ -2147,13 +2705,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Frank Ocean",
+        "SpotifyURL": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM"
+      }
+    ]
   },
   {
     "SongID": 1274800948,
     "Position": 87,
-    "Title": "Ene Much (feat. Mrs M)",
-    "Artist": "Ginjin",
+    "Title": "Ene Much",
+    "Artist": "Ginjin, Mrs M",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb75bdc5318f8a47b8510337",
     "Album": "Toos to Zoos",
     "Duration": "3:18",
@@ -2172,13 +2736,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "Mrs M",
+        "SpotifyURL": "https://open.spotify.com/artist/2epgpKCVQxPfBPBzR81527"
+      }
+    ]
   },
   {
     "SongID": 1274805248,
     "Position": 88,
-    "Title": "Mart (feat. Bay)",
-    "Artist": "Vande",
+    "Title": "Mart",
+    "Artist": "Vande, Bay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4715f8012db8f82cbd9334",
     "Album": "Mart",
     "Duration": "3:21",
@@ -2197,7 +2771,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vande",
+        "SpotifyURL": "https://open.spotify.com/artist/6BaINYf5aGg4bvW5AjNzHg"
+      },
+      {
+        "Artist": "Bay",
+        "SpotifyURL": "https://open.spotify.com/artist/17bBjWOOcoOA0mL3T5tN0M"
+      }
+    ]
   },
   {
     "SongID": 174,
@@ -2222,7 +2806,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tory Lanez",
+        "SpotifyURL": "https://open.spotify.com/artist/2jku7tDXc6XoB6MO2hFuqg"
+      }
+    ]
   },
   {
     "SongID": 1274804998,
@@ -2247,7 +2837,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274804983,
@@ -2272,7 +2868,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Royal Heartaches",
+        "SpotifyURL": "https://open.spotify.com/artist/7q9ZLGMbizhvL8ypoLRN89"
+      }
+    ]
   },
   {
     "SongID": 1274815710,
@@ -2297,7 +2899,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "290",
+        "SpotifyURL": "https://open.spotify.com/artist/5oeB3GyBYM8nPpzEZB77vD"
+      }
+    ]
   },
   {
     "SongID": 1274848418,
@@ -2353,7 +2961,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Opozit",
+        "SpotifyURL": "https://open.spotify.com/artist/371zJK4w3CB0aW3v4kdYX8"
+      }
+    ]
   },
   {
     "SongID": 1274800881,
@@ -2378,7 +2992,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 1253396,
@@ -2403,7 +3023,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274804970,
@@ -2428,7 +3054,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Lemons ",
+        "SpotifyURL": "https://open.spotify.com/artist/2GqcHtzsQEsltA522OxYyM"
+      }
+    ]
   },
   {
     "SongID": 304,
@@ -2453,7 +3085,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": 1274804841,
@@ -2478,7 +3116,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+      }
+    ]
   },
   {
     "SongID": 1574,
@@ -2503,14 +3147,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 101,
     "Title": "1626",
     "Artist": "Gangaa",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27389b1f154f6b31eb260e973f9",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -2527,7 +3177,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 1274799832,
@@ -2552,13 +3208,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cili",
+        "SpotifyURL": "https://open.spotify.com/artist/20ZtUxSvw3p71FiD4u9iEx"
+      }
+    ]
   },
   {
     "SongID": 1274805157,
     "Position": 103,
-    "Title": "Zuud (feat. Jossey)",
-    "Artist": "Tsetse",
+    "Title": "Zuud",
+    "Artist": "Tsetse, Jossey",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732201b6ed1269d6153a7283d7",
     "Album": "Zuud",
     "Duration": "2:52",
@@ -2577,7 +3239,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tsetse",
+        "SpotifyURL": "https://open.spotify.com/artist/0419eFFK6N2uq0MeysXYGi"
+      },
+      {
+        "Artist": "Jossey",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5sby3W5Dv3ZAqPgkk8Gh"
+      }
+    ]
   },
   {
     "SongID": 205,
@@ -2602,7 +3274,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cigarettes After Sex",
+        "SpotifyURL": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
+      }
+    ]
   },
   {
     "SongID": 1274803865,
@@ -2627,7 +3305,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ProGhz",
+        "SpotifyURL": "https://open.spotify.com/artist/7xqw2La07A9x8G9oiR6bPU"
+      }
+    ]
   },
   {
     "SongID": 1274809266,
@@ -2652,7 +3336,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bold",
+        "SpotifyURL": "https://open.spotify.com/artist/0koAqXm6RYw0JyOt50T0al"
+      }
+    ]
   },
   {
     "SongID": 1274799087,
@@ -2677,7 +3367,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": 1274799235,
@@ -2702,13 +3398,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 1274800016,
     "Position": 109,
-    "Title": "End (feat. NMN)",
-    "Artist": "Davaidasha",
+    "Title": "End",
+    "Artist": "Davaidasha, NMN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b544fc2e59f4e8e20e78188d",
     "Album": "End",
     "Duration": "3:55",
@@ -2727,13 +3429,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Davaidasha",
+        "SpotifyURL": "https://open.spotify.com/artist/1MhOWZjhyodoOnCG4Z2xAr"
+      },
+      {
+        "Artist": "NMN",
+        "SpotifyURL": "https://open.spotify.com/artist/6fvrAXSODOlaWH6PfkYjNk"
+      }
+    ]
   },
   {
     "SongID": 1274805257,
     "Position": 110,
-    "Title": "Too Deep (feat. MagGod)",
-    "Artist": "Vandebo",
+    "Title": "Too Deep",
+    "Artist": "Vandebo, MagGod",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273309ad44293fbeba6ecddb54d",
     "Album": "Bayarlalaa",
     "Duration": "3:31",
@@ -2752,7 +3464,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      },
+      {
+        "Artist": "MagGod",
+        "SpotifyURL": "https://open.spotify.com/artist/63rPvNiTTwFESjUvgrBJXq"
+      }
+    ]
   },
   {
     "SongID": 2016,
@@ -2777,7 +3499,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Frank Ocean",
+        "SpotifyURL": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM"
+      }
+    ]
   },
   {
     "SongID": 1274831669,
@@ -2802,7 +3530,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Lemons ",
+        "SpotifyURL": "https://open.spotify.com/artist/2GqcHtzsQEsltA522OxYyM"
+      }
+    ]
   },
   {
     "SongID": 12450,
@@ -2827,7 +3561,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 12451,
@@ -2852,7 +3592,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Billie Eilish",
+        "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+      }
+    ]
   },
   {
     "SongID": 1287748,
@@ -2877,13 +3623,19 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malcolm Todd",
+        "SpotifyURL": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz"
+      }
+    ]
   },
   {
     "SongID": 1274800947,
     "Position": 116,
-    "Title": "Huvi Zaya (feat. Ice Top Boogii)",
-    "Artist": "Ginjin",
+    "Title": "Huvi Zaya",
+    "Artist": "Ginjin, Ice Top Boogii",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273463e7fde7f2ef4975576af2d",
     "Album": "Huvi Zaya",
     "Duration": "3:21",
@@ -2902,7 +3654,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "Ice Top Boogii",
+        "SpotifyURL": "https://open.spotify.com/artist/6VxeBQFa0ucUU7LjiIEVPO"
+      }
+    ]
   },
   {
     "SongID": 1272862,
@@ -2927,7 +3689,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      }
+    ]
   },
   {
     "SongID": 1274834720,
@@ -2952,7 +3720,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Haranga",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ro6t8NaRWsFEKN7gOAYlJ"
+      }
+    ]
   },
   {
     "SongID": 400,
@@ -2977,7 +3751,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 1274841223,
@@ -3002,7 +3782,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Haranga",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ro6t8NaRWsFEKN7gOAYlJ"
+      }
+    ]
   },
   {
     "SongID": 1272684,
@@ -3027,7 +3813,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Olivia Dean",
+        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+      }
+    ]
   },
   {
     "SongID": 1274842041,
@@ -3052,7 +3844,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bold",
+        "SpotifyURL": "https://open.spotify.com/artist/0koAqXm6RYw0JyOt50T0al"
+      }
+    ]
   },
   {
     "SongID": 110788,
@@ -3077,7 +3875,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274810511,
@@ -3102,13 +3906,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Lemons ",
+        "SpotifyURL": "https://open.spotify.com/artist/2GqcHtzsQEsltA522OxYyM"
+      }
+    ]
   },
   {
     "SongID": 1274800014,
     "Position": 125,
-    "Title": "Baigaliin (feat. Fruitybaachka)",
-    "Artist": "Davaidasha",
+    "Title": "Baigaliin",
+    "Artist": "Davaidasha, Fruitybaachka",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731e23c63bcc1ef2552cb93d81",
     "Album": "Baigaliin",
     "Duration": "3:32",
@@ -3127,7 +3937,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Davaidasha",
+        "SpotifyURL": "https://open.spotify.com/artist/1MhOWZjhyodoOnCG4Z2xAr"
+      },
+      {
+        "Artist": "Fruitybaachka",
+        "SpotifyURL": "https://open.spotify.com/artist/3CyeqPmuG1Oyp8yTzXAMtO"
+      }
+    ]
   },
   {
     "SongID": 108662,
@@ -3152,13 +3972,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 1274799101,
     "Position": 127,
-    "Title": "Chamtai Bas Chamgui (feat. mxrningstar)",
-    "Artist": "Ariunaa",
+    "Title": "Chamtai Bas Chamgui",
+    "Artist": "Ariunaa, mxrningstar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273667c13af1c1ce700c869da25",
     "Album": "Chamtai Bas Chamgui",
     "Duration": "4:18",
@@ -3177,13 +4003,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariunaa",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ioi3kcugy7CgSlGa9q0Nk"
+      },
+      {
+        "Artist": "mxrningstar",
+        "SpotifyURL": "https://open.spotify.com/artist/7JSK6aHrN0s2CSEgcYWlIT"
+      }
+    ]
   },
   {
     "SongID": 1274802393,
     "Position": 128,
-    "Title": "Big Life (feat. Ginjin, FLA, Vandebo, GangBay, ThunderZ, Enerel, Tsetse, Desant & Big Gee)",
-    "Artist": "Lil Thug E",
+    "Title": "Big LIFE",
+    "Artist": "Lil Thug E, Ginjin, FLA, Vandebo, GangBay, ThunderZ, Enerel, Tsetse, Desant, Big Gee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27376e4ca3b64955bb2bba3fc9e",
     "Album": "Big LIFE",
     "Duration": "5:25",
@@ -3202,7 +4038,49 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lil Thug E",
+        "SpotifyURL": "https://open.spotify.com/artist/6t2LZR3I7kLwsNVkecyYiM"
+      },
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "FLA",
+        "SpotifyURL": "https://open.spotify.com/artist/4ely7c8Lctz6n0SOhe8FCU"
+      },
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      },
+      {
+        "Artist": "GangBay",
+        "SpotifyURL": "https://open.spotify.com/artist/2FZLmH9KLG1KBSJwzFX8o3"
+      },
+      {
+        "Artist": "ThunderZ",
+        "SpotifyURL": "https://open.spotify.com/artist/6MEnfJ5ZGJYdgP8WK4WESP"
+      },
+      {
+        "Artist": "Enerel",
+        "SpotifyURL": "https://open.spotify.com/artist/26eXH6rgtZBfSVsvlAvHKn"
+      },
+      {
+        "Artist": "Tsetse",
+        "SpotifyURL": "https://open.spotify.com/artist/0419eFFK6N2uq0MeysXYGi"
+      },
+      {
+        "Artist": "Desant",
+        "SpotifyURL": "https://open.spotify.com/artist/2Pl4zbKjkmFX9sY76zFsoR"
+      },
+      {
+        "Artist": "Big Gee",
+        "SpotifyURL": "https://open.spotify.com/artist/6pjDCX0wIwfLZLH3Bpu81S"
+      }
+    ]
   },
   {
     "SongID": 1274858619,
@@ -3227,7 +4105,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tatar",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZVEUqY46BGbTRFuO8AWhy"
+      },
+      {
+        "Artist": "FOUX",
+        "SpotifyURL": "https://open.spotify.com/artist/35ml7U5S2hATgyCkUryqIZ"
+      }
+    ]
   },
   {
     "SongID": 125,
@@ -3252,7 +4140,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 81,
@@ -3277,7 +4171,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+      }
+    ]
   },
   {
     "SongID": 1274799356,
@@ -3302,14 +4202,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Becca",
+        "SpotifyURL": "https://open.spotify.com/artist/2jY1JeM75Qash5HI5n8CdS"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 133,
     "Title": "tuulai party",
     "Artist": "margad",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a226d85107cf8098082c098a",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -3326,7 +4232,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "margad",
+        "SpotifyURL": "https://open.spotify.com/artist/5foPQ8CXoRNmOXrdMDGiiX"
+      }
+    ]
   },
   {
     "SongID": 1274799233,
@@ -3351,7 +4263,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 3475,
@@ -3376,7 +4294,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      }
+    ]
   },
   {
     "SongID": 1274847332,
@@ -3401,7 +4325,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 12499,
@@ -3426,7 +4356,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Billie Eilish",
+        "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+      }
+    ]
   },
   {
     "SongID": 247513,
@@ -3451,7 +4387,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Billie Eilish",
+        "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+      }
+    ]
   },
   {
     "SongID": 734,
@@ -3476,7 +4418,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      }
+    ]
   },
   {
     "SongID": 1274801100,
@@ -3501,13 +4449,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Harry Styles",
+        "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+      }
+    ]
   },
   {
     "SongID": 1504,
     "Position": 141,
-    "Title": "Runaway (feat. Pusha T)",
-    "Artist": "Kanye West",
+    "Title": "Runaway",
+    "Artist": "Kanye West, Pusha T",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
     "Album": "My Beautiful Dark Twisted Fantasy",
     "Duration": "9:07",
@@ -3526,7 +4480,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kanye West",
+        "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+      },
+      {
+        "Artist": "Pusha T",
+        "SpotifyURL": "https://open.spotify.com/artist/0ONHkAv9pCAFxb0zJwDNTy"
+      }
+    ]
   },
   {
     "SongID": 1228578,
@@ -3607,7 +4571,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Neighbourhood",
+        "SpotifyURL": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh"
+      }
+    ]
   },
   {
     "SongID": 388,
@@ -3632,7 +4602,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Neighbourhood",
+        "SpotifyURL": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh"
+      }
+    ]
   },
   {
     "SongID": 1137114,
@@ -3657,14 +4633,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "JENNIE",
+        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 147,
     "Title": "Эх Орон (feat. Damchaa Bazar)",
     "Artist": "Hurd",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae95a91db77312861f144965",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -3681,7 +4663,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hurd",
+        "SpotifyURL": "https://open.spotify.com/artist/2LygSNMpBTs43gGrMpYr3s"
+      }
+    ]
   },
   {
     "SongID": 1274823364,
@@ -3737,14 +4725,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Opozit",
+        "SpotifyURL": "https://open.spotify.com/artist/371zJK4w3CB0aW3v4kdYX8"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 150,
     "Title": "Habibi (feat. Siente)",
     "Artist": "AM-C",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d1661256e86b96909919c441",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -3761,7 +4755,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "AM-C",
+        "SpotifyURL": "https://open.spotify.com/artist/58OMJ6qbQWk50X790IXrKe"
+      }
+    ]
   },
   {
     "SongID": 1274871223,
@@ -3804,7 +4804,7 @@
     "Position": 152,
     "Title": "Dursamj",
     "Artist": "290",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4b8fcc0a12d0c4495d8d578",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -3821,7 +4821,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "290",
+        "SpotifyURL": "https://open.spotify.com/artist/5oeB3GyBYM8nPpzEZB77vD"
+      }
+    ]
   },
   {
     "SongID": 108652,
@@ -3846,13 +4852,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      }
+    ]
   },
   {
     "SongID": 1274849200,
     "Position": 154,
-    "Title": "Martahgui (feat. Nachin)",
-    "Artist": "Gangaa",
+    "Title": "Martahgui",
+    "Artist": "Gangaa, Nachin",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fb12eb0bb283acb1c9aa3f1",
     "Album": "Martahgui",
     "Duration": "4:25",
@@ -3871,7 +4883,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      },
+      {
+        "Artist": "Nachin",
+        "SpotifyURL": "https://open.spotify.com/artist/3BYznuzz1xmHSu9pdaiPof"
+      }
+    ]
   },
   {
     "SongID": 105785,
@@ -3896,14 +4918,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 156,
     "Title": "Zaluu Bayan Mongol (feat. Nimba & Limit King)",
     "Artist": "Bhiisma",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b172d394f43d1ce7468ae71",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -3920,7 +4948,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bhiisma",
+        "SpotifyURL": "https://open.spotify.com/artist/5qbdhHHYJ7IL5cyg7EmXmD"
+      }
+    ]
   },
   {
     "SongID": 1273312,
@@ -3945,7 +4979,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Daniel Caesar",
+        "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      }
+    ]
   },
   {
     "SongID": 2015,
@@ -3970,7 +5010,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
   },
   {
     "SongID": 1274839748,
@@ -3995,7 +5041,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Haranga",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ro6t8NaRWsFEKN7gOAYlJ"
+      }
+    ]
   },
   {
     "SongID": 1227620,
@@ -4020,13 +5072,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "sombr",
+        "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+      }
+    ]
   },
   {
     "SongID": 1274800015,
     "Position": 161,
-    "Title": "Harah Tusam (feat. Hishigdalai)",
-    "Artist": "Davaidasha",
+    "Title": "Harah Tusam",
+    "Artist": "Davaidasha, Hishigdalai",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273210b04577a24dbb8ab44b2a5",
     "Album": "Tugjee",
     "Duration": "3:03",
@@ -4045,7 +5103,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Davaidasha",
+        "SpotifyURL": "https://open.spotify.com/artist/1MhOWZjhyodoOnCG4Z2xAr"
+      },
+      {
+        "Artist": "Hishigdalai",
+        "SpotifyURL": "https://open.spotify.com/artist/79ul6P7PtHwFpx1VpQM8JW"
+      }
+    ]
   },
   {
     "SongID": 3083,
@@ -4070,7 +5138,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": 151,
@@ -4095,7 +5169,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Arctic Monkeys",
+        "SpotifyURL": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -4120,7 +5200,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Season 25",
+        "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
+      }
+    ]
   },
   {
     "SongID": 1274843565,
@@ -4145,7 +5231,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sarantuya B.",
+        "SpotifyURL": "https://open.spotify.com/artist/3CIVGQttYyCRHayzvjdYw3"
+      }
+    ]
   },
   {
     "SongID": 1274840999,
@@ -4170,7 +5262,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bold",
+        "SpotifyURL": "https://open.spotify.com/artist/0koAqXm6RYw0JyOt50T0al"
+      }
+    ]
   },
   {
     "SongID": 1227594,
@@ -4195,7 +5293,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4244,7 +5348,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vandebo",
+        "SpotifyURL": "https://open.spotify.com/artist/3PsIO1Q6cvIJy3UDtr2Jzv"
+      }
+    ]
   },
   {
     "SongID": 540569,
@@ -4269,7 +5379,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "21 Savage",
+        "SpotifyURL": "https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4318,7 +5438,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kendrick Lamar",
+        "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+      }
+    ]
   },
   {
     "SongID": 1274800942,
@@ -4343,7 +5469,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      }
+    ]
   },
   {
     "SongID": 1274813260,
@@ -4368,7 +5500,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Royal Heartaches",
+        "SpotifyURL": "https://open.spotify.com/artist/7q9ZLGMbizhvL8ypoLRN89"
+      }
+    ]
   },
   {
     "SongID": 980,
@@ -4393,7 +5531,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4417,13 +5561,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "ThunderZ",
+        "SpotifyURL": "https://open.spotify.com/artist/6MEnfJ5ZGJYdgP8WK4WESP"
+      }
+    ]
   },
   {
     "SongID": 123134,
     "Position": 177,
-    "Title": "Unforgettable (feat. Swae Lee)",
-    "Artist": "French Montana",
+    "Title": "Unforgettable",
+    "Artist": "French Montana, Swae Lee",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738a31195a371b2233456f6c07",
     "Album": "Jungle Rules",
     "Duration": "3:53",
@@ -4442,7 +5592,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "French Montana",
+        "SpotifyURL": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
+      },
+      {
+        "Artist": "Swae Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
+      }
+    ]
   },
   {
     "SongID": 1274850483,
@@ -4467,7 +5627,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 1274844607,
@@ -4492,7 +5658,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariunaa",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ioi3kcugy7CgSlGa9q0Nk"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4516,7 +5688,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cili",
+        "SpotifyURL": "https://open.spotify.com/artist/20ZtUxSvw3p71FiD4u9iEx"
+      }
+    ]
   },
   {
     "SongID": 1291144,
@@ -4541,7 +5719,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      }
+    ]
   },
   {
     "SongID": 1274800949,
@@ -4566,7 +5750,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      },
+      {
+        "Artist": "Mrs M",
+        "SpotifyURL": "https://open.spotify.com/artist/2epgpKCVQxPfBPBzR81527"
+      }
+    ]
   },
   {
     "SongID": 1274802597,
@@ -4591,13 +5785,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Magnet Brain",
+        "SpotifyURL": "https://open.spotify.com/artist/15AtQzfpRdultODlPPaFFx"
+      }
+    ]
   },
   {
     "SongID": 1274849203,
     "Position": 184,
-    "Title": "Yag Odoo (feat. Uge & Mino)",
-    "Artist": "Gangaa",
+    "Title": "Yag Odoo",
+    "Artist": "Gangaa, Uge, Mino",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8b48f9666aa3cdaccf696ef",
     "Album": "Tears of Happiness",
     "Duration": "3:29",
@@ -4616,7 +5816,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      },
+      {
+        "Artist": "Uge",
+        "SpotifyURL": "https://open.spotify.com/artist/1eglhTzxw6sN7RbkEvhmmb"
+      },
+      {
+        "Artist": "Mino",
+        "SpotifyURL": "https://open.spotify.com/artist/6zyqYY2tG7fjhpYBkvkYy8"
+      }
+    ]
   },
   {
     "SongID": 1274819541,
@@ -4641,7 +5855,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BIGBANG",
+        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+      }
+    ]
   },
   {
     "SongID": 1274851664,
@@ -4666,7 +5886,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hurd",
+        "SpotifyURL": "https://open.spotify.com/artist/2LygSNMpBTs43gGrMpYr3s"
+      }
+    ]
   },
   {
     "SongID": 1274848314,
@@ -4691,14 +5917,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "JENNIE",
+        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 188,
     "Title": "Chamaig Sanasan Baina",
     "Artist": "AM-C",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273234009ed56e8c6744f3fa43a",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -4715,7 +5947,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "AM-C",
+        "SpotifyURL": "https://open.spotify.com/artist/58OMJ6qbQWk50X790IXrKe"
+      }
+    ]
   },
   {
     "SongID": 1274812621,
@@ -4740,13 +5978,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Losol Boldbaatar",
+        "SpotifyURL": "https://open.spotify.com/artist/4nznImu48xdwiIvZZfjh1m"
+      }
+    ]
   },
   {
     "SongID": 1274805249,
     "Position": 190,
-    "Title": "Huseegui (feat. Gangaa)",
-    "Artist": "Vande",
+    "Title": "Huseegui",
+    "Artist": "Vande, Gangaa",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737136c67feed6b3689a75bf5c",
     "Album": "Huseegui",
     "Duration": "3:10",
@@ -4765,7 +6009,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Vande",
+        "SpotifyURL": "https://open.spotify.com/artist/6BaINYf5aGg4bvW5AjNzHg"
+      },
+      {
+        "Artist": "Gangaa",
+        "SpotifyURL": "https://open.spotify.com/artist/1yOK0DyETIiCPiB1VWuXm7"
+      }
+    ]
   },
   {
     "SongID": 123164,
@@ -4790,7 +6044,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      }
+    ]
   },
   {
     "SongID": 1274850490,
@@ -4815,7 +6075,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "The Compass",
+        "SpotifyURL": "https://open.spotify.com/artist/5zdqwPBtBsXaC5jKKOuzSO"
+      }
+    ]
   },
   {
     "SongID": 1274800943,
@@ -4840,7 +6106,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ginjin",
+        "SpotifyURL": "https://open.spotify.com/artist/4RFxxqDxfZLkxQlcqFIjeZ"
+      }
+    ]
   },
   {
     "SongID": 1274809209,
@@ -4865,7 +6137,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "B Tamir",
+        "SpotifyURL": "https://open.spotify.com/artist/2P3abGqnSParmhC3gKueg8"
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -4890,7 +6168,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ashe",
+        "SpotifyURL": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+      }
+    ]
   },
   {
     "SongID": 107276,
@@ -4915,7 +6199,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Billie Eilish",
+        "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+      }
+    ]
   },
   {
     "SongID": 1274829232,
@@ -4940,7 +6230,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fruitybaachka",
+        "SpotifyURL": "https://open.spotify.com/artist/3CyeqPmuG1Oyp8yTzXAMtO"
+      },
+      {
+        "Artist": "Bektor Petrovic",
+        "SpotifyURL": "https://open.spotify.com/artist/0nO2SJNFQocCh9Hjgp6vJa"
+      }
+    ]
   },
   {
     "SongID": 1272640,
@@ -4965,7 +6265,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      }
+    ]
   },
   {
     "SongID": 281,
@@ -4990,7 +6296,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Doja Cat",
+        "SpotifyURL": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
+      }
+    ]
   },
   {
     "SongID": 1274862190,

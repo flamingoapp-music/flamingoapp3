@@ -4,7 +4,7 @@
     "Position": 1,
     "Title": "El Terco",
     "Artist": "Pancho Barraza",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dc3fb738b46ce64d832b15e8",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -22,7 +22,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Pancho Barraza",
+        "SpotifyURL": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp"
+      }
+    ]
   },
   {
     "SongID": 1274857733,
@@ -48,13 +54,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Køddy G",
+        "SpotifyURL": "https://open.spotify.com/artist/4N1uqOIvymj2CbBSH33cks"
+      }
+    ]
   },
   {
     "SongID": 1295650,
     "Position": 3,
-    "Title": "Cuando No Era Cantante (Remix)",
-    "Artist": "El Bogueto",
+    "Title": "Cuando No Era Cantante - Remix",
+    "Artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27376ca2bb969e79a911090df63",
     "Album": "Cuando No Era Cantante (Remix)",
     "Duration": "5:27",
@@ -75,7 +87,25 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "El Bogueto",
+        "SpotifyURL": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      },
+      {
+        "Artist": "Yung Beef",
+        "SpotifyURL": "https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -100,7 +130,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Chino Pacas",
+        "SpotifyURL": "https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO"
+      }
+    ]
   },
   {
     "SongID": 1292795,
@@ -126,13 +162,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Lenin Ramírez",
+        "SpotifyURL": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
+      }
+    ]
   },
   {
     "SongID": 1274848083,
     "Position": 6,
     "Title": "BbY WOW",
-    "Artist": "KAROL G",
+    "Artist": "KAROL G, Judeline, rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -152,13 +194,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ]
   },
   {
     "SongID": 1274856083,
     "Position": 7,
     "Title": "BACKROOMS",
-    "Artist": "Fede Vigevani",
+    "Artist": "Fede Vigevani, Club Misterio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734f47ced39a72d813903c589b",
     "Album": "BACKROOMS",
     "Duration": "3:20",
@@ -178,7 +234,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Fede Vigevani",
+        "SpotifyURL": "https://open.spotify.com/artist/3CuloJ8QY3IiCwna8Q6SOr"
+      },
+      {
+        "Artist": "Club Misterio",
+        "SpotifyURL": "https://open.spotify.com/artist/3SF7RBtiLSJAfILCDDerO6"
+      }
+    ]
   },
   {
     "SongID": 1227689,
@@ -204,13 +270,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Julión Álvarez y su Norteño Banda",
+        "SpotifyURL": "https://open.spotify.com/artist/1bfl0AU8SqmLkElptOprhC"
+      }
+    ]
   },
   {
     "SongID": 1274810611,
     "Position": 9,
     "Title": "El Mayor de los Ranas",
-    "Artist": "Victor Valverde",
+    "Artist": "Victor Valverde, JR Torres",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fb2467fc5ad65c20450a85e",
     "Album": "El Mayor de los Ranas",
     "Duration": "2:52",
@@ -230,7 +302,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Victor Valverde",
+        "SpotifyURL": "https://open.spotify.com/artist/20nJFshDG1OYH7Qp9K0TXf"
+      },
+      {
+        "Artist": "JR Torres",
+        "SpotifyURL": "https://open.spotify.com/artist/38Bf9u0Tg0JOEcjxzqSuAj"
+      }
+    ]
   },
   {
     "SongID": 1274096,
@@ -256,7 +338,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Herencia De Grandes",
+        "SpotifyURL": "https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz"
+      }
+    ]
   },
   {
     "SongID": 1227688,
@@ -282,7 +370,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Julión Álvarez y su Norteño Banda",
+        "SpotifyURL": "https://open.spotify.com/artist/1bfl0AU8SqmLkElptOprhC"
+      }
+    ]
   },
   {
     "SongID": 999486,
@@ -314,7 +408,7 @@
     "SongID": 1274813555,
     "Position": 13,
     "Title": "Tu Boda",
-    "Artist": "Oscar Maydon",
+    "Artist": "Oscar Maydon, Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731841b15585341c98f761d252",
     "Album": "Tu Boda",
     "Duration": "3:45",
@@ -334,7 +428,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Oscar Maydon",
+        "SpotifyURL": "https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      }
+    ]
   },
   {
     "SongID": 1295620,
@@ -360,7 +464,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Omar Courtz",
+        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+      }
+    ]
   },
   {
     "SongID": 1274845607,
@@ -386,14 +496,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 16,
     "Title": "Andrea",
     "Artist": "Barley Station",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27360fb3ee1932acd3b878da2de",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -411,7 +527,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Barley Station",
+        "SpotifyURL": "https://open.spotify.com/artist/7l6uWd7qySJe9TBlNB8ZTY"
+      }
+    ]
   },
   {
     "SongID": 619302,
@@ -437,7 +559,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "La Arrolladora Banda El Limón De Rene Camacho",
+        "SpotifyURL": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
+      }
+    ]
   },
   {
     "SongID": 1274834961,
@@ -463,7 +591,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Los Dareyes De La Sierra",
+        "SpotifyURL": "https://open.spotify.com/artist/1ZMJSCQw8DIefcLb1FIpY0"
+      }
+    ]
   },
   {
     "SongID": 126512,
@@ -489,7 +623,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Banda Clave Nueva",
+        "SpotifyURL": "https://open.spotify.com/artist/7DxmRNDWbpskTfkfmiRd7R"
+      }
+    ]
   },
   {
     "SongID": 564941,
@@ -515,6 +655,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Grupo Firme",
+        "SpotifyURL": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+      }
+    ]
   }
 ]

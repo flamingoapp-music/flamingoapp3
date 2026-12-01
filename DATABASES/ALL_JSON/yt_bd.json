@@ -24,7 +24,13 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "ARJN",
+        "SpotifyURL": "https://open.spotify.com/artist/5j2JTk8JqepIgv1zxYOuIi"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -74,14 +80,20 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Ashraful Pavel",
+        "SpotifyURL": "https://open.spotify.com/artist/5wHwQM1wGmOqiMvRGkNONH"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 4,
     "Title": "Medam Nache 2 (feat. Niloy Khan Sagor)",
     "Artist": "MM Jaman",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c380ae144abedd1f064ba068",
     "Album": "",
     "Duration": "",
     "Popularity": "",
@@ -99,13 +111,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "MM Jaman",
+        "SpotifyURL": "https://open.spotify.com/artist/1FuyDbFMKZg2On1hNEsyyE"
+      }
+    ]
   },
   {
     "SongID": 1274848294,
     "Position": 5,
     "Title": "Barsaat",
-    "Artist": "Banjaare",
+    "Artist": "Banjaare, Roni",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a0b110307ee3dc10a74e3562",
     "Album": "Barsaat",
     "Duration": "3:05",
@@ -125,7 +143,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Banjaare",
+        "SpotifyURL": "https://open.spotify.com/artist/7IbxsPdlYelceWNyHAor55"
+      },
+      {
+        "Artist": "Roni",
+        "SpotifyURL": "https://open.spotify.com/artist/2yCnfrc4kI0XxzqLUMPiBk"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -150,7 +178,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Yo Yo Honey Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -175,7 +209,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+      }
+    ]
   },
   {
     "SongID": 1274807421,
@@ -201,7 +241,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritom Hasan",
+        "SpotifyURL": "https://open.spotify.com/artist/037oCHf26WEq5mR05NoOO7"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -232,7 +278,7 @@
     "SongID": 1274848527,
     "Position": 10,
     "Title": "Alfaaz",
-    "Artist": "Hamza Malik",
+    "Artist": "Hamza Malik, Zain Zohaib",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
     "Album": "Alfaaz",
     "Duration": "3:04",
@@ -252,7 +298,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Hamza Malik",
+        "SpotifyURL": "https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9"
+      },
+      {
+        "Artist": "Zain Zohaib",
+        "SpotifyURL": "https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -277,13 +333,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Jyotica Tangri",
+        "SpotifyURL": "https://open.spotify.com/artist/5wQDQFm7Ku8WWGi5xqJ9lp"
+      }
+    ]
   },
   {
     "SongID": 1274862847,
     "Position": 12,
     "Title": "Royaa Main",
-    "Artist": "Tanveer Evan",
+    "Artist": "Tanveer Evan, ZAYEM",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273162cd9eb649aaf33d7cc0cbc",
     "Album": "Royaa Main",
     "Duration": "3:00",
@@ -303,13 +365,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Tanveer Evan",
+        "SpotifyURL": "https://open.spotify.com/artist/4OUraoZcwg1SsMHFjuaajw"
+      },
+      {
+        "Artist": "ZAYEM",
+        "SpotifyURL": "https://open.spotify.com/artist/3ula9SkvqwVsMeRbtCA2n0"
+      }
+    ]
   },
   {
     "SongID": 1231858,
     "Position": 13,
     "Title": "Saiyaara Reprise - Female",
-    "Artist": "Tanishk Bagchi",
+    "Artist": "Tanishk Bagchi, Faheem Abdullah, Arslan Nizami, Shreya Ghoshal, Irshad Kamil",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fc1f0e56f80b5e7cc388b3c",
     "Album": "Saiyaara",
     "Duration": "3:03",
@@ -329,13 +401,35 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Tanishk Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt"
+      },
+      {
+        "Artist": "Faheem Abdullah",
+        "SpotifyURL": "https://open.spotify.com/artist/05etL4pzWd6TSv1x5WrlG3"
+      },
+      {
+        "Artist": "Arslan Nizami",
+        "SpotifyURL": "https://open.spotify.com/artist/5yzqUq3vXrMkmfcOwMY203"
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+      },
+      {
+        "Artist": "Irshad Kamil",
+        "SpotifyURL": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
+      }
+    ]
   },
   {
     "SongID": 1274806037,
     "Position": 14,
     "Title": "Aaj Ki Raat",
-    "Artist": "Madhubanti Bagchi",
+    "Artist": "Madhubanti Bagchi, Divya Kumar, Sachin-Jigar, Amitabh Bhattacharya",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4b354ed1b37bcea8d7163c2",
     "Album": "Stree 2 (Original Motion Picture Soundtrack)",
     "Duration": "3:48",
@@ -355,7 +449,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Madhubanti Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+      },
+      {
+        "Artist": "Divya Kumar",
+        "SpotifyURL": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
+      },
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -380,13 +492,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Badshah",
+        "SpotifyURL": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
+      }
+    ]
   },
   {
     "SongID": 1227582,
     "Position": 16,
     "Title": "Pal Pal",
-    "Artist": "Afusic",
+    "Artist": "Afusic, AliSoomroMusic",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27385c5968be0d0d9c545241124",
     "Album": "Pal Pal",
     "Duration": "2:27",
@@ -406,13 +524,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Afusic",
+        "SpotifyURL": "https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx"
+      },
+      {
+        "Artist": "AliSoomroMusic",
+        "SpotifyURL": "https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm"
+      }
+    ]
   },
   {
     "SongID": 1274829650,
     "Position": 17,
     "Title": "Banjaara",
-    "Artist": "Mohammed Irfan",
+    "Artist": "Mohammed Irfan, Mithoon",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2ef89ae0f8d1848081c1449",
     "Album": "Ek Villain",
     "Duration": "5:36",
@@ -432,7 +560,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Mohammed Irfan",
+        "SpotifyURL": "https://open.spotify.com/artist/6QtJ6BVdj43aDpgjnVp2tY"
+      },
+      {
+        "Artist": "Mithoon",
+        "SpotifyURL": "https://open.spotify.com/artist/09UmIX92EUH9hAK4bxvHx6"
+      }
+    ]
   },
   {
     "SongID": 157492,
@@ -458,13 +596,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Jubin Nautiyal",
+        "SpotifyURL": "https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa"
+      }
+    ]
   },
   {
     "SongID": 1274859189,
     "Position": 19,
     "Title": "Baaton Ko Teri",
-    "Artist": "Arijit Singh",
+    "Artist": "Arijit Singh, Himesh Reshammiya, Shabbir Ahmed",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef501101af4da0a5801de241",
     "Album": "All Is Well",
     "Duration": "4:40",
@@ -484,7 +628,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+      },
+      {
+        "Artist": "Himesh Reshammiya",
+        "SpotifyURL": "https://open.spotify.com/artist/0sSxphmGskGCKlwB9xa6WU"
+      },
+      {
+        "Artist": "Shabbir Ahmed",
+        "SpotifyURL": "https://open.spotify.com/artist/6KZ6c43Dnjm6STHZ6avQU1"
+      }
+    ]
   },
   {
     "SongID": 157349,
@@ -510,6 +668,12 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "youtube"
+    "PlatformCode": "youtube",
+    "ArtistLinks": [
+      {
+        "Artist": "Gajendra Verma",
+        "SpotifyURL": "https://open.spotify.com/artist/1yzgJmZf5CxtFfGfRFm4Si"
+      }
+    ]
   }
 ]
