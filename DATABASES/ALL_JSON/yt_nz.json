@@ -435,17 +435,17 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 123842,
     "Position": 14,
     "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk",
-    "CoverImage": "",
+    "Artist": "P!nk, Nate Ruess",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
     "Album": "",
     "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "Platform": "youtube",
     "CountryName": "New Zealand",
     "CountryCode": "nz",
@@ -453,7 +453,7 @@
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
     "Streams": 4914,
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
@@ -462,8 +462,13 @@
       {
         "Artist": "P!nk",
         "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+      },
+      {
+        "Artist": "Nate Ruess",
+        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
       }
-    ]
+    ],
+    "SpotifyTrackID": "1mKXFLRA179hdOWQBwUk9e"
   },
   {
     "SongID": null,

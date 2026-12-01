@@ -2918,10 +2918,10 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274820272,
     "Position": 94,
-    "Title": "Cinderella (feat. Ty Dolla $ign)",
-    "Artist": "Mac Miller",
+    "Title": "Cinderella",
+    "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
     "Album": "",
     "Duration": "",
@@ -2935,7 +2935,7 @@
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
@@ -3146,29 +3146,40 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274861679,
     "Position": 101,
     "Title": "แค่เธอแค่เธอ",
     "Artist": "YOUNGOHM & KT KRATAE",
-    "CoverImage": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b3853c81b9caa82104f66cc",
     "Album": "",
     "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3H1mjWpfQRIvIgP6ogYLkW",
     "Platform": "apple_music",
     "CountryName": "Laos",
     "CountryCode": "la",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-70",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "ISRC": "FRX762637776",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "SpotifyTrackID": "3H1mjWpfQRIvIgP6ogYLkW",
+    "ArtistLinks": [
+      {
+        "Artist": "YOUNGOHM",
+        "SpotifyURL": "https://open.spotify.com/artist/0AvGycOEDZTaBFLCaiGd9S"
+      },
+      {
+        "Artist": "KT KRATAE",
+        "SpotifyURL": "https://open.spotify.com/artist/6hwQvarRAeFfdCuFjpJZTy"
+      }
+    ]
   },
   {
     "SongID": 264159,
@@ -3338,24 +3349,24 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274861677,
     "Position": 107,
-    "Title": "ไปต่อไหว ไปต่อไหม (GO ON) [feat. HYE]",
-    "Artist": "BENZKHAOKHWAN",
+    "Title": "ไปต่อไหว ไปต่อไหม (GO ON)",
+    "Artist": "BENZKHAOKHWAN, HYE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273047ddacd955b59478a0f9f10",
     "Album": "NO FILTER",
     "Duration": "3:53",
     "Popularity": 63,
     "ReleaseDate": "2026-08-18",
     "Genre": "t-pop, thai pop, thai hip hop, thai rock",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6nEJGG2R9j6XP2bQeOHOJ7",
     "Platform": "apple_music",
     "CountryName": "Laos",
     "CountryCode": "la",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+60",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
@@ -3365,8 +3376,13 @@
       {
         "Artist": "BENZKHAOKHWAN",
         "SpotifyURL": "https://open.spotify.com/artist/7yH4XTziOEA3lmES4RExCy"
+      },
+      {
+        "Artist": "HYE",
+        "SpotifyURL": "https://open.spotify.com/artist/0WLEN3JwlwpYYmM8Hu0IUO"
       }
-    ]
+    ],
+    "SpotifyTrackID": "6nEJGG2R9j6XP2bQeOHOJ7"
   },
   {
     "SongID": 1274834677,

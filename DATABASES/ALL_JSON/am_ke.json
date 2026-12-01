@@ -1131,24 +1131,24 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 11071,
     "Position": 38,
     "Title": "Ginger (feat. Burna Boy)",
-    "Artist": "Wizkid",
-    "CoverImage": "",
+    "Artist": "Wizkid, Burna Boy",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5b1023769a6bf19b14d66ab",
     "Album": "",
     "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/51mLQ3w7yR7vjdSTFLWaY5",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+4",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
@@ -1157,8 +1157,13 @@
       {
         "Artist": "Wizkid",
         "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
       }
-    ]
+    ],
+    "SpotifyTrackID": "51mLQ3w7yR7vjdSTFLWaY5"
   },
   {
     "SongID": 1274848464,
@@ -1473,24 +1478,24 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 2092,
     "Position": 49,
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
-    "Artist": "DJ Khaled",
-    "CoverImage": "",
+    "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
     "Album": "",
     "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1OAh8uOEOvTDqkKFsKksCi",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
@@ -1499,8 +1504,17 @@
       {
         "Artist": "DJ Khaled",
         "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+      },
+      {
+        "Artist": "Rihanna",
+        "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+      },
+      {
+        "Artist": "Bryson Tiller",
+        "SpotifyURL": "https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs"
       }
-    ]
+    ],
+    "SpotifyTrackID": "1OAh8uOEOvTDqkKFsKksCi"
   },
   {
     "SongID": null,
@@ -2055,24 +2069,24 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274863093,
     "Position": 68,
-    "Title": "Shing (feat. Toxic Lyrikali)",
-    "Artist": "Kapitani",
+    "Title": "Shing",
+    "Artist": "Kapitani, Toxic Lyrikali",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c1fb80cbf50d1de2616bb2e",
     "Album": "Shing",
     "Duration": "2:43",
     "Popularity": 47,
     "ReleaseDate": "2026-10-12",
     "Genre": "gengetone",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2Da57Pxp1HKV4xybweTrL8",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
@@ -2081,8 +2095,13 @@
       {
         "Artist": "Kapitani",
         "SpotifyURL": "https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy"
+      },
+      {
+        "Artist": "Toxic Lyrikali",
+        "SpotifyURL": "https://open.spotify.com/artist/53nMUZwbwGd2cdY8P8EsHD"
       }
-    ]
+    ],
+    "SpotifyTrackID": "2Da57Pxp1HKV4xybweTrL8"
   },
   {
     "SongID": 1274827600,
@@ -2124,28 +2143,51 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274864765,
     "Position": 70,
-    "Title": "Askies I'm Sorry (feat. Ndade smash)",
-    "Artist": "House Of ESAMA, Nevrr49, Jay Music & Loony Q",
+    "Title": "Askies I'm Sorry",
+    "Artist": "House Of ESAMA, Nevrr49, Jay Music, Loony Q, Ndade Smash",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735eff55c974ba85f8fc0ac232",
     "Album": "Askies I'm Sorry",
     "Duration": "4:52",
     "Popularity": 54,
     "ReleaseDate": "2026-10-02",
     "Genre": "amapiano, gqom, 3 step, afropiano, bacardi",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1zyFgx7e8Deujti4FlA5p8",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "-12",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "SpotifyTrackID": "1zyFgx7e8Deujti4FlA5p8",
+    "ArtistLinks": [
+      {
+        "Artist": "House Of ESAMA",
+        "SpotifyURL": "https://open.spotify.com/artist/1nml1m6E2S513qiBWhgsZQ"
+      },
+      {
+        "Artist": "Nevrr49",
+        "SpotifyURL": "https://open.spotify.com/artist/36h0zByMWDwoORD0klYp3S"
+      },
+      {
+        "Artist": "Jay Music",
+        "SpotifyURL": "https://open.spotify.com/artist/7AE6YSdoxlOzzW4kaYcNdi"
+      },
+      {
+        "Artist": "Loony Q",
+        "SpotifyURL": "https://open.spotify.com/artist/63k6MOZctLy9IFJqdYgKDv"
+      },
+      {
+        "Artist": "Ndade Smash",
+        "SpotifyURL": "https://open.spotify.com/artist/4jg57kP6oMyuQ5vKSMZJVp"
+      }
+    ]
   },
   {
     "SongID": 167373,
@@ -4187,28 +4229,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 611491,
     "Position": 132,
     "Title": "Jam (feat. Wizkid)",
-    "Artist": "StarBoy & Chronixx",
-    "CoverImage": "",
+    "Artist": "StarBoy, Chronixx, Wizkid",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b591226670a8cb4a4cecc3cb",
     "Album": "",
     "Duration": "",
     "Popularity": "",
     "ReleaseDate": "",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6eHqU8ntHGzddACoxlfDX0",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-11-28",
     "WeekFolder": "2026-W48",
     "PositionChange": "+14",
-    "SongIDSource": "not_found",
+    "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "SpotifyTrackID": "6eHqU8ntHGzddACoxlfDX0",
+    "ArtistLinks": [
+      {
+        "Artist": "StarBoy",
+        "SpotifyURL": "https://open.spotify.com/artist/6w2IGYYbcQENdjdjU2IFo4"
+      },
+      {
+        "Artist": "Chronixx",
+        "SpotifyURL": "https://open.spotify.com/artist/2oZcMYiKpjaA2Et5mU3RPP"
+      },
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+      }
+    ]
   },
   {
     "SongID": 1274803459,
