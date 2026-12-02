@@ -95,9 +95,7 @@
 	const meta = {
 		siMap: Object.create(null),
 		tsMap: Object.create(null),
-		spMap: Object.create(null),
-		artistByID: Object.create(null),
-		artistByName: Object.create(null),
+		spMap: Object.create(null),		artistByName: Object.create(null),
 		appleSiMap: Object.create(null),
 		appleTsMap: Object.create(null),
 		appleSpMap: Object.create(null),
@@ -109,21 +107,14 @@
 	function registerArtistFeature(a, preserveExisting = false) {
 		if (!a || !a.Artist) return;
 
-		const artistID = firstNonEmpty(a.ArtistID, a.ArtistId, a.id);
 		const name = String(a.Artist).trim();
 		const key = normalizeText(name);
 
 		const normalized = {
-			ArtistID: artistID,
 			Artist: name,
 			SpotifyURL: firstNonEmpty(a.SpotifyURL, a.Spotify_URL),
 			SpotifyImageURL: firstNonEmpty(a.SpotifyImageURL, a.Image, a.image, a.CoverImage),
 		};
-
-		if (artistID !== "") {
-			const idKey = String(artistID);
-			if (!preserveExisting || !meta.artistByID[idKey]) meta.artistByID[idKey] = normalized;
-		}
 		if (key && (!preserveExisting || !meta.artistByName[key])) meta.artistByName[key] = normalized;
 
 		if (a.Alias) {
@@ -139,38 +130,6 @@
 
 	function getArtistFeatureByName(name) {
 		return meta.artistByName[normalizeText(name)] || null;
-	}
-
-	function getArtistFeatureByID(id) {
-		if (id === null || id === undefined || id === "") return null;
-		return meta.artistByID[String(id)] || null;
-	}
-
-	function getArtistImage(row) {
-		const byID = getArtistFeatureByID(row?.ArtistID);
-		const byName = getArtistFeatureByName(row?.Artist);
-
-		return firstNonEmpty(
-			row?.SpotifyImageURL,
-			row?.Image,
-			row?.image,
-			byID?.SpotifyImageURL,
-			byName?.SpotifyImageURL,
-			DEFAULT_COVER
-		);
-	}
-
-	function getArtistURL(row) {
-		const byID = getArtistFeatureByID(row?.ArtistID);
-		const byName = getArtistFeatureByName(row?.Artist);
-
-		return firstNonEmpty(
-			row?.SpotifyURL,
-			row?.Spotify_URL,
-			byID?.SpotifyURL,
-			byName?.SpotifyURL,
-			null
-		);
 	}
 
 	function getSongURL(songID, entry = {}) {
@@ -214,36 +173,6 @@
 			.split(",")
 			.map(x => x.trim())
 			.filter(Boolean);
-	}
-
-	function normalizeArtists(entry) {
-		if (Array.isArray(entry.Artists) && entry.Artists.length > 0) {
-			return entry.Artists.map(a => {
-				const name = firstNonEmpty(a?.Artist, a?.name, "Unknown Artist");
-				const featureByID = getArtistFeatureByID(firstNonEmpty(a?.ArtistID, a?.ArtistId, a?.id));
-				const featureByName = getArtistFeatureByName(name);
-				return {
-					name,
-					url: firstNonEmpty(featureByID?.SpotifyURL, featureByName?.SpotifyURL, a?.SpotifyURL, null),
-				};
-			});
-		}
-
-		const artistText = firstNonEmpty(entry.Artist, entry.Artists, "Unknown Artist");
-		const names = splitArtistNames(artistText);
-		const artistIDs = String(firstNonEmpty(entry.ArtistID, ""))
-			.split(",")
-			.map(x => x.trim())
-			.filter(Boolean);
-
-		return names.map((name, index) => {
-			const featureByID = getArtistFeatureByID(artistIDs[index]);
-			const featureByName = getArtistFeatureByName(name);
-			return {
-				name,
-				url: firstNonEmpty(featureByID?.SpotifyURL, featureByName?.SpotifyURL, null),
-			};
-		});
 	}
 
 	function ensureMetaLoaded() {
@@ -307,292 +236,125 @@
 		return metaReady;
 	}
 
-	function normalizeChartKey(k) {
-		k = String(k || "").toLowerCase();
-		if (["week", "weekly", "top_weekly"].includes(k)) return "week";
-		if (["month", "monthly", "top_monthly"].includes(k)) return "month";
-		if (["general", "all", "top_general"].includes(k)) return "general";
-		return k;
+	function makeRankingCard(row, artistView) {
+		const card = document.createElement("article");
+		card.className = artistView ? "chart-card artist-card" : "chart-card";
+		const name = artistView ? row.Artist : row.Title;
+		const image = document.createElement("img");
+		image.className = "chart-img";
+		image.src = (artistView ? row.SpotifyImageURL : row.CoverImage) || DEFAULT_COVER;
+		image.alt = name || "";
+		image.loading = "lazy";
+		image.onerror = () => { image.onerror = null; image.src = DEFAULT_COVER; };
+		const rank = document.createElement("div");
+		rank.className = "chart-rank";
+		rank.textContent = row.Position;
+		const title = document.createElement("div");
+		title.className = "chart-title";
+		const url = safeExternalURL(row.SpotifyURL || row.Spotify_URL);
+		if (url) {
+			const link = document.createElement("a");
+			link.href = url;
+			link.textContent = name;
+			title.appendChild(link);
+		} else {
+			title.textContent = name;
+		}
+		card.append(image, rank, title);
+		if (!artistView) {
+			const artist = document.createElement("div");
+			artist.className = "chart-artist";
+			artist.textContent = row.Artist;
+			card.appendChild(artist);
+		}
+		const score = row.Score ?? row.TotalScore ?? row.ArtistScore;
+		if (score != null || row.CurrentWeek) {
+			const details = document.createElement("div");
+			details.textContent = [score == null ? "" : "Score " + score, row.CurrentWeek].filter(Boolean).join(" · ");
+			card.appendChild(details);
+		}
+		if (artistView && Array.isArray(row.TopSongs) && row.TopSongs.length) {
+			const tracks = document.createElement("ul");
+			tracks.setAttribute("aria-label", "Top songs");
+			for (const track of row.TopSongs) {
+				const item = document.createElement("li");
+				item.textContent = track.Title + (track.Contribution == null ? "" : " · Contribution " + track.Contribution);
+				if (track.SongID != null && track.SongID !== "") item.dataset.songId = track.SongID;
+				tracks.appendChild(item);
+			}
+			card.appendChild(tracks);
+		}
+		return card;
 	}
 
-	// ======================================================
-	// TOP SONGS
-	// ======================================================
-	(function initTopSongs() {
-		const chartTabs  = $$(".chart-tab");
-		const container  = $("#chartCardsContainer");
-		const viewAllBtn = $("#viewAllButton");
-		const weekLabel = $("#topSongsWeek");
-		let renderVersion = 0;
-
-		const chartFileCandidates = {
-			week:    ["top_15_weekly.json", "top_weekly.json"],
-			month:   ["top_15_monthly.json", "top_monthly.json"],
-			general: ["top_15_general.json", "top_general.json"],
-		};
-
-		const keyMap = { week: "top_weekly", month: "top_monthly", general: "top_general" };
-
-		function setActiveTab(k) {
-			chartTabs.forEach(t => {
-				const tk = normalizeChartKey(t.dataset.chart);
-				t.classList.toggle("active", tk === k);
-			});
-		}
-
-		function setViewAll(k) {
-			if (viewAllBtn) viewAllBtn.href = `topsongs.html?chart=${keyMap[k] || "top_weekly"}`;
-		}
-
-		function formatChartWeek(value) {
-			const match = /^(\d{4})-W(0[1-9]|[1-4]\d|5[0-3])$/.exec(value ?? "");
-			if (!match) return null;
-			const year = Number(match[1]);
-			const date = new Date(Date.UTC(year, 0, 4));
-			const offset = (date.getUTCDay() + 6) % 7;
-			date.setUTCDate(4 - offset + (Number(match[2]) - 1) * 7 + 3);
-			if (date.getUTCFullYear() !== year) return null;
-			date.setUTCDate(date.getUTCDate() - 3);
-			return date;
-		}
-
-		function makeSongCard(song) {
-			const card = document.createElement("div");
-			card.className = "chart-card";
-
-			const img = document.createElement("img");
-			img.className = "chart-img";
-			img.src = song.image || DEFAULT_COVER;
-			img.alt = song.title;
-			img.loading = "lazy";
-			img.decoding = "async";
-			img.onerror = () => { img.src = DEFAULT_COVER; };
-
-			if (safeExternalURL(song.spotifyURL)) {
-				img.style.cursor = "pointer";
-				img.addEventListener("click", () => window.open(safeExternalURL(song.spotifyURL), "_blank", "noopener,noreferrer"));
+	function initRankingPanel(container, tabs, paths, artistView) {
+		if (!container) return;
+		let version = 0;
+		async function render(key) {
+			const request = ++version;
+			for (const tab of tabs) {
+				const active = tab.dataset.chart === key;
+				tab.classList.toggle("active", active);
+				tab.setAttribute("aria-pressed", String(active));
 			}
-
-			const rank = document.createElement("div");
-			rank.className = "chart-rank";
-			rank.textContent = song.rank;
-
-			const title = document.createElement("div");
-			title.className = "chart-title";
-			title.textContent = song.title;
-
-			const artistDiv = document.createElement("div");
-			artistDiv.className = "chart-artist";
-
-			if (Array.isArray(song.artists) && song.artists.length > 0) {
-				song.artists.forEach((a, i) => {
-					const url = safeExternalURL(a.url);
-					const node = url
-						? Object.assign(document.createElement("a"), {
-							href: url,
-							target: "_blank",
-							rel: "noopener noreferrer",
-							textContent: a.name,
-							style: "color:#3498db;text-decoration:underline",
-						})
-						: Object.assign(document.createElement("span"), { textContent: a.name });
-
-					artistDiv.appendChild(node);
-					if (i < song.artists.length - 1) artistDiv.appendChild(document.createTextNode(", "));
-				});
-			} else {
-				artistDiv.textContent = "Unknown Artist";
-			}
-
-			card.append(img, rank, title, artistDiv);
-			return card;
-		}
-
-		async function renderChart(rawKey) {
-			if (!container) return;
-
-			const version = ++renderVersion;
-			if (weekLabel) weekLabel.hidden = true;
-			await ensureMetaLoaded();
-			if (version !== renderVersion) return;
-
-			const key = normalizeChartKey(rawKey);
-			setActiveTab(key);
-			setViewAll(key);
-
-			container.textContent = "Loading...";
-
-			const data = await getFirstAvailableJSON(JSON_BASE_SONGS, chartFileCandidates[key] || chartFileCandidates.week);
-			if (version !== renderVersion) return;
-			container.textContent = "";
-
-			if (!Array.isArray(data) || data.length === 0) {
-				container.innerHTML = "<p>No data available.</p>";
+			container.textContent = "Loading ranking…";
+			const data = await getJSON(paths[key]);
+			if (request !== version) return;
+			if (!Array.isArray(data) || !data.length) {
+				container.textContent = "Could not load the " + key.toUpperCase() + " ranking.";
 				return;
 			}
-
-			if (key === "week" && weekLabel) {
-				const date = data.map(row => formatChartWeek(row.CurrentWeek)).find(Boolean);
-				if (date) {
-					weekLabel.dateTime = date.toISOString().slice(0, 10);
-					weekLabel.textContent = "WEEK OF " + date.toLocaleDateString("en-US", { timeZone: "UTC" });
-					weekLabel.hidden = false;
-				}
-			}
-
-			const top5 = data
-				.slice()
-				.sort((a, b) => (a.Position ?? 9999) - (b.Position ?? 9999))
-				.slice(0, 5)
-				.map(entry => {
-					const id = safeSongID(entry.SongID);
-					const si = getSongSI(id, entry);
-					return {
-						rank: entry.Position ?? "",
-						title: firstNonEmpty(entry.Title, si.Title),
-						artists: normalizeArtists({
-							...entry,
-							Artist: firstNonEmpty(entry.Artist, si.Artist),
-							ArtistID: firstNonEmpty(si.ArtistID, entry.ArtistID, ""),
-						}),
-						image: getSongImage(id, entry),
-						spotifyURL: getSongURL(id, entry),
-					};
-				});
-
-			const frag = document.createDocumentFragment();
-			for (const s of top5) frag.appendChild(makeSongCard(s));
-
-			requestAnimationFrame(() => {
-				if (version !== renderVersion) return;
-				container.textContent = "";
-				container.appendChild(frag);
-			});
+			container.replaceChildren(...data.slice(0, 15).map(row => makeRankingCard(row, artistView)));
 		}
+		for (const tab of tabs) tab.addEventListener("click", () => render(tab.dataset.chart));
+		render("general");
+	}
 
-		chartTabs.forEach(tab => {
-			tab.addEventListener("click", () => renderChart(tab.dataset.chart), { passive: true });
-		});
+	const generalSongs = JSON_BASE_ALL + "top_15_flamingo_current_week.json";
+	initRankingPanel($("#chartCardsContainer"), $$(".chart-tab"), {
+		general: generalSongs,
+		new: JSON_BASE_SONGS + "top_15_new_songs.json",
+	}, false);
+	initRankingPanel($("#chartCardsContainerArtists"), $$(".chart-tab-artist"), {
+		general: JSON_BASE_ALL + "artists_top15_flamingo_current_week.json",
+		new: JSON_BASE_ARTISTS + "artists_top15_new.json",
+	}, true);
 
-		renderChart("week");
+	(async function initFlamingoTopTracks() {
+		const list = $("#flamingoTopTracksList");
+		const coverage = $("#flamingoCoverage");
+		if (!list || !coverage) return;
+		const [rows, manifest] = await Promise.all([
+			getJSON(generalSongs), getJSON(JSON_BASE_ALL + "flamingo_current_week_manifest.json"),
+		]);
+		coverage.hidden = false;
+		if (!manifest?.Week || !manifest?.Status) {
+			coverage.textContent = "Could not load chart coverage.";
+		} else {
+			const billboardExcluded = manifest.Status === "PROVISIONAL" &&
+				!manifest.Platforms?.includes("bb") && !manifest.Platforms?.includes("billboard") &&
+				Object.keys(manifest.ExcludedCharts || {}).some(file => file.startsWith("billboard_"));
+			coverage.textContent = manifest.Week + " · " + manifest.Status +
+				(billboardExcluded ? " · Billboard outside this cutoff" : "");
+		}
+		if (!Array.isArray(rows) || !rows.length) {
+			const error = document.createElement("li");
+			error.textContent = "Could not load Flamingo Top Tracks.";
+			list.replaceChildren(error);
+			return;
+		}
+		list.replaceChildren(...rows.slice(0, 10).map(row => {
+			const item = document.createElement("li");
+			item.value = row.Position;
+			item.textContent = row.Title + " — " + row.Artist;
+			return item;
+		}));
 	})();
-
-	// ======================================================
-	// TOP ARTISTS
-	// ======================================================
-	(function initTopArtists() {
-		const chartTabs  = $$(".chart-tab-artist");
-		const container  = $("#chartCardsContainerArtists");
-		const viewAllBtn = $("#viewAllButtonArtists");
-
-		const chartFileCandidates = {
-			week:    ["artists_top15_weekly.json", "artists_weekly.json", "artists_top15_daily.json"],
-			month:   ["artists_top15_monthly.json", "artist_top15_monthly.json", "artists_monthly.json"],
-			general: ["artists_top15_general.json", "artist_top15_general.json", "artists_general.json"],
-		};
-
-		const keyMap = { week: "artists_weekly", month: "artists_monthly", general: "artists_general" };
-
-		function setActiveTab(k) {
-			chartTabs.forEach(t => {
-				const tk = normalizeChartKey(t.dataset.chart);
-				t.classList.toggle("active", tk === k);
-			});
-		}
-
-		function setViewAll(k) {
-			if (viewAllBtn) viewAllBtn.href = `topartists.html?chart=${keyMap[k] || "artists_weekly"}`;
-		}
-
-		function makeArtistCard(a) {
-			const card = document.createElement("div");
-			card.className = "chart-card artist-card";
-
-			const img = document.createElement("img");
-			img.className = "chart-img";
-			img.src = a.image || DEFAULT_COVER;
-			img.alt = a.name;
-			img.loading = "lazy";
-			img.decoding = "async";
-			img.onerror = () => { img.src = DEFAULT_COVER; };
-
-			if (safeExternalURL(a.url)) {
-				img.style.cursor = "pointer";
-				img.addEventListener("click", () => window.open(safeExternalURL(a.url), "_blank", "noopener,noreferrer"));
-			}
-
-			const rank = document.createElement("div");
-			rank.className = "chart-rank";
-			rank.textContent = a.rank;
-
-			const title = document.createElement("div");
-			title.className = "chart-title";
-			title.textContent = a.name;
-
-			const hits = document.createElement("div");
-			hits.className = "chart-artist";
-			hits.textContent = `Hits: ${a.hits ?? "?"}`;
-
-			card.append(img, rank, title, hits);
-			return card;
-		}
-
-		async function renderChart(rawKey) {
-			if (!container) return;
-
-			await ensureMetaLoaded();
-
-			const key = normalizeChartKey(rawKey);
-			setActiveTab(key);
-			setViewAll(key);
-
-			container.textContent = "Loading...";
-
-			const rows = await getFirstAvailableJSON(JSON_BASE_ARTISTS, chartFileCandidates[key] || chartFileCandidates.week);
-			container.textContent = "";
-
-			if (!Array.isArray(rows) || rows.length === 0) {
-				container.innerHTML = "<p>No data available.</p>";
-				return;
-			}
-
-			const top5 = rows
-				.slice()
-				.sort((a, b) => (a.Position ?? 9999) - (b.Position ?? 9999))
-				.slice(0, 5)
-				.map(r => {
-					const byID = getArtistFeatureByID(r.ArtistID);
-					const byName = getArtistFeatureByName(r.Artist);
-					return {
-						rank: r.Position ?? "",
-						name: firstNonEmpty(r.Artist, byID?.Artist, byName?.Artist, "Unknown Artist"),
-						image: getArtistImage(r),
-						url: getArtistURL(r),
-						hits: firstNonEmpty(r["Number of hits"], r.Hits, r.hit_count, "?"),
-					};
-				});
-
-			const frag = document.createDocumentFragment();
-			for (const a of top5) frag.appendChild(makeArtistCard(a));
-
-			requestAnimationFrame(() => {
-				container.textContent = "";
-				container.appendChild(frag);
-			});
-		}
-
-		chartTabs.forEach(tab => {
-			tab.addEventListener("click", () => renderChart(tab.dataset.chart), { passive: true });
-		});
-
-		renderChart("week");
-	})();
-
-	// ======================================================
 	// STREAMING HIGHLIGHTS
 	// ======================================================
 	(function initStreamingHighlights() {
 		const container      = $("#chartCardsContainerStreaming");
+		if (!container) return;
 		const toggleButtons  = $$(".chart-tab-stream");
 		const viewAllButton  = $("#viewAllButtonStreaming");
 

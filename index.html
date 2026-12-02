@@ -59,45 +59,35 @@
 	<section id="chart-preview">
 		<header class="section-header">
 			<h2>Top Songs</h2>
-			<p>Discover the most trending tracks this week, month, and overall across all platforms.</p>
+
 		</header>
 
 		<div class="chart-toggle-buttons">
-			<button class="chart-tab active" data-chart="week">Trends of the Week</button>
-			<button class="chart-tab" data-chart="month">Trends of Month</button>
-			<button class="chart-tab" data-chart="general">Trends General</button>
+			<button type="button" class="chart-tab active" data-chart="general" aria-pressed="true">GENERAL</button>
+			<button type="button" class="chart-tab" data-chart="new" aria-pressed="false">NEW</button>
 		</div>
 
-		<div class="chart-cards" id="chartCardsContainer">
-			<!-- JS will inject top 5 songs here -->
+		<div class="chart-cards" id="chartCardsContainer" aria-live="polite">
+
 		</div>
 
-		<div class="chart-footer">
-			<time id="topSongsWeek" hidden></time>
-			<a id="viewAllButton" href="topsongs.html?chart=top_weekly" class="view-all-button">VIEW ALL</a>
-		</div>
 	</section>
 
 	<section id="chart-preview-artists">
 		<header class="section-header">
 			<h2>Top Artists</h2>
-			<p>Explore who’s dominating the charts now and over time, categorized by trend duration.</p>
+
 		</header>
 
 		<div class="chart-toggle-buttons">
-			<button class="chart-tab-artist active" data-chart="week">Trends of the Week</button>
-			<button class="chart-tab-artist" data-chart="month">Trends of Month</button>
-			<button class="chart-tab-artist" data-chart="general">Trends General</button>
+			<button type="button" class="chart-tab-artist active" data-chart="general" aria-pressed="true">GENERAL</button>
+			<button type="button" class="chart-tab-artist" data-chart="new" aria-pressed="false">NEW</button>
 		</div>
 
-		<div class="chart-cards" id="chartCardsContainerArtists">
-			<!-- Artist cards will be injected here -->
-		</div>
-
-		<div class="chart-footer artist-footer">
-			<a id="viewAllButtonArtists" class="view-all-button artist-button">VIEW ALL</a>
+		<div class="chart-cards" id="chartCardsContainerArtists" aria-live="polite">
 
 		</div>
+
 
 	</section>
 
