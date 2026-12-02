@@ -236,57 +236,69 @@
 		return metaReady;
 	}
 
-	function makeRankingCard(row, artistView) {
+	function makeRankingCard(row, artistView, feature) {
 		const card = document.createElement("article");
 		card.className = artistView ? "chart-card artist-card" : "chart-card";
 		const name = artistView ? row.Artist : row.Title;
 		const image = document.createElement("img");
 		image.className = "chart-img";
-		image.src = (artistView ? row.SpotifyImageURL : row.CoverImage) || DEFAULT_COVER;
+		image.src = (artistView ? row.SpotifyImageURL || feature?.SpotifyImageURL : row.CoverImage) || DEFAULT_COVER;
 		image.alt = name || "";
 		image.loading = "lazy";
 		image.onerror = () => { image.onerror = null; image.src = DEFAULT_COVER; };
-		const rank = document.createElement("div");
-		rank.className = "chart-rank";
-		rank.textContent = row.Position;
-		const title = document.createElement("div");
-		title.className = "chart-title";
-		const url = safeExternalURL(row.SpotifyURL || row.Spotify_URL);
+		const url = safeExternalURL(row.SpotifyURL || row.Spotify_URL || feature?.SpotifyURL);
 		if (url) {
 			const link = document.createElement("a");
 			link.href = url;
-			link.textContent = name;
-			title.appendChild(link);
+			link.target = "_blank";
+			link.rel = "noopener noreferrer";
+			link.appendChild(image);
+			card.appendChild(link);
 		} else {
-			title.textContent = name;
+			card.appendChild(image);
 		}
-		card.append(image, rank, title);
-		if (!artistView) {
+		const title = document.createElement("div");
+		title.className = "chart-title";
+		title.textContent = name;
+		card.appendChild(title);
+		if (artistView) {
+			const country = String(row.Country || feature?.Country || "").trim().toLowerCase();
+			if (/^[a-z]{2}$/.test(country)) {
+				const code = country === "uk" ? "gb" : country;
+				const flag = document.createElement("img");
+				flag.src = "https://flagcdn.com/24x18/" + code + ".png";
+				flag.alt = new Intl.DisplayNames(["en"], { type: "region" }).of(code.toUpperCase());
+				flag.width = 24;
+				flag.height = 18;
+				flag.loading = "lazy";
+				flag.onerror = () => flag.remove();
+				card.appendChild(flag);
+			}
+		} else {
 			const artist = document.createElement("div");
 			artist.className = "chart-artist";
-			artist.textContent = row.Artist;
-			card.appendChild(artist);
-		}
-		const score = row.Score ?? row.TotalScore ?? row.ArtistScore;
-		if (score != null || row.CurrentWeek) {
-			const details = document.createElement("div");
-			details.textContent = [score == null ? "" : "Score " + score, row.CurrentWeek].filter(Boolean).join(" · ");
-			card.appendChild(details);
-		}
-		if (artistView && Array.isArray(row.TopSongs) && row.TopSongs.length) {
-			const tracks = document.createElement("ul");
-			tracks.setAttribute("aria-label", "Top songs");
-			for (const track of row.TopSongs) {
-				const item = document.createElement("li");
-				item.textContent = track.Title + (track.Contribution == null ? "" : " · Contribution " + track.Contribution);
-				if (track.SongID != null && track.SongID !== "") item.dataset.songId = track.SongID;
-				tracks.appendChild(item);
+			const credit = String(row.Artist || "");
+			const credits = (row.ArtistLinks || row.Artists || []).map(entry => {
+				const label = entry.Artist || entry.name || "";
+				return { label, start: label ? credit.indexOf(label) : -1, url: safeExternalURL(entry.SpotifyURL || entry.Spotify_URL || entry.url) };
+			}).filter(entry => entry.start >= 0 && entry.url).sort((a, b) => a.start - b.start);
+			let cursor = 0;
+			for (const entry of credits) {
+				if (entry.start < cursor) continue;
+				artist.appendChild(document.createTextNode(credit.slice(cursor, entry.start)));
+				const link = document.createElement("a");
+				link.href = entry.url;
+				link.target = "_blank";
+				link.rel = "noopener noreferrer";
+				link.textContent = entry.label;
+				artist.appendChild(link);
+				cursor = entry.start + entry.label.length;
 			}
-			card.appendChild(tracks);
+			artist.appendChild(document.createTextNode(credit.slice(cursor)));
+			card.appendChild(artist);
 		}
 		return card;
 	}
-
 	function initRankingPanel(container, tabs, paths, artistView) {
 		if (!container) return;
 		let version = 0;
@@ -298,13 +310,19 @@
 				tab.setAttribute("aria-pressed", String(active));
 			}
 			container.textContent = "Loading ranking…";
-			const data = await getJSON(paths[key]);
+			const [data, features] = await Promise.all([
+				getJSON(paths[key]),
+				artistView ? getJSON(JSON_BASE_ALL + "ARTIST_FEATURES.json") : [],
+			]);
 			if (request !== version) return;
 			if (!Array.isArray(data) || !data.length) {
 				container.textContent = "Could not load the " + key.toUpperCase() + " ranking.";
 				return;
 			}
-			container.replaceChildren(...data.slice(0, 15).map(row => makeRankingCard(row, artistView)));
+			const byID = indexBy(features, "ArtistID");
+			container.replaceChildren(...data.slice(0, 5).map(row =>
+				makeRankingCard(row, artistView, byID[row.ArtistID])
+			));
 		}
 		for (const tab of tabs) tab.addEventListener("click", () => render(tab.dataset.chart));
 		render("general");

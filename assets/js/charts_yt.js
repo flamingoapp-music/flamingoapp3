@@ -138,11 +138,6 @@ document.addEventListener('DOMContentLoaded', () => {
       artist.appendChild(node);
     });
     info.append(title, artist);
-    if (song.Streams != null) {
-      const views = document.createElement("div");
-      views.textContent = "Vistas reportadas en charts nacionales: " + Number(song.Streams).toLocaleString();
-      info.appendChild(views);
-    }
     li.append(rank, img, info);
     li.addEventListener('click', () => { document.querySelectorAll('.song-list li').forEach(x => x.classList.remove('selected')); li.classList.add('selected'); });
     if (song.SpotifyURL) { img.style.cursor = 'pointer'; img.addEventListener('click', e => { e.stopPropagation(); if (li.classList.contains('selected')) window.open(song.SpotifyURL, '_blank', 'noopener,noreferrer'); else li.click(); }); }
@@ -186,7 +181,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const artist = first(entry.Artist, siRow.Artist, 'Unknown Artist');
         const links = resolveLinks(entry, siRow, maps);
         return { SongID: id, Position: general ? entry.Position : Number(entry.Position) || i + 1, Title: title, Artist: artist,
-          Streams: general ? entry.Streams : null,
           ArtistNames: links.length ? links : [{ name: artist, url: null }],
           CoverImage: first(entry.CoverImage, tsRow.CoverImage, DEFAULT_COVER),
           SpotifyURL: first(entry.Spotify_URL, entry.SpotifyURL, spRow.Spotify_URL, spRow.SpotifyURL) || null };
@@ -200,5 +194,5 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   window.addEventListener('scroll', () => { if (scrollY + innerHeight >= document.documentElement.scrollHeight - 400) more(); }, { passive: true });
   const select = document.getElementById('countrySelect'); if (select) select.addEventListener('change', () => loadCountry(select.value));
-  loadCountry(select?.value || 'us');
+  loadCountry(select?.value || 'general');
 });
