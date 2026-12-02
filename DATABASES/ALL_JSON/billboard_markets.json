@@ -1,0 +1,256 @@
+{
+  "markets": [
+    {
+      "marketCode": "GLOBAL",
+      "name": "Billboard Global 200",
+      "file": "billboard_global.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "US",
+      "name": "Billboard Hot 100",
+      "file": "billboard_us.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "AR",
+      "name": "Billboard Argentina Hot 100",
+      "file": "billboard_ar.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "BR",
+      "name": "Billboard Brasil Hot 100",
+      "file": "billboard_br.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "CA",
+      "name": "Billboard Canadian Hot 100",
+      "file": "billboard_ca.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "AU",
+      "name": "Australia Songs",
+      "file": "billboard_au.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "AT",
+      "name": "Austria Songs",
+      "file": "billboard_at.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "BE",
+      "name": "Belgium Songs",
+      "file": "billboard_be.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "BO",
+      "name": "Bolivia Songs",
+      "file": "billboard_bo.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "CL",
+      "name": "Chile Songs",
+      "file": "billboard_cl.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "HR",
+      "name": "Croatia Songs",
+      "file": "billboard_hr.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "CZ",
+      "name": "Czech Republic Songs",
+      "file": "billboard_cz.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "DK",
+      "name": "Denmark Songs",
+      "file": "billboard_dk.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "EC",
+      "name": "Ecuador Songs",
+      "file": "billboard_ec.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "FI",
+      "name": "Finland Songs",
+      "file": "billboard_fi.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "FR",
+      "name": "France Songs",
+      "file": "billboard_fr.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "DE",
+      "name": "Germany Songs",
+      "file": "billboard_de.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "GR",
+      "name": "Greece Songs",
+      "file": "billboard_gr.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "HK",
+      "name": "Hong Kong Songs",
+      "file": "billboard_hk.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "IS",
+      "name": "Iceland Songs",
+      "file": "billboard_is.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "ID",
+      "name": "Indonesia Songs",
+      "file": "billboard_id.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "IE",
+      "name": "Ireland Songs",
+      "file": "billboard_ie.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "LU",
+      "name": "Luxembourg Songs",
+      "file": "billboard_lu.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "MY",
+      "name": "Malaysia Songs",
+      "file": "billboard_my.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "MX",
+      "name": "Mexico Songs",
+      "file": "billboard_mx.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "NL",
+      "name": "Netherlands Songs",
+      "file": "billboard_nl.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "NZ",
+      "name": "New Zealand Songs",
+      "file": "billboard_nz.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "NO",
+      "name": "Norway Songs",
+      "file": "billboard_no.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "PE",
+      "name": "Peru Songs",
+      "file": "billboard_pe.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "PL",
+      "name": "Poland Songs",
+      "file": "billboard_pl.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "PT",
+      "name": "Portugal Songs",
+      "file": "billboard_pt.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "RO",
+      "name": "Romania Songs",
+      "file": "billboard_ro.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "SG",
+      "name": "Singapore Songs",
+      "file": "billboard_sg.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "SK",
+      "name": "Slovakia Songs",
+      "file": "billboard_sk.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "ZA",
+      "name": "South Africa Songs",
+      "file": "billboard_za.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "ES",
+      "name": "Spain Songs",
+      "file": "billboard_es.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "SE",
+      "name": "Sweden Songs",
+      "file": "billboard_se.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "CH",
+      "name": "Switzerland Songs",
+      "file": "billboard_ch.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "TW",
+      "name": "Taiwan Songs",
+      "file": "billboard_tw.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "TH",
+      "name": "Thailand Songs",
+      "file": "billboard_th.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "TR",
+      "name": "Turkey Songs",
+      "file": "billboard_tr.json",
+      "chartDate": "2026-12-05"
+    },
+    {
+      "marketCode": "GB",
+      "name": "U.K. Songs",
+      "file": "billboard_gb.json",
+      "chartDate": "2026-12-05"
+    }
+  ]
+}
