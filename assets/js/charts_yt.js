@@ -15,11 +15,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const idOf = x => first(x);
   const urlOf = a => first(a?.SpotifyURL, a?.Spotify_URL);
   const validUrl = u => /^https:\/\/open\.spotify\.com\/artist\/[a-zA-Z0-9]+(?:\?.*)?$/.test(u || '');
-  async function fetchJson(path, expectArray = true) {
+  async function fetchJson(path) {
     const r = await fetch(BASE + path, { cache: 'no-store' });
     if (!r.ok) throw Error(`${path}: HTTP ${r.status}`);
     const data = await r.json();
-    if (expectArray && !Array.isArray(data)) throw Error(`${path}: expected array`);
+    if (!Array.isArray(data)) throw Error(`${path}: expected array`);
     return data;
   }
   async function optional(paths) {
@@ -154,24 +154,15 @@ document.addEventListener('DOMContentLoaded', () => {
   async function loadCountry(code) {
     const v = ++version; songs = []; visible = 0; loading = false;
     const general = code === "general";
-    const coverage = document.getElementById("youtubeGeneralCoverage");
-    if (coverage) { coverage.hidden = true; coverage.textContent = ""; }
     const list = document.getElementById('songList'); if (list) list.textContent = 'Loading YouTube Insights...';
     const name = document.getElementById('countryName'); if (name) name.textContent = general ? "Flamingo YouTube General" : `YOUTUBE INSIGHTS ${code.toUpperCase()}`;
     const logo = document.getElementById('platformLogo'); if (logo) { logo.src = 'https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg'; logo.alt = 'YouTube Insights'; }
     const icon = document.getElementById('countryIcon'); if (icon) { if (['general', 'global', 'us'].includes(code.toLowerCase())) icon.style.display = 'none'; else { icon.src = `https://flagcdn.com/w40/${code.toLowerCase()}.png`; icon.style.display = 'inline'; } }
     try {
-      const [data, si, ts, sp, af, manifest] = await Promise.all([
-        fetchJson(`yt_${code}.json`), optional(cfg.si), optional(cfg.ts), optional(cfg.sp), loadAllArtistCatalogs(cfg.artist),
-        general ? fetchJson("yt_general_manifest.json", false).catch(() => null) : null
+      const [data, si, ts, sp, af] = await Promise.all([
+        fetchJson(`yt_${code}.json`), optional(cfg.si), optional(cfg.ts), optional(cfg.sp), loadAllArtistCatalogs(cfg.artist)
       ]);
       if (v !== version) return;
-      if (general && coverage) {
-        coverage.hidden = false;
-        coverage.textContent = manifest?.Week && Number.isInteger(manifest.CountryCount)
-          ? manifest.Week + " · " + manifest.CountryCount + " mercados incluidos"
-          : "Error al cargar la cobertura de Flamingo YouTube General.";
-      }
       if (!data.length) throw Error("Empty YouTube ranking");
       const siMap = mapBy(si, 'SongID'), tsMap = mapBy(ts, 'SongID'), spMap = mapBy(sp, 'SongID');
       const maps = buildArtistMaps(af);
