@@ -3,7 +3,7 @@
     "SongID": null,
     "Position": 1,
     "Title": "Pos (Em Brasilia)",
-    "Artist": "Felipe & Rodrigo",
+    "Artist": "Felipe e Rodrigo",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -20,7 +20,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Felipe e Rodrigo",
+        "SpotifyURL": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -49,7 +55,7 @@
     "SongID": 1274848128,
     "Position": 3,
     "Title": "Postinho de Gasolina",
-    "Artist": "Joao Gustavo & Murilo & Grelo",
+    "Artist": "João Gustavo e Murilo, Grelo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a5ab94b38aec77383bde6ff",
     "Album": "Postinho de Gasolina",
     "Duration": "2:23",
@@ -67,7 +73,18 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "João Gustavo e Murilo",
+        "CreditName": "Joao Gustavo & Murilo",
+        "SpotifyURL": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
+      },
+      {
+        "Artist": "Grelo",
+        "SpotifyURL": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -114,13 +131,43 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "MC Jvila",
+        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+      },
+      {
+        "Artist": "Menor MC",
+        "SpotifyURL": "https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS"
+      },
+      {
+        "Artist": "DJ Dael",
+        "SpotifyURL": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp"
+      },
+      {
+        "Artist": "G.A",
+        "SpotifyURL": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
+      },
+      {
+        "Artist": "DJ JOÃO PEREIRA",
+        "SpotifyURL": "https://open.spotify.com/artist/1tPQcKxMrvf09Ry8zk68gt"
+      },
+      {
+        "Artist": "Galdino",
+        "SpotifyURL": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
+      },
+      {
+        "Artist": "Honaiser",
+        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 6,
     "Title": "Mega Hair",
-    "Artist": "Netto Brito & Luan Pereira",
+    "Artist": "Netto Brito, Luan Pereira",
     "CoverImage": "https://charts-static.billboard.com/img/2026/10/mega-hair-ao-vivo---single47i-180x180.jpg",
     "Album": "",
     "Duration": "",
@@ -137,7 +184,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Netto Brito",
+        "SpotifyURL": "https://open.spotify.com/artist/1slHyPE5gIYlHAKLiLv9PU"
+      },
+      {
+        "Artist": "Luan Pereira",
+        "SpotifyURL": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl"
+      }
+    ]
   },
   {
     "SongID": 1274826918,
@@ -157,8 +214,8 @@
     "CountryCode": "br",
     "ChartDate": "2026-12-05",
     "WeekFolder": "2026-W49",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "billboard_verified_market_alias",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard"
@@ -167,7 +224,7 @@
     "SongID": null,
     "Position": 8,
     "Title": "Eu Nao Sou Terapia",
-    "Artist": "Danilo E Davi",
+    "Artist": "Danilo e Davi",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -184,13 +241,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Danilo e Davi",
+        "SpotifyURL": "https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 9,
     "Title": "Cadeira Cativa (Ao Vivo No Rio de Janeiro)",
-    "Artist": "Ze Neto & Cristiano",
+    "Artist": "Zé Neto & Cristiano",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -207,13 +270,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Zé Neto & Cristiano",
+        "SpotifyURL": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 10,
     "Title": "Puxa O Lanca",
-    "Artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
+    "Artist": "MC Jvila, KayBlack, Veigh, Vulgo FK",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -230,7 +299,25 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "MC Jvila",
+        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+      },
+      {
+        "Artist": "KayBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy"
+      },
+      {
+        "Artist": "Veigh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
+      },
+      {
+        "Artist": "Vulgo FK",
+        "SpotifyURL": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
+      }
+    ]
   },
   {
     "SongID": 1274871262,
@@ -254,7 +341,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "TOKIODK",
+        "SpotifyURL": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -306,7 +399,7 @@
     "SongID": null,
     "Position": 14,
     "Title": "Ta Pedindo Toma",
-    "Artist": "DJ Jhow Beats, MC Leozinho Zs, MC Murilo MT, MC DR, MC RN DO CAPAO & MC Pelourinho",
+    "Artist": "DJ JHOW BEATS, MC Leozinho ZS, MC Murilo MT, MC DR, MC RN do Capão, Mc Pelourinho",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -323,7 +416,33 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ JHOW BEATS",
+        "SpotifyURL": "https://open.spotify.com/artist/4CpxOMOqIfPQmEet9UnWhe"
+      },
+      {
+        "Artist": "MC Leozinho ZS",
+        "SpotifyURL": "https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8"
+      },
+      {
+        "Artist": "MC Murilo MT",
+        "SpotifyURL": "https://open.spotify.com/artist/0KelBuBLAY4mPbrEdNtzlP"
+      },
+      {
+        "Artist": "MC DR",
+        "SpotifyURL": "https://open.spotify.com/artist/02RhvXTIhg46MyWF8yN6GG"
+      },
+      {
+        "Artist": "MC RN do Capão",
+        "SpotifyURL": "https://open.spotify.com/artist/0ktgQZv6VIj48TP9VupyFB"
+      },
+      {
+        "Artist": "Mc Pelourinho",
+        "SpotifyURL": "https://open.spotify.com/artist/7xjBn5rLzBR2MsY3SN5odx"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -375,7 +494,7 @@
     "SongID": null,
     "Position": 17,
     "Title": "Eu Duvido",
-    "Artist": "Guilherme & Benuto & Panda",
+    "Artist": "Guilherme & Benuto, Panda",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -392,7 +511,17 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Guilherme & Benuto",
+        "SpotifyURL": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
+      },
+      {
+        "Artist": "Panda",
+        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
+      }
+    ]
   },
   {
     "SongID": 1274848129,
@@ -416,13 +545,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "CountryBeat",
+        "SpotifyURL": "https://open.spotify.com/artist/5IREutgMnyQqRcc8r15gWk"
+      },
+      {
+        "Artist": "Mari Fernandez",
+        "SpotifyURL": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 19,
     "Title": "Oi, Tudo Bem? (Ao Vivo Rio de Janeiro)",
-    "Artist": "Ze Neto & Cristiano",
+    "Artist": "Zé Neto & Cristiano",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -439,7 +578,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Zé Neto & Cristiano",
+        "SpotifyURL": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -462,13 +607,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Henrique & Juliano",
+        "SpotifyURL": "https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT"
+      }
+    ]
   },
   {
     "SongID": 1274842415,
     "Position": 21,
     "Title": "Cuida do Pet",
-    "Artist": "Aaron Modesto, DU'L, MC Willian, Oldilla, MC Negao Original, DJ Aladin GDB & MC Iguinho CT",
+    "Artist": "Aaron Modesto, DU'L, MC Willian, Oldilla, Mc Negão Original, Dj Aladin GDB, Mc Iguinho Ct",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273abee4fe3c7900628e21a07d5",
     "Album": "Cuida do Pet",
     "Duration": "7:39",
@@ -482,17 +633,47 @@
     "CountryCode": "br",
     "ChartDate": "2026-12-05",
     "WeekFolder": "2026-W49",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "billboard_verified_market_alias",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Aaron Modesto",
+        "SpotifyURL": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
+      },
+      {
+        "Artist": "DU'L",
+        "SpotifyURL": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
+      },
+      {
+        "Artist": "MC Willian",
+        "SpotifyURL": "https://open.spotify.com/artist/5eJi7nckPalxu8R7AAyfuO"
+      },
+      {
+        "Artist": "Oldilla",
+        "SpotifyURL": "https://open.spotify.com/artist/6sW5k31iA8sTy0i2goUKF9"
+      },
+      {
+        "Artist": "Mc Negão Original",
+        "SpotifyURL": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
+      },
+      {
+        "Artist": "Dj Aladin GDB",
+        "SpotifyURL": "https://open.spotify.com/artist/1IVneWn4g15GupVFKwNdGJ"
+      },
+      {
+        "Artist": "Mc Iguinho Ct",
+        "SpotifyURL": "https://open.spotify.com/artist/3oAVbOfRvgOoCAEKnpohSo"
+      }
+    ]
   },
   {
     "SongID": null,
     "Position": 22,
     "Title": "EXAGERADO",
-    "Artist": "MC Jvila, MC Meno K, MC Rodrigo do CN & DJ Glenner",
+    "Artist": "MC Jvila, MC Meno K, Mc Rodrigo do CN, DJ Glenner",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -509,7 +690,25 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "MC Jvila",
+        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+      },
+      {
+        "Artist": "MC Meno K",
+        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+      },
+      {
+        "Artist": "Mc Rodrigo do CN",
+        "SpotifyURL": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
+      },
+      {
+        "Artist": "DJ Glenner",
+        "SpotifyURL": "https://open.spotify.com/artist/6XX6KGpomRDPmGGm7bofCK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -561,7 +760,7 @@
     "SongID": 1274845644,
     "Position": 25,
     "Title": "Pau Pra Toda Obra",
-    "Artist": "MC Jacare, MC Ryan SP, MC Lele JP & MC IG",
+    "Artist": "Mc Jacaré, MC Ryan SP, Mc IG, Mc Lele JP",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2e1ee4b54f545c7835d820e",
     "Album": "Pau Pra Toda Obra",
     "Duration": "3:48",
@@ -579,6 +778,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Mc Jacaré",
+        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
+      },
+      {
+        "Artist": "MC Ryan SP",
+        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
+      },
+      {
+        "Artist": "Mc IG",
+        "SpotifyURL": "https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN"
+      },
+      {
+        "Artist": "Mc Lele JP",
+        "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+      }
+    ]
   }
 ]
