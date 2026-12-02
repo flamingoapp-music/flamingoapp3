@@ -1,26 +1,10 @@
 document.addEventListener("DOMContentLoaded", function () {
     const JSON_BASE = "DATABASES/ALL_JSON/";
 
-    /*
-     * MASTER V4:
-     * JSON_UPDATE_MASTER.py currently exports Billboard charts as:
-     *   billboard_hot100.json     -> Billboard Hot 100
-     *   billboard_global200.json  -> Billboard Global 200
-     *
-     * Keep the legacy names as fallbacks so older exports still work.
-     */
-    const chartOptions = {
-        hot100: [
-            JSON_BASE + "billboard_hot100.json",
-            JSON_BASE + "billboard_us.json",
-            JSON_BASE + "BILLBOARD_hot100.json"
-        ],
-        global200: [
-            JSON_BASE + "billboard_global200.json",
-            JSON_BASE + "billboard_global.json",
-            JSON_BASE + "BILLBOARD_global200.json"
-        ]
-    };
+    const fallbackMarkets = [
+        { marketCode: "US", name: "Billboard Hot 100", files: ["billboard_hot100.json", "billboard_us.json"] },
+        { marketCode: "GLOBAL", name: "Billboard Global 200", files: ["billboard_global200.json", "billboard_global.json"] }
+    ];
 
     const supportFiles = {
         si: [
@@ -39,11 +23,6 @@ document.addEventListener("DOMContentLoaded", function () {
             JSON_BASE + "BILLBOARD_ARTIST_FEATURES.json",
             JSON_BASE + "ARTIST_FEATURES.json"
         ]
-    };
-
-    const chartNameMap = {
-        hot100: "Billboard Hot 100",
-        global200: "Billboard Global 200"
     };
 
     const platformLogoUrl =
@@ -287,24 +266,20 @@ document.addEventListener("DOMContentLoaded", function () {
     const pager = createChartListPager();
     let loadVersion = 0;
 
-    async function loadChartData(chartCode) {
-        const chartFiles = chartOptions[chartCode];
-
-        if (!chartFiles) {
-            console.error("Chart code no reconocido:", chartCode);
-            return;
-        }
-
+    async function loadChartData(market) {
+        const chartFiles = market.files.map(file => JSON_BASE + file);
         const currentVersion = ++loadVersion;
         pager.stop();
         const titleEl = document.getElementById("countryName");
         const logoEl = document.getElementById("platformLogo");
         const icon = document.getElementById("countryIcon");
         const songList = document.getElementById("songList");
+        const chartDate = document.getElementById("billboardChartDate");
+        if (chartDate) chartDate.hidden = true;
 
         if (titleEl) {
             titleEl.textContent =
-                chartNameMap[chartCode] || chartCode;
+                market.name;
         }
 
         if (logoEl) {
@@ -313,7 +288,11 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         if (icon) {
-            icon.style.display = "none";
+            icon.hidden = market.marketCode === "GLOBAL";
+            if (!icon.hidden) {
+                icon.src = "https://flagcdn.com/w40/" + market.marketCode.toLowerCase() + ".png";
+                icon.alt = market.name;
+            }
         }
 
         if (songList) {
@@ -363,7 +342,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (!Array.isArray(data) || data.length === 0) {
                 throw new Error(
-                    `Billboard ${chartCode} JSON is empty.`
+                    "Billboard chart is empty."
                 );
             }
 
@@ -372,7 +351,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const spMap = makeMap(spData, "SongID");
             const artistIndex = buildArtistIndex(artistFeatures);
 
-            const merged = data.map((entry, index) => {
+            const merged = data.map(entry => {
                 const id = String(entry?.SongID ?? "");
                 const si = siMap.get(id) || {};
                 const ts = tsMap.get(id) || {};
@@ -397,9 +376,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 return {
                     SongID: id,
-                    Position:
-                        Number(entry.Position) ||
-                        index + 1,
+                    Position: entry.Position,
+                    ChartDate: entry.ChartDate,
                     Title: title,
                     ArtistNames: finalArtistLinks,
                     CoverImage:
@@ -415,29 +393,15 @@ document.addEventListener("DOMContentLoaded", function () {
                 };
             });
 
-            const limit =
-                chartCode === "global200"
-                    ? 200
-                    : 100;
+            if (currentVersion !== loadVersion) return;
 
-            const current = merged
-                .filter(song =>
-                    Number.isFinite(Number(song.Position))
-                )
-                .sort(
-                    (a, b) =>
-                        Number(a.Position) -
-                        Number(b.Position)
-                )
-                .slice(0, limit);
-
-            if (current.length === 0) {
-                throw new Error(
-                    `Billboard ${chartCode} has no valid rows after merge.`
-                );
+            const date = market.chartDate || merged.find(song => song.ChartDate)?.ChartDate;
+            if (chartDate && /^\d{4}-\d{2}-\d{2}$/.test(date)) {
+                chartDate.dateTime = date;
+                chartDate.textContent = "Chart date " + date;
+                chartDate.hidden = false;
             }
-
-            if (currentVersion === loadVersion) updateSongListUI(current);
+            updateSongListUI(merged);
 
         } catch (error) {
             if (currentVersion !== loadVersion) return;
@@ -447,27 +411,52 @@ document.addEventListener("DOMContentLoaded", function () {
             );
 
             if (songList) {
-                songList.innerHTML =
-                    `<li>Error loading ${chartCode.toUpperCase()} data.</li>`;
+                const message = document.createElement("li");
+                message.textContent = "No Billboard chart data available for " + market.name + ".";
+                songList.replaceChildren(message);
             }
         }
     }
 
-    const chartSelect =
-        document.getElementById("chartSelect");
+    async function loadMarkets() {
+        try {
+            const index = await fetchJson(JSON_BASE + "billboard_markets.json");
+            if (!Array.isArray(index?.markets)) return fallbackMarkets;
 
-    if (chartSelect) {
-        chartSelect.addEventListener(
-            "change",
-            function () {
-                loadChartData(this.value);
+            const markets = new Map();
+            for (const entry of index.markets) {
+                const marketCode = String(entry?.marketCode ?? "").trim().toUpperCase();
+                const name = typeof entry?.name === "string" ? entry.name.trim() : "";
+                const file = entry?.file;
+                if (!/^(GLOBAL|[A-Z]{2})$/.test(marketCode) || !name ||
+                    typeof file !== "string" || !/^billboard_[a-z0-9]+\.json$/.test(file)) continue;
+                markets.set(marketCode, { marketCode, name, files: [file], chartDate: entry.chartDate });
             }
-        );
+            return markets.size || !index.markets.length ? [...markets.values()] : fallbackMarkets;
+        } catch {
+            return fallbackMarkets;
+        }
     }
 
-    loadChartData(
-        chartSelect?.value || "hot100"
-    );
+    async function initMarkets() {
+        const markets = await loadMarkets();
+        const select = document.getElementById("chartSelect");
+        if (!markets.length) {
+            if (select) select.replaceChildren(new Option("No markets available"));
+            document.getElementById("songList").textContent = "No Billboard chart data available.";
+            return;
+        }
+
+        if (select) {
+            const byCode = new Map(markets.map(market => [market.marketCode, market]));
+            select.replaceChildren(...markets.map(market => new Option(market.name, market.marketCode)));
+            select.disabled = false;
+            select.addEventListener("change", () => loadChartData(byCode.get(select.value)));
+        }
+        loadChartData(markets[0]);
+    }
+
+    initMarkets();
 
     function updateSongListUI(songs) {
         const songList =

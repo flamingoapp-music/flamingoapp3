@@ -50,17 +50,18 @@
 			<!-- Title Strip -->
 			<div class="strip title-strip">
 				<img id="platformLogo" src="" alt="Platform Logo" class="platform-logo" />
-				<h2 id="countryName">TOP SPOTIFY GLOBAL CHARTS</h2>
+				<h2 id="countryName">BILLBOARD CHARTS</h2>
 				<img id="countryIcon" src="" alt="Country Icon" class="country-icon" />
 			</div>
 
 			<!-- Country Selection -->
 			<div class="dropdown-container">
-				<select id="chartSelect">
-					<option value="hot100" selected>Billboard Hot 100</option>
-					<option value="global200">Billboard Global 200</option>
+				<select id="chartSelect" aria-label="Billboard market" disabled>
+					<option>Loading markets...</option>
 				</select>
 			</div>
+
+			<p><time id="billboardChartDate" hidden></time></p>
 
 			<!-- List Section -->
 			<div class="blue-box">
