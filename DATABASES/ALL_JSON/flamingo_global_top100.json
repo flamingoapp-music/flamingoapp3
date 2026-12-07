@@ -1,0 +1,4096 @@
+{
+  "Week": "2026-W49",
+  "Status": "PROVISIONAL",
+  "Platforms": [
+    "sp",
+    "am"
+  ],
+  "ExcludedCharts": {
+    "am_be.json": "incomplete_or_duplicate_ranks",
+    "am_dz.json": "incomplete_or_duplicate_ranks",
+    "am_fr.json": "incomplete_or_duplicate_ranks",
+    "am_mg.json": "incomplete_or_duplicate_ranks",
+    "billboard_ar.json": "outside_week_or_empty",
+    "billboard_at.json": "outside_week_or_empty",
+    "billboard_au.json": "outside_week_or_empty",
+    "billboard_be.json": "outside_week_or_empty",
+    "billboard_bo.json": "outside_week_or_empty",
+    "billboard_br.json": "outside_week_or_empty",
+    "billboard_ca.json": "outside_week_or_empty",
+    "billboard_ch.json": "outside_week_or_empty",
+    "billboard_cl.json": "outside_week_or_empty",
+    "billboard_cz.json": "outside_week_or_empty",
+    "billboard_de.json": "outside_week_or_empty",
+    "billboard_dk.json": "outside_week_or_empty",
+    "billboard_ec.json": "outside_week_or_empty",
+    "billboard_es.json": "outside_week_or_empty",
+    "billboard_fi.json": "outside_week_or_empty",
+    "billboard_fr.json": "outside_week_or_empty",
+    "billboard_gb.json": "outside_week_or_empty",
+    "billboard_global.json": "outside_week_or_empty",
+    "billboard_gr.json": "outside_week_or_empty",
+    "billboard_hk.json": "outside_week_or_empty",
+    "billboard_hr.json": "outside_week_or_empty",
+    "billboard_hu.json": "outside_week_or_empty",
+    "billboard_id.json": "outside_week_or_empty",
+    "billboard_ie.json": "outside_week_or_empty",
+    "billboard_is.json": "outside_week_or_empty",
+    "billboard_it.json": "outside_week_or_empty",
+    "billboard_jp.json": "outside_week_or_empty",
+    "billboard_lu.json": "outside_week_or_empty",
+    "billboard_mx.json": "outside_week_or_empty",
+    "billboard_my.json": "outside_week_or_empty",
+    "billboard_nl.json": "outside_week_or_empty",
+    "billboard_no.json": "outside_week_or_empty",
+    "billboard_nz.json": "outside_week_or_empty",
+    "billboard_pe.json": "outside_week_or_empty",
+    "billboard_pl.json": "outside_week_or_empty",
+    "billboard_pt.json": "outside_week_or_empty",
+    "billboard_ro.json": "outside_week_or_empty",
+    "billboard_se.json": "outside_week_or_empty",
+    "billboard_sg.json": "outside_week_or_empty",
+    "BILLBOARD_SI.json": "outside_week_or_empty",
+    "billboard_sk.json": "outside_week_or_empty",
+    "BILLBOARD_SP.json": "outside_week_or_empty",
+    "billboard_th.json": "outside_week_or_empty",
+    "billboard_tr.json": "outside_week_or_empty",
+    "BILLBOARD_TS.json": "outside_week_or_empty",
+    "billboard_tw.json": "outside_week_or_empty",
+    "billboard_us.json": "outside_week_or_empty",
+    "billboard_za.json": "outside_week_or_empty",
+    "SP_be.json": "incomplete_or_duplicate_ranks",
+    "SP_ch.json": "incomplete_or_duplicate_ranks",
+    "SP_fr.json": "incomplete_or_duplicate_ranks",
+    "yt_ae.json": "outside_week_or_empty",
+    "yt_al.json": "outside_week_or_empty",
+    "yt_am.json": "outside_week_or_empty",
+    "yt_ao.json": "outside_week_or_empty",
+    "yt_ar.json": "outside_week_or_empty",
+    "yt_at.json": "outside_week_or_empty",
+    "yt_au.json": "outside_week_or_empty",
+    "yt_az.json": "outside_week_or_empty",
+    "yt_ba.json": "outside_week_or_empty",
+    "yt_bd.json": "outside_week_or_empty",
+    "yt_be.json": "outside_week_or_empty",
+    "yt_bf.json": "outside_week_or_empty",
+    "yt_bg.json": "outside_week_or_empty",
+    "yt_bh.json": "outside_week_or_empty",
+    "yt_bn.json": "outside_week_or_empty",
+    "yt_bo.json": "outside_week_or_empty",
+    "yt_br.json": "outside_week_or_empty",
+    "yt_bs.json": "outside_week_or_empty",
+    "yt_by.json": "outside_week_or_empty",
+    "yt_bz.json": "outside_week_or_empty",
+    "yt_ca.json": "outside_week_or_empty",
+    "yt_cd.json": "outside_week_or_empty",
+    "yt_ch.json": "outside_week_or_empty",
+    "yt_ci.json": "outside_week_or_empty",
+    "yt_cl.json": "outside_week_or_empty",
+    "yt_cm.json": "outside_week_or_empty",
+    "yt_co.json": "outside_week_or_empty",
+    "yt_cr.json": "outside_week_or_empty",
+    "yt_cv.json": "outside_week_or_empty",
+    "yt_cy.json": "outside_week_or_empty",
+    "yt_cz.json": "outside_week_or_empty",
+    "yt_de.json": "outside_week_or_empty",
+    "yt_dk.json": "outside_week_or_empty",
+    "yt_do.json": "outside_week_or_empty",
+    "yt_dz.json": "outside_week_or_empty",
+    "yt_ec.json": "outside_week_or_empty",
+    "yt_ee.json": "outside_week_or_empty",
+    "yt_eg.json": "outside_week_or_empty",
+    "yt_es.json": "outside_week_or_empty",
+    "yt_et.json": "outside_week_or_empty",
+    "yt_fi.json": "outside_week_or_empty",
+    "yt_fj.json": "outside_week_or_empty",
+    "yt_fr.json": "outside_week_or_empty",
+    "yt_gb.json": "outside_week_or_empty",
+    "yt_ge.json": "outside_week_or_empty",
+    "yt_gh.json": "outside_week_or_empty",
+    "yt_gr.json": "outside_week_or_empty",
+    "yt_gt.json": "outside_week_or_empty",
+    "yt_gy.json": "outside_week_or_empty",
+    "yt_hk.json": "outside_week_or_empty",
+    "yt_hn.json": "outside_week_or_empty",
+    "yt_hr.json": "outside_week_or_empty",
+    "yt_hu.json": "outside_week_or_empty",
+    "yt_id.json": "outside_week_or_empty",
+    "yt_ie.json": "outside_week_or_empty",
+    "yt_il.json": "outside_week_or_empty",
+    "yt_in.json": "outside_week_or_empty",
+    "yt_is.json": "outside_week_or_empty",
+    "yt_it.json": "outside_week_or_empty",
+    "yt_jm.json": "outside_week_or_empty",
+    "yt_jo.json": "outside_week_or_empty",
+    "yt_jp.json": "outside_week_or_empty",
+    "yt_ke.json": "outside_week_or_empty",
+    "yt_kg.json": "outside_week_or_empty",
+    "yt_kh.json": "outside_week_or_empty",
+    "yt_kr.json": "outside_week_or_empty",
+    "yt_kw.json": "outside_week_or_empty",
+    "yt_kz.json": "outside_week_or_empty",
+    "yt_la.json": "outside_week_or_empty",
+    "yt_lb.json": "outside_week_or_empty",
+    "yt_lk.json": "outside_week_or_empty",
+    "yt_lt.json": "outside_week_or_empty",
+    "yt_lu.json": "outside_week_or_empty",
+    "yt_lv.json": "outside_week_or_empty",
+    "yt_ly.json": "outside_week_or_empty",
+    "yt_ma.json": "outside_week_or_empty",
+    "yt_md.json": "outside_week_or_empty",
+    "yt_mg.json": "outside_week_or_empty",
+    "yt_mk.json": "outside_week_or_empty",
+    "yt_ml.json": "outside_week_or_empty",
+    "yt_mn.json": "outside_week_or_empty",
+    "yt_mr.json": "outside_week_or_empty",
+    "yt_mt.json": "outside_week_or_empty",
+    "yt_mu.json": "outside_week_or_empty",
+    "yt_mv.json": "outside_week_or_empty",
+    "yt_mx.json": "outside_week_or_empty",
+    "yt_my.json": "outside_week_or_empty",
+    "yt_mz.json": "outside_week_or_empty",
+    "yt_na.json": "outside_week_or_empty",
+    "yt_ng.json": "outside_week_or_empty",
+    "yt_ni.json": "outside_week_or_empty",
+    "yt_nl.json": "outside_week_or_empty",
+    "yt_no.json": "outside_week_or_empty",
+    "yt_np.json": "outside_week_or_empty",
+    "yt_nz.json": "outside_week_or_empty",
+    "yt_om.json": "outside_week_or_empty",
+    "yt_pa.json": "outside_week_or_empty",
+    "yt_pe.json": "outside_week_or_empty",
+    "yt_ph.json": "outside_week_or_empty",
+    "yt_pk.json": "outside_week_or_empty",
+    "yt_pl.json": "outside_week_or_empty",
+    "yt_pr.json": "outside_week_or_empty",
+    "yt_pt.json": "outside_week_or_empty",
+    "yt_py.json": "outside_week_or_empty",
+    "yt_qa.json": "outside_week_or_empty",
+    "yt_re.json": "outside_week_or_empty",
+    "yt_ro.json": "outside_week_or_empty",
+    "yt_rs.json": "outside_week_or_empty",
+    "yt_ru.json": "outside_week_or_empty",
+    "yt_sa.json": "outside_week_or_empty",
+    "yt_se.json": "outside_week_or_empty",
+    "yt_sg.json": "outside_week_or_empty",
+    "yt_si.json": "outside_week_or_empty",
+    "yt_sk.json": "outside_week_or_empty",
+    "yt_sn.json": "outside_week_or_empty",
+    "yt_sr.json": "outside_week_or_empty",
+    "yt_sv.json": "outside_week_or_empty",
+    "yt_th.json": "outside_week_or_empty",
+    "yt_tn.json": "outside_week_or_empty",
+    "yt_tr.json": "outside_week_or_empty",
+    "yt_tt.json": "outside_week_or_empty",
+    "yt_tw.json": "outside_week_or_empty",
+    "yt_tz.json": "outside_week_or_empty",
+    "yt_ua.json": "outside_week_or_empty",
+    "yt_us.json": "outside_week_or_empty",
+    "yt_uy.json": "outside_week_or_empty",
+    "yt_uz.json": "outside_week_or_empty",
+    "yt_ve.json": "outside_week_or_empty",
+    "yt_vn.json": "outside_week_or_empty",
+    "yt_xk.json": "outside_week_or_empty",
+    "yt_ye.json": "outside_week_or_empty",
+    "yt_za.json": "outside_week_or_empty"
+  },
+  "Charts": [
+    {
+      "file": "am_ae.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ag.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ai.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_am.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ao.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ar.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_at.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_au.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_az.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bb.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bf.json",
+      "date": "2026-12-06",
+      "rows": 100
+    },
+    {
+      "file": "am_bg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bh.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bj.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bn.json",
+      "date": "2026-12-06",
+      "rows": 100
+    },
+    {
+      "file": "am_bo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_br.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bs.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_bt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_by.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ca.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ch.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ci.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_co.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cy.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_de.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_dk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_dm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_do.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ec.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ee.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_eg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_es.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_fi.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_fj.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_fm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gd.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gh.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_global.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gy.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hu.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_id.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ie.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_il.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_in.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_is.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_it.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_jm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_jo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_jp.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ke.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kh.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kr.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_kw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ky.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_la.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lb.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lc.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_lk.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_lr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lu.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ly.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_md.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ml.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ms.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mx.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_my.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_na.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ne.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ng.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ni.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_nl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_no.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_np.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_nz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_om.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pe.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ph.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_py.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_qa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ro.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_rs.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ru.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sb.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sc.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_se.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sg.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_si.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sk.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sr.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sz.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tc.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_td.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_th.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tj.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tm.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tn.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tr.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tt.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tw.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tz.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ua.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ug.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_uk.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_us.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_uy.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_uz.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_vc.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ve.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_vg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_vn.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ye.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_za.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_zw.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "SP_ae.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ar.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_at.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_au.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_bg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_bo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_br.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_by.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ca.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_cl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_co.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_cr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_cz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_de.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_dk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_do.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ec.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ee.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_eg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_es.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_fi.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_gb.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_global.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_gr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_gt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_hk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_hn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_hu.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_id.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ie.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_il.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_in.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_is.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_it.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_jp.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_kr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_kz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_lt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_lu.json",
+      "date": "2026-12-06",
+      "rows": 76
+    },
+    {
+      "file": "SP_lv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ma.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_mx.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_my.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ng.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ni.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_nl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_no.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_nz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pe.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ph.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_py.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ro.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_se.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_th.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_tr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_tw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ua.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_us.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_uy.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ve.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_vn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_za.json",
+      "date": "2026-12-06",
+      "rows": 200
+    }
+  ],
+  "UnresolvedInputRows": 5013,
+  "SongCandidates": 17024,
+  "ArtistCandidates": 7599,
+  "CanonicalSongsWithoutEligibleCredits": 819,
+  "Tracks": [
+    {
+      "SongID": 1281434,
+      "Title": "All I Want for Christmas Is You",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+      "Album": "Merry Christmas",
+      "Spotify_URL": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+      "ReleaseDate": "1994-10-28",
+      "ArtistLinks": [
+        {
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "Score": 76.557684,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 73.0330903819542,
+        "am": 80.08227805479214
+      },
+      "BestGlobalScore": 100.0,
+      "CountryCount": 88,
+      "IdentityStatus": "CANONICAL",
+      "Position": 1,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1277608,
+      "Title": "Last Christmas",
+      "Artist": "Wham!",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+      "Album": "LAST CHRISTMAS",
+      "Spotify_URL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "ReleaseDate": "1984-11-29",
+      "ArtistLinks": [
+        {
+          "Artist": "Wham!",
+          "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "Score": 72.968141,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 82.26813605156897,
+        "am": 63.668145421214234
+      },
+      "BestGlobalScore": 100.0,
+      "CountryCount": 50,
+      "IdentityStatus": "CANONICAL",
+      "Position": 2,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274861930,
+      "Title": "Flower In A Hurricane",
+      "Artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+      "Album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+      "Spotify_URL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+      "ReleaseDate": "2026-10-15",
+      "ArtistLinks": [
+        {
+          "Artist": "Justice",
+          "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "Artist": "SZA",
+          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+        },
+        {
+          "Artist": "Grand Theft Auto VI",
+          "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        },
+        {
+          "Artist": "King Gizzard & The Lizard Wizard",
+          "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
+        }
+      ],
+      "Score": 64.930606,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 61.87394077684557,
+        "am": 67.98727130599694
+      },
+      "BestGlobalScore": 82.49401076758502,
+      "CountryCount": 88,
+      "IdentityStatus": "CANONICAL",
+      "Position": 3,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1271,
+      "Title": "Underneath the Tree",
+      "Artist": "Kelly Clarkson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+      "Album": "Wrapped In Red (Deluxe Version)",
+      "Spotify_URL": "https://open.spotify.com/track/2mQeI6pqrBgBvBvqyOgXcN",
+      "ReleaseDate": "2013-10-29",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "Score": 59.311201,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 57.507368702454336,
+        "am": 61.11503292623467
+      },
+      "BestGlobalScore": 79.1,
+      "CountryCount": 56,
+      "IdentityStatus": "CANONICAL",
+      "Position": 4,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274848083,
+      "Title": "BbY WOW",
+      "Artist": "KAROL G, Judeline & rusowsky",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
+      "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
+      "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+      "ReleaseDate": "2026-08-07",
+      "ArtistLinks": [
+        {
+          "Artist": "KAROL G",
+          "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        },
+        {
+          "Artist": "Judeline",
+          "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+        },
+        {
+          "Artist": "rusowsky",
+          "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+        }
+      ],
+      "Score": 59.24146,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 63.158602800210986,
+        "am": 55.32431691840692
+      },
+      "BestGlobalScore": 76.68854381999832,
+      "CountryCount": 87,
+      "IdentityStatus": "CANONICAL",
+      "Position": 5,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 13005,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Bobby Helms",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+      "Album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+      "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+      "ReleaseDate": "1957-12-02",
+      "ArtistLinks": [
+        {
+          "Artist": "Bobby Helms",
+          "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "Score": 59.221732,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 59.634375210632896,
+        "am": 58.80908959623339
+      },
+      "BestGlobalScore": 74.82993161855451,
+      "CountryCount": 62,
+      "IdentityStatus": "CANONICAL",
+      "Position": 6,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1281423,
+      "Title": "Rockin' Around the Christmas Tree (Single Version)",
+      "Artist": "Brenda Lee",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+      "Album": "Merry Christmas From Brenda Lee",
+      "Spotify_URL": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+      "ReleaseDate": "1964-10-19",
+      "ArtistLinks": [
+        {
+          "Artist": "Brenda Lee",
+          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "Score": 58.173505,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 65.9974407282992,
+        "am": 50.34956954316257
+      },
+      "BestGlobalScore": 82.49401076758502,
+      "CountryCount": 39,
+      "IdentityStatus": "CANONICAL",
+      "Position": 7,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274848095,
+      "Title": "Stop The Wedding!",
+      "Artist": "Ashe",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
+      "Album": "Stop The Wedding!",
+      "Spotify_URL": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T",
+      "ReleaseDate": "2026-08-07",
+      "ArtistLinks": [
+        {
+          "Artist": "Ashe",
+          "SpotifyURL": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+        }
+      ],
+      "Score": 57.545295,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 63.25465859107942,
+        "am": 51.83593179155307
+      },
+      "BestGlobalScore": 79.1,
+      "CountryCount": 66,
+      "IdentityStatus": "CANONICAL",
+      "Position": 8,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274861091,
+      "Title": "Housewife",
+      "Artist": "Tate McRae",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
+      "Album": "Housewife",
+      "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+      "ReleaseDate": "2026-10-15",
+      "ArtistLinks": [
+        {
+          "Artist": "Tate McRae",
+          "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        }
+      ],
+      "Score": 57.288407,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 54.50143696734999,
+        "am": 60.07537700028277
+      },
+      "BestGlobalScore": 73.31857892036908,
+      "CountryCount": 83,
+      "IdentityStatus": "CANONICAL",
+      "Position": 9,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 9713,
+      "Title": "Santa Tell Me",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "Album": "Santa Tell Me",
+      "Spotify_URL": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+      "ReleaseDate": "2014-11-24",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "Score": 57.051232,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 58.658554369626295,
+        "am": 55.443910463202926
+      },
+      "BestGlobalScore": 72.04213562373094,
+      "CountryCount": 52,
+      "IdentityStatus": "CANONICAL",
+      "Position": 10,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1282823,
+      "Title": "It's Beginning To Look a Lot Like Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "Album": "Christmas",
+      "Spotify_URL": "https://open.spotify.com/track/0lLdorYw7lVrJydTINhWdI",
+      "ReleaseDate": "2011-10-24",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "Score": 54.764668,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 50.03488812142128,
+        "am": 59.49444840605362
+      },
+      "BestGlobalScore": 76.68854381999832,
+      "CountryCount": 50,
+      "IdentityStatus": "CANONICAL",
+      "Position": 11,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274804551,
+      "Title": "Snowman",
+      "Artist": "Sia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "Album": "Everyday Is Christmas (Deluxe Edition)",
+      "Spotify_URL": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+      "ReleaseDate": "2018-11-01",
+      "ArtistLinks": [
+        {
+          "Artist": "Sia",
+          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+          "ArtistID": 104454
+        }
+      ],
+      "Score": 54.714478,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 57.73174934733767,
+        "am": 51.69720633939698
+      },
+      "BestGlobalScore": 69.94911064067351,
+      "CountryCount": 49,
+      "IdentityStatus": "CANONICAL",
+      "Position": 12,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 578,
+      "Title": "Let It Snow! Let It Snow! Let It Snow!",
+      "Artist": "Dean Martin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+      "Album": "A Winter Romance",
+      "Spotify_URL": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+      "ReleaseDate": "1959-01-01",
+      "ArtistLinks": [
+        {
+          "Artist": "Dean Martin",
+          "SpotifyURL": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "Score": 53.944153,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 53.410806930829594,
+        "am": 54.477498730462486
+      },
+      "BestGlobalScore": 70.93333333333332,
+      "CountryCount": 49,
+      "IdentityStatus": "CANONICAL",
+      "Position": 13,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1277459,
+      "Title": "It's the Most Wonderful Time of the Year",
+      "Artist": "Andy Williams",
+      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
+      "Album": "The Andy Williams Christmas Album",
+      "Spotify_URL": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
+      "ReleaseDate": "1963",
+      "ArtistLinks": [
+        {
+          "Artist": "Andy Williams",
+          "SpotifyURL": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "Score": 52.725375,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 52.09534169065878,
+        "am": 53.355408899201485
+      },
+      "BestGlobalScore": 69.94911064067351,
+      "CountryCount": 45,
+      "IdentityStatus": "CANONICAL",
+      "Position": 14,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871783,
+      "Title": "VOGUE",
+      "Artist": "Don Toliver, Tame Impala, FKA twigs",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+          "ArtistID": 94948
+        },
+        {
+          "Artist": "FKA twigs",
+          "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+          "ArtistID": 9693
+        }
+      ],
+      "Score": 52.398735,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 56.45515154260521,
+        "am": 48.34231764817738
+      },
+      "BestGlobalScore": 69.06045378311055,
+      "CountryCount": 37,
+      "IdentityStatus": "CANONICAL",
+      "Position": 15,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274840323,
+      "Title": "the cure",
+      "Artist": "Olivia Rodrigo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a",
+      "Album": "the cure",
+      "Spotify_URL": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96",
+      "ReleaseDate": "2026-05-22",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Rodrigo",
+          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "Score": 51.068683,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 53.07879185876029,
+        "am": 49.05857384216742
+      },
+      "BestGlobalScore": 68.24700538379251,
+      "CountryCount": 59,
+      "IdentityStatus": "CANONICAL",
+      "Position": 16,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1285218,
+      "Title": "Feliz Navidad",
+      "Artist": "José Feliciano",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
+      "Album": "My Name Is José Feliciano",
+      "Spotify_URL": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
+      "ReleaseDate": "2001",
+      "ArtistLinks": [
+        {
+          "Artist": "José Feliciano",
+          "SpotifyURL": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "Score": 50.167229,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 50.57498379833518,
+        "am": 49.759474763114504
+      },
+      "BestGlobalScore": 66.12795558988644,
+      "CountryCount": 39,
+      "IdentityStatus": "CANONICAL",
+      "Position": 17,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274848762,
+      "Title": "Nicole Kidman",
+      "Artist": "ADÉLA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+      "Album": "PRIMA",
+      "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+      "ReleaseDate": "2026-09-04",
+      "ArtistLinks": [
+        {
+          "Artist": "ADÉLA",
+          "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        }
+      ],
+      "Score": 49.615633,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 49.67743718285197,
+        "am": 49.553829193971914
+      },
+      "BestGlobalScore": 62.7287156094397,
+      "CountryCount": 81,
+      "IdentityStatus": "CANONICAL",
+      "Position": 18,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 22688,
+      "Title": "Sleigh Ride",
+      "Artist": "The Ronettes",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f0d5a8ff630fd5944c3936d",
+      "Album": "Sleigh Ride",
+      "Spotify_URL": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+      "ReleaseDate": "2020-12-04",
+      "ArtistLinks": [
+        {
+          "Artist": "The Ronettes",
+          "SpotifyURL": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
+        }
+      ],
+      "Score": 49.246039,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 48.42573833449958,
+        "am": 50.066340339540936
+      },
+      "BestGlobalScore": 66.79044967649698,
+      "CountryCount": 41,
+      "IdentityStatus": "CANONICAL",
+      "Position": 19,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274849432,
+      "Title": "Babydoll",
+      "Artist": "Jamie Miller",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
+      "Album": "Babydoll",
+      "Spotify_URL": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+      "ReleaseDate": "2026-08-07",
+      "ArtistLinks": [
+        {
+          "Artist": "Jamie Miller",
+          "SpotifyURL": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+        }
+      ],
+      "Score": 48.026713,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 52.574255512145385,
+        "am": 43.47916954507181
+      },
+      "BestGlobalScore": 67.49400392450457,
+      "CountryCount": 38,
+      "IdentityStatus": "CANONICAL",
+      "Position": 20,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274845596,
+      "Title": "stupid song",
+      "Artist": "Olivia Rodrigo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
+      "Album": "you seem pretty sad for a girl so in love",
+      "Spotify_URL": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4",
+      "ReleaseDate": "2026-06-12",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Rodrigo",
+          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "Score": 47.075487,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.119035989598025,
+        "am": 48.03193734304656
+      },
+      "BestGlobalScore": 61.740576562283,
+      "CountryCount": 57,
+      "IdentityStatus": "CANONICAL",
+      "Position": 21,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 109570,
+      "Title": "Mistletoe",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+      "Album": "Under The Mistletoe (Deluxe Edition)",
+      "Spotify_URL": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
+      "ReleaseDate": "2011-01-01",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "Score": 47.025362,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.10369133218747,
+        "am": 47.9470333926646
+      },
+      "BestGlobalScore": 63.776629354822475,
+      "CountryCount": 43,
+      "IdentityStatus": "CANONICAL",
+      "Position": 22,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871787,
+      "Title": "$100,000,000",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "Score": 46.935594,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.160816349405614,
+        "am": 47.71037264010327
+      },
+      "BestGlobalScore": 59.89800358919501,
+      "CountryCount": 75,
+      "IdentityStatus": "CANONICAL",
+      "Position": 23,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1272666,
+      "Title": "Man I Need",
+      "Artist": "Olivia Dean",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
+      "Album": "Man I Need",
+      "Spotify_URL": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+      "ReleaseDate": "2025-08-15",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Dean",
+          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        }
+      ],
+      "Score": 46.248652,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.69899979669989,
+        "am": 45.79830470805157
+      },
+      "BestGlobalScore": 60.344645405527366,
+      "CountryCount": 65,
+      "IdentityStatus": "CANONICAL",
+      "Position": 24,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1273311,
+      "Title": "Choosin' Texas",
+      "Artist": "Ella Langley",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
+      "Album": "Choosin' Texas",
+      "Spotify_URL": "https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc",
+      "ReleaseDate": "2025-10-17",
+      "ArtistLinks": [
+        {
+          "Artist": "Ella Langley",
+          "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+        }
+      ],
+      "Score": 46.178395,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 42.98438518861659,
+        "am": 49.372403817529424
+      },
+      "BestGlobalScore": 64.32809041582063,
+      "CountryCount": 51,
+      "IdentityStatus": "CANONICAL",
+      "Position": 25,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871786,
+      "Title": "CENTERSTAGE",
+      "Artist": "Don Toliver, Roy Blair",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "Roy Blair",
+          "SpotifyURL": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67",
+          "ArtistID": 107092
+        }
+      ],
+      "Score": 45.799204,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 45.02037668317966,
+        "am": 46.57803202222478
+      },
+      "BestGlobalScore": 58.184212081070996,
+      "CountryCount": 73,
+      "IdentityStatus": "CANONICAL",
+      "Position": 26,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274848093,
+      "Title": "Ain't In LA",
+      "Artist": "ADÉLA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
+      "Album": "Ain't In LA",
+      "Spotify_URL": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj",
+      "ReleaseDate": "2026-07-23",
+      "ArtistLinks": [
+        {
+          "Artist": "ADÉLA",
+          "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        }
+      ],
+      "Score": 45.260184,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 51.18496653576403,
+        "am": 39.33540210363377
+      },
+      "BestGlobalScore": 64.32809041582063,
+      "CountryCount": 62,
+      "IdentityStatus": "CANONICAL",
+      "Position": 27,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 118690,
+      "Title": "Holly Jolly Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "Album": "Christmas",
+      "Spotify_URL": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
+      "ReleaseDate": "2011-10-24",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "Score": 44.47818,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 45.591718328107454,
+        "am": 43.36464143153301
+      },
+      "BestGlobalScore": 59.45928946018455,
+      "CountryCount": 32,
+      "IdentityStatus": "CANONICAL",
+      "Position": 28,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1466,
+      "Title": "Beauty and a Beat",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1d02a6cec967f8b6b78f76e",
+      "Album": "Believe",
+      "Spotify_URL": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
+      "ReleaseDate": "2012-01-01",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+          "ArtistID": 27920
+        },
+        {
+          "Artist": "Nicki Minaj",
+          "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh",
+          "ArtistID": 25484
+        }
+      ],
+      "Score": 42.756575,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.74095083788939,
+        "am": 38.77219979166135
+      },
+      "BestGlobalScore": 59.45928946018455,
+      "CountryCount": 36,
+      "IdentityStatus": "CANONICAL",
+      "Position": 29,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274848079,
+      "Title": "Great Expectation",
+      "Artist": "SIENNA SPIRO",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+      "Album": "Visitor",
+      "Spotify_URL": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+      "ReleaseDate": "2026-07-02",
+      "ArtistLinks": [
+        {
+          "Artist": "SIENNA SPIRO",
+          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "Score": 40.708776,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 42.51831264536604,
+        "am": 38.89924016053239
+      },
+      "BestGlobalScore": 55.00512615220349,
+      "CountryCount": 36,
+      "IdentityStatus": "CANONICAL",
+      "Position": 30,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274839364,
+      "Title": "hate that i made you love me",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b622d42c30697e1e1414343c",
+      "Album": "hate that i made you love me",
+      "Spotify_URL": "https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi",
+      "ReleaseDate": "2026-05-29",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "Score": 40.096461,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 37.17900926256485,
+        "am": 43.01391361089131
+      },
+      "BestGlobalScore": 54.24695047554424,
+      "CountryCount": 60,
+      "IdentityStatus": "CANONICAL",
+      "Position": 31,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1677,
+      "Title": "Merry Christmas Everyone",
+      "Artist": "Shakin' Stevens",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a6c7b337d0788ffeb82ff83",
+      "Album": "Christmas Hits",
+      "Spotify_URL": "https://open.spotify.com/track/1jc5ttAAqSlzN6XnInuUXm",
+      "ReleaseDate": "2019-12-13",
+      "ArtistLinks": [
+        {
+          "Artist": "Shakin' Stevens",
+          "SpotifyURL": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
+        }
+      ],
+      "Score": 39.603928,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 36.296655614529364,
+        "am": 42.911200187454334
+      },
+      "BestGlobalScore": 59.027813527082074,
+      "CountryCount": 22,
+      "IdentityStatus": "CANONICAL",
+      "Position": 32,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871788,
+      "Title": "MSG",
+      "Artist": "Don Toliver, SZA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "SZA",
+          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP",
+          "ArtistID": 41
+        }
+      ],
+      "Score": 38.004539,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 38.298585163775286,
+        "am": 37.71049379893857
+      },
+      "BestGlobalScore": 53.872133998483676,
+      "CountryCount": 18,
+      "IdentityStatus": "CANONICAL",
+      "Position": 33,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 276,
+      "Title": "Mr. Brightside",
+      "Artist": "The Killers",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
+      "Album": "Hot Fuss",
+      "Spotify_URL": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
+      "ReleaseDate": "2004",
+      "ArtistLinks": [
+        {
+          "Artist": "The Killers",
+          "SpotifyURL": "https://open.spotify.com/artist/0C0XlULifJtAgn6ZNCW2eu"
+        }
+      ],
+      "Score": 37.958101,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 41.10682972427024,
+        "am": 34.8093713133416
+      },
+      "BestGlobalScore": 53.130226891555274,
+      "CountryCount": 28,
+      "IdentityStatus": "CANONICAL",
+      "Position": 34,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1261361,
+      "Title": "The Fate of Ophelia",
+      "Artist": "Taylor Swift",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7812467811a7da6e6a44902",
+      "Album": "The Life of a Showgirl",
+      "Spotify_URL": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W",
+      "ReleaseDate": "2025-10-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Taylor Swift",
+          "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+        }
+      ],
+      "Score": 37.838792,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 32.40337515881992,
+        "am": 43.27420909783285
+      },
+      "BestGlobalScore": 55.00512615220349,
+      "CountryCount": 63,
+      "IdentityStatus": "CANONICAL",
+      "Position": 35,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1272627,
+      "Title": "Ordinary",
+      "Artist": "Alex Warren",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273457cfd5a54720ab3b0820064",
+      "Album": "Ordinary",
+      "Spotify_URL": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe",
+      "ReleaseDate": "2025-02-07",
+      "ArtistLinks": [
+        {
+          "Artist": "Alex Warren",
+          "SpotifyURL": "https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB"
+        }
+      ],
+      "Score": 37.687804,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 34.52051003681872,
+        "am": 40.85509876453055
+      },
+      "BestGlobalScore": 53.49994281330418,
+      "CountryCount": 50,
+      "IdentityStatus": "CANONICAL",
+      "Position": 36,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274861384,
+      "Title": "Suzuki (from GTAVI: The Album)",
+      "Artist": "Fuerza Regida, Grand Theft Auto VI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27380028ec6e7fb8f21fb3ba153",
+      "Album": "Suzuki (from GTAVI: The Album)",
+      "Spotify_URL": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
+      "ReleaseDate": "2026-10-08",
+      "ArtistLinks": [
+        {
+          "Artist": "Fuerza Regida",
+          "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        },
+        {
+          "Artist": "Grand Theft Auto VI",
+          "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "Score": 37.276498,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 48.714026114894956,
+        "am": 25.83897069148084
+      },
+      "BestGlobalScore": 61.740576562283,
+      "CountryCount": 19,
+      "IdentityStatus": "CANONICAL",
+      "Position": 37,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1272684,
+      "Title": "So Easy (To Fall In Love)",
+      "Artist": "Olivia Dean",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
+      "Album": "The Art of Loving",
+      "Spotify_URL": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+      "ReleaseDate": "2025-09-26",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Dean",
+          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        }
+      ],
+      "Score": 36.661781,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 33.0508561402786,
+        "am": 40.2727064386537
+      },
+      "BestGlobalScore": 52.034599659915784,
+      "CountryCount": 58,
+      "IdentityStatus": "CANONICAL",
+      "Position": 38,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871789,
+      "Title": "NEW LIFE",
+      "Artist": "Don Toliver, Ye",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
+      "ReleaseDate": "2026-12-04",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "Ye",
+          "SpotifyURL": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq",
+          "ArtistID": 150
+        }
+      ],
+      "Score": 36.555275,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 32.956375705510276,
+        "am": 40.154174366759534
+      },
+      "BestGlobalScore": 57.363106238227914,
+      "CountryCount": 18,
+      "IdentityStatus": "CANONICAL",
+      "Position": 39,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 16830,
+      "Title": "Happy Xmas (War Is Over)",
+      "Artist": "John Lennon, The Plastic Ono Band, Yoko Ono & The Harlem Community Choir",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366142e29f8b982a466879b0d",
+      "Album": "Julmusik - 40 nya och gamla klassiker",
+      "Spotify_URL": "https://open.spotify.com/track/60kuE5rtv2GFi8J57YltVP",
+      "ReleaseDate": "2014-11-21",
+      "ArtistLinks": [
+        {
+          "Artist": "John Lennon",
+          "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H"
+        },
+        {
+          "Artist": "Yoko Ono",
+          "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
+        }
+      ],
+      "Score": 34.140032,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 41.45739155806199,
+        "am": 26.822672468800146
+      },
+      "BestGlobalScore": 52.76284793999943,
+      "CountryCount": 23,
+      "IdentityStatus": "CANONICAL",
+      "Position": 40,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871791,
+      "Title": "DONCHELLA",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "Score": 33.710414,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 31.72235730856592,
+        "am": 35.6984703593586
+      },
+      "BestGlobalScore": 46.1,
+      "CountryCount": 49,
+      "IdentityStatus": "CANONICAL",
+      "Position": 41,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1249892,
+      "Title": "Raindance",
+      "Artist": "Dave, Tems",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738a0de6eeb68a879d8bd98f57",
+      "Album": "Été 2026 : Afrobeats",
+      "Spotify_URL": "https://open.spotify.com/track/1xTGRa8PxYGH0kmQUIV4C0",
+      "ReleaseDate": "2026-04-17",
+      "ArtistLinks": [
+        {
+          "Artist": "Tems",
+          "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+        },
+        {
+          "Artist": "Dave",
+          "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+        }
+      ],
+      "Score": 33.624361,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 32.24016663790176,
+        "am": 35.00855443434516
+      },
+      "BestGlobalScore": 40.77213595499958,
+      "CountryCount": 93,
+      "IdentityStatus": "CANONICAL",
+      "Position": 42,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 914,
+      "Title": "Billie Jean",
+      "Artist": "Michael Jackson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+      "Album": "Thriller",
+      "Spotify_URL": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
+      "ReleaseDate": "1982-11-30",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Jackson",
+          "SpotifyURL": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+        }
+      ],
+      "Score": 33.102713,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 34.61195153246087,
+        "am": 31.593474479821353
+      },
+      "BestGlobalScore": 46.43952630678969,
+      "CountryCount": 50,
+      "IdentityStatus": "CANONICAL",
+      "Position": 43,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871792,
+      "Title": "Are You In Love?",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "Score": 32.820206,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 31.928724595996385,
+        "am": 33.71168689035774
+      },
+      "BestGlobalScore": 43.41404520791031,
+      "CountryCount": 47,
+      "IdentityStatus": "CANONICAL",
+      "Position": 44,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274808634,
+      "Title": "SWIM",
+      "Artist": "BTS",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
+      "Album": "ARIRANG",
+      "Spotify_URL": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
+      "ReleaseDate": "2026-03-20",
+      "ArtistLinks": [
+        {
+          "Artist": "BTS",
+          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+        }
+      ],
+      "Score": 32.347883,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.30345968590856,
+        "am": 18.392306454443823
+      },
+      "BestGlobalScore": 56.166666666666664,
+      "CountryCount": 46,
+      "IdentityStatus": "CANONICAL",
+      "Position": 45,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274801100,
+      "Title": "Coming Up Roses",
+      "Artist": "Harry Styles",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+      "Album": "Kiss All The Time. Disco, Occasionally.",
+      "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+      "ReleaseDate": "2026-03-06",
+      "ArtistLinks": [
+        {
+          "Artist": "Harry Styles",
+          "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+        }
+      ],
+      "Score": 32.043179,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 37.019068432288,
+        "am": 27.06728940543199
+      },
+      "BestGlobalScore": 49.543310539518174,
+      "CountryCount": 32,
+      "IdentityStatus": "CANONICAL",
+      "Position": 46,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274861111,
+      "Title": "Shotta's.",
+      "Artist": "Season 25",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739be17a761f47f76f5d21f8ae",
+      "Album": "Shotta's.",
+      "Spotify_URL": "https://open.spotify.com/track/0M4R6G6junOgTJDccOEGHo",
+      "ReleaseDate": "2026-09-25",
+      "ArtistLinks": [
+        {
+          "Artist": "Season 25",
+          "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
+        }
+      ],
+      "Score": 31.698261,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 31.317761017513597,
+        "am": 32.07876019459878
+      },
+      "BestGlobalScore": 39.79057039958761,
+      "CountryCount": 56,
+      "IdentityStatus": "CANONICAL",
+      "Position": 47,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 118758,
+      "Title": "Santa, Can't You Hear Me",
+      "Artist": "Kelly Clarkson & Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357f2f787970d13c57dfc7f4b",
+      "Album": "When Christmas Comes Around...",
+      "Spotify_URL": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
+      "ReleaseDate": "2021-10-15",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        },
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "Score": 31.525428,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 26.437025110286164,
+        "am": 36.613830121656065
+      },
+      "BestGlobalScore": 50.60112033611204,
+      "CountryCount": 24,
+      "IdentityStatus": "CANONICAL",
+      "Position": 48,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274838900,
+      "Title": "Movin' To The Sun",
+      "Artist": "HUGEL, Imael Angel & Ultra Naté",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273193241cda50c27e1ce5ba626",
+      "Album": "Movin' To The Sun",
+      "Spotify_URL": "https://open.spotify.com/track/25DgjoTlKK8KjstM4cZ8L2",
+      "ReleaseDate": "2026-05-22",
+      "ArtistLinks": [
+        {
+          "Artist": "HUGEL",
+          "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+          "ArtistID": 3874
+        },
+        {
+          "Artist": "Ultra Naté",
+          "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+          "ArtistID": 4722
+        }
+      ],
+      "Score": 30.953625,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 13.84201168255042,
+        "am": 48.06523885011895
+      },
+      "BestGlobalScore": 62.22802865422441,
+      "CountryCount": 49,
+      "IdentityStatus": "CANONICAL",
+      "Position": 49,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871796,
+      "Title": "Crème Brûlée",
+      "Artist": "Don Toliver, YoungBoy Never Broke Again",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "YoungBoy Never Broke Again",
+          "SpotifyURL": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b",
+          "ArtistID": 1529
+        }
+      ],
+      "Score": 30.747702,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 29.934659572460358,
+        "am": 31.560744441976542
+      },
+      "BestGlobalScore": 45.086777774252205,
+      "CountryCount": 16,
+      "IdentityStatus": "CANONICAL",
+      "Position": 50,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274814936,
+      "Title": "Merry Christmas",
+      "Artist": "Ed Sheeran & Elton John",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
+      "Album": "Merry Christmas",
+      "Spotify_URL": "https://open.spotify.com/track/3bH2Eu9A9ymI4UnGHRmoXg",
+      "ReleaseDate": "2021-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+          "ArtistID": 92
+        },
+        {
+          "Artist": "Elton John",
+          "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+          "ArtistID": 298
+        }
+      ],
+      "Score": 30.408233,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 14.382073912200362,
+        "am": 46.43439270071392
+      },
+      "BestGlobalScore": 62.7287156094397,
+      "CountryCount": 30,
+      "IdentityStatus": "CANONICAL",
+      "Position": 51,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274861104,
+      "Title": "Vuelve",
+      "Artist": "Anuel AA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9bee9857e7d25a7fc6daff6",
+      "Album": "Vuelve",
+      "Spotify_URL": "https://open.spotify.com/track/4rKEWNZrYYo66knSxFxE2J",
+      "ReleaseDate": "2026-10-09",
+      "ArtistLinks": [
+        {
+          "Artist": "Anuel AA",
+          "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+        }
+      ],
+      "Score": 30.372298,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 34.237614576813684,
+        "am": 26.506980491279133
+      },
+      "BestGlobalScore": 40.44444444444444,
+      "CountryCount": 18,
+      "IdentityStatus": "CANONICAL",
+      "Position": 52,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871793,
+      "Title": "War Hero",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "Score": 29.503542,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 27.7238593995413,
+        "am": 31.28322456631848
+      },
+      "BestGlobalScore": 40.77213595499958,
+      "CountryCount": 42,
+      "IdentityStatus": "CANONICAL",
+      "Position": 53,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274835960,
+      "Title": "Janice STFU",
+      "Artist": "Drake",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c00b5d46b1450f427207e44",
+      "Album": "ICEMAN",
+      "Spotify_URL": "https://open.spotify.com/track/65okMHrX31lksWRLOykgoe",
+      "ReleaseDate": "2026-05-15",
+      "ArtistLinks": [
+        {
+          "Artist": "Drake",
+          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        }
+      ],
+      "Score": 29.459339,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 15.540695628442828,
+        "am": 43.377983269178145
+      },
+      "BestGlobalScore": 52.39767824619589,
+      "CountryCount": 84,
+      "IdentityStatus": "CANONICAL",
+      "Position": 54,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1272853,
+      "Title": "Rein Me In",
+      "Artist": "Sam Fender & Olivia Dean",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae318205b51b71541a2df121",
+      "Album": "Rein Me In (with Olivia Dean)",
+      "Spotify_URL": "https://open.spotify.com/track/7MZHqgTVTnN6xZGYAcEEAf",
+      "ReleaseDate": "2025-06-20",
+      "ArtistLinks": [
+        {
+          "Artist": "Sam Fender",
+          "SpotifyURL": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc",
+          "ArtistID": 2037
+        },
+        {
+          "Artist": "Olivia Dean",
+          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+          "ArtistID": 9883
+        }
+      ],
+      "Score": 29.398093,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 25.360988441695937,
+        "am": 33.4351969780246
+      },
+      "BestGlobalScore": 46.43952630678969,
+      "CountryCount": 16,
+      "IdentityStatus": "CANONICAL",
+      "Position": 55,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871795,
+      "Title": "2 MUCH $",
+      "Artist": "Don Toliver, THE-DREAM",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/08WF1W7QWbLTJlECDXhRX4",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "THE-DREAM",
+          "SpotifyURL": "https://open.spotify.com/artist/1W3FSF1BLpY3hlVIgvenLz",
+          "ArtistID": 96482
+        }
+      ],
+      "Score": 29.348551,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 28.77216723601995,
+        "am": 29.924933884826935
+      },
+      "BestGlobalScore": 42.74990554975277,
+      "CountryCount": 14,
+      "IdentityStatus": "CANONICAL",
+      "Position": 56,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274820501,
+      "Title": "drop dead",
+      "Artist": "Olivia Rodrigo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c25b53f0a34aa1bb4f77cb3e",
+      "Album": "drop dead",
+      "Spotify_URL": "https://open.spotify.com/track/6gkbtMtioHgtyGjrMel6ei",
+      "ReleaseDate": "2026-04-17",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Rodrigo",
+          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "Score": 29.171583,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 30.40134836241846,
+        "am": 27.94181755689295
+      },
+      "BestGlobalScore": 41.10035160370409,
+      "CountryCount": 28,
+      "IdentityStatus": "CANONICAL",
+      "Position": 57,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1188,
+      "Title": "Step into Christmas",
+      "Artist": "Elton John",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d005d6881d80313c1127580",
+      "Album": "Goodbye Yellow Brick Road (40th Anniversary Celebration / Super Deluxe)",
+      "Spotify_URL": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
+      "ReleaseDate": "1973-10-05",
+      "ArtistLinks": [
+        {
+          "Artist": "Elton John",
+          "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
+        }
+      ],
+      "Score": 28.544501,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 12.100903576652899,
+        "am": 44.98809829467926
+      },
+      "BestGlobalScore": 60.8,
+      "CountryCount": 27,
+      "IdentityStatus": "CANONICAL",
+      "Position": 58,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 473,
+      "Title": "Iris",
+      "Artist": "The Goo Goo Dolls",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
+      "Album": "Dizzy up the Girl",
+      "Spotify_URL": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
+      "ReleaseDate": "1998",
+      "ArtistLinks": [
+        {
+          "Artist": "The Goo Goo Dolls",
+          "SpotifyURL": "https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA"
+        }
+      ],
+      "Score": 28.025962,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 41.091835033518834,
+        "am": 14.960088832034792
+      },
+      "BestGlobalScore": 54.24695047554424,
+      "CountryCount": 33,
+      "IdentityStatus": "CANONICAL",
+      "Position": 59,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871794,
+      "Title": "Party With The Boys",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+      "Album": "Party With The Boys",
+      "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
+      "ReleaseDate": "2026-11-13",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "Score": 28.015954,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 31.81053575343659,
+        "am": 24.22137291230135
+      },
+      "BestGlobalScore": 41.75842305838551,
+      "CountryCount": 43,
+      "IdentityStatus": "CANONICAL",
+      "Position": 60,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871784,
+      "Title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "Artist": "CODE KUNST, Jung Kook",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a617f4bfa273f14588697d5",
+      "Album": "Prankstar",
+      "Spotify_URL": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "CODE KUNST",
+          "SpotifyURL": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ",
+          "ArtistID": 20388
+        },
+        {
+          "Artist": "Jung Kook",
+          "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+          "ArtistID": 4
+        }
+      ],
+      "Score": 26.933223,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 53.86644594723173,
+        "am": 0.0
+      },
+      "BestGlobalScore": 64.90142500145332,
+      "CountryCount": 42,
+      "IdentityStatus": "CANONICAL",
+      "Position": 61,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1227620,
+      "Title": "back to friends",
+      "Artist": "sombr",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fd4049ad3b037358cf809ef",
+      "Album": "back to friends",
+      "Spotify_URL": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6",
+      "ReleaseDate": "2024-12-27",
+      "ArtistLinks": [
+        {
+          "Artist": "sombr",
+          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "Score": 26.389904,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 50.81621812835426,
+        "am": 1.9635901313080235
+      },
+      "BestGlobalScore": 63.776629354822475,
+      "CountryCount": 61,
+      "IdentityStatus": "CANONICAL",
+      "Position": 62,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274864595,
+      "Title": "Olimpo",
+      "Artist": "Neton Vega & Fuerza Regida",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e1ad864f2e476cdd9ebc42b",
+      "Album": "Olimpo",
+      "Spotify_URL": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
+      "ReleaseDate": "2026-10-23",
+      "ArtistLinks": [
+        {
+          "Artist": "Neton Vega",
+          "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
+        },
+        {
+          "Artist": "Fuerza Regida",
+          "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "Score": 24.534889,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 40.291549928503684,
+        "am": 8.778227543707262
+      },
+      "BestGlobalScore": 53.49994281330418,
+      "CountryCount": 10,
+      "IdentityStatus": "CANONICAL",
+      "Position": 63,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274836725,
+      "Title": "Dai Dai",
+      "Artist": "Shakira & Burna Boy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
+      "Album": "Dai Dai",
+      "Spotify_URL": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
+      "ReleaseDate": "2026-05-14",
+      "ArtistLinks": [
+        {
+          "Artist": "Shakira",
+          "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+        },
+        {
+          "Artist": "Burna Boy",
+          "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "Score": 24.081518,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 24.02203427811317,
+        "am": 24.141002142963067
+      },
+      "BestGlobalScore": 31.431305140884604,
+      "CountryCount": 36,
+      "IdentityStatus": "CANONICAL",
+      "Position": 64,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871798,
+      "Title": "Headache",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "Score": 24.010055,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 22.407059598544954,
+        "am": 25.613049666252653
+      },
+      "BestGlobalScore": 33.6605901719067,
+      "CountryCount": 35,
+      "IdentityStatus": "CANONICAL",
+      "Position": 65,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1287748,
+      "Title": "Earrings",
+      "Artist": "Malcolm Todd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c1f34ecc1929fb59908aad1",
+      "Album": "Sweet Boy",
+      "Spotify_URL": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+      "ReleaseDate": "2024-04-05",
+      "ArtistLinks": [
+        {
+          "Artist": "Malcolm Todd",
+          "SpotifyURL": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz"
+        }
+      ],
+      "Score": 23.36219,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 46.222042729414426,
+        "am": 0.502337013135309
+      },
+      "BestGlobalScore": 59.89800358919501,
+      "CountryCount": 30,
+      "IdentityStatus": "CANONICAL",
+      "Position": 66,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 804551,
+      "Title": "Like It's Christmas",
+      "Artist": "Jonas Brothers",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e393950ed26cf61970d1e798",
+      "Album": "Like It's Christmas",
+      "Spotify_URL": "https://open.spotify.com/track/1OjmlSFuzYflWjSMTCyTJv",
+      "ReleaseDate": "2019-11-08",
+      "ArtistLinks": [
+        {
+          "Artist": "Jonas Brothers",
+          "SpotifyURL": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
+        }
+      ],
+      "Score": 23.04043,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 1.1294221608181894,
+        "am": 44.951438769618505
+      },
+      "BestGlobalScore": 60.344645405527366,
+      "CountryCount": 30,
+      "IdentityStatus": "CANONICAL",
+      "Position": 67,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274845604,
+      "Title": "My Body Isn't Ready",
+      "Artist": "sombr",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355615e9242bd96706c68a743",
+      "Album": "My Body Isn't Ready",
+      "Spotify_URL": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
+      "ReleaseDate": "2026-06-25",
+      "ArtistLinks": [
+        {
+          "Artist": "sombr",
+          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "Score": 23.01826,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 22.495973358888143,
+        "am": 23.54054583294414
+      },
+      "BestGlobalScore": 31.749001794597504,
+      "CountryCount": 26,
+      "IdentityStatus": "CANONICAL",
+      "Position": 68,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 108650,
+      "Title": "The One That Got Away",
+      "Artist": "Katy Perry",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273937af329667311f4b2831616",
+      "Album": "Teenage Dream: The Complete Confection",
+      "Spotify_URL": "https://open.spotify.com/track/3oL3XRtkP1WVbMxf7dtTdu",
+      "ReleaseDate": "2012-03-12",
+      "ArtistLinks": [
+        {
+          "Artist": "Katy Perry",
+          "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        }
+      ],
+      "Score": 22.531611,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 44.068544895062104,
+        "am": 0.9946775856929669
+      },
+      "BestGlobalScore": 57.77106781186547,
+      "CountryCount": 39,
+      "IdentityStatus": "CANONICAL",
+      "Position": 69,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 64,
+      "Title": "Sweater Weather",
+      "Artist": "The Neighbourhood",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738265a736a1eb838ad5a0b921",
+      "Album": "I Love You.",
+      "Spotify_URL": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+      "ReleaseDate": "2013-04-22",
+      "ArtistLinks": [
+        {
+          "Artist": "The Neighbourhood",
+          "SpotifyURL": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh"
+        }
+      ],
+      "Score": 22.165195,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 41.98442180876211,
+        "am": 2.345967877302361
+      },
+      "BestGlobalScore": 53.872133998483676,
+      "CountryCount": 51,
+      "IdentityStatus": "CANONICAL",
+      "Position": 70,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 34073,
+      "Title": "Christmas (Baby Please Come Home)",
+      "Artist": "Darlene Love",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
+      "Album": "Christmas (Baby, Please Come Home)",
+      "Spotify_URL": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
+      "ReleaseDate": "2020-12-04",
+      "ArtistLinks": [
+        {
+          "Artist": "Darlene Love",
+          "SpotifyURL": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "Score": 22.130881,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 42.36501010914672,
+        "am": 1.8967525559380947
+      },
+      "BestGlobalScore": 54.62455532033675,
+      "CountryCount": 30,
+      "IdentityStatus": "CANONICAL",
+      "Position": 71,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1228578,
+      "Title": "Die With A Smile",
+      "Artist": "Lady Gaga & Bruno Mars",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
+      "Album": "Die With A Smile",
+      "Spotify_URL": "https://open.spotify.com/track/2plbrEY59IikOBgBGLjaoe",
+      "ReleaseDate": "2024-08-16",
+      "ArtistLinks": [
+        {
+          "Artist": "Lady Gaga",
+          "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+          "ArtistID": 3168
+        },
+        {
+          "Artist": "Bruno Mars",
+          "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+          "ArtistID": 113
+        }
+      ],
+      "Score": 22.108625,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 41.65092495476571,
+        "am": 2.566325336530739
+      },
+      "BestGlobalScore": 55.77595949221429,
+      "CountryCount": 51,
+      "IdentityStatus": "CANONICAL",
+      "Position": 72,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1672,
+      "Title": "Let It Snow Let It Snow Let It Snow",
+      "Artist": "Frank Sinatra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b173071a3fbc4a39e5d4fcc5",
+      "Album": "Classic Songs",
+      "Spotify_URL": "https://open.spotify.com/track/3ra4PQCtSVULClEqj2XXf7",
+      "ReleaseDate": "2021-08-02",
+      "ArtistLinks": [
+        {
+          "Artist": "Frank Sinatra",
+          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        },
+        {
+          "Artist": "B. Swanson Quartet",
+          "SpotifyURL": "https://open.spotify.com/artist/0JXiS2FrAg3wQYJHcmZdrc"
+        }
+      ],
+      "Score": 22.107026,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 14.98315512152838,
+        "am": 29.230896140869856
+      },
+      "BestGlobalScore": 41.75842305838551,
+      "CountryCount": 11,
+      "IdentityStatus": "CANONICAL",
+      "Position": 73,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 12606,
+      "Title": "End of Beginning",
+      "Artist": "Djo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
+      "Album": "DECIDE",
+      "Spotify_URL": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
+      "ReleaseDate": "2022-09-16",
+      "ArtistLinks": [
+        {
+          "Artist": "Djo",
+          "SpotifyURL": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
+        }
+      ],
+      "Score": 22.097822,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 43.70745230237618,
+        "am": 0.48819141676397576
+      },
+      "BestGlobalScore": 56.561234037828136,
+      "CountryCount": 38,
+      "IdentityStatus": "CANONICAL",
+      "Position": 74,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1272713,
+      "Title": "BAILE INoLVIDABLE",
+      "Artist": "Bad Bunny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+      "Album": "DeBÍ TiRAR MáS FOToS",
+      "Spotify_URL": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2",
+      "ReleaseDate": "2025-01-05",
+      "ArtistLinks": [
+        {
+          "Artist": "Bad Bunny",
+          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "Score": 22.055057,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 36.39059765293277,
+        "am": 7.7195153869551945
+      },
+      "BestGlobalScore": 44.75071250072666,
+      "CountryCount": 25,
+      "IdentityStatus": "CANONICAL",
+      "Position": 75,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1257681,
+      "Title": "DtMF",
+      "Artist": "Bad Bunny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+      "Album": "DeBÍ TiRAR MáS FOToS",
+      "Spotify_URL": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya",
+      "ReleaseDate": "2025-01-05",
+      "ArtistLinks": [
+        {
+          "Artist": "Bad Bunny",
+          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "Score": 21.944429,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 41.907691529282694,
+        "am": 1.9811673834708232
+      },
+      "BestGlobalScore": 52.034599659915784,
+      "CountryCount": 40,
+      "IdentityStatus": "CANONICAL",
+      "Position": 76,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1272623,
+      "Title": "Love Me Not",
+      "Artist": "Ravyn Lenae",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bd4f5de6e2f93c01590176f",
+      "Album": "Great Music - Good Songs",
+      "Spotify_URL": "https://open.spotify.com/track/0QvtZQoFzIWkqzaDCkhURH",
+      "ReleaseDate": "2024-05-25",
+      "ArtistLinks": [
+        {
+          "Artist": "Ravyn Lenae",
+          "SpotifyURL": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
+        }
+      ],
+      "Score": 21.78411,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 43.23649780076652,
+        "am": 0.3317229077273403
+      },
+      "BestGlobalScore": 55.38885684523051,
+      "CountryCount": 37,
+      "IdentityStatus": "CANONICAL",
+      "Position": 77,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1593,
+      "Title": "Lush Life",
+      "Artist": "Zara Larsson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736eaa0691ac9d790b41d21a91",
+      "Album": "Lush Life",
+      "Spotify_URL": "https://open.spotify.com/track/0r4SsYcwvd8URat6AS2m6f",
+      "ReleaseDate": "2015-06-09",
+      "ArtistLinks": [
+        {
+          "Artist": "Zara Larsson",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
+        }
+      ],
+      "Score": 21.501356,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 19.010043047293955,
+        "am": 23.99266978321888
+      },
+      "BestGlobalScore": 32.06694595618265,
+      "CountryCount": 31,
+      "IdentityStatus": "CANONICAL",
+      "Position": 78,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 802525,
+      "Title": "Self Aware",
+      "Artist": "Temper City",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d6c26d2ae723f7ab553d64cc",
+      "Album": "Self Aware",
+      "Spotify_URL": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
+      "ReleaseDate": "2026-02-15",
+      "ArtistLinks": [
+        {
+          "Artist": "Temper City",
+          "SpotifyURL": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz"
+        }
+      ],
+      "Score": 21.374495,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 40.8417969047911,
+        "am": 1.907192172437898
+      },
+      "BestGlobalScore": 51.31428571428571,
+      "CountryCount": 47,
+      "IdentityStatus": "CANONICAL",
+      "Position": 79,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1239705,
+      "Title": "Sign of the Times",
+      "Artist": "Harry Styles",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
+      "Album": "Harry Styles",
+      "Spotify_URL": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
+      "ReleaseDate": "2017-05-12",
+      "ArtistLinks": [
+        {
+          "Artist": "Harry Styles",
+          "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+        }
+      ],
+      "Score": 21.358922,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 32.79053465023983,
+        "am": 9.927310181177708
+      },
+      "BestGlobalScore": 45.086777774252205,
+      "CountryCount": 28,
+      "IdentityStatus": "CANONICAL",
+      "Position": 80,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274848418,
+      "Title": "Love Options",
+      "Artist": "BESTie",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ffffd73723e720ebc9117046",
+      "Album": "Love Options",
+      "Spotify_URL": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
+      "ReleaseDate": "2013-10-17",
+      "ArtistLinks": [
+        {
+          "Artist": "BESTie",
+          "SpotifyURL": "https://open.spotify.com/artist/1HiZjIv6iLp9cs5vX0AJKo"
+        }
+      ],
+      "Score": 21.0592,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 2.022251630201865,
+        "am": 40.096148035720745
+      },
+      "BestGlobalScore": 54.62455532033675,
+      "CountryCount": 18,
+      "IdentityStatus": "CANONICAL",
+      "Position": 81,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871805,
+      "Title": "Sexo Nama",
+      "Artist": "Anuel AA, De La Rose",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
+      "Album": "Real Hasta La Muerte II",
+      "Spotify_URL": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
+      "ReleaseDate": "2026-11-26",
+      "ArtistLinks": [
+        {
+          "Artist": "Anuel AA",
+          "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
+          "ArtistID": 92734
+        },
+        {
+          "Artist": "De La Rose",
+          "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo",
+          "ArtistID": 9267
+        }
+      ],
+      "Score": 20.793744,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 41.587488363487445,
+        "am": 0.0
+      },
+      "BestGlobalScore": 50.95685424949238,
+      "CountryCount": 18,
+      "IdentityStatus": "CANONICAL",
+      "Position": 82,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1284108,
+      "Title": "Golden",
+      "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
+      "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+      "Spotify_URL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
+      "ReleaseDate": "2025-06-20",
+      "ArtistLinks": [
+        {
+          "Artist": "HUNTR/X",
+          "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+        },
+        {
+          "Artist": "EJAE",
+          "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+        },
+        {
+          "Artist": "AUDREY NUNA",
+          "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
+        },
+        {
+          "Artist": "REI AMI",
+          "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
+        },
+        {
+          "Artist": "KPop Demon Hunters Cast",
+          "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
+        }
+      ],
+      "Score": 20.725919,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 8.323096635612208,
+        "am": 33.128740530418334
+      },
+      "BestGlobalScore": 44.08091443733757,
+      "CountryCount": 37,
+      "IdentityStatus": "CANONICAL",
+      "Position": 83,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871800,
+      "Title": "SURREAL",
+      "Artist": "Don Toliver, SAILORR",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/4QvydooBXVVOYUpECgUOD4",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "SAILORR",
+          "SpotifyURL": "https://open.spotify.com/artist/6ucHomyCWjxmvbyqAAbSci",
+          "ArtistID": 23595
+        }
+      ],
+      "Score": 20.62484,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 19.692037172314723,
+        "am": 21.557642388107
+      },
+      "BestGlobalScore": 30.79663198301,
+      "CountryCount": 10,
+      "IdentityStatus": "CANONICAL",
+      "Position": 84,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 6215,
+      "Title": "Driving Home for Christmas",
+      "Artist": "Chris Rea",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d07faee12aa7e1f801a74264",
+      "Album": "The Works",
+      "Spotify_URL": "https://open.spotify.com/track/3Z3QhZAZpqwZa1phsbQ3JZ",
+      "ReleaseDate": "2007-11-10",
+      "ArtistLinks": [
+        {
+          "Artist": "Chris Rea",
+          "SpotifyURL": "https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2"
+        }
+      ],
+      "Score": 20.368083,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 0.0,
+        "am": 40.73616562532352
+      },
+      "BestGlobalScore": 55.77595949221429,
+      "CountryCount": 17,
+      "IdentityStatus": "CANONICAL",
+      "Position": 85,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 130666,
+      "Title": "The Christmas Song (Merry Christmas To You)",
+      "Artist": "Nat King Cole",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273270024bedd3d700bf371665f",
+      "Album": "Holidays & Hits",
+      "Spotify_URL": "https://open.spotify.com/track/4cqLCCMzG6GQ9Bch2PBzFp",
+      "ReleaseDate": "2009-01-01",
+      "ArtistLinks": [
+        {
+          "Artist": "Nat King Cole",
+          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "Score": 20.206673,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 40.41334670093188,
+        "am": 0.0
+      },
+      "BestGlobalScore": 52.39767824619589,
+      "CountryCount": 21,
+      "IdentityStatus": "CANONICAL",
+      "Position": 86,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 123842,
+      "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+      "Artist": "P!nk, Nate Ruess",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
+      "Album": "The Truth About Love",
+      "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
+      "ReleaseDate": "2012-09-18",
+      "ArtistLinks": [
+        {
+          "Artist": "P!nk",
+          "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+        },
+        {
+          "Artist": "Nate Ruess",
+          "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+        }
+      ],
+      "Score": 20.054672,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 39.16092310243568,
+        "am": 0.9484216008764881
+      },
+      "BestGlobalScore": 50.24700196225229,
+      "CountryCount": 37,
+      "IdentityStatus": "CANONICAL",
+      "Position": 87,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 435,
+      "Title": "Babydoll",
+      "Artist": "Dominic Fike",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b1b6f41c1645af9757d5616",
+      "Album": "Don't Forget About Me, Demos",
+      "Spotify_URL": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
+      "ReleaseDate": "2018-10-16",
+      "ArtistLinks": [
+        {
+          "Artist": "Dominic Fike",
+          "SpotifyURL": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
+        }
+      ],
+      "Score": 19.998592,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 39.99040320597767,
+        "am": 0.0067806410921710724
+      },
+      "BestGlobalScore": 51.67350269189625,
+      "CountryCount": 28,
+      "IdentityStatus": "CANONICAL",
+      "Position": 88,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 3647,
+      "Title": "The Christmas Song",
+      "Artist": "Nat \"King\" Cole",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
+      "Album": "The Christmas Song (Expanded Edition)",
+      "Spotify_URL": "https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON",
+      "ReleaseDate": "2018-09-21",
+      "ArtistLinks": [
+        {
+          "Artist": "Nat \"King\" Cole",
+          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "Score": 19.93598,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 0.0,
+        "am": 39.87196038399024
+      },
+      "BestGlobalScore": 56.95994340570035,
+      "CountryCount": 0,
+      "IdentityStatus": "CANONICAL",
+      "Position": 89,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "Title": "Christmas",
+      "Artist": "Darlene Love",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730899a5627109fbfd913f1727",
+      "Album": "A Christmas Gift For You From Phil Spector",
+      "Spotify_URL": "https://open.spotify.com/track/46pF1zFimM582ss1PrMy68",
+      "ReleaseDate": "1963",
+      "ArtistLinks": [
+        {
+          "Artist": "Darlene Love",
+          "SpotifyURL": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "SongID": null,
+      "Score": 19.796432,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 0.0,
+        "am": 39.59286382647969
+      },
+      "BestGlobalScore": 56.561234037828136,
+      "CountryCount": 0,
+      "IdentityStatus": "UNRESOLVED",
+      "Position": 90,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 29947,
+      "Title": "Do They Know It's Christmas",
+      "Artist": "Band Aid",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf134bf242caec9e75705ad7",
+      "Album": "Top 50 Christmas Music",
+      "Spotify_URL": "https://open.spotify.com/track/6WYIjCIwAev1GOSUaGQJtW",
+      "ReleaseDate": "2014-11-05",
+      "ArtistLinks": [
+        {
+          "Artist": "Band Aid",
+          "SpotifyURL": "https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ"
+        }
+      ],
+      "Score": 19.687787,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 0.0,
+        "am": 39.37557392307389
+      },
+      "BestGlobalScore": 56.166666666666664,
+      "CountryCount": 1,
+      "IdentityStatus": "CANONICAL",
+      "Position": 91,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274861387,
+      "Title": "NEON",
+      "Artist": "A2O LITE, A2O",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
+      "Album": "NEON",
+      "Spotify_URL": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4",
+      "ReleaseDate": "2026-10-13",
+      "ArtistLinks": [
+        {
+          "Artist": "A2O LITE",
+          "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+        },
+        {
+          "Artist": "A2O",
+          "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
+        }
+      ],
+      "Score": 19.596888,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 1.637551005550342,
+        "am": 37.55622487901931
+      },
+      "BestGlobalScore": 51.31428571428571,
+      "CountryCount": 15,
+      "IdentityStatus": "CANONICAL",
+      "Position": 92,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274832162,
+      "Title": "Please Come Home for Christmas",
+      "Artist": "Eagles",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
+      "Spotify_URL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+      "ArtistLinks": [
+        {
+          "Artist": "Eagles",
+          "SpotifyURL": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
+        }
+      ],
+      "Score": 19.532586,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 0.0,
+        "am": 39.06517121957576
+      },
+      "BestGlobalScore": 52.76284793999943,
+      "CountryCount": 24,
+      "IdentityStatus": "CANONICAL",
+      "Position": 93,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274870489,
+      "Title": "You’re Under Arrest",
+      "Artist": "ILLIT",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df9518845a9897da168eb9df",
+      "Album": "BREAK EVEN",
+      "Spotify_URL": "https://open.spotify.com/track/0pMoUGdpD8nupNP1mSdZUn",
+      "ReleaseDate": "2026-10-26",
+      "ArtistLinks": [
+        {
+          "Artist": "ILLIT",
+          "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
+        }
+      ],
+      "Score": 19.20818,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 0.0,
+        "am": 38.41635978972294
+      },
+      "BestGlobalScore": 53.130226891555274,
+      "CountryCount": 13,
+      "IdentityStatus": "CANONICAL",
+      "Position": 94,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274813184,
+      "Title": "Boston",
+      "Artist": "STELLA LEFTY",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6cb19b02e38d18246ac334f",
+      "Album": "Boston",
+      "Spotify_URL": "https://open.spotify.com/track/36idurZmYRjJ56KQ8JD9bN",
+      "ReleaseDate": "2026-03-27",
+      "ArtistLinks": [
+        {
+          "Artist": "STELLA LEFTY",
+          "SpotifyURL": "https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2"
+        }
+      ],
+      "Score": 18.936718,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 7.5325453053720945,
+        "am": 30.34089156195696
+      },
+      "BestGlobalScore": 42.418802153517,
+      "CountryCount": 11,
+      "IdentityStatus": "CANONICAL",
+      "Position": 95,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871790,
+      "Title": "Burn This Shit Down (from GTAVI: The Album)",
+      "Artist": "Travis Scott, Grand Theft Auto VI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
+      "Album": "Burn This Shit Down (from GTAVI: The Album)",
+      "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
+      "ReleaseDate": "2026-11-19",
+      "ArtistLinks": [
+        {
+          "Artist": "Travis Scott",
+          "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+          "ArtistID": 40552
+        },
+        {
+          "Artist": "Grand Theft Auto VI",
+          "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+          "ArtistID": 101085
+        }
+      ],
+      "Score": 18.882851,
+      "PlatformCount": 1,
+      "PlatformScores": {
+        "sp": 37.76570106723664,
+        "am": 0.0
+      },
+      "BestGlobalScore": 47.463977794943226,
+      "CountryCount": 27,
+      "IdentityStatus": "CANONICAL",
+      "Position": 96,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 123711,
+      "Title": "Wonderful Christmastime (Edited Version)",
+      "Artist": "Paul McCartney",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
+      "Album": "McCartney II (Special Edition)",
+      "Spotify_URL": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+      "ReleaseDate": "1980-05-16",
+      "ArtistLinks": [
+        {
+          "Artist": "Paul McCartney",
+          "SpotifyURL": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+        }
+      ],
+      "Score": 18.862361,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 36.70517744500206,
+        "am": 1.0195444743975703
+      },
+      "BestGlobalScore": 47.807556439232954,
+      "CountryCount": 25,
+      "IdentityStatus": "CANONICAL",
+      "Position": 97,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1274871799,
+      "Title": "Company Pt. 4",
+      "Artist": "Don Toliver, USHER",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Album": "NITROUS",
+      "Spotify_URL": "https://open.spotify.com/track/65srnB2PPBmh0Svi3SrPbL",
+      "ReleaseDate": "2026-12-03",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+          "ArtistID": 132
+        },
+        {
+          "Artist": "USHER",
+          "SpotifyURL": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj",
+          "ArtistID": 65394
+        }
+      ],
+      "Score": 18.652944,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 14.63628747174718,
+        "am": 22.669600414600335
+      },
+      "BestGlobalScore": 32.38514344942905,
+      "CountryCount": 5,
+      "IdentityStatus": "CANONICAL",
+      "Position": 98,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 12451,
+      "Title": "BIRDS OF A FEATHER",
+      "Artist": "Billie Eilish",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
+      "Album": "HIT ME HARD AND SOFT",
+      "Spotify_URL": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
+      "ReleaseDate": "2024-05-17",
+      "ArtistLinks": [
+        {
+          "Artist": "Billie Eilish",
+          "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+        }
+      ],
+      "Score": 18.416987,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 35.49414818868129,
+        "am": 1.3398264097758397
+      },
+      "BestGlobalScore": 48.498129428260164,
+      "CountryCount": 27,
+      "IdentityStatus": "CANONICAL",
+      "Position": 99,
+      "CurrentWeek": "2026-W49"
+    },
+    {
+      "SongID": 1227593,
+      "Title": "Sailor Song",
+      "Artist": "Gigi Perez",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349c26270052e1671add569c1",
+      "Album": "At The Beach, In Every Life",
+      "Spotify_URL": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap",
+      "ReleaseDate": "2025-04-25",
+      "ArtistLinks": [
+        {
+          "Artist": "Gigi Perez",
+          "SpotifyURL": "https://open.spotify.com/artist/1iCnM8foFssWlPRLfAbIwo"
+        }
+      ],
+      "Score": 18.405575,
+      "PlatformCount": 2,
+      "PlatformScores": {
+        "sp": 36.7503677817883,
+        "am": 0.06078282628225657
+      },
+      "BestGlobalScore": 49.19359889970593,
+      "CountryCount": 20,
+      "IdentityStatus": "CANONICAL",
+      "Position": 100,
+      "CurrentWeek": "2026-W49"
+    }
+  ]
+}
