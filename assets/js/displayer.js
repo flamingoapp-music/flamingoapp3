@@ -340,28 +340,15 @@
 
 	(async function initFlamingoTopTracks() {
 		const list = $("#flamingoTopTracksList");
-		const coverage = $("#flamingoCoverage");
-		if (!list || !coverage) return;
-		const [rows, manifest] = await Promise.all([
-			getJSON(generalSongs), getJSON(JSON_BASE_ALL + "flamingo_current_week_manifest.json"),
-		]);
-		coverage.hidden = false;
-		if (!manifest?.Week || !manifest?.Status) {
-			coverage.textContent = "Could not load chart coverage.";
-		} else {
-			const billboardExcluded = manifest.Status === "PROVISIONAL" &&
-				!manifest.Platforms?.includes("bb") && !manifest.Platforms?.includes("billboard") &&
-				Object.keys(manifest.ExcludedCharts || {}).some(file => file.startsWith("billboard_"));
-			coverage.textContent = manifest.Week + " · " + manifest.Status +
-				(billboardExcluded ? " · Billboard outside this cutoff" : "");
-		}
+		if (!list) return;
+		const rows = await getJSON(generalSongs);
 		if (!Array.isArray(rows) || !rows.length) {
 			const error = document.createElement("li");
 			error.textContent = "Could not load Flamingo Top Tracks.";
 			list.replaceChildren(error);
 			return;
 		}
-		list.replaceChildren(...rows.slice(0, 10).map(row => {
+		list.replaceChildren(...rows.slice(0, 5).map(row => {
 			const item = document.createElement("li");
 			item.value = row.Position;
 			item.textContent = row.Title + " — " + row.Artist;

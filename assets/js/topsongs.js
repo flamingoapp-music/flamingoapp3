@@ -1,120 +1,45 @@
 document.addEventListener("DOMContentLoaded", function () {
-	const selectedPlatform = "topsongs";
-
-	// ✅ Fallback cover (ruta web relativa, NO ruta Windows)
 	const DEFAULT_COVER = "images/backgroundlogo.png";
-
-	const platformOptions = {
-		topsongs: "DATABASES/TOP_SONGS/"
+	const paths = {
+		top_general: "DATABASES/ALL_JSON/top_15_flamingo_current_week.json",
+		top_new_songs: "DATABASES/TOP_SONGS/top_15_new_songs.json"
 	};
-
-	const siTsFiles = {
-		topsongs: {
-			si: "DATABASES/TOP_SONGS/SI.json",
-			ts: "DATABASES/TOP_SONGS/TS.json",
-			sp: "DATABASES/TOP_SONGS/SP.json"
-		}
-	};
-
-	const platformNameMap = {
-		topsongs: "Top Songs"
-	};
-
-	const platformLogos = {
-		topsongs: "images/logo.png"
-	};
-
-	const { si, ts, sp } = siTsFiles[selectedPlatform];
-
-	const urlParams = new URLSearchParams(window.location.search);
-	const chartType = urlParams.get("chart") || "top_weekly";
-
-	const topListSelect = document.getElementById("topListSelect");
-	if (topListSelect) {
-		topListSelect.value = chartType;
-		topListSelect.addEventListener("change", function () {
-			loadTopData(this.value);
-		});
-	}
-
+	const select = document.getElementById("topListSelect");
+	const requested = new URLSearchParams(window.location.search).get("chart");
+	const selected = Object.hasOwn(paths, requested) ? requested : "top_general";
 	const pager = createChartListPager();
 	let loadVersion = 0;
-	loadTopData(chartType);
+	select.value = selected;
+	select.addEventListener("change", () => loadTopData(select.value));
+	loadTopData(selected);
 
-	function loadTopData(topType) {
-		const currentVersion = ++loadVersion;
+	async function loadTopData(chart) {
+		const current = ++loadVersion;
+		const list = document.getElementById("songList");
 		pager.stop();
-		document.getElementById("songList").textContent = "Loading song data...";
-		const dataFile = `${platformOptions[selectedPlatform]}${topType}.json`;
-
-		document.getElementById("listName").textContent =
-			`${platformNameMap[selectedPlatform].toUpperCase()} - ${topType.replace("top_", "").toUpperCase()}`;
-		document.getElementById("platformLogo").src = platformLogos[selectedPlatform];
-
-		const fetches = [
-			fetch(dataFile).then(r => r.json()),
-			fetch(si).then(r => r.json()),
-			fetch(ts).then(r => r.json()),
-			fetch(sp).then(r => r.json()),
-			fetch("DATABASES/TOP_SONGS/ARTIST_FEATURES.json").then(r => r.json())
-		];
-
-		Promise.all(fetches)
-			.then(([data, siData, tsData, spData, artistFeatures]) => {
-				if (currentVersion !== loadVersion) return;
-				const spMap = Object.fromEntries((Array.isArray(spData) ? spData : []).map(d => [d.SongID, d.Spotify_URL]));
-				const siMap = Object.fromEntries((Array.isArray(siData) ? siData : []).map(d => [d.SongID, d]));
-				const tsMap = Object.fromEntries((Array.isArray(tsData) ? tsData : []).map(d => [d.SongID, d]));
-				const artistMapByID = Object.fromEntries(
-					(Array.isArray(artistFeatures) ? artistFeatures : []).map(a => [String(a.ArtistID), a])
-				);
-
-				const merged = (Array.isArray(data) ? data : []).map(entry => {
-					const id = entry.SongID;
-					const songInfo = siMap[id] || {};
-
-					const artistIDs = String(songInfo.ArtistID ?? "")
-						.split(",")
-						.map(x => x.trim())
-						.filter(Boolean);
-
-					const artistLinks = [];
-					artistIDs.forEach(aid => {
-						const artistObj = artistMapByID[aid];
-						if (artistObj) {
-							artistLinks.push({
-								name: artistObj.Artist,
-								url: artistObj.SpotifyURL || null
-							});
-						}
-					});
-
-					// ✅ Cover image robust: si no existe / vacío -> DEFAULT_COVER
-					const coverCandidate = tsMap[id]?.CoverImage;
-					const finalCover =
-						typeof coverCandidate === "string" && coverCandidate.trim() !== ""
-							? coverCandidate
-							: DEFAULT_COVER;
-
-					return {
-						SongID: id,
-						Position: entry.Position,
-						Title: siMap[id]?.Title || "Unknown Title",
-						ArtistNames: artistLinks.length ? artistLinks : [{ name: songInfo.Artist || entry.Artist || "Unknown Artist", url: null }],
-						CoverImage: finalCover,
-						SpotifyURL: spMap[id] || null
-					};
-				});
-
-				updateSongListUI(merged.sort((a, b) => a.Position - b.Position));
-			})
-			.catch(err => {
-				if (currentVersion !== loadVersion) return;
-				console.error("Error loading top data:", err);
-				document.getElementById("songList").innerHTML = `<li>Error loading top data.</li>`;
-			});
+		list.textContent = "Loading song data...";
+		document.getElementById("listName").textContent = chart === "top_new_songs" ? "TOP SONGS - NEW" : "TOP SONGS - GENERAL";
+		document.getElementById("platformLogo").src = "images/logo.png";
+		try {
+			const response = await fetch(paths[chart]);
+			if (!response.ok) throw new Error("Could not load top songs.");
+			const rows = await response.json();
+			if (!Array.isArray(rows) || !rows.length) throw new Error("Empty top songs ranking.");
+			if (current !== loadVersion) return;
+			updateSongListUI(rows.slice(0, 5).map(row => {
+				const credits = row.ArtistLinks?.length ? row.ArtistLinks : row.Artists;
+				return {
+					Position: row.Position,
+					Title: row.Title,
+					ArtistNames: credits?.length ? credits.map(artist => ({ name: artist.Artist || artist.name, url: artist.SpotifyURL || artist.Spotify_URL || artist.url })) : [{ name: row.Artist }],
+					CoverImage: row.CoverImage || DEFAULT_COVER,
+					SpotifyURL: row.Spotify_URL || row.SpotifyURL,
+				};
+			}));
+		} catch (error) {
+			if (current === loadVersion) list.textContent = "Could not load top songs.";
+		}
 	}
-
 	function updateSongListUI(songs) {
 		const songList = document.getElementById("songList");
 		pager.render(songList, songs, song => {
