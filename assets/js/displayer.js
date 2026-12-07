@@ -328,9 +328,8 @@
 		render("general");
 	}
 
-	const generalSongs = JSON_BASE_ALL + "top_15_flamingo_current_week.json";
 	initRankingPanel($("#chartCardsContainer"), $$(".chart-tab"), {
-		general: generalSongs,
+		general: JSON_BASE_ALL + "top_15_flamingo_current_week.json",
 		new: JSON_BASE_SONGS + "top_15_new_songs.json",
 	}, false);
 	initRankingPanel($("#chartCardsContainerArtists"), $$(".chart-tab-artist"), {
@@ -338,23 +337,6 @@
 		new: JSON_BASE_ARTISTS + "artists_top15_new.json",
 	}, true);
 
-	(async function initFlamingoTopTracks() {
-		const list = $("#flamingoTopTracksList");
-		if (!list) return;
-		const rows = await getJSON(generalSongs);
-		if (!Array.isArray(rows) || !rows.length) {
-			const error = document.createElement("li");
-			error.textContent = "Could not load Flamingo Top Tracks.";
-			list.replaceChildren(error);
-			return;
-		}
-		list.replaceChildren(...rows.slice(0, 5).map(row => {
-			const item = document.createElement("li");
-			item.value = row.Position;
-			item.textContent = row.Title + " — " + row.Artist;
-			return item;
-		}));
-	})();
 	// STREAMING HIGHLIGHTS
 	// ======================================================
 	(function initStreamingHighlights() {
