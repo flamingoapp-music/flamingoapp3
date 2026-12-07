@@ -267,15 +267,12 @@ document.addEventListener("DOMContentLoaded", function () {
     let loadVersion = 0;
 
     async function loadChartData(market) {
-        const chartFiles = market.files.map(file => JSON_BASE + file);
         const currentVersion = ++loadVersion;
         pager.stop();
         const titleEl = document.getElementById("countryName");
         const logoEl = document.getElementById("platformLogo");
         const icon = document.getElementById("countryIcon");
         const songList = document.getElementById("songList");
-        const chartDate = document.getElementById("billboardChartDate");
-        if (chartDate) chartDate.hidden = true;
 
         if (titleEl) {
             titleEl.textContent =
@@ -314,11 +311,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 spData,
                 artistFeatures
             ] = await Promise.all([
-                fetchFirstAvailable(
-                    chartFiles,
-                    "chart",
-                    true
-                ),
+                chartViews.load(market.marketCode),
                 fetchFirstAvailable(
                     supportFiles.si,
                     "SI",
@@ -377,7 +370,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 return {
                     SongID: id,
                     Position: entry.Position,
-                    ChartDate: entry.ChartDate,
                     Title: title,
                     ArtistNames: finalArtistLinks,
                     CoverImage:
@@ -395,12 +387,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (currentVersion !== loadVersion) return;
 
-            const date = market.chartDate || merged.find(song => song.ChartDate)?.ChartDate;
-            if (chartDate && /^\d{4}-\d{2}-\d{2}$/.test(date)) {
-                chartDate.dateTime = date;
-                chartDate.textContent = "Chart date " + date;
-                chartDate.hidden = false;
-            }
             updateSongListUI(merged);
 
         } catch (error) {
@@ -412,7 +398,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (songList) {
                 const message = document.createElement("li");
-                message.textContent = "No Billboard chart data available for " + market.name + ".";
+                message.textContent = error.message || "No Billboard chart data available for " + market.name + ".";
                 songList.replaceChildren(message);
             }
         }
@@ -438,6 +424,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
+    let chartViews;
     async function initMarkets() {
         const markets = await loadMarkets();
         const select = document.getElementById("chartSelect");
@@ -447,12 +434,13 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
+        const byCode = new Map(markets.map(market => [market.marketCode, market]));
         if (select) {
-            const byCode = new Map(markets.map(market => [market.marketCode, market]));
             select.replaceChildren(...markets.map(market => new Option(market.name, market.marketCode)));
             select.disabled = false;
-            select.addEventListener("change", () => loadChartData(byCode.get(select.value)));
+
         }
+        chartViews = createChartViews("billboard", select, code => loadChartData(byCode.get(code)));
         loadChartData(markets[0]);
     }
 

@@ -3,10 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 	const DEFAULT_COVER = "images/backgroundlogo.png";
 
-	const platformOptions = {
-		spotifyWeekly: "DATABASES/ALL_JSON/SP_"
-	};
-
 	const siTsFiles = {
 		spotifyWeekly: {
 			si: "DATABASES/ALL_JSON/SI.json",
@@ -171,8 +167,6 @@ document.addEventListener("DOMContentLoaded", function () {
 		const list = document.getElementById("songList");
 		if (list) list.textContent = "Loading Spotify Weekly...";
 
-		const dataFile =
-			`${platformOptions[selectedPlatform]}${countryCode}.json`;
 
 
 		// --------------------------------------------------------
@@ -219,16 +213,13 @@ document.addEventListener("DOMContentLoaded", function () {
 		}
 
 
-		console.log(
-			`[SPOTIFY WEEKLY] Loading ${dataFile}`
-		);
 
 
 		// --------------------------------------------------------
 		// LOAD JSON FILES
 		// --------------------------------------------------------
 
-		const chartRequest = fetchJSON(dataFile, "no-store");
+		const chartRequest = chartViews.load(countryCode);
 		metadataRequest ??= Promise.all([
 			fetchJSON(si),
 			fetchJSON(ts),
@@ -547,7 +538,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 			.catch(err => {
 				if (currentVersion !== loadVersion) return;
-				if (list) list.textContent = "Could not load Spotify Weekly.";
+				if (list) list.textContent = err.message || "Could not load Spotify Weekly.";
 
 				console.error(
 					"[SPOTIFY WEEKLY ERROR]",
@@ -965,25 +956,6 @@ document.addEventListener("DOMContentLoaded", function () {
 		);
 
 
-	if (countrySelect) {
-
-		countrySelect.addEventListener(
-			"change",
-			function () {
-
-				loadCountryData(
-					this.value
-				);
-			}
-		);
-	}
-
-
-	// ============================================================
-	// INITIAL
-	// ============================================================
-
-	loadCountryData(
-		"global"
-	);
+	const chartViews = createChartViews("sp", countrySelect, loadCountryData);
+	loadCountryData(countrySelect?.value || "global");
 });

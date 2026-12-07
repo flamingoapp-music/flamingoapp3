@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   const BASE = 'DATABASES/ALL_JSON/';
+  const flamingo = document.body.dataset.chartPlatform === 'flamingo';
   const DEFAULT_COVER = 'images/backgroundlogo.png';
   const cfg = {
     si: ['YOUTUBE_SI.json', 'SI.json'],
@@ -155,35 +156,37 @@ document.addEventListener('DOMContentLoaded', () => {
     const v = ++version; songs = []; visible = 0; loading = false;
     const general = code === "general";
     const list = document.getElementById('songList'); if (list) list.textContent = 'Loading YouTube Insights...';
-    const name = document.getElementById('countryName'); if (name) name.textContent = general ? "Flamingo YouTube General" : `YOUTUBE INSIGHTS ${code.toUpperCase()}`;
-    const logo = document.getElementById('platformLogo'); if (logo) { logo.src = 'https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg'; logo.alt = 'YouTube Insights'; }
+    const name = document.getElementById('countryName'); if (name) name.textContent = flamingo ? "FLAMINGO GLOBAL TOP 100" : general ? "Flamingo YouTube General" : `YOUTUBE INSIGHTS ${code.toUpperCase()}`;
+    const logo = document.getElementById('platformLogo'); if (logo) { logo.src = flamingo ? 'images/logo.png' : 'https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg'; logo.alt = flamingo ? 'Flamingo' : 'YouTube Insights'; }
     const icon = document.getElementById('countryIcon'); if (icon) { if (['general', 'global', 'us'].includes(code.toLowerCase())) icon.style.display = 'none'; else { icon.src = `https://flagcdn.com/w40/${code.toLowerCase()}.png`; icon.style.display = 'inline'; } }
     try {
       const [data, si, ts, sp, af] = await Promise.all([
-        fetchJson(`yt_${code}.json`), optional(cfg.si), optional(cfg.ts), optional(cfg.sp), loadAllArtistCatalogs(cfg.artist)
+        chartViews.load(code, general ? () => fetchJson("yt_general.json") : null),
+        flamingo ? [] : optional(cfg.si), flamingo ? [] : optional(cfg.ts),
+        flamingo ? [] : optional(cfg.sp), flamingo ? [] : loadAllArtistCatalogs(cfg.artist)
       ]);
       if (v !== version) return;
       if (!data.length) throw Error("Empty YouTube ranking");
       const siMap = mapBy(si, 'SongID'), tsMap = mapBy(ts, 'SongID'), spMap = mapBy(sp, 'SongID');
       const maps = buildArtistMaps(af);
-      songs = data.map((entry, i) => {
+      songs = data.map(entry => {
         const id = idOf(entry.SongID), siRow = siMap.get(id) || {}, tsRow = tsMap.get(id) || {}, spRow = spMap.get(id) || {};
         const title = first(entry.Title, siRow.Title, 'Unknown Title');
         const artist = first(entry.Artist, siRow.Artist, 'Unknown Artist');
         const links = resolveLinks(entry, siRow, maps);
-        return { SongID: id, Position: general ? entry.Position : Number(entry.Position) || i + 1, Title: title, Artist: artist,
+        return { SongID: id, Position: entry.Position, Title: title, Artist: artist,
           ArtistNames: links.length ? links : [{ name: artist, url: null }],
           CoverImage: first(entry.CoverImage, tsRow.CoverImage, DEFAULT_COVER),
           SpotifyURL: first(entry.Spotify_URL, entry.SpotifyURL, spRow.Spotify_URL, spRow.SpotifyURL) || null };
       });
-      if (!general) songs.sort((a, b) => a.Position - b.Position);
       if (list) list.innerHTML = '';
       more();
       console.log('[YouTube] Loaded', songs.length, 'songs; artist records', af.length);
       console.table(songs.filter(s => s.ArtistNames.some(a => !a.url)).slice(0, 25).map(s => ({ Title: s.Title, Artist: s.Artist, Missing: s.ArtistNames.filter(a => !a.url).map(a => a.name).join(', ') })));
-    } catch (e) { if (v !== version) return; console.error('[YouTube]', e); if (list) list.textContent = general ? "Error loading Flamingo YouTube General." : `Error loading ${code.toUpperCase()} data.`; }
+    } catch (e) { if (v !== version) return; console.error('[YouTube]', e); if (list) list.textContent = e.message || "Error loading chart data."; }
   }
   window.addEventListener('scroll', () => { if (scrollY + innerHeight >= document.documentElement.scrollHeight - 400) more(); }, { passive: true });
-  const select = document.getElementById('countrySelect'); if (select) select.addEventListener('change', () => loadCountry(select.value));
+  const select = document.getElementById('countrySelect');
+  const chartViews = createChartViews(flamingo ? 'flamingo' : 'yt', select, loadCountry);
   loadCountry(select?.value || 'general');
 });

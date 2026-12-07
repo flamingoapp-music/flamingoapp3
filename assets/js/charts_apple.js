@@ -4,10 +4,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const DEFAULT_COVER = "images/backgroundlogo.png";
 
-    const platformOptions = {
-        appleMusic: "DATABASES/ALL_JSON/am_"
-    };
-
     const siTsFiles = {
         appleMusic: {
             si: "DATABASES/ALL_JSON/SI.json",
@@ -187,8 +183,6 @@ document.addEventListener("DOMContentLoaded", function () {
     async function loadCountryData(countryCode) {
         const currentVersion = ++loadVersion;
 
-        const dataFile =
-            `${platformOptions[selectedPlatform]}${countryCode}.json`;
 
         const songList = document.getElementById("songList");
 
@@ -231,7 +225,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
 
-        console.log(`[APPLE MUSIC] Loading ${dataFile}`);
 
         try {
             // ====================================================
@@ -248,7 +241,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 throw error;
             });
             const [data, [siData, tsData, spData, artistFeatures]] = await Promise.all([
-                fetchJSON(dataFile),
+                chartViews.load(countryCode),
                 metadataRequest
             ]);
 
@@ -258,7 +251,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (!Array.isArray(data)) {
                 throw new Error(
-                    `Invalid chart JSON: ${dataFile}`
+                    "Invalid Apple Music chart JSON."
                 );
             }
 
@@ -486,7 +479,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (songList) {
                 songList.textContent =
-                    `Error loading ${countryCode.toUpperCase()} data.`;
+                    err.message || `Error loading ${countryCode.toUpperCase()} data.`;
             }
         }
     }
@@ -722,14 +715,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const countrySelect =
         document.getElementById("countrySelect");
 
-    if (countrySelect) {
-        countrySelect.addEventListener(
-            "change",
-            function () {
-                loadCountryData(this.value);
-            }
-        );
-    }
+    const chartViews = createChartViews("am", countrySelect, loadCountryData);
 
     // ============================================================
     // INITIAL LOAD
