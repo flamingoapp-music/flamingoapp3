@@ -119,7 +119,19 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "P T K",
+        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz",
+        "ArtistID": 104588
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 1277608,
@@ -398,7 +410,14 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274848604,
@@ -471,7 +490,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ewa Farna",
+        "SpotifyURL": "https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC",
+        "ArtistID": 15788
+      },
+      {
+        "Artist": "Mirai",
+        "SpotifyURL": "https://open.spotify.com/artist/5m2pDQbSRuWbxRR1FUcHle",
+        "ArtistID": 104644
+      }
+    ]
   },
   {
     "SongID": 1274864372,
@@ -1250,15 +1281,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871901,
     "Position": 31,
     "Title": "Půlnoční",
     "Artist": "Václav Neckář, Jan Neckář",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09c5fd77664d5d8707dc03a",
+    "Album": "Dobrý časy",
+    "Duration": "5:03",
+    "Popularity": 42,
+    "ReleaseDate": "2012",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2I1KRqVkVq6H9uJyTqYBll",
     "Platform": "spotify",
@@ -1276,11 +1307,23 @@
     "TotalStreams": 265737,
     "KworbLink": "https://kworb.net/spotify/track/2I1KRqVkVq6H9uJyTqYBll.html",
     "SpotifyTrackID": "2I1KRqVkVq6H9uJyTqYBll",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Václav Neckář",
+        "SpotifyURL": "https://open.spotify.com/artist/2pexGBYCYZadfQvlrmvjGt",
+        "ArtistID": 17353
+      },
+      {
+        "Artist": "Jan Neckář",
+        "SpotifyURL": "https://open.spotify.com/artist/5z3F9hYU4AcEhQXIi8tWgb",
+        "ArtistID": 107121
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -1407,15 +1450,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871783,
     "Position": 35,
     "Title": "VOGUE",
     "Artist": "Don Toliver, Tame Impala, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:07",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
     "Platform": "spotify",
@@ -1432,11 +1475,28 @@
     "TotalStreams": 27809,
     "KworbLink": "https://kworb.net/spotify/track/3QfpOyHrXIma6x7Im5n0MF.html",
     "SpotifyTrackID": "3QfpOyHrXIma6x7Im5n0MF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+        "ArtistID": 94948
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 1274845738,
@@ -1548,7 +1608,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Robin Zoot",
+        "SpotifyURL": "https://open.spotify.com/artist/28oxY7ZfDt1BJFf8FVfpEh",
+        "ArtistID": 50316
+      },
+      {
+        "Artist": "BUKA",
+        "SpotifyURL": "https://open.spotify.com/artist/5hXMMzNyqGj17MtUASdtnI",
+        "ArtistID": 80235
+      }
+    ]
   },
   {
     "SongID": 9713,
@@ -2165,7 +2237,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Separ",
+        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO",
+        "ArtistID": 5077
+      },
+      {
+        "Artist": "Jerry Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/5TUkb2q1sX3DiWtwBPHErg",
+        "ArtistID": 104415
+      },
+      {
+        "Artist": "P T K",
+        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz",
+        "ArtistID": 104588
+      }
+    ]
   },
   {
     "SongID": 21968,
@@ -2504,15 +2593,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 62,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "spotify",
@@ -2529,8 +2618,8 @@
     "TotalStreams": 22218,
     "KworbLink": "https://kworb.net/spotify/track/0gWLY9naoQD8EHL1BWWGt6.html",
     "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2778,7 +2867,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ben Cristovao",
+        "SpotifyURL": "https://open.spotify.com/artist/1bpca6RQE5kp92pIwPMBE8",
+        "ArtistID": 36723
+      },
+      {
+        "Artist": "Separ",
+        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO",
+        "ArtistID": 5077
+      }
+    ]
   },
   {
     "SongID": 208617,
@@ -2986,7 +3087,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Yzomandias",
+        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk",
+        "ArtistID": 5539
+      },
+      {
+        "Artist": "P T K",
+        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz",
+        "ArtistID": 104588
+      }
+    ]
   },
   {
     "SongID": 1274845703,
@@ -3020,7 +3133,14 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Yzomandias",
+        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk",
+        "ArtistID": 5539
+      }
+    ]
   },
   {
     "SongID": 66075,
@@ -3147,15 +3267,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871902,
     "Position": 78,
     "Title": "DDM",
     "Artist": "RICO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd0ee24ff1198ce239f0630e",
+    "Album": "DDM",
+    "Duration": "2:46",
+    "Popularity": 56,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2FI3niCKeu91iN80u6kxsi",
     "Platform": "spotify",
@@ -3173,8 +3293,8 @@
     "TotalStreams": 145898,
     "KworbLink": "https://kworb.net/spotify/track/2FI3niCKeu91iN80u6kxsi.html",
     "SpotifyTrackID": "2FI3niCKeu91iN80u6kxsi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3216,7 +3336,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sanchez22",
+        "SpotifyURL": "https://open.spotify.com/artist/4Mkunnaj0EsmtwYR1BypXO",
+        "ArtistID": 99109
+      },
+      {
+        "Artist": "Press Premium",
+        "SpotifyURL": "https://open.spotify.com/artist/68idhuiqaTHiK9lKXTq469",
+        "ArtistID": 99023
+      }
+    ]
   },
   {
     "SongID": 208530,
@@ -3601,15 +3733,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871786,
     "Position": 89,
     "Title": "CENTERSTAGE",
     "Artist": "Don Toliver, Roy Blair",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:15",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
     "Platform": "spotify",
@@ -3626,11 +3758,23 @@
     "TotalStreams": 19121,
     "KworbLink": "https://kworb.net/spotify/track/4yOhulDn0d2BiIfm0sgZGQ.html",
     "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Roy Blair",
+        "SpotifyURL": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67",
+        "ArtistID": 107092
+      }
+    ]
   },
   {
     "SongID": 1162866,
@@ -3677,15 +3821,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871790,
     "Position": 91,
     "Title": "Burn This Shit Down (from GTAVI: The Album)",
     "Artist": "Travis Scott, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Burn This Shit Down (from GTAVI: The Album)",
+    "Duration": "4:20",
+    "Popularity": 86,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
@@ -3703,11 +3847,23 @@
     "TotalStreams": 219450,
     "KworbLink": "https://kworb.net/spotify/track/30YpKShBDGUAGfUx2BfVIb.html",
     "SpotifyTrackID": "30YpKShBDGUAGfUx2BfVIb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+        "ArtistID": 40552
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1162001,
@@ -3903,7 +4059,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+        "ArtistID": 27920
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh",
+        "ArtistID": 25484
+      }
+    ]
   },
   {
     "SongID": 618197,
@@ -4502,15 +4670,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871903,
     "Position": 112,
     "Title": "Neberu Vážně",
     "Artist": "DANZ HUN",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eae191682749f04a281a900d",
+    "Album": "Nadhled",
+    "Duration": "2:44",
+    "Popularity": 53,
+    "ReleaseDate": "2026-01-09",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1S0Gaueee3n8TSTq2sXpI7",
     "Platform": "spotify",
@@ -4528,8 +4696,8 @@
     "TotalStreams": 68731,
     "KworbLink": "https://kworb.net/spotify/track/1S0Gaueee3n8TSTq2sXpI7.html",
     "SpotifyTrackID": "1S0Gaueee3n8TSTq2sXpI7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4612,7 +4780,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Calin",
+        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd",
+        "ArtistID": 3721
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 12606,
@@ -4842,7 +5022,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sara Rikas",
+        "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo",
+        "ArtistID": 12251
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 208693,
@@ -5255,15 +5447,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871904,
     "Position": 131,
     "Title": "Půjdem spolu do Betléma",
     "Artist": "Dětský sbor",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b9b99e966d0a15e0ba019584",
+    "Album": "Vánoční koledy (Tichá noc)",
+    "Duration": "1:04",
+    "Popularity": 55,
+    "ReleaseDate": "2007-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5AlBWmYSNQsldOfRoF2wK3",
     "Platform": "spotify",
@@ -5282,11 +5474,18 @@
     "TotalStreams": 698197,
     "KworbLink": "https://kworb.net/spotify/track/5AlBWmYSNQsldOfRoF2wK3.html",
     "SpotifyTrackID": "5AlBWmYSNQsldOfRoF2wK3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dětský sbor",
+        "SpotifyURL": "https://open.spotify.com/artist/0sySYREvn2IRaynpbf4Fmj",
+        "ArtistID": 107122
+      }
+    ]
   },
   {
     "SongID": 36659,
@@ -5569,15 +5768,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871905,
     "Position": 139,
     "Title": "Sliby se maj plnit o Vánocích",
     "Artist": "Janek Ledecky",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399bf021271de3e40a623cb57",
+    "Album": "Právě teď",
+    "Duration": "4:02",
+    "Popularity": 54,
+    "ReleaseDate": "1993-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6NrF748CUGYJ7wS7GXUL7r",
     "Platform": "spotify",
@@ -5595,8 +5794,8 @@
     "TotalStreams": 1969754,
     "KworbLink": "https://kworb.net/spotify/track/6NrF748CUGYJ7wS7GXUL7r.html",
     "SpotifyTrackID": "6NrF748CUGYJ7wS7GXUL7r",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5652,15 +5851,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871789,
     "Position": 141,
     "Title": "NEW LIFE",
     "Artist": "Don Toliver, Ye",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+    "Album": "NITROUS",
+    "Duration": "3:51",
+    "Popularity": 77,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
     "Platform": "spotify",
@@ -5677,11 +5876,23 @@
     "TotalStreams": 15523,
     "KworbLink": "https://kworb.net/spotify/track/4KMiqxdXHoL0ibJ3thdUUT.html",
     "SpotifyTrackID": "4KMiqxdXHoL0ibJ3thdUUT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Ye",
+        "SpotifyURL": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq",
+        "ArtistID": 150
+      }
+    ]
   },
   {
     "SongID": 1164123,
@@ -5724,15 +5935,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871788,
     "Position": 143,
     "Title": "MSG",
     "Artist": "Don Toliver, SZA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:40",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
     "Platform": "spotify",
@@ -5749,11 +5960,23 @@
     "TotalStreams": 15438,
     "KworbLink": "https://kworb.net/spotify/track/11f2eYD4HbhibztNRczhEH.html",
     "SpotifyTrackID": "11f2eYD4HbhibztNRczhEH",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP",
+        "ArtistID": 41
+      }
+    ]
   },
   {
     "SongID": 1273458,
@@ -5883,15 +6106,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871906,
     "Position": 147,
     "Title": "hilton🛎️",
     "Artist": "Riad",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731348ad9b372d839ae272c7bf",
+    "Album": "hilton🛎️",
+    "Duration": "1:40",
+    "Popularity": 53,
+    "ReleaseDate": "2026-08-24",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6CSH05232s3w5ZMNR5aNT6",
     "Platform": "spotify",
@@ -5909,11 +6132,18 @@
     "TotalStreams": 28512,
     "KworbLink": "https://kworb.net/spotify/track/6CSH05232s3w5ZMNR5aNT6.html",
     "SpotifyTrackID": "6CSH05232s3w5ZMNR5aNT6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Riad",
+        "SpotifyURL": "https://open.spotify.com/artist/4SUoqUEnrrL9EGbE84ozJj",
+        "ArtistID": 107123
+      }
+    ]
   },
   {
     "SongID": 1274849782,
@@ -6078,7 +6308,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dorian",
+        "SpotifyURL": "https://open.spotify.com/artist/2vMxLcwqHKxvVdBtKRpyUY",
+        "ArtistID": 102455
+      },
+      {
+        "Artist": "Lboy Bsc",
+        "SpotifyURL": "https://open.spotify.com/artist/7HjHXYRxGom5mjP1lHKHW2",
+        "ArtistID": 59666
+      }
+    ]
   },
   {
     "SongID": 1274870694,
@@ -6355,7 +6597,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "NAUME",
+        "SpotifyURL": "https://open.spotify.com/artist/4nN9KPvDyJUChakaoY9AXv",
+        "ArtistID": 40199
+      },
+      {
+        "Artist": "ANASTÁZIE",
+        "SpotifyURL": "https://open.spotify.com/artist/65Fpk83fEyrfdMnuqMyyzl",
+        "ArtistID": 93850
+      }
+    ]
   },
   {
     "SongID": 1274871137,
@@ -6437,15 +6691,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 161,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "spotify",
@@ -6462,8 +6716,8 @@
     "TotalStreams": 33204,
     "KworbLink": "https://kworb.net/spotify/track/5d2Sj3lMKJFefwU26GInQu.html",
     "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6753,7 +7007,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Robin Zoot",
+        "SpotifyURL": "https://open.spotify.com/artist/28oxY7ZfDt1BJFf8FVfpEh",
+        "ArtistID": 50316
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 1593,
@@ -6796,15 +7062,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871793,
     "Position": 170,
     "Title": "War Hero",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:37",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P",
     "Platform": "spotify",
@@ -6821,8 +7087,8 @@
     "TotalStreams": 14109,
     "KworbLink": "https://kworb.net/spotify/track/1MH9aXI1L3NewjNZo9Um5P.html",
     "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7070,15 +7336,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 177,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "spotify",
@@ -7095,8 +7361,8 @@
     "TotalStreams": 13770,
     "KworbLink": "https://kworb.net/spotify/track/1fwsVAkoCKuX7zFlC8qSuS.html",
     "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7421,15 +7687,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 186,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "spotify",
@@ -7446,8 +7712,8 @@
     "TotalStreams": 13609,
     "KworbLink": "https://kworb.net/spotify/track/6MyfAIsVkBoDHRmkPvNuW4.html",
     "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7459,15 +7725,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871796,
     "Position": 187,
     "Title": "Crème Brûlée",
     "Artist": "Don Toliver, YoungBoy Never Broke Again",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:25",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed",
     "Platform": "spotify",
@@ -7484,11 +7750,23 @@
     "TotalStreams": 13599,
     "KworbLink": "https://kworb.net/spotify/track/3KlXQiQMbAnGz3cXADWMed.html",
     "SpotifyTrackID": "3KlXQiQMbAnGz3cXADWMed",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "YoungBoy Never Broke Again",
+        "SpotifyURL": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b",
+        "ArtistID": 1529
+      }
+    ]
   },
   {
     "SongID": 473,
@@ -7608,15 +7886,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871907,
     "Position": 191,
     "Title": "Zima, Zima",
     "Artist": "Hana Zagorová, Orchestr Václava Hybše",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379c8980e14342114a9ec3f7d",
+    "Album": "Vánoční Písničky Dětem",
+    "Duration": "3:09",
+    "Popularity": 53,
+    "ReleaseDate": "2001-08-21",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6erh6oHgoSUDNcAu3X6DIa",
     "Platform": "spotify",
@@ -7633,11 +7911,23 @@
     "TotalStreams": 536844,
     "KworbLink": "https://kworb.net/spotify/track/6erh6oHgoSUDNcAu3X6DIa.html",
     "SpotifyTrackID": "6erh6oHgoSUDNcAu3X6DIa",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Hana Zagorová",
+        "SpotifyURL": "https://open.spotify.com/artist/4cFceELvzYd8CJBtN6WCBV",
+        "ArtistID": 12303
+      },
+      {
+        "Artist": "Orchestr Václava Hybše",
+        "SpotifyURL": "https://open.spotify.com/artist/7CgGx8xGZRAQoHloXALSHG",
+        "ArtistID": 107124
+      }
+    ]
   },
   {
     "SongID": 1274800683,
@@ -7831,7 +8121,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 208561,
@@ -7864,7 +8166,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Calin",
+        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd",
+        "ArtistID": 3721
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 1274845711,
@@ -7945,15 +8259,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871908,
     "Position": 200,
     "Title": "CHYBA",
     "Artist": "SmokeDaB.",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c89a150ad3bf892fadbe5c95",
+    "Album": "CHYBA",
+    "Duration": "2:07",
+    "Popularity": 40,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1XTzNtNIAagJ3oDkeduPqt",
     "Platform": "spotify",
@@ -7970,10 +8284,17 @@
     "TotalStreams": 12972,
     "KworbLink": "https://kworb.net/spotify/track/1XTzNtNIAagJ3oDkeduPqt.html",
     "SpotifyTrackID": "1XTzNtNIAagJ3oDkeduPqt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "SmokeDaB.",
+        "SpotifyURL": "https://open.spotify.com/artist/0wa7uDCeeL2uV5tRQJGBxE",
+        "ArtistID": 107125
+      }
+    ]
   }
 ]

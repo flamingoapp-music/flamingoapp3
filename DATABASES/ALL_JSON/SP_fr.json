@@ -71,7 +71,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+        "ArtistID": 724
+      }
+    ]
   },
   {
     "SongID": 1274857103,
@@ -162,15 +174,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871833,
     "Position": 5,
     "Title": "EGLISE & GRILLZ",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:45",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6fanCXMDNYCPPFO1LOXPxT",
     "Platform": "spotify",
@@ -187,8 +199,8 @@
     "TotalStreams": 304204,
     "KworbLink": "https://kworb.net/spotify/track/6fanCXMDNYCPPFO1LOXPxT.html",
     "SpotifyTrackID": "6fanCXMDNYCPPFO1LOXPxT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -374,15 +386,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871835,
     "Position": 10,
     "Title": "MEGASTAR",
     "Artist": "Laylow, TH",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:54",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/43n5Fynj5p8vgWMiJfwrNl",
     "Platform": "spotify",
@@ -399,22 +411,34 @@
     "TotalStreams": 241862,
     "KworbLink": "https://kworb.net/spotify/track/43n5Fynj5p8vgWMiJfwrNl.html",
     "SpotifyTrackID": "43n5Fynj5p8vgWMiJfwrNl",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "TH",
+        "SpotifyURL": "https://open.spotify.com/artist/4k0UwfZq3WOpZiZosq3vQC",
+        "ArtistID": 107098
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871834,
     "Position": 11,
     "Title": "INTENSE",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "4:49",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0cfOjOqkcjZh4N61tKSyxp",
     "Platform": "spotify",
@@ -431,8 +455,8 @@
     "TotalStreams": 239630,
     "KworbLink": "https://kworb.net/spotify/track/0cfOjOqkcjZh4N61tKSyxp.html",
     "SpotifyTrackID": "0cfOjOqkcjZh4N61tKSyxp",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -444,15 +468,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871836,
     "Position": 12,
     "Title": "TORO",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:30",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5YUmyIEsSyhpNH6NhLDHul",
     "Platform": "spotify",
@@ -469,8 +493,8 @@
     "TotalStreams": 232029,
     "KworbLink": "https://kworb.net/spotify/track/5YUmyIEsSyhpNH6NhLDHul.html",
     "SpotifyTrackID": "5YUmyIEsSyhpNH6NhLDHul",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -482,15 +506,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871837,
     "Position": 13,
     "Title": "LE COMMUN DES MORTELS",
     "Artist": "Laylow, snuggle",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:23",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6RylbNLcJxC2mwdbV984Tt",
     "Platform": "spotify",
@@ -507,11 +531,23 @@
     "TotalStreams": 208158,
     "KworbLink": "https://kworb.net/spotify/track/6RylbNLcJxC2mwdbV984Tt.html",
     "SpotifyTrackID": "6RylbNLcJxC2mwdbV984Tt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "snuggle",
+        "SpotifyURL": "https://open.spotify.com/artist/3hD5jCWM1Kzj6BqhnwICTa",
+        "ArtistID": 107099
+      }
+    ]
   },
   {
     "SongID": 1274870661,
@@ -632,15 +668,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871839,
     "Position": 17,
     "Title": "WATA",
     "Artist": "Laylow, Beenie Man",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:27",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2jH00QsIL2zcAgSPpdU0uu",
     "Platform": "spotify",
@@ -657,11 +693,23 @@
     "TotalStreams": 202489,
     "KworbLink": "https://kworb.net/spotify/track/2jH00QsIL2zcAgSPpdU0uu.html",
     "SpotifyTrackID": "2jH00QsIL2zcAgSPpdU0uu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "Beenie Man",
+        "SpotifyURL": "https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA",
+        "ArtistID": 5015
+      }
+    ]
   },
   {
     "SongID": 1274802824,
@@ -704,15 +752,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871838,
     "Position": 19,
     "Title": "LES AILES",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:55",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6whuF141rn9OzJcYMC924K",
     "Platform": "spotify",
@@ -729,8 +777,8 @@
     "TotalStreams": 201368,
     "KworbLink": "https://kworb.net/spotify/track/6whuF141rn9OzJcYMC924K.html",
     "SpotifyTrackID": "6whuF141rn9OzJcYMC924K",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -812,18 +860,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871844,
     "Position": 23,
     "Title": "Gandhi",
     "Artist": "Mous-K, Lagui",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:43",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi",
     "Platform": "spotify",
@@ -840,22 +900,34 @@
     "TotalStreams": 193431,
     "KworbLink": "https://kworb.net/spotify/track/4ApPNtwTmw8FKyUGaWXZKi.html",
     "SpotifyTrackID": "4ApPNtwTmw8FKyUGaWXZKi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "Lagui",
+        "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4",
+        "ArtistID": 102920
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871840,
     "Position": 24,
     "Title": "GEUSHTOWN",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:52",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3q7mDMd2Mx41pH5rzauXsS",
     "Platform": "spotify",
@@ -872,8 +944,8 @@
     "TotalStreams": 193103,
     "KworbLink": "https://kworb.net/spotify/track/3q7mDMd2Mx41pH5rzauXsS.html",
     "SpotifyTrackID": "3q7mDMd2Mx41pH5rzauXsS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -916,7 +988,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "disiz",
+        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
+        "ArtistID": 3889
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
+      }
+    ]
   },
   {
     "SongID": 1274870660,
@@ -989,7 +1073,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
+      }
+    ]
   },
   {
     "SongID": 1274859289,
@@ -1035,15 +1131,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871893,
     "Position": 29,
     "Title": "Je pète les plombs",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:26",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3cO1eQbsIOXT6w9x0vXLNZ",
     "Platform": "spotify",
@@ -1060,8 +1156,8 @@
     "TotalStreams": 186369,
     "KworbLink": "https://kworb.net/spotify/track/3cO1eQbsIOXT6w9x0vXLNZ.html",
     "SpotifyTrackID": "3cO1eQbsIOXT6w9x0vXLNZ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1112,15 +1208,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871841,
     "Position": 31,
     "Title": "NO DESTINATION",
     "Artist": "Laylow, Blackhaine",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "1:24",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2fmzQdbd735DG3p6aALMeP",
     "Platform": "spotify",
@@ -1137,11 +1233,23 @@
     "TotalStreams": 184829,
     "KworbLink": "https://kworb.net/spotify/track/2fmzQdbd735DG3p6aALMeP.html",
     "SpotifyTrackID": "2fmzQdbd735DG3p6aALMeP",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "Blackhaine",
+        "SpotifyURL": "https://open.spotify.com/artist/5YUsQAApp3PLKOyhdyKPw5",
+        "ArtistID": 107100
+      }
+    ]
   },
   {
     "SongID": 1290394,
@@ -1215,7 +1323,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
+      }
+    ]
   },
   {
     "SongID": 1274816491,
@@ -1258,15 +1378,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871842,
     "Position": 35,
     "Title": "GWOAAH",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:59",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0eqeU6AIHw1i6MWDMkA0bv",
     "Platform": "spotify",
@@ -1283,8 +1403,8 @@
     "TotalStreams": 167007,
     "KworbLink": "https://kworb.net/spotify/track/0eqeU6AIHw1i6MWDMkA0bv.html",
     "SpotifyTrackID": "0eqeU6AIHw1i6MWDMkA0bv",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1415,15 +1535,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871843,
     "Position": 39,
     "Title": "4EVER",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:46",
+    "Popularity": 60,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/05LYaatG59VIW7HVCU6t8e",
     "Platform": "spotify",
@@ -1440,8 +1560,8 @@
     "TotalStreams": 161652,
     "KworbLink": "https://kworb.net/spotify/track/05LYaatG59VIW7HVCU6t8e.html",
     "SpotifyTrackID": "05LYaatG59VIW7HVCU6t8e",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1453,15 +1573,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871970,
     "Position": 40,
     "Title": "Criminel",
     "Artist": "Mous-K, SDM",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "3:02",
+    "Popularity": 60,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6jeepLfUbLkWZ20jnZQIg6",
     "Platform": "spotify",
@@ -1478,11 +1598,23 @@
     "TotalStreams": 158470,
     "KworbLink": "https://kworb.net/spotify/track/6jeepLfUbLkWZ20jnZQIg6.html",
     "SpotifyTrackID": "6jeepLfUbLkWZ20jnZQIg6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      }
+    ]
   },
   {
     "SongID": 1274848083,
@@ -1819,15 +1951,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871971,
     "Position": 49,
     "Title": "SIGN",
     "Artist": "Laylow, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:47",
+    "Popularity": 60,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0qEN5wxVts8LtxTf6OhQIe",
     "Platform": "spotify",
@@ -1844,11 +1976,23 @@
     "TotalStreams": 140423,
     "KworbLink": "https://kworb.net/spotify/track/0qEN5wxVts8LtxTf6OhQIe.html",
     "SpotifyTrackID": "0qEN5wxVts8LtxTf6OhQIe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 1274805423,
@@ -1928,7 +2072,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Jul",
+        "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy",
+        "ArtistID": 102779
+      },
+      {
+        "Artist": "J Balvin",
+        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5",
+        "ArtistID": 165
+      }
+    ]
   },
   {
     "SongID": 1274863196,
@@ -2013,15 +2169,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871972,
     "Position": 54,
     "Title": "Paixão",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "2:36",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/60D27jhVYy14SZDFRcDJza",
     "Platform": "spotify",
@@ -2038,8 +2194,8 @@
     "TotalStreams": 133975,
     "KworbLink": "https://kworb.net/spotify/track/60D27jhVYy14SZDFRcDJza.html",
     "SpotifyTrackID": "60D27jhVYy14SZDFRcDJza",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2051,15 +2207,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871973,
     "Position": 55,
     "Title": "SURF",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:32",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1nh3YFsUqZavQXq7vPBkWZ",
     "Platform": "spotify",
@@ -2076,8 +2232,8 @@
     "TotalStreams": 131353,
     "KworbLink": "https://kworb.net/spotify/track/1nh3YFsUqZavQXq7vPBkWZ.html",
     "SpotifyTrackID": "1nh3YFsUqZavQXq7vPBkWZ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2128,15 +2284,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871974,
     "Position": 57,
     "Title": "Inguérissable",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "2:15",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5pf4cxj9Aa2sQNFxMJWjMR",
     "Platform": "spotify",
@@ -2153,8 +2309,8 @@
     "TotalStreams": 129271,
     "KworbLink": "https://kworb.net/spotify/track/5pf4cxj9Aa2sQNFxMJWjMR.html",
     "SpotifyTrackID": "5pf4cxj9Aa2sQNFxMJWjMR",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2166,15 +2322,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871975,
     "Position": 58,
     "Title": "Xavi/Iniesta",
     "Artist": "Jul, KVRA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:06",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/45YexuiftL6sKv78PHMUcZ",
     "Platform": "spotify",
@@ -2191,11 +2347,23 @@
     "TotalStreams": 128002,
     "KworbLink": "https://kworb.net/spotify/track/45YexuiftL6sKv78PHMUcZ.html",
     "SpotifyTrackID": "45YexuiftL6sKv78PHMUcZ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Jul",
+        "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy",
+        "ArtistID": 102779
+      },
+      {
+        "Artist": "KVRA",
+        "SpotifyURL": "https://open.spotify.com/artist/34pX7kbCxF40ZOzaqrd5mM",
+        "ArtistID": 107151
+      }
+    ]
   },
   {
     "SongID": 1274845831,
@@ -2477,15 +2645,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871790,
     "Position": 66,
     "Title": "Burn This Shit Down (from GTAVI: The Album)",
     "Artist": "Travis Scott, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Burn This Shit Down (from GTAVI: The Album)",
+    "Duration": "4:20",
+    "Popularity": 86,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
@@ -2503,11 +2671,23 @@
     "TotalStreams": 1409122,
     "KworbLink": "https://kworb.net/spotify/track/30YpKShBDGUAGfUx2BfVIb.html",
     "SpotifyTrackID": "30YpKShBDGUAGfUx2BfVIb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+        "ArtistID": 40552
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1295284,
@@ -2672,15 +2852,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871976,
     "Position": 71,
     "Title": "MORE SURF",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:32",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1P6g5QiQmZf3B0XqFf0reS",
     "Platform": "spotify",
@@ -2697,8 +2877,8 @@
     "TotalStreams": 118855,
     "KworbLink": "https://kworb.net/spotify/track/1P6g5QiQmZf3B0XqFf0reS.html",
     "SpotifyTrackID": "1P6g5QiQmZf3B0XqFf0reS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2749,15 +2929,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871977,
     "Position": 73,
     "Title": "BESTFRIEND",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "4:07",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6UkFCzi9YvHx9ACvlVGpud",
     "Platform": "spotify",
@@ -2774,8 +2954,8 @@
     "TotalStreams": 115802,
     "KworbLink": "https://kworb.net/spotify/track/6UkFCzi9YvHx9ACvlVGpud.html",
     "SpotifyTrackID": "6UkFCzi9YvHx9ACvlVGpud",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3101,7 +3281,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Lagui",
+        "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4",
+        "ArtistID": 102920
+      },
+      {
+        "Artist": "Gazo",
+        "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I",
+        "ArtistID": 104574
+      }
+    ]
   },
   {
     "SongID": 1228256,
@@ -3150,7 +3342,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273723eae51b9c6a9938240c875",
     "Album": "MUSE",
     "Duration": "2:36",
-    "Popularity": 0,
+    "Popularity": 74,
     "ReleaseDate": "2025-05-22",
     "Genre": "shatta, dancehall, ragga, zouk, kompa, french r&b",
     "Spotify_URL": "https://open.spotify.com/track/0TABODtQpJsAUrGGdJ85tG",
@@ -3173,7 +3365,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Bamby",
+        "SpotifyURL": "https://open.spotify.com/artist/1fuooeJa0UywkC89lN5tl6",
+        "ArtistID": 70269
+      },
+      {
+        "Artist": "Kerchak",
+        "SpotifyURL": "https://open.spotify.com/artist/1nRbtbdYK51y71nVOxu332",
+        "ArtistID": 3395
+      }
+    ]
   },
   {
     "SongID": 1274813305,
@@ -3261,7 +3465,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw",
+        "ArtistID": 4890
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86",
+        "ArtistID": 3989
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9",
+        "ArtistID": 104097
+      }
+    ]
   },
   {
     "SongID": 11789,
@@ -3381,15 +3602,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871978,
     "Position": 89,
     "Title": "J'm'en fais un",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "2:36",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3O4y2ItcESKab8lmw6Uy5K",
     "Platform": "spotify",
@@ -3406,8 +3627,8 @@
     "TotalStreams": 110571,
     "KworbLink": "https://kworb.net/spotify/track/3O4y2ItcESKab8lmw6Uy5K.html",
     "SpotifyTrackID": "3O4y2ItcESKab8lmw6Uy5K",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3466,15 +3687,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871979,
     "Position": 91,
     "Title": "LE CHAMEAU,LE LION ET L'ENFANT",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "5:36",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1MIhY57fqQQjz7Ucxkq8Z6",
     "Platform": "spotify",
@@ -3491,8 +3712,8 @@
     "TotalStreams": 110057,
     "KworbLink": "https://kworb.net/spotify/track/1MIhY57fqQQjz7Ucxkq8Z6.html",
     "SpotifyTrackID": "1MIhY57fqQQjz7Ucxkq8Z6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3700,15 +3921,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871980,
     "Position": 97,
     "Title": "Mode d'emploi",
     "Artist": "Jul",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a8b330eac5939c180852c733",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Mode d'emploi",
+    "Duration": "3:21",
+    "Popularity": 66,
+    "ReleaseDate": "2026-11-07",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6gye62zskoBQZaUUp5K2Mi",
     "Platform": "spotify",
@@ -3725,8 +3946,8 @@
     "TotalStreams": 245915,
     "KworbLink": "https://kworb.net/spotify/track/6gye62zskoBQZaUUp5K2Mi.html",
     "SpotifyTrackID": "6gye62zskoBQZaUUp5K2Mi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4080,7 +4301,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274808246,
@@ -4114,7 +4347,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Rim'K",
+        "SpotifyURL": "https://open.spotify.com/artist/2eh8cEKZk4VeruUrGq748D",
+        "ArtistID": 48583
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
+      }
+    ]
   },
   {
     "SongID": 1274817104,
@@ -4156,15 +4401,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871981,
     "Position": 109,
     "Title": "Bellissima",
     "Artist": "Jul, Morad",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:31",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3DEWDNFu4uyniPGoANCVUX",
     "Platform": "spotify",
@@ -4181,22 +4426,34 @@
     "TotalStreams": 98505,
     "KworbLink": "https://kworb.net/spotify/track/3DEWDNFu4uyniPGoANCVUX.html",
     "SpotifyTrackID": "3DEWDNFu4uyniPGoANCVUX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Jul",
+        "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy",
+        "ArtistID": 102779
+      },
+      {
+        "Artist": "Morad",
+        "SpotifyURL": "https://open.spotify.com/artist/4az97MtWmBQ5Db3GfDh9j9",
+        "ArtistID": 490
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871982,
     "Position": 110,
     "Title": "4MYPEOPLE",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "4:31",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0K58GWaalJX0GQyfWjuQ7g",
     "Platform": "spotify",
@@ -4213,8 +4470,8 @@
     "TotalStreams": 98448,
     "KworbLink": "https://kworb.net/spotify/track/0K58GWaalJX0GQyfWjuQ7g.html",
     "SpotifyTrackID": "0K58GWaalJX0GQyfWjuQ7g",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4305,15 +4562,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871983,
     "Position": 113,
     "Title": "Kessia",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:31",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2K6XXFM2Bt99mRAPE7c0T5",
     "Platform": "spotify",
@@ -4330,8 +4587,8 @@
     "TotalStreams": 97149,
     "KworbLink": "https://kworb.net/spotify/track/2K6XXFM2Bt99mRAPE7c0T5.html",
     "SpotifyTrackID": "2K6XXFM2Bt99mRAPE7c0T5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4373,18 +4630,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
+      },
+      {
+        "Artist": "Koba LaD",
+        "SpotifyURL": "https://open.spotify.com/artist/1q7T9rFQ2a2ukA1PU51fo3",
+        "ArtistID": 3649
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871984,
     "Position": 115,
     "Title": "Maniac",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:40",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/65yAGPxPEzzfxRVJfCqvcQ",
     "Platform": "spotify",
@@ -4401,8 +4670,8 @@
     "TotalStreams": 96068,
     "KworbLink": "https://kworb.net/spotify/track/65yAGPxPEzzfxRVJfCqvcQ.html",
     "SpotifyTrackID": "65yAGPxPEzzfxRVJfCqvcQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4526,7 +4795,14 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274861141,
@@ -4607,15 +4883,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871985,
     "Position": 121,
     "Title": "J'peux pas reculer",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "3:18",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6Y2HBhxUf9xAzkstrlnDty",
     "Platform": "spotify",
@@ -4632,8 +4908,8 @@
     "TotalStreams": 94286,
     "KworbLink": "https://kworb.net/spotify/track/6Y2HBhxUf9xAzkstrlnDty.html",
     "SpotifyTrackID": "6Y2HBhxUf9xAzkstrlnDty",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4724,15 +5000,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871986,
     "Position": 124,
     "Title": "Essonnes G",
     "Artist": "Mous-K, Niska",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:58",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6pLY40eo81aIbukL5HE82b",
     "Platform": "spotify",
@@ -4749,22 +5025,34 @@
     "TotalStreams": 93754,
     "KworbLink": "https://kworb.net/spotify/track/6pLY40eo81aIbukL5HE82b.html",
     "SpotifyTrackID": "6pLY40eo81aIbukL5HE82b",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "Niska",
+        "SpotifyURL": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV",
+        "ArtistID": 4658
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871987,
     "Position": 125,
     "Title": "Scuba",
     "Artist": "Djaksparo, Gambi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bb2a56618d058302a4ee372",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Scuba",
+    "Duration": "2:45",
+    "Popularity": 69,
+    "ReleaseDate": "2026-11-18",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3p1NIjk7tUKV57RJlMZtTT",
     "Platform": "spotify",
@@ -4782,11 +5070,23 @@
     "TotalStreams": 735413,
     "KworbLink": "https://kworb.net/spotify/track/3p1NIjk7tUKV57RJlMZtTT.html",
     "SpotifyTrackID": "3p1NIjk7tUKV57RJlMZtTT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Djaksparo",
+        "SpotifyURL": "https://open.spotify.com/artist/6bVOzLEn1sLSoMHUIr6rtA",
+        "ArtistID": 98369
+      },
+      {
+        "Artist": "Gambi",
+        "SpotifyURL": "https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ",
+        "ArtistID": 101594
+      }
+    ]
   },
   {
     "SongID": 1272901,
@@ -4828,15 +5128,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871988,
     "Position": 127,
     "Title": "Perdu de vue",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:07",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1EckdcqXbwnw6PhKhDTRlT",
     "Platform": "spotify",
@@ -4853,8 +5153,8 @@
     "TotalStreams": 93135,
     "KworbLink": "https://kworb.net/spotify/track/1EckdcqXbwnw6PhKhDTRlT.html",
     "SpotifyTrackID": "1EckdcqXbwnw6PhKhDTRlT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4866,15 +5166,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871989,
     "Position": 128,
     "Title": "Au bout de mes rêves",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:17",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7nqJQMU9Q9fBI7CV2ynnPw",
     "Platform": "spotify",
@@ -4891,8 +5191,8 @@
     "TotalStreams": 92922,
     "KworbLink": "https://kworb.net/spotify/track/7nqJQMU9Q9fBI7CV2ynnPw.html",
     "SpotifyTrackID": "7nqJQMU9Q9fBI7CV2ynnPw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4904,15 +5204,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871990,
     "Position": 129,
     "Title": "Emilio",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:49",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2oYVpVfvbMmUkf3XeaogDv",
     "Platform": "spotify",
@@ -4929,8 +5229,8 @@
     "TotalStreams": 92884,
     "KworbLink": "https://kworb.net/spotify/track/2oYVpVfvbMmUkf3XeaogDv.html",
     "SpotifyTrackID": "2oYVpVfvbMmUkf3XeaogDv",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4981,15 +5281,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871991,
     "Position": 131,
     "Title": "Cortège",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:05",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6wZZT4xhK6Jv86ai2RT44E",
     "Platform": "spotify",
@@ -5006,8 +5306,8 @@
     "TotalStreams": 92247,
     "KworbLink": "https://kworb.net/spotify/track/6wZZT4xhK6Jv86ai2RT44E.html",
     "SpotifyTrackID": "6wZZT4xhK6Jv86ai2RT44E",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5223,15 +5523,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871992,
     "Position": 137,
     "Title": "Hushpuppi",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:36",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3O71W79X9l1FZixvwP7EBJ",
     "Platform": "spotify",
@@ -5248,8 +5548,8 @@
     "TotalStreams": 90659,
     "KworbLink": "https://kworb.net/spotify/track/3O71W79X9l1FZixvwP7EBJ.html",
     "SpotifyTrackID": "3O71W79X9l1FZixvwP7EBJ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5578,7 +5878,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "PLK",
+        "SpotifyURL": "https://open.spotify.com/artist/3DCWeG2J1fZeu0Oe6i5Q6m",
+        "ArtistID": 102704
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
+      }
+    ]
   },
   {
     "SongID": 1274845836,
@@ -5663,15 +5975,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871993,
     "Position": 148,
     "Title": "Hypnotisé",
     "Artist": "Bouss",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a7d7043340816f89c570112b",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Hypnotisé",
+    "Duration": "2:33",
+    "Popularity": 64,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2VAxMDjBB96ipJGxMVCVZ5",
     "Platform": "spotify",
@@ -5688,8 +6000,8 @@
     "TotalStreams": 231070,
     "KworbLink": "https://kworb.net/spotify/track/2VAxMDjBB96ipJGxMVCVZ5.html",
     "SpotifyTrackID": "2VAxMDjBB96ipJGxMVCVZ5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5891,7 +6203,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Leto",
+        "SpotifyURL": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY",
+        "ArtistID": 105001
+      },
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      }
+    ]
   },
   {
     "SongID": 1274849010,
@@ -5924,7 +6248,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Eva",
+        "SpotifyURL": "https://open.spotify.com/artist/5nH2klYTzn8CNvUv1GOGQO",
+        "ArtistID": 104665
+      }
+    ]
   },
   {
     "SongID": 1274870806,
@@ -6005,15 +6336,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871994,
     "Position": 157,
     "Title": "Présidentielle",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:56",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1aACxtpjjieZwcsQETgH61",
     "Platform": "spotify",
@@ -6030,8 +6361,8 @@
     "TotalStreams": 85571,
     "KworbLink": "https://kworb.net/spotify/track/1aACxtpjjieZwcsQETgH61.html",
     "SpotifyTrackID": "1aACxtpjjieZwcsQETgH61",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6276,15 +6607,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871797,
     "Position": 164,
     "Title": "Go Easy (from GTAVI: The Album)",
     "Artist": "Dua Lipa, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8b29eb380509bdaee35e15c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Go Easy (from GTAVI: The Album)",
+    "Duration": "3:11",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
     "Platform": "spotify",
@@ -6302,11 +6633,23 @@
     "TotalStreams": 1062838,
     "KworbLink": "https://kworb.net/spotify/track/7koaKeYj2Xkw1vItkRUlX4.html",
     "SpotifyTrackID": "7koaKeYj2Xkw1vItkRUlX4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we",
+        "ArtistID": 12
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 119092,
@@ -6456,7 +6799,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Damso",
+        "SpotifyURL": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie",
+        "ArtistID": 3597
+      },
+      {
+        "Artist": "SARAH SEY",
+        "SpotifyURL": "https://open.spotify.com/artist/3PSGIWWzhs6TnocrDnG2qs",
+        "ArtistID": 66688
+      }
+    ]
   },
   {
     "SongID": 1247728,
@@ -6553,15 +6908,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871995,
     "Position": 171,
     "Title": "La rue me tuera",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:44",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7cpubJAOWbaTbXmDtA8hsu",
     "Platform": "spotify",
@@ -6578,8 +6933,8 @@
     "TotalStreams": 80121,
     "KworbLink": "https://kworb.net/spotify/track/7cpubJAOWbaTbXmDtA8hsu.html",
     "SpotifyTrackID": "7cpubJAOWbaTbXmDtA8hsu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6591,15 +6946,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871996,
     "Position": 172,
     "Title": "Ça t'oublie quand tu cannes",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:21",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0feHdEVKmJLZsXyNfxRbPy",
     "Platform": "spotify",
@@ -6616,8 +6971,8 @@
     "TotalStreams": 80044,
     "KworbLink": "https://kworb.net/spotify/track/0feHdEVKmJLZsXyNfxRbPy.html",
     "SpotifyTrackID": "0feHdEVKmJLZsXyNfxRbPy",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6668,15 +7023,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871997,
     "Position": 174,
     "Title": "On mérite ce qu'on a",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:35",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2uazRGOhkJYq6SR4q4PPZw",
     "Platform": "spotify",
@@ -6693,8 +7048,8 @@
     "TotalStreams": 79940,
     "KworbLink": "https://kworb.net/spotify/track/2uazRGOhkJYq6SR4q4PPZw.html",
     "SpotifyTrackID": "2uazRGOhkJYq6SR4q4PPZw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6775,18 +7130,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "RnBoi",
+        "SpotifyURL": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc",
+        "ArtistID": 27374
+      },
+      {
+        "Artist": "Nono La Grinta",
+        "SpotifyURL": "https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN",
+        "ArtistID": 12277
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871998,
     "Position": 177,
     "Title": "On M'appelle",
     "Artist": "Free-B, Merveille",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f6c14d13bb360e4f861e0f3",
+    "Album": "On M'appelle",
+    "Duration": "2:52",
+    "Popularity": 65,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2D5fOZIFcCDHJURmvA59wL",
     "Platform": "spotify",
@@ -6804,11 +7171,23 @@
     "TotalStreams": 276678,
     "KworbLink": "https://kworb.net/spotify/track/2D5fOZIFcCDHJURmvA59wL.html",
     "SpotifyTrackID": "2D5fOZIFcCDHJURmvA59wL",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Free-B",
+        "SpotifyURL": "https://open.spotify.com/artist/59smr0LT44HccJ5cgqGaGZ",
+        "ArtistID": 107152
+      },
+      {
+        "Artist": "Merveille",
+        "SpotifyURL": "https://open.spotify.com/artist/6a4YQ8ebVHffAYNkHn9nc8",
+        "ArtistID": 49590
+      }
+    ]
   },
   {
     "SongID": 1274806486,
@@ -7086,15 +7465,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871999,
     "Position": 185,
     "Title": "South Side",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:18",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Jahagjl8PDLJg5FB6hhpE",
     "Platform": "spotify",
@@ -7111,8 +7490,8 @@
     "TotalStreams": 77905,
     "KworbLink": "https://kworb.net/spotify/track/0Jahagjl8PDLJg5FB6hhpE.html",
     "SpotifyTrackID": "0Jahagjl8PDLJg5FB6hhpE",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7154,18 +7533,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Goja",
+        "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg",
+        "ArtistID": 69291
+      },
+      {
+        "Artist": "Jason Derulo",
+        "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y",
+        "ArtistID": 88966
+      },
+      {
+        "Artist": "Melody",
+        "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
+        "ArtistID": 106041
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872000,
     "Position": 187,
     "Title": "Tout est bon",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:43",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3eRsErh9LMxJX3K1JBsJd9",
     "Platform": "spotify",
@@ -7182,8 +7578,8 @@
     "TotalStreams": 77206,
     "KworbLink": "https://kworb.net/spotify/track/3eRsErh9LMxJX3K1JBsJd9.html",
     "SpotifyTrackID": "3eRsErh9LMxJX3K1JBsJd9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7264,7 +7660,19 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tove Lo",
+        "SpotifyURL": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK",
+        "ArtistID": 1615
+      },
+      {
+        "Artist": "Stromae",
+        "SpotifyURL": "https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR",
+        "ArtistID": 842
+      }
+    ]
   },
   {
     "SongID": 121138,
@@ -7345,15 +7753,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871783,
     "Position": 192,
     "Title": "VOGUE",
     "Artist": "Don Toliver, Tame Impala, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:07",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
     "Platform": "spotify",
@@ -7370,11 +7778,28 @@
     "TotalStreams": 76212,
     "KworbLink": "https://kworb.net/spotify/track/3QfpOyHrXIma6x7Im5n0MF.html",
     "SpotifyTrackID": "3QfpOyHrXIma6x7Im5n0MF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+        "ArtistID": 94948
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 1274863034,
@@ -7498,15 +7923,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872001,
     "Position": 196,
     "Title": "Ma cause",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:24",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5QVIBu7N75bDyfbwSI8pJx",
     "Platform": "spotify",
@@ -7523,8 +7948,8 @@
     "TotalStreams": 75910,
     "KworbLink": "https://kworb.net/spotify/track/5QVIBu7N75bDyfbwSI8pJx.html",
     "SpotifyTrackID": "5QVIBu7N75bDyfbwSI8pJx",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7536,15 +7961,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872002,
     "Position": 197,
     "Title": "Piranha",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:45",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7gvZ2kHWzmA8wjJ5lEW2nl",
     "Platform": "spotify",
@@ -7561,8 +7986,8 @@
     "TotalStreams": 75681,
     "KworbLink": "https://kworb.net/spotify/track/7gvZ2kHWzmA8wjJ5lEW2nl.html",
     "SpotifyTrackID": "7gvZ2kHWzmA8wjJ5lEW2nl",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7655,7 +8080,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "GENER8ION",
+        "SpotifyURL": "https://open.spotify.com/artist/5xXSrTidFvVRJmiam2Zh1o",
+        "ArtistID": 95309
+      },
+      {
+        "Artist": "Yung Lean",
+        "SpotifyURL": "https://open.spotify.com/artist/67lytN32YpUxiSeWlKfHJ3",
+        "ArtistID": 90114
+      }
+    ]
   },
   {
     "SongID": 1249906,

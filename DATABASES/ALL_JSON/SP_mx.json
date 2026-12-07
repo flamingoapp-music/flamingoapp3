@@ -119,18 +119,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Rey Quinto",
+        "SpotifyURL": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0",
+        "ArtistID": 68715
+      },
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871815,
     "Position": 4,
     "Title": "Mi Gran Amor",
     "Artist": "Luis Miguel",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1a2e8a82c262954849578f9",
+    "Album": "Mi Gran Amor",
+    "Duration": "3:55",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7wwu8ZYoChhwrsyrUQMzoW",
     "Platform": "spotify",
@@ -147,8 +159,8 @@
     "TotalStreams": 1004885,
     "KworbLink": "https://kworb.net/spotify/track/7wwu8ZYoChhwrsyrUQMzoW.html",
     "SpotifyTrackID": "7wwu8ZYoChhwrsyrUQMzoW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -576,15 +588,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872022,
     "Position": 15,
     "Title": "INCREIBLE",
     "Artist": "Rey Quinto, Tito Double P",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b70237f762198c2ae219fa9",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "ATRAVESAO",
+    "Duration": "2:45",
+    "Popularity": 77,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7BoUb8a23dXWk7LAPVlNkA",
     "Platform": "spotify",
@@ -602,11 +614,23 @@
     "TotalStreams": 4316606,
     "KworbLink": "https://kworb.net/spotify/track/7BoUb8a23dXWk7LAPVlNkA.html",
     "SpotifyTrackID": "7BoUb8a23dXWk7LAPVlNkA",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Rey Quinto",
+        "SpotifyURL": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0",
+        "ArtistID": 68715
+      },
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      }
+    ]
   },
   {
     "SongID": 1274222,
@@ -1918,7 +1942,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      },
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      }
+    ]
   },
   {
     "SongID": 1274861504,
@@ -2316,7 +2352,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Rey Quinto",
+        "SpotifyURL": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0",
+        "ArtistID": 68715
+      },
+      {
+        "Artist": "Omar Camacho",
+        "SpotifyURL": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ",
+        "ArtistID": 64960
+      }
+    ]
   },
   {
     "SongID": 1274819611,
@@ -2349,7 +2397,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Calle 24",
+        "SpotifyURL": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR",
+        "ArtistID": 142
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      }
+    ]
   },
   {
     "SongID": 1274864584,
@@ -2591,15 +2651,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872177,
     "Position": 65,
     "Title": "Es de Tejas",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:21",
+    "Popularity": 71,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5OneiOd8Li4l7azBIiPkMF",
     "Platform": "spotify",
@@ -2616,8 +2676,8 @@
     "TotalStreams": 363908,
     "KworbLink": "https://kworb.net/spotify/track/5OneiOd8Li4l7azBIiPkMF.html",
     "SpotifyTrackID": "5OneiOd8Li4l7azBIiPkMF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2786,15 +2846,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872023,
     "Position": 70,
     "Title": "La Noche Perfecta",
     "Artist": "Fuerza Regida, Neton Vega",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:08",
+    "Popularity": 71,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3TG6Wsd3CLkUXncNFc0Kgc",
     "Platform": "spotify",
@@ -2811,11 +2871,23 @@
     "TotalStreams": 353936,
     "KworbLink": "https://kworb.net/spotify/track/3TG6Wsd3CLkUXncNFc0Kgc.html",
     "SpotifyTrackID": "3TG6Wsd3CLkUXncNFc0Kgc",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": 1228693,
@@ -2849,7 +2921,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Natanael Cano",
+        "SpotifyURL": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P",
+        "ArtistID": 24056
+      },
+      {
+        "Artist": "Gabito Ballesteros",
+        "SpotifyURL": "https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf",
+        "ArtistID": 33
+      }
+    ]
   },
   {
     "SongID": 1227693,
@@ -3130,7 +3214,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "La La Love You",
+        "SpotifyURL": "https://open.spotify.com/artist/5Q30fhTc0Sl0Q4C5dOjhhQ",
+        "ArtistID": 2646
+      },
+      {
+        "Artist": "Axolotes Mexicanos",
+        "SpotifyURL": "https://open.spotify.com/artist/31IVfzTQ5bAPL8XMrO6dVx",
+        "ArtistID": 102530
+      }
+    ]
   },
   {
     "SongID": 126915,
@@ -3531,7 +3627,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "El Bogueto",
+        "SpotifyURL": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP",
+        "ArtistID": 88810
+      },
+      {
+        "Artist": "Yung Beef",
+        "SpotifyURL": "https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch",
+        "ArtistID": 4698
+      }
+    ]
   },
   {
     "SongID": 1274848456,
@@ -3663,15 +3771,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871784,
     "Position": 92,
     "Title": "Love is Blind (Feat. Jung Kook of BTS)",
     "Artist": "CODE KUNST, Jung Kook",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a617f4bfa273f14588697d5",
+    "Album": "Prankstar",
+    "Duration": "3:18",
+    "Popularity": 87,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
     "Platform": "spotify",
@@ -3689,11 +3797,23 @@
     "TotalStreams": 689777,
     "KworbLink": "https://kworb.net/spotify/track/6DBSLZM0XwIeRtlb5RaFw7.html",
     "SpotifyTrackID": "6DBSLZM0XwIeRtlb5RaFw7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "CODE KUNST",
+        "SpotifyURL": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ",
+        "ArtistID": 20388
+      },
+      {
+        "Artist": "Jung Kook",
+        "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+        "ArtistID": 4
+      }
+    ]
   },
   {
     "SongID": 1292180,
@@ -3935,7 +4055,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Eley Romero",
+        "SpotifyURL": "https://open.spotify.com/artist/59LngyBMq7f3sseWJKSLdl",
+        "ArtistID": 104180
+      },
+      {
+        "Artist": "Adrian L Santos",
+        "SpotifyURL": "https://open.spotify.com/artist/2KtMgfc6pR6Jpovuqrs8Ac",
+        "ArtistID": 648
+      }
+    ]
   },
   {
     "SongID": 1274803681,
@@ -3969,7 +4101,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      },
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      },
+      {
+        "Artist": "LENCHO",
+        "SpotifyURL": "https://open.spotify.com/artist/34pmYm95tyjrnk8Cbj6nFo",
+        "ArtistID": 86188
+      }
+    ]
   },
   {
     "SongID": 1274813660,
@@ -4002,7 +4151,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      },
+      {
+        "Artist": "Myke Towers",
+        "SpotifyURL": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W",
+        "ArtistID": 3
+      }
+    ]
   },
   {
     "SongID": 638,
@@ -4113,7 +4274,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      },
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      }
+    ]
   },
   {
     "SongID": 1274854980,
@@ -4350,15 +4523,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871898,
     "Position": 110,
     "Title": "altafarra_remix",
     "Artist": "KAROL G, La Obsesion",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7764881dbb6b0e56a1e4dbb",
+    "Album": "altafarra_remix",
+    "Duration": "2:38",
+    "Popularity": 71,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb",
     "Platform": "spotify",
@@ -4375,11 +4548,23 @@
     "TotalStreams": 299035,
     "KworbLink": "https://kworb.net/spotify/track/1XHlSEOny2yOhMzhwsZVCb.html",
     "SpotifyTrackID": "1XHlSEOny2yOhMzhwsZVCb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla",
+        "ArtistID": 376
+      },
+      {
+        "Artist": "La Obsesion",
+        "SpotifyURL": "https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y",
+        "ArtistID": 86370
+      }
+    ]
   },
   {
     "SongID": 547217,
@@ -4413,7 +4598,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Carín León",
+        "SpotifyURL": "https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ",
+        "ArtistID": 9477
+      },
+      {
+        "Artist": "Grupo Frontera",
+        "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW",
+        "ArtistID": 55
+      }
+    ]
   },
   {
     "SongID": 562,
@@ -4525,18 +4722,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "La Factoria",
+        "SpotifyURL": "https://open.spotify.com/artist/00Lc7Ok0Grodr365KFTSi3",
+        "ArtistID": 100310
+      },
+      {
+        "Artist": "Eddy Lover",
+        "SpotifyURL": "https://open.spotify.com/artist/7gR53ad9JjCweCv4f9MWEX",
+        "ArtistID": 10341
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872178,
     "Position": 115,
     "Title": "La Gata Bajo La Lluvia",
     "Artist": "DANNA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27300822a52ef2459289cb9f6c5",
+    "Album": "La Gata Bajo La Lluvia",
+    "Duration": "4:06",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Spzdlvmmd7ia0fFQiyOqQ",
     "Platform": "spotify",
@@ -4553,11 +4762,18 @@
     "TotalStreams": 294309,
     "KworbLink": "https://kworb.net/spotify/track/0Spzdlvmmd7ia0fFQiyOqQ.html",
     "SpotifyTrackID": "0Spzdlvmmd7ia0fFQiyOqQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "DANNA",
+        "SpotifyURL": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc",
+        "ArtistID": 102815
+      }
+    ]
   },
   {
     "SongID": 1274870566,
@@ -4673,7 +4889,29 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Los Ángeles Azules",
+        "SpotifyURL": "https://open.spotify.com/artist/0ZCO8oVkMj897cKgFH7fRW",
+        "ArtistID": 1034
+      },
+      {
+        "Artist": "Belinda",
+        "SpotifyURL": "https://open.spotify.com/artist/5LeiVcEnsZcwc133TUhJNW",
+        "ArtistID": 49554
+      },
+      {
+        "Artist": "Lalo Ebratt",
+        "SpotifyURL": "https://open.spotify.com/artist/1GAymyGBvB4gQy5Z5LZ1Wj",
+        "ArtistID": 3897
+      },
+      {
+        "Artist": "Horacio Palencia",
+        "SpotifyURL": "https://open.spotify.com/artist/7arK8QUX7X61NIkChn9no2",
+        "ArtistID": 68218
+      }
+    ]
   },
   {
     "SongID": 1274092,
@@ -4951,7 +5189,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Juan Freer",
+        "SpotifyURL": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl",
+        "ArtistID": 58444
+      },
+      {
+        "Artist": "Legion RG",
+        "SpotifyURL": "https://open.spotify.com/artist/0V10XqRWsn8EGBwzCVAE7V",
+        "ArtistID": 6129
+      }
+    ]
   },
   {
     "SongID": 1274840331,
@@ -5331,7 +5581,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cardenales De Nuevo León",
+        "SpotifyURL": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV",
+        "ArtistID": 65101
+      },
+      {
+        "Artist": "Los Carnales de Nuevo León",
+        "SpotifyURL": "https://open.spotify.com/artist/5FLo9xEfOrh42VWpFIhphx",
+        "ArtistID": 107154
+      }
+    ]
   },
   {
     "SongID": 68791,
@@ -5404,18 +5666,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Gabito Ballesteros",
+        "SpotifyURL": "https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf",
+        "ArtistID": 33
+      },
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871805,
     "Position": 137,
     "Title": "Sexo Nama",
     "Artist": "Anuel AA, De La Rose",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bd101bb88ef3b3ebd0149c7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Real Hasta La Muerte II",
+    "Duration": "4:59",
+    "Popularity": 87,
+    "ReleaseDate": "2026-11-26",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
     "Platform": "spotify",
@@ -5433,11 +5707,23 @@
     "TotalStreams": 1667858,
     "KworbLink": "https://kworb.net/spotify/track/0quNm8c3QIzX86qnIXp5in.html",
     "SpotifyTrackID": "0quNm8c3QIzX86qnIXp5in",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
+        "ArtistID": 92734
+      },
+      {
+        "Artist": "De La Rose",
+        "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo",
+        "ArtistID": 9267
+      }
+    ]
   },
   {
     "SongID": 1136831,
@@ -5513,7 +5799,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      },
+      {
+        "Artist": "Jasiel Nuñez",
+        "SpotifyURL": "https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy",
+        "ArtistID": 6130
+      }
+    ]
   },
   {
     "SongID": 1281434,
@@ -5633,15 +5931,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872026,
     "Position": 143,
     "Title": "El Próximo Viernes",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:36",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/260mos9GwmraGSVrE2plES",
     "Platform": "spotify",
@@ -5658,8 +5956,8 @@
     "TotalStreams": 260402,
     "KworbLink": "https://kworb.net/spotify/track/260mos9GwmraGSVrE2plES.html",
     "SpotifyTrackID": "260mos9GwmraGSVrE2plES",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5714,15 +6012,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872179,
     "Position": 145,
     "Title": "Bapesta",
     "Artist": "Régulo Molina, Jorsshh",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736cde695f27ac75155e1c69bb",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Bapesta",
+    "Duration": "2:27",
+    "Popularity": 74,
+    "ReleaseDate": "2026-04-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6FQ9JqyUJ1kGMAX4NMspE9",
     "Platform": "spotify",
@@ -5740,11 +6038,23 @@
     "TotalStreams": 1622875,
     "KworbLink": "https://kworb.net/spotify/track/6FQ9JqyUJ1kGMAX4NMspE9.html",
     "SpotifyTrackID": "6FQ9JqyUJ1kGMAX4NMspE9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Régulo Molina",
+        "SpotifyURL": "https://open.spotify.com/artist/6sbrrDwFdWvTLiq8NUykqm",
+        "ArtistID": 71143
+      },
+      {
+        "Artist": "Jorsshh",
+        "SpotifyURL": "https://open.spotify.com/artist/3HJq88k0us5XSJ4tD3J8RG",
+        "ArtistID": 10211
+      }
+    ]
   },
   {
     "SongID": 1274861402,
@@ -5786,15 +6096,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872025,
     "Position": 147,
     "Title": "Y Todo Para Qué",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:16",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7rrtinKUBiydgVXhjfH4ag",
     "Platform": "spotify",
@@ -5811,8 +6121,8 @@
     "TotalStreams": 259229,
     "KworbLink": "https://kworb.net/spotify/track/7rrtinKUBiydgVXhjfH4ag.html",
     "SpotifyTrackID": "7rrtinKUBiydgVXhjfH4ag",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5824,15 +6134,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872180,
     "Position": 148,
     "Title": "El Dueño De Tu Amor By Los Jrs",
     "Artist": "Los Yes Yes, Sonido Los Jrs Oficial, Rolandos Show, Los Jrs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6f2b75f7c339341dadaa802",
+    "Album": "El Dueño De Tu Amor By Los Jrs",
+    "Duration": "4:11",
+    "Popularity": 76,
+    "ReleaseDate": "2026-08-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6C9RCRbQhZmvS1tR9L39ZF",
     "Platform": "spotify",
@@ -5850,11 +6160,33 @@
     "TotalStreams": 1567703,
     "KworbLink": "https://kworb.net/spotify/track/6C9RCRbQhZmvS1tR9L39ZF.html",
     "SpotifyTrackID": "6C9RCRbQhZmvS1tR9L39ZF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Los Yes Yes",
+        "SpotifyURL": "https://open.spotify.com/artist/6h9B8wche8pbvJ0wiWKn8q",
+        "ArtistID": 69400
+      },
+      {
+        "Artist": "Sonido Los Jrs Oficial",
+        "SpotifyURL": "https://open.spotify.com/artist/1sxGl9qZa1kepq3veZ7S4z",
+        "ArtistID": 107194
+      },
+      {
+        "Artist": "Rolandos Show",
+        "SpotifyURL": "https://open.spotify.com/artist/6EV8AOJKJ0uGorY00yG82s",
+        "ArtistID": 107195
+      },
+      {
+        "Artist": "Los Jrs",
+        "SpotifyURL": "https://open.spotify.com/artist/4RPQe7utbISgECGDm6slQr",
+        "ArtistID": 107196
+      }
+    ]
   },
   {
     "SongID": 612005,
@@ -6004,7 +6336,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      },
+      {
+        "Artist": "benny blanco",
+        "SpotifyURL": "https://open.spotify.com/artist/5CiGnKThu5ctn9pBxv7DGa",
+        "ArtistID": 555
+      }
+    ]
   },
   {
     "SongID": 1274871700,
@@ -6159,7 +6503,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Alemán",
+        "SpotifyURL": "https://open.spotify.com/artist/4QFG9KrGWEbr6hNA58CAqE",
+        "ArtistID": 36264
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": 612285,
@@ -6231,7 +6587,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Clave Especial",
+        "SpotifyURL": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26",
+        "ArtistID": 65096
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      }
+    ]
   },
   {
     "SongID": 1274805548,
@@ -6355,7 +6723,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Luis R Conriquez",
+        "SpotifyURL": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8",
+        "ArtistID": 3952
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": 126268,
@@ -6427,7 +6812,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Calle 24",
+        "SpotifyURL": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR",
+        "ArtistID": 142
+      },
+      {
+        "Artist": "Chino Pacas",
+        "SpotifyURL": "https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO",
+        "ArtistID": 143
+      }
+    ]
   },
   {
     "SongID": 722968,
@@ -6555,15 +6952,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872024,
     "Position": 167,
     "Title": "Que No Quede Huella",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "2:56",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6hsMzcmik2SuwHNigY6vmy",
     "Platform": "spotify",
@@ -6580,8 +6977,8 @@
     "TotalStreams": 247235,
     "KworbLink": "https://kworb.net/spotify/track/6hsMzcmik2SuwHNigY6vmy.html",
     "SpotifyTrackID": "6hsMzcmik2SuwHNigY6vmy",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6875,15 +7272,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872181,
     "Position": 175,
     "Title": "Para Que Regreses",
     "Artist": "Fuerza Regida, Calle 24",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:31",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4c5R3zUfCtoBw0Hq1ifk2n",
     "Platform": "spotify",
@@ -6900,11 +7297,23 @@
     "TotalStreams": 242766,
     "KworbLink": "https://kworb.net/spotify/track/4c5R3zUfCtoBw0Hq1ifk2n.html",
     "SpotifyTrackID": "4c5R3zUfCtoBw0Hq1ifk2n",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      },
+      {
+        "Artist": "Calle 24",
+        "SpotifyURL": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR",
+        "ArtistID": 142
+      }
+    ]
   },
   {
     "SongID": 1259682,
@@ -6975,7 +7384,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Luis R Conriquez",
+        "SpotifyURL": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8",
+        "ArtistID": 3952
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": 1274813276,
@@ -7008,7 +7429,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      },
+      {
+        "Artist": "Junior H",
+        "SpotifyURL": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is",
+        "ArtistID": 16780
+      }
+    ]
   },
   {
     "SongID": 19678,
@@ -7042,7 +7475,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Grupo Frontera",
+        "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW",
+        "ArtistID": 55
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X",
+        "ArtistID": 16
+      }
+    ]
   },
   {
     "SongID": 2457,
@@ -7114,7 +7559,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Régulo Molina",
+        "SpotifyURL": "https://open.spotify.com/artist/6sbrrDwFdWvTLiq8NUykqm",
+        "ArtistID": 71143
+      },
+      {
+        "Artist": "Oscar Maydon",
+        "SpotifyURL": "https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5",
+        "ArtistID": 66
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": 1249271,
@@ -7314,7 +7776,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Oscar Maydon",
+        "SpotifyURL": "https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5",
+        "ArtistID": 66
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": 2079,
@@ -7385,7 +7859,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mon Laferte",
+        "SpotifyURL": "https://open.spotify.com/artist/4boI7bJtmB1L3b1cuL75Zr",
+        "ArtistID": 677
+      },
+      {
+        "Artist": "Bunbury",
+        "SpotifyURL": "https://open.spotify.com/artist/4uqzzJg3ww5eH7IgGV7DMT",
+        "ArtistID": 6216
+      }
+    ]
   },
   {
     "SongID": 1274813610,
@@ -7419,7 +7905,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      },
+      {
+        "Artist": "Tito Double P",
+        "SpotifyURL": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG",
+        "ArtistID": 98386
+      }
+    ]
   },
   {
     "SongID": 1281169,
@@ -7539,15 +8037,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872182,
     "Position": 193,
     "Title": "Piensa en Mí",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "2:57",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1I0TEuMT3RznZoHsTONMM4",
     "Platform": "spotify",
@@ -7564,8 +8062,8 @@
     "TotalStreams": 235572,
     "KworbLink": "https://kworb.net/spotify/track/1I0TEuMT3RznZoHsTONMM4.html",
     "SpotifyTrackID": "1I0TEuMT3RznZoHsTONMM4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7617,15 +8115,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872183,
     "Position": 195,
     "Title": "Filoso",
     "Artist": "Kane Rodriguez, Luis R Conriquez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361c1595e594eff782e09be50",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Loko Soñador",
+    "Duration": "2:43",
+    "Popularity": 72,
+    "ReleaseDate": "2026-06-25",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4WGdGXVmQiUMBOmggy4CT5",
     "Platform": "spotify",
@@ -7643,22 +8141,34 @@
     "TotalStreams": 2652994,
     "KworbLink": "https://kworb.net/spotify/track/4WGdGXVmQiUMBOmggy4CT5.html",
     "SpotifyTrackID": "4WGdGXVmQiUMBOmggy4CT5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kane Rodriguez",
+        "SpotifyURL": "https://open.spotify.com/artist/163DQlpiiNqxgn2m4WsD3e",
+        "ArtistID": 11549
+      },
+      {
+        "Artist": "Luis R Conriquez",
+        "SpotifyURL": "https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8",
+        "ArtistID": 3952
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872184,
     "Position": 196,
     "Title": "Sentimental",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "2:48",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6FcXAcGKSzBGgpSlH3A8z0",
     "Platform": "spotify",
@@ -7675,8 +8185,8 @@
     "TotalStreams": 234002,
     "KworbLink": "https://kworb.net/spotify/track/6FcXAcGKSzBGgpSlH3A8z0.html",
     "SpotifyTrackID": "6FcXAcGKSzBGgpSlH3A8z0",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7688,15 +8198,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872185,
     "Position": 197,
     "Title": "Invéntame - En Vivo",
     "Artist": "Remmy Valenzuela",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323e7d7ea1d7c153e0ae4864d",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "En Vivo Desde El Rancho",
+    "Duration": "3:25",
+    "Popularity": 76,
+    "ReleaseDate": "2022-12-23",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1HNCgUYyjpX4prbIlaT6iF",
     "Platform": "spotify",
@@ -7713,8 +8223,8 @@
     "TotalStreams": 1962279,
     "KworbLink": "https://kworb.net/spotify/track/1HNCgUYyjpX4prbIlaT6iF.html",
     "SpotifyTrackID": "1HNCgUYyjpX4prbIlaT6iF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7835,6 +8345,23 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Junior H",
+        "SpotifyURL": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is",
+        "ArtistID": 16780
+      },
+      {
+        "Artist": "Gael Valenzuela",
+        "SpotifyURL": "https://open.spotify.com/artist/5mo9Z7aGxbLG7gVYajpCar",
+        "ArtistID": 104657
+      },
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      }
+    ]
   }
 ]

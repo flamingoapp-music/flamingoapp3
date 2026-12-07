@@ -73,7 +73,14 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1281434,
@@ -1007,7 +1014,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 118690,
@@ -1166,15 +1185,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872223,
     "Position": 30,
     "Title": "Jula Hjemme",
     "Artist": "Maria Mena, Trygve Skaug",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9e5384d42b2b2aaf6cdf7fd",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jula Hjemme (feat. Trygve Skaug)",
+    "Duration": "3:52",
+    "Popularity": 62,
+    "ReleaseDate": "2020-12-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/47G1D6ZRAkj37PsONIqs8h",
     "Platform": "spotify",
@@ -1192,8 +1211,8 @@
     "TotalStreams": 9517474,
     "KworbLink": "https://kworb.net/spotify/track/47G1D6ZRAkj37PsONIqs8h.html",
     "SpotifyTrackID": "47G1D6ZRAkj37PsONIqs8h",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2352,7 +2371,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sam Fender",
+        "SpotifyURL": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc",
+        "ArtistID": 2037
+      },
+      {
+        "Artist": "Olivia Dean",
+        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+        "ArtistID": 9883
+      }
+    ]
   },
   {
     "SongID": 175779,
@@ -2550,15 +2581,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871962,
     "Position": 65,
     "Title": "SOLITAIRE",
     "Artist": "Alan Walker, Khalid, ERA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273713a4e369d53ea45d6604e17",
+    "Album": "SOLITAIRE",
+    "Duration": "3:29",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel",
     "Platform": "spotify",
@@ -2575,11 +2606,28 @@
     "TotalStreams": 24027,
     "KworbLink": "https://kworb.net/spotify/track/6XZXo92Y3QWKjIESnOttel.html",
     "SpotifyTrackID": "6XZXo92Y3QWKjIESnOttel",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Alan Walker",
+        "SpotifyURL": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN",
+        "ArtistID": 604
+      },
+      {
+        "Artist": "Khalid",
+        "SpotifyURL": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny",
+        "ArtistID": 22285
+      },
+      {
+        "Artist": "ERA",
+        "SpotifyURL": "https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu",
+        "ArtistID": 107147
+      }
+    ]
   },
   {
     "SongID": 34073,
@@ -2866,15 +2914,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871783,
     "Position": 73,
     "Title": "VOGUE",
     "Artist": "Don Toliver, Tame Impala, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:07",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
     "Platform": "spotify",
@@ -2891,11 +2939,28 @@
     "TotalStreams": 22567,
     "KworbLink": "https://kworb.net/spotify/track/3QfpOyHrXIma6x7Im5n0MF.html",
     "SpotifyTrackID": "3QfpOyHrXIma6x7Im5n0MF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+        "ArtistID": 94948
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 1274859119,
@@ -3425,7 +3490,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Oljeberget",
+        "SpotifyURL": "https://open.spotify.com/artist/2fpiU89XxYeTRcnPtuEBip",
+        "ArtistID": 90713
+      },
+      {
+        "Artist": "Katastrofe",
+        "SpotifyURL": "https://open.spotify.com/artist/48XeauxB5rhLPXPtACuuUR",
+        "ArtistID": 19450
+      }
+    ]
   },
   {
     "SongID": 1274871033,
@@ -3616,7 +3693,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Zimmermann",
+        "SpotifyURL": "https://open.spotify.com/artist/624LRh2tnvHek6iQrWZcmB",
+        "ArtistID": 104842
+      },
+      {
+        "Artist": "Daniela Reyes",
+        "SpotifyURL": "https://open.spotify.com/artist/68fwnXPTQaiMV7rKvSkTYQ",
+        "ArtistID": 89000
+      }
+    ]
   },
   {
     "SongID": 1274801100,
@@ -3897,15 +3986,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872004,
     "Position": 99,
     "Title": "The End Of The World",
     "Artist": "SIENNA SPIRO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+    "Album": "The End Of The World (From “Avengers: Doomsday”)",
+    "Duration": "2:50",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
     "Platform": "spotify",
@@ -3922,8 +4011,8 @@
     "TotalStreams": 17006,
     "KworbLink": "https://kworb.net/spotify/track/5TD9DWILo3k2FG7GmxyXML.html",
     "SpotifyTrackID": "5TD9DWILo3k2FG7GmxyXML",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4057,15 +4146,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871790,
     "Position": 103,
     "Title": "Burn This Shit Down (from GTAVI: The Album)",
     "Artist": "Travis Scott, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Burn This Shit Down (from GTAVI: The Album)",
+    "Duration": "4:20",
+    "Popularity": 86,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
@@ -4083,11 +4172,23 @@
     "TotalStreams": 228140,
     "KworbLink": "https://kworb.net/spotify/track/30YpKShBDGUAGfUx2BfVIb.html",
     "SpotifyTrackID": "30YpKShBDGUAGfUx2BfVIb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+        "ArtistID": 40552
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1274848093,
@@ -4246,15 +4347,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872224,
     "Position": 108,
     "Title": "EG E PÅ MASON - SJAPPA Remix",
     "Artist": "SJAPPA, 1UP, Freemason",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386aa12d07bfc6f6aeb1734a3",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "EG E PÅ MASON (SJAPPA Remix)",
+    "Duration": "3:28",
+    "Popularity": 54,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5FNL3busBAMgn8rappL58t",
     "Platform": "spotify",
@@ -4272,8 +4373,8 @@
     "TotalStreams": 311190,
     "KworbLink": "https://kworb.net/spotify/track/5FNL3busBAMgn8rappL58t.html",
     "SpotifyTrackID": "5FNL3busBAMgn8rappL58t",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
@@ -4668,15 +4769,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872225,
     "Position": 118,
     "Title": "We Shouldn't Party",
     "Artist": "oskar med k, Killen., KURT.",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735609f41cb140cc9ac1e09b18",
+    "Album": "We Shouldn't Party",
+    "Duration": "4:26",
+    "Popularity": 37,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4Ixf2wEuYFsnED4qVZnzWJ",
     "Platform": "spotify",
@@ -4693,11 +4794,28 @@
     "TotalStreams": 15760,
     "KworbLink": "https://kworb.net/spotify/track/4Ixf2wEuYFsnED4qVZnzWJ.html",
     "SpotifyTrackID": "4Ixf2wEuYFsnED4qVZnzWJ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "oskar med k",
+        "SpotifyURL": "https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ",
+        "ArtistID": 65503
+      },
+      {
+        "Artist": "Killen.",
+        "SpotifyURL": "https://open.spotify.com/artist/0faVSLrVTvEXkpSVBUQ3Wt",
+        "ArtistID": 61738
+      },
+      {
+        "Artist": "KURT.",
+        "SpotifyURL": "https://open.spotify.com/artist/3fuEM4uMji5Jt4aLtabj3F",
+        "ArtistID": 107210
+      }
+    ]
   },
   {
     "SongID": 1274848762,
@@ -4739,15 +4857,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 120,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "spotify",
@@ -4764,8 +4882,8 @@
     "TotalStreams": 15603,
     "KworbLink": "https://kworb.net/spotify/track/0gWLY9naoQD8EHL1BWWGt6.html",
     "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5023,15 +5141,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871797,
     "Position": 127,
     "Title": "Go Easy (from GTAVI: The Album)",
     "Artist": "Dua Lipa, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8b29eb380509bdaee35e15c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Go Easy (from GTAVI: The Album)",
+    "Duration": "3:11",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
     "Platform": "spotify",
@@ -5049,11 +5167,23 @@
     "TotalStreams": 212561,
     "KworbLink": "https://kworb.net/spotify/track/7koaKeYj2Xkw1vItkRUlX4.html",
     "SpotifyTrackID": "7koaKeYj2Xkw1vItkRUlX4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we",
+        "ArtistID": 12
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1272627,
@@ -5286,7 +5416,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+        "ArtistID": 27920
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh",
+        "ArtistID": 25484
+      }
+    ]
   },
   {
     "SongID": 1274838900,
@@ -5319,7 +5461,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 600698,
@@ -5361,15 +5515,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872226,
     "Position": 136,
     "Title": "Tenn Lys",
     "Artist": "Helene Bøksle",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730628c98ce53259300c6068e5",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Tenn Lys",
+    "Duration": "3:59",
+    "Popularity": 55,
+    "ReleaseDate": "2016-11-25",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1b6c0rgE2KpMXDEP4XaYpy",
     "Platform": "spotify",
@@ -5387,8 +5541,8 @@
     "TotalStreams": 3593531,
     "KworbLink": "https://kworb.net/spotify/track/1b6c0rgE2KpMXDEP4XaYpy.html",
     "SpotifyTrackID": "1b6c0rgE2KpMXDEP4XaYpy",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5517,15 +5671,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872227,
     "Position": 140,
     "Title": "Romjulsdrøm",
     "Artist": "Eva Weel Skram",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346d4a53689e927309b524625",
+    "Album": "Romjulsdrøm",
+    "Duration": "3:41",
+    "Popularity": 54,
+    "ReleaseDate": "2020-10-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4WJcOzrNVgHMGS5zgnU6pS",
     "Platform": "spotify",
@@ -5543,8 +5697,8 @@
     "TotalStreams": 4053763,
     "KworbLink": "https://kworb.net/spotify/track/4WJcOzrNVgHMGS5zgnU6pS.html",
     "SpotifyTrackID": "4WJcOzrNVgHMGS5zgnU6pS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5634,15 +5788,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871786,
     "Position": 143,
     "Title": "CENTERSTAGE",
     "Artist": "Don Toliver, Roy Blair",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:15",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
     "Platform": "spotify",
@@ -5659,22 +5813,34 @@
     "TotalStreams": 14320,
     "KworbLink": "https://kworb.net/spotify/track/4yOhulDn0d2BiIfm0sgZGQ.html",
     "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Roy Blair",
+        "SpotifyURL": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67",
+        "ArtistID": 107092
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871824,
     "Position": 144,
     "Title": "Blood In Your Eyes (from GTAVI: The Album)",
     "Artist": "Tove Lo, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bb7bfb75165688663251cd9",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Blood In Your Eyes (from GTAVI: The Album)",
+    "Duration": "2:41",
+    "Popularity": 87,
+    "ReleaseDate": "2026-11-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj",
     "Platform": "spotify",
@@ -5692,11 +5858,23 @@
     "TotalStreams": 297463,
     "KworbLink": "https://kworb.net/spotify/track/4h3tY2zV4easaHEAbHVmgj.html",
     "SpotifyTrackID": "4h3tY2zV4easaHEAbHVmgj",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tove Lo",
+        "SpotifyURL": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK",
+        "ArtistID": 1615
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1239705,
@@ -6659,15 +6837,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872228,
     "Position": 169,
     "Title": "Nå Tennes Tusen Julelys",
     "Artist": "Kurt Nilsen, The Norwegian Radio Orchestra",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305c995913c76e52b99bbe56b",
+    "Album": "Have Yourself A Merry Little Christmas",
+    "Duration": "3:06",
+    "Popularity": 54,
+    "ReleaseDate": "2010-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/514a6jNU8B1KS7QV387ZUU",
     "Platform": "spotify",
@@ -6685,11 +6863,23 @@
     "TotalStreams": 10520494,
     "KworbLink": "https://kworb.net/spotify/track/514a6jNU8B1KS7QV387ZUU.html",
     "SpotifyTrackID": "514a6jNU8B1KS7QV387ZUU",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kurt Nilsen",
+        "SpotifyURL": "https://open.spotify.com/artist/49HPMFWsosCuRf810Ay1Vv",
+        "ArtistID": 14691
+      },
+      {
+        "Artist": "The Norwegian Radio Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/17ggmeNujCFMkr3zgyXv02",
+        "ArtistID": 107211
+      }
+    ]
   },
   {
     "SongID": 606555,
@@ -6731,15 +6921,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872229,
     "Position": 171,
     "Title": "Jolevise",
     "Artist": "Odd Nordstoga, Ingebjørg Bratland",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c373b029d8d3b4c7ed4b331a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jul i svingen",
+    "Duration": "3:09",
+    "Popularity": 55,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3acaDSqgRjQNDkwSnRAG6v",
     "Platform": "spotify",
@@ -6757,11 +6947,23 @@
     "TotalStreams": 5098160,
     "KworbLink": "https://kworb.net/spotify/track/3acaDSqgRjQNDkwSnRAG6v.html",
     "SpotifyTrackID": "3acaDSqgRjQNDkwSnRAG6v",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Odd Nordstoga",
+        "SpotifyURL": "https://open.spotify.com/artist/64zdCzD7lOFBTIpQBSH8Uv",
+        "ArtistID": 23766
+      },
+      {
+        "Artist": "Ingebjørg Bratland",
+        "SpotifyURL": "https://open.spotify.com/artist/2tmt0z174LRgAeAi9MHA9C",
+        "ArtistID": 39168
+      }
+    ]
   },
   {
     "SongID": 914,
@@ -7011,15 +7213,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872230,
     "Position": 178,
     "Title": "Nå tennes tusen julelys",
     "Artist": "Eva Weel Skram",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273583cd41ce370ae8f49105aee",
+    "Album": "Nå tennes tusen julelys",
+    "Duration": "3:00",
+    "Popularity": 54,
+    "ReleaseDate": "2020-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2vjzhJlKujbm5h9RcDq79V",
     "Platform": "spotify",
@@ -7037,8 +7239,8 @@
     "TotalStreams": 2891232,
     "KworbLink": "https://kworb.net/spotify/track/2vjzhJlKujbm5h9RcDq79V.html",
     "SpotifyTrackID": "2vjzhJlKujbm5h9RcDq79V",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7119,7 +7321,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mac Miller",
+        "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U",
+        "ArtistID": 36937
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq",
+        "ArtistID": 706
+      }
+    ]
   },
   {
     "SongID": 1274860166,
@@ -7575,18 +7789,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kjartan Lauritzen",
+        "SpotifyURL": "https://open.spotify.com/artist/0TW5M8RYADmgeCP1q523hf",
+        "ArtistID": 19490
+      },
+      {
+        "Artist": "Astrid S",
+        "SpotifyURL": "https://open.spotify.com/artist/3AVfmawzu83sp94QW7CEGm",
+        "ArtistID": 2400
+      },
+      {
+        "Artist": "Hver gang vi møtes",
+        "SpotifyURL": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO",
+        "ArtistID": 30922
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872231,
     "Position": 193,
     "Title": "Eneste jeg ønsker meg",
     "Artist": "KLAZZY, Clöben",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27353e1eca47403d821e6e07b68",
+    "Album": "Eneste jeg ønsker meg",
+    "Duration": "2:15",
+    "Popularity": 37,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/07Iz8E3QdYfkocjV5ANLDw",
     "Platform": "spotify",
@@ -7603,11 +7834,23 @@
     "TotalStreams": 12267,
     "KworbLink": "https://kworb.net/spotify/track/07Iz8E3QdYfkocjV5ANLDw.html",
     "SpotifyTrackID": "07Iz8E3QdYfkocjV5ANLDw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "KLAZZY",
+        "SpotifyURL": "https://open.spotify.com/artist/0rjWmrsde4HPKmCBnSIrn4",
+        "ArtistID": 107212
+      },
+      {
+        "Artist": "Clöben",
+        "SpotifyURL": "https://open.spotify.com/artist/6SFJ1zh51RDH7rTfx036cW",
+        "ArtistID": 23704
+      }
+    ]
   },
   {
     "SongID": 1274800217,
@@ -7764,15 +8007,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872232,
     "Position": 198,
     "Title": "På Låven Sitter Nissen",
     "Artist": "Storm Barnesanger",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db2e2ab5bfa90f2a34a9974e",
+    "Album": "Barnas Julesanger",
+    "Duration": "3:38",
+    "Popularity": 43,
+    "ReleaseDate": "2023-12-08",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1juGD1xfrdSPzSrumy0M03",
     "Platform": "spotify",
@@ -7790,22 +8033,29 @@
     "TotalStreams": 2684304,
     "KworbLink": "https://kworb.net/spotify/track/1juGD1xfrdSPzSrumy0M03.html",
     "SpotifyTrackID": "1juGD1xfrdSPzSrumy0M03",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Storm Barnesanger",
+        "SpotifyURL": "https://open.spotify.com/artist/17N09tl0uRemFaJRTAzTQf",
+        "ArtistID": 29202
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871789,
     "Position": 199,
     "Title": "NEW LIFE",
     "Artist": "Don Toliver, Ye",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+    "Album": "NITROUS",
+    "Duration": "3:51",
+    "Popularity": 77,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
     "Platform": "spotify",
@@ -7822,11 +8072,23 @@
     "TotalStreams": 11990,
     "KworbLink": "https://kworb.net/spotify/track/4KMiqxdXHoL0ibJ3thdUUT.html",
     "SpotifyTrackID": "4KMiqxdXHoL0ibJ3thdUUT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Ye",
+        "SpotifyURL": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq",
+        "ArtistID": 150
+      }
+    ]
   },
   {
     "SongID": 388,

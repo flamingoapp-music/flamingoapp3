@@ -113,7 +113,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Baggalútur",
+        "SpotifyURL": "https://open.spotify.com/artist/0zGt5wXkvlORfIk5tnFxAD",
+        "ArtistID": 18167
+      },
+      {
+        "Artist": "Valdimar Guðmundsson",
+        "SpotifyURL": "https://open.spotify.com/artist/28FtvCIh12VQL6ggWDS1ps",
+        "ArtistID": 38497
+      },
+      {
+        "Artist": "BRÍET",
+        "SpotifyURL": "https://open.spotify.com/artist/6opz1Ax3VqCmeQBGax1erx",
+        "ArtistID": 16012
+      }
+    ]
   },
   {
     "SongID": 1274871510,
@@ -240,15 +257,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872078,
     "Position": 7,
     "Title": "Þegar Þú Blikkar",
     "Artist": "Herra Hnetusmjör, Björgvin Halldórsson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ceb2400cb4c5c993cd1e9dfe",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Þegar Þú Blikkar (feat. Björgvin Halldórsson)",
+    "Duration": "3:17",
+    "Popularity": 0,
+    "ReleaseDate": "2019-11-29",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3RkoMHO82pcLpCosDR7Gbj",
     "Platform": "spotify",
@@ -267,8 +284,8 @@
     "TotalStreams": 1862333,
     "KworbLink": "https://kworb.net/spotify/track/3RkoMHO82pcLpCosDR7Gbj.html",
     "SpotifyTrackID": "3RkoMHO82pcLpCosDR7Gbj",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -314,18 +331,25 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872079,
     "Position": 9,
     "Title": "Það snjóar",
     "Artist": "Sigurður Guðmundsson, Memfismafían",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd5bedc51d9214858bfb6556",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Nú stendur mikið til",
+    "Duration": "2:46",
+    "Popularity": 47,
+    "ReleaseDate": "2010-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6ysi2LwFuBCgdfQgUDxU63",
     "Platform": "spotify",
@@ -343,32 +367,39 @@
     "TotalStreams": 1450218,
     "KworbLink": "https://kworb.net/spotify/track/6ysi2LwFuBCgdfQgUDxU63.html",
     "SpotifyTrackID": "6ysi2LwFuBCgdfQgUDxU63",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
     "ArtistLinks": [
       {
         "Artist": "Sigurður Guðmundsson",
-        "SpotifyURL": "https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU"
+        "SpotifyURL": "https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU",
+        "ArtistID": 80478
       },
       {
         "Artist": "Memfismafían",
-        "SpotifyURL": "https://open.spotify.com/artist/4WYUozUi0ap1WyOyIsOAJ7"
+        "SpotifyURL": "https://open.spotify.com/artist/4WYUozUi0ap1WyOyIsOAJ7",
+        "ArtistID": 80267
+      },
+      {
+        "Artist": "Guðmundur Pálsson",
+        "SpotifyURL": "https://open.spotify.com/artist/3y84jBJAuK2tjUlrcoPOhW",
+        "ArtistID": 107171
       }
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872080,
     "Position": 10,
     "Title": "Nei, nei ekki um jólin",
     "Artist": "Björgvin Halldórsson, HLH flokkurinn, Sigga Beinteins",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27383911d0e155fcc3ea208a40c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Ég kem með jólin til þín",
+    "Duration": "3:35",
+    "Popularity": 45,
+    "ReleaseDate": "2020-11-26",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Opkn3i4fDWfs6PedK661t",
     "Platform": "spotify",
@@ -386,8 +417,8 @@
     "TotalStreams": 70808,
     "KworbLink": "https://kworb.net/spotify/track/0Opkn3i4fDWfs6PedK661t.html",
     "SpotifyTrackID": "0Opkn3i4fDWfs6PedK661t",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -722,15 +753,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872081,
     "Position": 19,
     "Title": "Styttist í það",
     "Artist": "Baggalútur, Bryndis Jakobsdottir",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273049440587b59697c4082bb24",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólasjór",
+    "Duration": "3:23",
+    "Popularity": 44,
+    "ReleaseDate": "2023-11-17",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5wTyujDdXNA0tuTN6ZiNk9",
     "Platform": "spotify",
@@ -748,8 +779,8 @@
     "TotalStreams": 610536,
     "KworbLink": "https://kworb.net/spotify/track/5wTyujDdXNA0tuTN6ZiNk9.html",
     "SpotifyTrackID": "5wTyujDdXNA0tuTN6ZiNk9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -804,15 +835,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872082,
     "Position": 21,
     "Title": "Þú komst með jólin til mín",
     "Artist": "Björgvin Halldórsson, Ruth Reginalds",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27383911d0e155fcc3ea208a40c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Ég kem með jólin til þín",
+    "Duration": "3:54",
+    "Popularity": 43,
+    "ReleaseDate": "2020-11-26",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4VTQl8TUosCskPMqTg6thG",
     "Platform": "spotify",
@@ -830,8 +861,8 @@
     "TotalStreams": 1942955,
     "KworbLink": "https://kworb.net/spotify/track/4VTQl8TUosCskPMqTg6thG.html",
     "SpotifyTrackID": "4VTQl8TUosCskPMqTg6thG",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1205,15 +1236,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871783,
     "Position": 31,
     "Title": "VOGUE",
     "Artist": "Don Toliver, Tame Impala, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:07",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
     "Platform": "spotify",
@@ -1230,11 +1261,28 @@
     "TotalStreams": 3013,
     "KworbLink": "https://kworb.net/spotify/track/3QfpOyHrXIma6x7Im5n0MF.html",
     "SpotifyTrackID": "3QfpOyHrXIma6x7Im5n0MF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+        "ArtistID": 94948
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 36775,
@@ -1396,15 +1444,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872083,
     "Position": 36,
     "Title": "Gleði og friðarjól",
     "Artist": "Pálmi Gunnarsson, Siggi Pálma",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ae25d3fab854cb5a67f4192",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Friðarjól",
+    "Duration": "3:44",
+    "Popularity": 0,
+    "ReleaseDate": "1985-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/03LqgmpDNqs6ZiJ5nObWAi",
     "Platform": "spotify",
@@ -1422,8 +1470,8 @@
     "TotalStreams": 880322,
     "KworbLink": "https://kworb.net/spotify/track/03LqgmpDNqs6ZiJ5nObWAi.html",
     "SpotifyTrackID": "03LqgmpDNqs6ZiJ5nObWAi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1470,18 +1518,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kristmundur Axel",
+        "SpotifyURL": "https://open.spotify.com/artist/2hZoJ9EKrV6YLfUKebCZCo",
+        "ArtistID": 52993
+      },
+      {
+        "Artist": "Bubbi Morthens",
+        "SpotifyURL": "https://open.spotify.com/artist/0MtTfq27LQu7CmE5t308Up",
+        "ArtistID": 38488
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872084,
     "Position": 38,
     "Title": "JólaHúbbaBúbba",
     "Artist": "HubbaBubba, Svala",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329dd393060d82cc2ee79ba62",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "JólaHúbbaBúbba",
+    "Duration": "2:22",
+    "Popularity": 40,
+    "ReleaseDate": "2024-11-26",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5J83QenK5UT6fCY5RkIFfU",
     "Platform": "spotify",
@@ -1500,8 +1560,8 @@
     "TotalStreams": 421117,
     "KworbLink": "https://kworb.net/spotify/track/5J83QenK5UT6fCY5RkIFfU.html",
     "SpotifyTrackID": "5J83QenK5UT6fCY5RkIFfU",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2026,15 +2086,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872085,
     "Position": 52,
     "Title": "Hugurinn fer hærra",
     "Artist": "Guðrún Árný, Íslensku dívurnar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd0644cd029ffc29cb594e84",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Frostrósir",
+    "Duration": "3:49",
+    "Popularity": 43,
+    "ReleaseDate": "2002-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/28zzkhRBVQdUa16S1XFDyK",
     "Platform": "spotify",
@@ -2052,32 +2112,49 @@
     "TotalStreams": 460876,
     "KworbLink": "https://kworb.net/spotify/track/28zzkhRBVQdUa16S1XFDyK.html",
     "SpotifyTrackID": "28zzkhRBVQdUa16S1XFDyK",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
     "ArtistLinks": [
       {
         "Artist": "Guðrún Árný",
-        "SpotifyURL": "https://open.spotify.com/artist/1q0MvxpSkzhyU9q74EH8f4"
+        "SpotifyURL": "https://open.spotify.com/artist/1q0MvxpSkzhyU9q74EH8f4",
+        "ArtistID": 80248
       },
       {
         "Artist": "Íslensku dívurnar",
-        "SpotifyURL": "https://open.spotify.com/artist/6khLDzV4HHoNVMPxrI2In5"
+        "SpotifyURL": "https://open.spotify.com/artist/6khLDzV4HHoNVMPxrI2In5",
+        "ArtistID": 80957
+      },
+      {
+        "Artist": "Védís Hervör",
+        "SpotifyURL": "https://open.spotify.com/artist/5T7Nw2wrVIjepo6KY1NSwB",
+        "ArtistID": 107175
+      },
+      {
+        "Artist": "Margrét Eir",
+        "SpotifyURL": "https://open.spotify.com/artist/7a05n6Wd844XemKuDoX85q",
+        "ArtistID": 80757
+      },
+      {
+        "Artist": "Valgerður Guðnadóttir",
+        "SpotifyURL": "https://open.spotify.com/artist/5mQRNwlNfYl1UjUetVy9op",
+        "ArtistID": 107176
       }
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872086,
     "Position": 53,
     "Title": "Stúfur",
     "Artist": "Baggalútur, Friðrik Dór",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730024b74a6104c2d42da95931",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólaland",
+    "Duration": "3:15",
+    "Popularity": 41,
+    "ReleaseDate": "2019-12-02",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/64yVFDc2n1cc7A9dSac0DE",
     "Platform": "spotify",
@@ -2095,11 +2172,23 @@
     "TotalStreams": 1078178,
     "KworbLink": "https://kworb.net/spotify/track/64yVFDc2n1cc7A9dSac0DE.html",
     "SpotifyTrackID": "64yVFDc2n1cc7A9dSac0DE",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Baggalútur",
+        "SpotifyURL": "https://open.spotify.com/artist/0zGt5wXkvlORfIk5tnFxAD",
+        "ArtistID": 18167
+      },
+      {
+        "Artist": "Friðrik Dór",
+        "SpotifyURL": "https://open.spotify.com/artist/0hHSuSCpKFLU5twpJNTO3t",
+        "ArtistID": 15873
+      }
+    ]
   },
   {
     "SongID": 1274870885,
@@ -2141,15 +2230,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872087,
     "Position": 55,
     "Title": "Svona eru jólin",
     "Artist": "Björgvin Halldórsson, Eyjólfur Kristjánsson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d8f0acb53b00692a3268a6d",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Bestu jólalög Björgvins",
+    "Duration": "3:10",
+    "Popularity": 41,
+    "ReleaseDate": "1999-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2Xtrtgnz2K5uAqHa1EGKPU",
     "Platform": "spotify",
@@ -2167,8 +2256,8 @@
     "TotalStreams": 646397,
     "KworbLink": "https://kworb.net/spotify/track/2Xtrtgnz2K5uAqHa1EGKPU.html",
     "SpotifyTrackID": "2Xtrtgnz2K5uAqHa1EGKPU",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2297,7 +2386,29 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "FM95BLÖ",
+        "SpotifyURL": "https://open.spotify.com/artist/3gXJ7TV8KMtWQQvOv20mRh",
+        "ArtistID": 38505
+      },
+      {
+        "Artist": "Saint Pete",
+        "SpotifyURL": "https://open.spotify.com/artist/5F9rWKLBMziWkO8TjeEeEd",
+        "ArtistID": 57334
+      },
+      {
+        "Artist": "Steindi Jr.",
+        "SpotifyURL": "https://open.spotify.com/artist/4YXcE4pT7k4CLJ4SI9mtwE",
+        "ArtistID": 15672
+      },
+      {
+        "Artist": "DJ Muscleboy",
+        "SpotifyURL": "https://open.spotify.com/artist/0xDprXJm0c2N6J90T2zr3f",
+        "ArtistID": 38526
+      }
+    ]
   },
   {
     "SongID": 36787,
@@ -2633,15 +2744,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872088,
     "Position": 67,
     "Title": "BIRNIR SLIPPER FREESTYLE",
     "Artist": "Birnir, Aron Kristinn, Joey Christ, Birgir Hákon",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735897936315c4da98e53f95e4",
+    "Album": "BIRNIR SLIPPER FREESTYLE",
+    "Duration": "4:18",
+    "Popularity": 28,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3xwLg5Bvdw9NXo07sivrKo",
     "Platform": "spotify",
@@ -2658,11 +2769,33 @@
     "TotalStreams": 2247,
     "KworbLink": "https://kworb.net/spotify/track/3xwLg5Bvdw9NXo07sivrKo.html",
     "SpotifyTrackID": "3xwLg5Bvdw9NXo07sivrKo",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Birnir",
+        "SpotifyURL": "https://open.spotify.com/artist/7FRQP6Ivwv3DQCLxpR3I6Z",
+        "ArtistID": 35190
+      },
+      {
+        "Artist": "Aron Kristinn",
+        "SpotifyURL": "https://open.spotify.com/artist/7ka0BBMmxQTQbVV92WKtM7",
+        "ArtistID": 86584
+      },
+      {
+        "Artist": "Joey Christ",
+        "SpotifyURL": "https://open.spotify.com/artist/76MhNEhAVHSwifZFFr7khX",
+        "ArtistID": 53014
+      },
+      {
+        "Artist": "Birgir Hákon",
+        "SpotifyURL": "https://open.spotify.com/artist/29G2YTqyNXysziWEYJMh8K",
+        "ArtistID": 84834
+      }
+    ]
   },
   {
     "SongID": 22688,
@@ -2704,15 +2837,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 69,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "spotify",
@@ -2729,8 +2862,8 @@
     "TotalStreams": 2229,
     "KworbLink": "https://kworb.net/spotify/track/0gWLY9naoQD8EHL1BWWGt6.html",
     "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2772,7 +2905,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Emmsjé Gauti",
+        "SpotifyURL": "https://open.spotify.com/artist/46VwdSiSccsgzNhJP9sGhQ",
+        "ArtistID": 35192
+      },
+      {
+        "Artist": "Steindi Jr.",
+        "SpotifyURL": "https://open.spotify.com/artist/4YXcE4pT7k4CLJ4SI9mtwE",
+        "ArtistID": 15672
+      },
+      {
+        "Artist": "Þormóður",
+        "SpotifyURL": "https://open.spotify.com/artist/7FrCdnjdjijkh1eXx1P3Uv",
+        "ArtistID": 86677
+      }
+    ]
   },
   {
     "SongID": 156153,
@@ -3049,15 +3199,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871786,
     "Position": 78,
     "Title": "CENTERSTAGE",
     "Artist": "Don Toliver, Roy Blair",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:15",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
     "Platform": "spotify",
@@ -3074,11 +3224,23 @@
     "TotalStreams": 2072,
     "KworbLink": "https://kworb.net/spotify/track/4yOhulDn0d2BiIfm0sgZGQ.html",
     "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Roy Blair",
+        "SpotifyURL": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67",
+        "ArtistID": 107092
+      }
+    ]
   },
   {
     "SongID": 1274871326,
@@ -3088,7 +3250,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732ac9da31633e6d4298aded18",
     "Album": "Elly og Vilhjálmur syngja jólalög",
     "Duration": "2:42",
-    "Popularity": 0,
+    "Popularity": 40,
     "ReleaseDate": "1971-01-01",
     "Genre": "pop",
     "Spotify_URL": "https://open.spotify.com/track/4AMkBUU7F6NXEbaWWVkiuP",
@@ -3111,7 +3273,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Elly Vilhjálms",
+        "SpotifyURL": "https://open.spotify.com/artist/77uegHgrSqU3H84aK4H8lU",
+        "ArtistID": 38559
+      },
+      {
+        "Artist": "Vilhjálmur Vilhjálmsson",
+        "SpotifyURL": "https://open.spotify.com/artist/4ljaFYAgLBet2a5qtgGrsG",
+        "ArtistID": 38529
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -3356,15 +3530,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872089,
     "Position": 86,
     "Title": "Þú og ég",
     "Artist": "Kór Öldutúnsskóla, Halla Margrét, Eirikur Hauksson, Björgvin Halldórsson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273304ed6adf464514b83e9c680",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólagestir",
+    "Duration": "3:09",
+    "Popularity": 39,
+    "ReleaseDate": "1987-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0TTVUgWggG93bkjuARnuUr",
     "Platform": "spotify",
@@ -3382,8 +3556,8 @@
     "TotalStreams": 22884,
     "KworbLink": "https://kworb.net/spotify/track/0TTVUgWggG93bkjuARnuUr.html",
     "SpotifyTrackID": "0TTVUgWggG93bkjuARnuUr",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3446,15 +3620,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872090,
     "Position": 88,
     "Title": "Jólasveinar einn og átta",
     "Artist": "Einar Júlíusson, Barnakór",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bc1430e7876a88bf02b8c2f",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólaball með Giljagaur",
+    "Duration": "1:09",
+    "Popularity": 39,
+    "ReleaseDate": "1995-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6pb8tIWDb3nZgpH32BbRdE",
     "Platform": "spotify",
@@ -3472,8 +3646,8 @@
     "TotalStreams": 137432,
     "KworbLink": "https://kworb.net/spotify/track/6pb8tIWDb3nZgpH32BbRdE.html",
     "SpotifyTrackID": "6pb8tIWDb3nZgpH32BbRdE",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3489,15 +3663,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872091,
     "Position": 89,
     "Title": "Í skóginum stóð kofi einn",
     "Artist": "Einar Júlíusson, Barnakór",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bc1430e7876a88bf02b8c2f",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólaball með Giljagaur",
+    "Duration": "1:17",
+    "Popularity": 39,
+    "ReleaseDate": "1995-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2pFRo5FjvpR1pFwfyrR43g",
     "Platform": "spotify",
@@ -3515,8 +3689,8 @@
     "TotalStreams": 179597,
     "KworbLink": "https://kworb.net/spotify/track/2pFRo5FjvpR1pFwfyrR43g.html",
     "SpotifyTrackID": "2pFRo5FjvpR1pFwfyrR43g",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3571,15 +3745,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872092,
     "Position": 91,
     "Title": "Myrra",
     "Artist": "Baggalútur, GDRN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273049440587b59697c4082bb24",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólasjór",
+    "Duration": "3:35",
+    "Popularity": 39,
+    "ReleaseDate": "2023-11-17",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0rVADdR1TKeSZ5g50U5Jzx",
     "Platform": "spotify",
@@ -3597,11 +3771,23 @@
     "TotalStreams": 222538,
     "KworbLink": "https://kworb.net/spotify/track/0rVADdR1TKeSZ5g50U5Jzx.html",
     "SpotifyTrackID": "0rVADdR1TKeSZ5g50U5Jzx",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Baggalútur",
+        "SpotifyURL": "https://open.spotify.com/artist/0zGt5wXkvlORfIk5tnFxAD",
+        "ArtistID": 18167
+      },
+      {
+        "Artist": "GDRN",
+        "SpotifyURL": "https://open.spotify.com/artist/1FvIWbYLm8dBezbdjucrZb",
+        "ArtistID": 38491
+      }
+    ]
   },
   {
     "SongID": 1274870710,
@@ -3769,15 +3955,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871789,
     "Position": 96,
     "Title": "NEW LIFE",
     "Artist": "Don Toliver, Ye",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+    "Album": "NITROUS",
+    "Duration": "3:51",
+    "Popularity": 77,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
     "Platform": "spotify",
@@ -3794,11 +3980,23 @@
     "TotalStreams": 1886,
     "KworbLink": "https://kworb.net/spotify/track/4KMiqxdXHoL0ibJ3thdUUT.html",
     "SpotifyTrackID": "4KMiqxdXHoL0ibJ3thdUUT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Ye",
+        "SpotifyURL": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq",
+        "ArtistID": 150
+      }
+    ]
   },
   {
     "SongID": 130797,
@@ -4105,7 +4303,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sigurður Guðmundsson",
+        "SpotifyURL": "https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU",
+        "ArtistID": 80478
+      },
+      {
+        "Artist": "Sigríður Thorlacius",
+        "SpotifyURL": "https://open.spotify.com/artist/0T04PagPKSdhG73hgOMgy1",
+        "ArtistID": 65368
+      }
+    ]
   },
   {
     "SongID": 1274870898,
@@ -4265,15 +4475,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871788,
     "Position": 109,
     "Title": "MSG",
     "Artist": "Don Toliver, SZA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:40",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
     "Platform": "spotify",
@@ -4290,11 +4500,23 @@
     "TotalStreams": 1693,
     "KworbLink": "https://kworb.net/spotify/track/11f2eYD4HbhibztNRczhEH.html",
     "SpotifyTrackID": "11f2eYD4HbhibztNRczhEH",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP",
+        "ArtistID": 41
+      }
+    ]
   },
   {
     "SongID": 607045,
@@ -4601,7 +4823,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Jülevenner",
+        "SpotifyURL": "https://open.spotify.com/artist/4XDBGHRPftnFVN98aR9hVZ",
+        "ArtistID": 107179
+      },
+      {
+        "Artist": "Aron Can",
+        "SpotifyURL": "https://open.spotify.com/artist/4jfe3cL8wzjPxD9CViP2dW",
+        "ArtistID": 14603
+      }
+    ]
   },
   {
     "SongID": 1274870901,
@@ -4673,7 +4907,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sigurður Guðmundsson",
+        "SpotifyURL": "https://open.spotify.com/artist/0j0YjzQLf57Dc9tpehBDdU",
+        "ArtistID": 80478
+      },
+      {
+        "Artist": "Memfismafían",
+        "SpotifyURL": "https://open.spotify.com/artist/4WYUozUi0ap1WyOyIsOAJ7",
+        "ArtistID": 80267
+      }
+    ]
   },
   {
     "SongID": 129616,
@@ -4795,15 +5041,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871793,
     "Position": 123,
     "Title": "War Hero",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:37",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P",
     "Platform": "spotify",
@@ -4820,8 +5066,8 @@
     "TotalStreams": 1565,
     "KworbLink": "https://kworb.net/spotify/track/1MH9aXI1L3NewjNZo9Um5P.html",
     "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4943,18 +5189,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Luigi",
+        "SpotifyURL": "https://open.spotify.com/artist/7rjcERw1K9oR9vtik3YSJN",
+        "ArtistID": 105955
+      },
+      {
+        "Artist": "Maron Birnir",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZND8KTohJiibAgLwfkpXK",
+        "ArtistID": 36923
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872093,
     "Position": 127,
     "Title": "Komdu um jólin",
     "Artist": "GDRN, Magnús Jóhann",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27350ea6dff71630995a151f2d8",
+    "Album": "Nokkur jólaleg lög",
+    "Duration": "4:10",
+    "Popularity": 38,
+    "ReleaseDate": "2024-11-22",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6fvEEglqLHVGngh79KdCaE",
     "Platform": "spotify",
@@ -4972,8 +5230,8 @@
     "TotalStreams": 104625,
     "KworbLink": "https://kworb.net/spotify/track/6fvEEglqLHVGngh79KdCaE.html",
     "SpotifyTrackID": "6fvEEglqLHVGngh79KdCaE",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5172,18 +5430,35 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Þormóður",
+        "SpotifyURL": "https://open.spotify.com/artist/7FrCdnjdjijkh1eXx1P3Uv",
+        "ArtistID": 86677
+      },
+      {
+        "Artist": "Maron Birnir",
+        "SpotifyURL": "https://open.spotify.com/artist/5ZND8KTohJiibAgLwfkpXK",
+        "ArtistID": 36923
+      },
+      {
+        "Artist": "Alaska1867",
+        "SpotifyURL": "https://open.spotify.com/artist/2yyLYHJEdPcHJyfvn7OWHk",
+        "ArtistID": 77880
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872094,
     "Position": 133,
     "Title": "Fyrir jól",
     "Artist": "Björgvin Halldórsson, Svala",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4196b3baaf7d63eb8ca690",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Um jólin",
+    "Duration": "3:20",
+    "Popularity": 38,
+    "ReleaseDate": "2000-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5PeoHdTDxwivWkubobo44k",
     "Platform": "spotify",
@@ -5201,8 +5476,8 @@
     "TotalStreams": 401194,
     "KworbLink": "https://kworb.net/spotify/track/5PeoHdTDxwivWkubobo44k.html",
     "SpotifyTrackID": "5PeoHdTDxwivWkubobo44k",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5301,15 +5576,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 136,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "spotify",
@@ -5326,8 +5601,8 @@
     "TotalStreams": 1491,
     "KworbLink": "https://kworb.net/spotify/track/1fwsVAkoCKuX7zFlC8qSuS.html",
     "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5425,15 +5700,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872095,
     "Position": 139,
     "Title": "Yfir fannhvíta jörð",
     "Artist": "GDRN, Magnús Jóhann",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27350ea6dff71630995a151f2d8",
+    "Album": "Nokkur jólaleg lög",
+    "Duration": "3:35",
+    "Popularity": 38,
+    "ReleaseDate": "2024-11-22",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/28HNaEu3uSCQV43oJIC86e",
     "Platform": "spotify",
@@ -5451,8 +5726,8 @@
     "TotalStreams": 118571,
     "KworbLink": "https://kworb.net/spotify/track/28HNaEu3uSCQV43oJIC86e.html",
     "SpotifyTrackID": "28HNaEu3uSCQV43oJIC86e",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5533,18 +5808,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sam Fender",
+        "SpotifyURL": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc",
+        "ArtistID": 2037
+      },
+      {
+        "Artist": "Olivia Dean",
+        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+        "ArtistID": 9883
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 142,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "spotify",
@@ -5561,8 +5848,8 @@
     "TotalStreams": 3811,
     "KworbLink": "https://kworb.net/spotify/track/5d2Sj3lMKJFefwU26GInQu.html",
     "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5574,15 +5861,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 143,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "spotify",
@@ -5599,8 +5886,8 @@
     "TotalStreams": 1450,
     "KworbLink": "https://kworb.net/spotify/track/6MyfAIsVkBoDHRmkPvNuW4.html",
     "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5612,15 +5899,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872096,
     "Position": 144,
     "Title": "Adam átti syni sjö",
     "Artist": "Einar Júlíusson, Barnakór",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bc1430e7876a88bf02b8c2f",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólaball með Giljagaur",
+    "Duration": "1:31",
+    "Popularity": 36,
+    "ReleaseDate": "1995-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5dsb05mefNdl8ns9omuWFH",
     "Platform": "spotify",
@@ -5638,8 +5925,8 @@
     "TotalStreams": 143110,
     "KworbLink": "https://kworb.net/spotify/track/5dsb05mefNdl8ns9omuWFH.html",
     "SpotifyTrackID": "5dsb05mefNdl8ns9omuWFH",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5764,18 +6051,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Séra Bjössi",
+        "SpotifyURL": "https://open.spotify.com/artist/2Gnn51iidR6UIRSFc8vkHF",
+        "ArtistID": 6668
+      },
+      {
+        "Artist": "REA",
+        "SpotifyURL": "https://open.spotify.com/artist/2A2rwKj9sRgbaB8r3cXcFx",
+        "ArtistID": 101893
+      },
+      {
+        "Artist": "Háski",
+        "SpotifyURL": "https://open.spotify.com/artist/4sFpLVLUs2JUcRucrWxnVE",
+        "ArtistID": 103991
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871790,
     "Position": 148,
     "Title": "Burn This Shit Down (from GTAVI: The Album)",
     "Artist": "Travis Scott, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Burn This Shit Down (from GTAVI: The Album)",
+    "Duration": "4:20",
+    "Popularity": 86,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
@@ -5793,11 +6097,23 @@
     "TotalStreams": 18691,
     "KworbLink": "https://kworb.net/spotify/track/30YpKShBDGUAGfUx2BfVIb.html",
     "SpotifyTrackID": "30YpKShBDGUAGfUx2BfVIb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+        "ArtistID": 40552
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1273311,
@@ -5839,15 +6155,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871796,
     "Position": 150,
     "Title": "Crème Brûlée",
     "Artist": "Don Toliver, YoungBoy Never Broke Again",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:25",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed",
     "Platform": "spotify",
@@ -5864,11 +6180,23 @@
     "TotalStreams": 1378,
     "KworbLink": "https://kworb.net/spotify/track/3KlXQiQMbAnGz3cXADWMed.html",
     "SpotifyTrackID": "3KlXQiQMbAnGz3cXADWMed",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "YoungBoy Never Broke Again",
+        "SpotifyURL": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b",
+        "ArtistID": 1529
+      }
+    ]
   },
   {
     "SongID": 1274819964,
@@ -5942,18 +6270,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Pete",
+        "SpotifyURL": "https://open.spotify.com/artist/5F9rWKLBMziWkO8TjeEeEd",
+        "ArtistID": 57334
+      },
+      {
+        "Artist": "Herra Hnetusmjör",
+        "SpotifyURL": "https://open.spotify.com/artist/6MBiPjSFsYijvVDtKDwVs4",
+        "ArtistID": 14311
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871797,
     "Position": 153,
     "Title": "Go Easy (from GTAVI: The Album)",
     "Artist": "Dua Lipa, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8b29eb380509bdaee35e15c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Go Easy (from GTAVI: The Album)",
+    "Duration": "3:11",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
     "Platform": "spotify",
@@ -5970,11 +6310,23 @@
     "TotalStreams": 2928,
     "KworbLink": "https://kworb.net/spotify/track/7koaKeYj2Xkw1vItkRUlX4.html",
     "SpotifyTrackID": "7koaKeYj2Xkw1vItkRUlX4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dua Lipa",
+        "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we",
+        "ArtistID": 12
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 1272927,
@@ -6171,7 +6523,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kristmundur Axel",
+        "SpotifyURL": "https://open.spotify.com/artist/2hZoJ9EKrV6YLfUKebCZCo",
+        "ArtistID": 52993
+      },
+      {
+        "Artist": "GDRN",
+        "SpotifyURL": "https://open.spotify.com/artist/1FvIWbYLm8dBezbdjucrZb",
+        "ArtistID": 38491
+      }
+    ]
   },
   {
     "SongID": 1274845604,
@@ -6366,7 +6730,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Birnir",
+        "SpotifyURL": "https://open.spotify.com/artist/7FRQP6Ivwv3DQCLxpR3I6Z",
+        "ArtistID": 35190
+      },
+      {
+        "Artist": "Aron Can",
+        "SpotifyURL": "https://open.spotify.com/artist/4jfe3cL8wzjPxD9CViP2dW",
+        "ArtistID": 14603
+      }
+    ]
   },
   {
     "SongID": 1280247,
@@ -6416,7 +6792,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27376c590ac91adb1ab0b4d9ed1",
     "Album": "Í miðjum kjarnorkuvetri",
     "Duration": "4:39",
-    "Popularity": 0,
+    "Popularity": 41,
     "ReleaseDate": "2020-04-17",
     "Genre": "icelandic hip hop, icelandic pop",
     "Spotify_URL": "https://open.spotify.com/track/43m2BKHbKCSoxReVdlbGrG",
@@ -6439,7 +6815,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "JóiPé",
+        "SpotifyURL": "https://open.spotify.com/artist/6cC3KmZOI4EG7a94PtKEYb",
+        "ArtistID": 105229
+      },
+      {
+        "Artist": "Króli",
+        "SpotifyURL": "https://open.spotify.com/artist/6yI1aFdfAnjSHaDnHBFAD9",
+        "ArtistID": 105481
+      },
+      {
+        "Artist": "Hipsumhaps",
+        "SpotifyURL": "https://open.spotify.com/artist/0Hc3yVWeBOkwf4jCW79BLh",
+        "ArtistID": 38503
+      }
+    ]
   },
   {
     "SongID": 1227752,
@@ -6563,15 +6956,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872097,
     "Position": 169,
     "Title": "Það er alveg dagsatt",
     "Artist": "Hermann Gunnarsson, Dengsi, Laddi",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a8e7f3fcccf13afd024d8cc1",
+    "Album": "Jólaball með Dengsa og félögum",
+    "Duration": "5:42",
+    "Popularity": 0,
+    "ReleaseDate": "1991-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5g6INqvx4UpP8hnMGGMnQ6",
     "Platform": "spotify",
@@ -6589,11 +6982,28 @@
     "TotalStreams": 158375,
     "KworbLink": "https://kworb.net/spotify/track/5g6INqvx4UpP8hnMGGMnQ6.html",
     "SpotifyTrackID": "5g6INqvx4UpP8hnMGGMnQ6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Hermann Gunnarsson",
+        "SpotifyURL": "https://open.spotify.com/artist/31vC7mWuTz0IROeOQLIKBc",
+        "ArtistID": 107180
+      },
+      {
+        "Artist": "Dengsi",
+        "SpotifyURL": "https://open.spotify.com/artist/7tAl324l7Bhucx7XJheKMp",
+        "ArtistID": 107181
+      },
+      {
+        "Artist": "Laddi",
+        "SpotifyURL": "https://open.spotify.com/artist/0PpNdAPMwg8OJTiNDYBDFp",
+        "ArtistID": 79384
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -6635,15 +7045,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872098,
     "Position": 171,
     "Title": "Það sem jólin snúast um",
     "Artist": "GDRN, Magnús Jóhann, KK",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27350ea6dff71630995a151f2d8",
+    "Album": "Nokkur jólaleg lög",
+    "Duration": "2:56",
+    "Popularity": 36,
+    "ReleaseDate": "2024-11-22",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/09P0zsCy9zqdHcSvUkWAVP",
     "Platform": "spotify",
@@ -6661,22 +7071,34 @@
     "TotalStreams": 85917,
     "KworbLink": "https://kworb.net/spotify/track/09P0zsCy9zqdHcSvUkWAVP.html",
     "SpotifyTrackID": "09P0zsCy9zqdHcSvUkWAVP",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "GDRN & Magnús Jóhann",
+        "SpotifyURL": "https://open.spotify.com/artist/0llQ2h571ONTrpCS2BYXmw",
+        "ArtistID": 100876
+      },
+      {
+        "Artist": "KK",
+        "SpotifyURL": "https://open.spotify.com/artist/3rUSk3kcpl4Nseu1DqFNpJ",
+        "ArtistID": 103218
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872099,
     "Position": 172,
     "Title": "Er líða fer að jólum",
     "Artist": "Ragnar Bjarnason",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "3:17",
+    "Popularity": 0,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5vQ3YlLb6bxKr3jIlxSYz5",
     "Platform": "spotify",
@@ -6694,22 +7116,29 @@
     "TotalStreams": 268429,
     "KworbLink": "https://kworb.net/spotify/track/5vQ3YlLb6bxKr3jIlxSYz5.html",
     "SpotifyTrackID": "5vQ3YlLb6bxKr3jIlxSYz5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ragnar Bjarnason",
+        "SpotifyURL": "https://open.spotify.com/artist/7wEKXvipNQLX3moiynhxXq",
+        "ArtistID": 18189
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871795,
     "Position": 173,
     "Title": "2 MUCH $",
     "Artist": "Don Toliver, THE-DREAM",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:06",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/08WF1W7QWbLTJlECDXhRX4",
     "Platform": "spotify",
@@ -6726,11 +7155,23 @@
     "TotalStreams": 1267,
     "KworbLink": "https://kworb.net/spotify/track/08WF1W7QWbLTJlECDXhRX4.html",
     "SpotifyTrackID": "08WF1W7QWbLTJlECDXhRX4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "THE-DREAM",
+        "SpotifyURL": "https://open.spotify.com/artist/1W3FSF1BLpY3hlVIgvenLz",
+        "ArtistID": 96482
+      }
+    ]
   },
   {
     "SongID": 1274859528,
@@ -6740,7 +7181,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d3c637a7b50cbbfb92507978",
     "Album": "Týnda kynslóðin",
     "Duration": "2:59",
-    "Popularity": 0,
+    "Popularity": 39,
     "ReleaseDate": "2026-02-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5P3MwEcrBYQ4oviLfk8pLU",
@@ -6764,7 +7205,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "AL0R1AN",
+        "SpotifyURL": "https://open.spotify.com/artist/1EgWb4z0osdzTtKPVoXwLg",
+        "ArtistID": 88727
+      },
+      {
+        "Artist": "Alaska1867",
+        "SpotifyURL": "https://open.spotify.com/artist/2yyLYHJEdPcHJyfvn7OWHk",
+        "ArtistID": 77880
+      },
+      {
+        "Artist": "Gross",
+        "SpotifyURL": "https://open.spotify.com/artist/1LxLj4vppufRm90N3Avz7k",
+        "ArtistID": 101282
+      }
+    ]
   },
   {
     "SongID": 1274848653,
@@ -6806,15 +7264,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872100,
     "Position": 176,
     "Title": "Líður að jólum",
     "Artist": "Stefán Hilmarsson",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "3:06",
+    "Popularity": 0,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1Q4F9508SEiAvlFSaPiXBw",
     "Platform": "spotify",
@@ -6832,11 +7290,18 @@
     "TotalStreams": 479492,
     "KworbLink": "https://kworb.net/spotify/track/1Q4F9508SEiAvlFSaPiXBw.html",
     "SpotifyTrackID": "1Q4F9508SEiAvlFSaPiXBw",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Stefán Hilmarsson",
+        "SpotifyURL": "https://open.spotify.com/artist/1f7wM1C5AsxzBjp7biVd7j",
+        "ArtistID": 80483
+      }
+    ]
   },
   {
     "SongID": 1188,
@@ -6878,15 +7343,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872101,
     "Position": 178,
     "Title": "Heima um jólin",
     "Artist": "Helga Möller",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "3:04",
+    "Popularity": 0,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2IjdadUTHEJziiFkFMq48t",
     "Platform": "spotify",
@@ -6903,22 +7368,29 @@
     "TotalStreams": 445662,
     "KworbLink": "https://kworb.net/spotify/track/2IjdadUTHEJziiFkFMq48t.html",
     "SpotifyTrackID": "2IjdadUTHEJziiFkFMq48t",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Helga Möller",
+        "SpotifyURL": "https://open.spotify.com/artist/71QnyKIYMVYSmFEzIEoWMs",
+        "ArtistID": 80366
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 179,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "spotify",
@@ -6935,8 +7407,8 @@
     "TotalStreams": 1251,
     "KworbLink": "https://kworb.net/spotify/track/7oYHj3XKoacyejHzPVqMaj.html",
     "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7027,15 +7499,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872102,
     "Position": 182,
     "Title": "Fyrir jól",
     "Artist": "LÓN",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f5441e6dc01d53c932e4cc6",
+    "Album": "Fimm mínútur í jól",
+    "Duration": "3:10",
+    "Popularity": 38,
+    "ReleaseDate": "2022-11-25",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/34w4jfW5TQ3YUFQRDUBMWd",
     "Platform": "spotify",
@@ -7053,8 +7525,8 @@
     "TotalStreams": 76183,
     "KworbLink": "https://kworb.net/spotify/track/34w4jfW5TQ3YUFQRDUBMWd.html",
     "SpotifyTrackID": "34w4jfW5TQ3YUFQRDUBMWd",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7184,15 +7656,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872103,
     "Position": 186,
     "Title": "Desember",
     "Artist": "Klara Elias",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273343bba6eefccef1731740e5e",
+    "Album": "Desember",
+    "Duration": "2:51",
+    "Popularity": 37,
+    "ReleaseDate": "2022-11-17",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/22bx1HvMj2DOtxZv78kOWL",
     "Platform": "spotify",
@@ -7210,11 +7682,18 @@
     "TotalStreams": 71296,
     "KworbLink": "https://kworb.net/spotify/track/22bx1HvMj2DOtxZv78kOWL.html",
     "SpotifyTrackID": "22bx1HvMj2DOtxZv78kOWL",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Klara Elias",
+        "SpotifyURL": "https://open.spotify.com/artist/19XMKPAxNlkw7aASyD3XCa",
+        "ArtistID": 65644
+      }
+    ]
   },
   {
     "SongID": 1279521,
@@ -7300,15 +7779,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872104,
     "Position": 189,
     "Title": "Þorláksmessukvöld",
     "Artist": "Ragnhildur Gísladóttir",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "2:42",
+    "Popularity": 0,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4JEJUYClyzDmyBuAdD1eiZ",
     "Platform": "spotify",
@@ -7326,11 +7805,18 @@
     "TotalStreams": 421032,
     "KworbLink": "https://kworb.net/spotify/track/4JEJUYClyzDmyBuAdD1eiZ.html",
     "SpotifyTrackID": "4JEJUYClyzDmyBuAdD1eiZ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ragnhildur Gísladóttir",
+        "SpotifyURL": "https://open.spotify.com/artist/5GyDameGSyVaZgUEv20UyC",
+        "ArtistID": 80392
+      }
+    ]
   },
   {
     "SongID": 1274613,
@@ -7363,7 +7849,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Saint Pete",
+        "SpotifyURL": "https://open.spotify.com/artist/5F9rWKLBMziWkO8TjeEeEd",
+        "ArtistID": 57334
+      },
+      {
+        "Artist": "Nova Ísland",
+        "SpotifyURL": "https://open.spotify.com/artist/6Z1OH8B7lOspT4vXy0BcY0",
+        "ArtistID": 90680
+      }
+    ]
   },
   {
     "SongID": 1274870896,
@@ -7405,15 +7903,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872105,
     "Position": 192,
     "Title": "Jólasynir",
     "Artist": "Land og synir",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "3:11",
+    "Popularity": 0,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4NI7HN93zFEhmT9Rv11hdt",
     "Platform": "spotify",
@@ -7431,11 +7929,18 @@
     "TotalStreams": 554890,
     "KworbLink": "https://kworb.net/spotify/track/4NI7HN93zFEhmT9Rv11hdt.html",
     "SpotifyTrackID": "4NI7HN93zFEhmT9Rv11hdt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Land og synir",
+        "SpotifyURL": "https://open.spotify.com/artist/5iEFWLCNEw5GP6DCTLtdPc",
+        "ArtistID": 43660
+      }
+    ]
   },
   {
     "SongID": 618105,
@@ -7467,7 +7972,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HLH flokkurinn",
+        "SpotifyURL": "https://open.spotify.com/artist/2YJAktxfmSVrAOnNr24EgP",
+        "ArtistID": 65178
+      },
+      {
+        "Artist": "Laddi",
+        "SpotifyURL": "https://open.spotify.com/artist/0PpNdAPMwg8OJTiNDYBDFp",
+        "ArtistID": 79384
+      }
+    ]
   },
   {
     "SongID": 4225,
@@ -7592,15 +8109,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872106,
     "Position": 197,
     "Title": "Jólasnjór",
     "Artist": "Elly Vilhjálms, Vilhjálmur Vilhjálmsson",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de866cdd7232f0af6c6c1d3c",
+    "Album": "Elly og Vilhjálmur syngja jólalög",
+    "Duration": "2:57",
+    "Popularity": 36,
+    "ReleaseDate": "1971-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/45HSMDHXkNVIkD92sEQ8Jh",
     "Platform": "spotify",
@@ -7618,22 +8135,34 @@
     "TotalStreams": 265333,
     "KworbLink": "https://kworb.net/spotify/track/45HSMDHXkNVIkD92sEQ8Jh.html",
     "SpotifyTrackID": "45HSMDHXkNVIkD92sEQ8Jh",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Elly Vilhjálms",
+        "SpotifyURL": "https://open.spotify.com/artist/77uegHgrSqU3H84aK4H8lU",
+        "ArtistID": 38559
+      },
+      {
+        "Artist": "Vilhjálmur Vilhjálmsson",
+        "SpotifyURL": "https://open.spotify.com/artist/4ljaFYAgLBet2a5qtgGrsG",
+        "ArtistID": 38529
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872107,
     "Position": 198,
     "Title": "Jólin þín og mín",
     "Artist": "Helga Möller",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "4:02",
+    "Popularity": 0,
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6BJeXkHSLkvXAeB6pPmvrE",
     "Platform": "spotify",
@@ -7651,11 +8180,18 @@
     "TotalStreams": 265229,
     "KworbLink": "https://kworb.net/spotify/track/6BJeXkHSLkvXAeB6pPmvrE.html",
     "SpotifyTrackID": "6BJeXkHSLkvXAeB6pPmvrE",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Helga Möller",
+        "SpotifyURL": "https://open.spotify.com/artist/71QnyKIYMVYSmFEzIEoWMs",
+        "ArtistID": 80366
+      }
+    ]
   },
   {
     "SongID": 155607,
@@ -7728,6 +8264,18 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "tatjana",
+        "SpotifyURL": "https://open.spotify.com/artist/291ohykNwzL3QugnbCf4Ju",
+        "ArtistID": 101878
+      },
+      {
+        "Artist": "Birnir",
+        "SpotifyURL": "https://open.spotify.com/artist/7FRQP6Ivwv3DQCLxpR3I6Z",
+        "ArtistID": 35190
+      }
+    ]
   }
 ]

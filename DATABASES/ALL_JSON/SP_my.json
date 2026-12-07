@@ -312,7 +312,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Gloria Jessica",
+        "SpotifyURL": "https://open.spotify.com/artist/0W1RLAMxDfMFW5w5pUsJpS",
+        "ArtistID": 89501
+      },
+      {
+        "Artist": "Ade Govinda",
+        "SpotifyURL": "https://open.spotify.com/artist/1lg1jqQMMJQQFFMnkxn0zV",
+        "ArtistID": 19017
+      }
+    ]
   },
   {
     "SongID": 1274870985,
@@ -817,7 +829,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mac Miller",
+        "SpotifyURL": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U",
+        "ArtistID": 36937
+      },
+      {
+        "Artist": "Ty Dolla $ign",
+        "SpotifyURL": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq",
+        "ArtistID": 706
+      }
+    ]
   },
   {
     "SongID": 1286569,
@@ -1019,7 +1043,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+        "ArtistID": 27920
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh",
+        "ArtistID": 25484
+      }
+    ]
   },
   {
     "SongID": 78397,
@@ -1210,7 +1246,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": 1274857897,
@@ -2081,15 +2129,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871784,
     "Position": 54,
     "Title": "Love is Blind (Feat. Jung Kook of BTS)",
     "Artist": "CODE KUNST, Jung Kook",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a617f4bfa273f14588697d5",
+    "Album": "Prankstar",
+    "Duration": "3:18",
+    "Popularity": 87,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
     "Platform": "spotify",
@@ -2107,11 +2155,23 @@
     "TotalStreams": 68918,
     "KworbLink": "https://kworb.net/spotify/track/6DBSLZM0XwIeRtlb5RaFw7.html",
     "SpotifyTrackID": "6DBSLZM0XwIeRtlb5RaFw7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "CODE KUNST",
+        "SpotifyURL": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ",
+        "ArtistID": 20388
+      },
+      {
+        "Artist": "Jung Kook",
+        "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+        "ArtistID": 4
+      }
+    ]
   },
   {
     "SongID": 1274848336,
@@ -3533,15 +3593,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872005,
     "Position": 91,
     "Title": "체포하겠어",
     "Artist": "ILLIT",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f58c639b6168c4201474582",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "BREAK EVEN",
+    "Duration": "3:01",
+    "Popularity": 69,
+    "ReleaseDate": "2026-10-26",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
     "Platform": "spotify",
@@ -3559,8 +3619,8 @@
     "TotalStreams": 583444,
     "KworbLink": "https://kworb.net/spotify/track/30T1Q5lsYzCEKzifUWwFWM.html",
     "SpotifyTrackID": "30T1Q5lsYzCEKzifUWwFWM",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3953,7 +4013,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+        "ArtistID": 27920
+      },
+      {
+        "Artist": "Chance the Rapper",
+        "SpotifyURL": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf",
+        "ArtistID": 34299
+      }
+    ]
   },
   {
     "SongID": 209,
@@ -5324,7 +5396,24 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tenxi",
+        "SpotifyURL": "https://open.spotify.com/artist/6vP4azTCk053nGL0xAYnVH",
+        "ArtistID": 65383
+      },
+      {
+        "Artist": "Jemsii",
+        "SpotifyURL": "https://open.spotify.com/artist/5PTw7KmM8c9QfBjU5caHWs",
+        "ArtistID": 11740
+      },
+      {
+        "Artist": "Naykilla",
+        "SpotifyURL": "https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq",
+        "ArtistID": 12540
+      }
+    ]
   },
   {
     "SongID": 600128,
@@ -7327,7 +7416,29 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Silet Open Up",
+        "SpotifyURL": "https://open.spotify.com/artist/5naPJsWUJ6y22yKXA6dX36",
+        "ArtistID": 64924
+      },
+      {
+        "Artist": "Jacson Seran",
+        "SpotifyURL": "https://open.spotify.com/artist/7sGSFhUe26nmXPxw3KuXrj",
+        "ArtistID": 65786
+      },
+      {
+        "Artist": "Juan Reza",
+        "SpotifyURL": "https://open.spotify.com/artist/0eYCIajsbVsMjVUIkcomIY",
+        "ArtistID": 100784
+      },
+      {
+        "Artist": "Diva Aurel",
+        "SpotifyURL": "https://open.spotify.com/artist/5aOpLMYo7aOOxoXBFkiJ4u",
+        "ArtistID": 65787
+      }
+    ]
   },
   {
     "SongID": 1274863208,
@@ -7394,7 +7505,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tenxi",
+        "SpotifyURL": "https://open.spotify.com/artist/6vP4azTCk053nGL0xAYnVH",
+        "ArtistID": 65383
+      },
+      {
+        "Artist": "Suisei",
+        "SpotifyURL": "https://open.spotify.com/artist/2Iw3yPRqjz5Xh4veKj7oqi",
+        "ArtistID": 101992
+      },
+      {
+        "Artist": "Jemsii",
+        "SpotifyURL": "https://open.spotify.com/artist/5PTw7KmM8c9QfBjU5caHWs",
+        "ArtistID": 11740
+      }
+    ]
   },
   {
     "SongID": 537,
@@ -7624,7 +7752,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shawn Mendes",
+        "SpotifyURL": "https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr",
+        "ArtistID": 203
+      },
+      {
+        "Artist": "Camila Cabello",
+        "SpotifyURL": "https://open.spotify.com/artist/4nDoRrQiYLoBzwC5BhVJzF",
+        "ArtistID": 261
+      }
+    ]
   },
   {
     "SongID": 1287717,
@@ -7661,15 +7801,15 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274872004,
     "Position": 197,
     "Title": "The End Of The World",
     "Artist": "SIENNA SPIRO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+    "Album": "The End Of The World (From “Avengers: Doomsday”)",
+    "Duration": "2:50",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
     "Platform": "spotify",
@@ -7686,8 +7826,8 @@
     "TotalStreams": 20707,
     "KworbLink": "https://kworb.net/spotify/track/5TD9DWILo3k2FG7GmxyXML.html",
     "SpotifyTrackID": "5TD9DWILo3k2FG7GmxyXML",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7728,7 +7868,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ella",
+        "SpotifyURL": "https://open.spotify.com/artist/2ZQY8HKMtEjGdxgcuW2574",
+        "ArtistID": 102196
+      }
+    ]
   },
   {
     "SongID": 24480,

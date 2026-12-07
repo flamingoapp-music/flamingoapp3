@@ -1,14 +1,14 @@
 [
   {
-    "SongID": null,
+    "SongID": 1274871895,
     "Position": 1,
     "Title": "Acqua Santa",
     "Artist": "Shiva",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18",
+    "Album": "Acqua Santa",
+    "Duration": "3:19",
+    "Popularity": 70,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6HsjIddCDjQHW9GwIFLz22",
     "Platform": "spotify",
@@ -26,8 +26,8 @@
     "TotalStreams": 788336,
     "KworbLink": "https://kworb.net/spotify/track/6HsjIddCDjQHW9GwIFLz22.html",
     "SpotifyTrackID": "6HsjIddCDjQHW9GwIFLz22",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -39,15 +39,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872108,
     "Position": 2,
     "Title": "Victory Lap",
     "Artist": "Sfera Ebbasta, Shiva, Geolier",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "PUROSANGUE",
+    "Duration": "3:31",
+    "Popularity": 81,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2tmwbR99VkM2oJ2dWZ8Vx4",
     "Platform": "spotify",
@@ -66,11 +66,28 @@
     "TotalStreams": 7696624,
     "KworbLink": "https://kworb.net/spotify/track/2tmwbR99VkM2oJ2dWZ8Vx4.html",
     "SpotifyTrackID": "2tmwbR99VkM2oJ2dWZ8Vx4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      },
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      },
+      {
+        "Artist": "Geolier",
+        "SpotifyURL": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s",
+        "ArtistID": 1377
+      }
+    ]
   },
   {
     "SongID": 1274870908,
@@ -383,18 +400,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Geolier",
+        "SpotifyURL": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s",
+        "ArtistID": 1377
+      },
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      },
+      {
+        "Artist": "ANNA",
+        "SpotifyURL": "https://open.spotify.com/artist/7K80yOTC0Id95gRaOxDG5u",
+        "ArtistID": 50900
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872109,
     "Position": 11,
     "Title": "Moonlight",
     "Artist": "Sfera Ebbasta, Tony Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "PUROSANGUE",
+    "Duration": "3:13",
+    "Popularity": 77,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QiRgLsRUWrErKPrWiD3NS",
     "Platform": "spotify",
@@ -412,22 +446,34 @@
     "TotalStreams": 4385709,
     "KworbLink": "https://kworb.net/spotify/track/3QiRgLsRUWrErKPrWiD3NS.html",
     "SpotifyTrackID": "3QiRgLsRUWrErKPrWiD3NS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      },
+      {
+        "Artist": "Tony Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk",
+        "ArtistID": 3230
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872110,
     "Position": 12,
     "Title": "SINTOMI FEAT TONY BOY",
     "Artist": "Madame, Tony Boy",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273892c87f407e643579c081429",
+    "Album": "SINTOMI FEAT TONY BOY",
+    "Duration": "2:50",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2dfbKRulZsi6sgbPFnuSre",
     "Platform": "spotify",
@@ -444,11 +490,23 @@
     "TotalStreams": 167148,
     "KworbLink": "https://kworb.net/spotify/track/2dfbKRulZsi6sgbPFnuSre.html",
     "SpotifyTrackID": "2dfbKRulZsi6sgbPFnuSre",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Madame",
+        "SpotifyURL": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3",
+        "ArtistID": 5324
+      },
+      {
+        "Artist": "Tony Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk",
+        "ArtistID": 3230
+      }
+    ]
   },
   {
     "SongID": 1274870915,
@@ -782,15 +840,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872111,
     "Position": 21,
     "Title": "Corvetto",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:16",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1wxJcTZML0eiQskhUJUErJ",
     "Platform": "spotify",
@@ -807,8 +865,8 @@
     "TotalStreams": 129497,
     "KworbLink": "https://kworb.net/spotify/track/1wxJcTZML0eiQskhUJUErJ.html",
     "SpotifyTrackID": "1wxJcTZML0eiQskhUJUErJ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -940,15 +998,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872112,
     "Position": 25,
     "Title": "Comethe",
     "Artist": "Sfera Ebbasta, Pyrex",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "PUROSANGUE",
+    "Duration": "3:40",
+    "Popularity": 74,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5bvSqGqxO5IfvJ08nosESC",
     "Platform": "spotify",
@@ -966,11 +1024,23 @@
     "TotalStreams": 2832759,
     "KworbLink": "https://kworb.net/spotify/track/5bvSqGqxO5IfvJ08nosESC.html",
     "SpotifyTrackID": "5bvSqGqxO5IfvJ08nosESC",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      },
+      {
+        "Artist": "Pyrex",
+        "SpotifyURL": "https://open.spotify.com/artist/7h1amg0X7Q5d0D5KfuyKTg",
+        "ArtistID": 18679
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -1108,15 +1178,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872113,
     "Position": 29,
     "Title": "94",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "4:11",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6IX3dEZdrO9kfnQk5lNB9d",
     "Platform": "spotify",
@@ -1133,8 +1203,8 @@
     "TotalStreams": 115472,
     "KworbLink": "https://kworb.net/spotify/track/6IX3dEZdrO9kfnQk5lNB9d.html",
     "SpotifyTrackID": "6IX3dEZdrO9kfnQk5lNB9d",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1177,7 +1247,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Samurai Jay",
+        "SpotifyURL": "https://open.spotify.com/artist/2n0Ki4A5tKTEloq3WCt1IH",
+        "ArtistID": 18581
+      },
+      {
+        "Artist": "Vito Salamanca",
+        "SpotifyURL": "https://open.spotify.com/artist/2QJ1AReDewmz4fcRhGxW6Y",
+        "ArtistID": 65499
+      }
+    ]
   },
   {
     "SongID": 1274694,
@@ -1307,15 +1389,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872114,
     "Position": 34,
     "Title": "Ti ricordi",
     "Artist": "Sfera Ebbasta, Ghali",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "PUROSANGUE",
+    "Duration": "2:59",
+    "Popularity": 74,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3CK6Hf2IXtwKVbr7ZdnLjF",
     "Platform": "spotify",
@@ -1333,11 +1415,23 @@
     "TotalStreams": 3041974,
     "KworbLink": "https://kworb.net/spotify/track/3CK6Hf2IXtwKVbr7ZdnLjF.html",
     "SpotifyTrackID": "3CK6Hf2IXtwKVbr7ZdnLjF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      },
+      {
+        "Artist": "Ghali",
+        "SpotifyURL": "https://open.spotify.com/artist/3egWSWp7Y4FyCKIyvXbw7L",
+        "ArtistID": 1146
+      }
+    ]
   },
   {
     "SongID": 1274850348,
@@ -1458,15 +1552,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872115,
     "Position": 38,
     "Title": "Lacrime ❢ (con Flaco G, Frah Quintale, Izi)",
     "Artist": "MACE, Flaco G, Frah Quintale, Izi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "3:35",
+    "Popularity": 68,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0Sd7Zwy7IVlzskj3YH4xd8",
     "Platform": "spotify",
@@ -1484,8 +1578,8 @@
     "TotalStreams": 992998,
     "KworbLink": "https://kworb.net/spotify/track/0Sd7Zwy7IVlzskj3YH4xd8.html",
     "SpotifyTrackID": "0Sd7Zwy7IVlzskj3YH4xd8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1509,15 +1603,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872116,
     "Position": 39,
     "Title": "Fallire Però Insieme",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:25",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0VDWKJdpituJlbMw46yfTV",
     "Platform": "spotify",
@@ -1534,8 +1628,8 @@
     "TotalStreams": 104689,
     "KworbLink": "https://kworb.net/spotify/track/0VDWKJdpituJlbMw46yfTV.html",
     "SpotifyTrackID": "0VDWKJdpituJlbMw46yfTV",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1577,7 +1671,14 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274870916,
@@ -1769,7 +1870,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      },
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      }
+    ]
   },
   {
     "SongID": 1281423,
@@ -1812,15 +1925,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872117,
     "Position": 47,
     "Title": "Primo Giorno D'Inverno",
     "Artist": "Silent Bob, Sick Budd, 22simba",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a97be268d35dc1095704dbd9",
+    "Album": "Primo Giorno D'Inverno",
+    "Duration": "3:22",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5cX0hAwUEsDyZV6RJT9ezN",
     "Platform": "spotify",
@@ -1837,11 +1950,28 @@
     "TotalStreams": 100705,
     "KworbLink": "https://kworb.net/spotify/track/5cX0hAwUEsDyZV6RJT9ezN.html",
     "SpotifyTrackID": "5cX0hAwUEsDyZV6RJT9ezN",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Silent Bob",
+        "SpotifyURL": "https://open.spotify.com/artist/4oEO6Ud3efrjTNSR9SMleI",
+        "ArtistID": 103935
+      },
+      {
+        "Artist": "Sick Budd",
+        "SpotifyURL": "https://open.spotify.com/artist/5h8RF4h6OhX1zIssiLPndr",
+        "ArtistID": 71624
+      },
+      {
+        "Artist": "22simba",
+        "SpotifyURL": "https://open.spotify.com/artist/4Xsf5hhfIyhTgiVymlPLA7",
+        "ArtistID": 23039
+      }
+    ]
   },
   {
     "SongID": 1274827106,
@@ -1887,15 +2017,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872118,
     "Position": 49,
     "Title": "Storia Lo-Fi",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:23",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6bFySoqjgFElk6r5tsznRZ",
     "Platform": "spotify",
@@ -1912,8 +2042,8 @@
     "TotalStreams": 94544,
     "KworbLink": "https://kworb.net/spotify/track/6bFySoqjgFElk6r5tsznRZ.html",
     "SpotifyTrackID": "6bFySoqjgFElk6r5tsznRZ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2043,15 +2173,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872119,
     "Position": 53,
     "Title": "Paranoia ༦ (con 22simba, nayt, prima stanza a destra)",
     "Artist": "MACE, nayt, 22simba, prima stanza a destra",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "4:00",
+    "Popularity": 67,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3F2vdisEFwAeizyeVwZfXP",
     "Platform": "spotify",
@@ -2069,8 +2199,8 @@
     "TotalStreams": 946654,
     "KworbLink": "https://kworb.net/spotify/track/3F2vdisEFwAeizyeVwZfXP.html",
     "SpotifyTrackID": "3F2vdisEFwAeizyeVwZfXP",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2124,18 +2254,35 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Geolier",
+        "SpotifyURL": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s",
+        "ArtistID": 1377
+      },
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      },
+      {
+        "Artist": "MACE",
+        "SpotifyURL": "https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1",
+        "ArtistID": 8184
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872120,
     "Position": 55,
     "Title": "ME LO MERITO",
     "Artist": "Don Pero",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980",
+    "Album": "ME LO MERITO",
+    "Duration": "2:30",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4p8U0Nls3dmfb25GuXKuTB",
     "Platform": "spotify",
@@ -2152,11 +2299,18 @@
     "TotalStreams": 88007,
     "KworbLink": "https://kworb.net/spotify/track/4p8U0Nls3dmfb25GuXKuTB.html",
     "SpotifyTrackID": "4p8U0Nls3dmfb25GuXKuTB",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Pero",
+        "SpotifyURL": "https://open.spotify.com/artist/2KLafS2cc489GVGuYm5aE2",
+        "ArtistID": 49795
+      }
+    ]
   },
   {
     "SongID": 535273,
@@ -2189,7 +2343,29 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Finesse",
+        "SpotifyURL": "https://open.spotify.com/artist/3GWuJyC9r6Ug0F6jeLzTpY",
+        "ArtistID": 102752
+      },
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      },
+      {
+        "Artist": "Capo Plaza",
+        "SpotifyURL": "https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n",
+        "ArtistID": 4096
+      },
+      {
+        "Artist": "AVA",
+        "SpotifyURL": "https://open.spotify.com/artist/7zPS3i8YJBNeDcqXUHfCMr",
+        "ArtistID": 106048
+      }
+    ]
   },
   {
     "SongID": 1274817000,
@@ -2236,15 +2412,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872121,
     "Position": 58,
     "Title": "Velluto nero ᯥ (con Gemitaiz, nayt, centomilacarie)",
     "Artist": "MACE, Gemitaiz, nayt, centomilacarie",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "3:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5yQ3nsiuX9VsCTXcISVzKi",
     "Platform": "spotify",
@@ -2262,8 +2438,8 @@
     "TotalStreams": 922588,
     "KworbLink": "https://kworb.net/spotify/track/5yQ3nsiuX9VsCTXcISVzKi.html",
     "SpotifyTrackID": "5yQ3nsiuX9VsCTXcISVzKi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2366,15 +2542,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872122,
     "Position": 61,
     "Title": "La Fine Del Campione",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:22",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6GhbPk2aTieMWtGwF4r3Xq",
     "Platform": "spotify",
@@ -2391,8 +2567,8 @@
     "TotalStreams": 84411,
     "KworbLink": "https://kworb.net/spotify/track/6GhbPk2aTieMWtGwF4r3Xq.html",
     "SpotifyTrackID": "6GhbPk2aTieMWtGwF4r3Xq",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2725,18 +2901,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Emma",
+        "SpotifyURL": "https://open.spotify.com/artist/0gzwXezN4IUHAwLufA6YcX",
+        "ArtistID": 100813
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872123,
     "Position": 70,
     "Title": "Ho Incontrato Il Diavolo All'Una",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:20",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0px6x5TVVhsH9NpTnXw9mY",
     "Platform": "spotify",
@@ -2753,8 +2936,8 @@
     "TotalStreams": 80764,
     "KworbLink": "https://kworb.net/spotify/track/0px6x5TVVhsH9NpTnXw9mY.html",
     "SpotifyTrackID": "0px6x5TVVhsH9NpTnXw9mY",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2797,7 +2980,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      },
+      {
+        "Artist": "Kid Yugi",
+        "SpotifyURL": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca",
+        "ArtistID": 5601
+      }
+    ]
   },
   {
     "SongID": 1274861443,
@@ -2958,15 +3153,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871783,
     "Position": 76,
     "Title": "VOGUE",
     "Artist": "Don Toliver, Tame Impala, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:07",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
     "Platform": "spotify",
@@ -2983,11 +3178,28 @@
     "TotalStreams": 77652,
     "KworbLink": "https://kworb.net/spotify/track/3QfpOyHrXIma6x7Im5n0MF.html",
     "SpotifyTrackID": "3QfpOyHrXIma6x7Im5n0MF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+        "ArtistID": 94948
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 1293438,
@@ -3029,15 +3241,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872124,
     "Position": 78,
     "Title": "Calma མ (con Nerissima Serpe, Noyz Narcos, Altea)",
     "Artist": "MACE, Nerissima Serpe, Noyz Narcos, Altea",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "2:34",
+    "Popularity": 66,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6NdAb6KYhbURP9UmAlRlCK",
     "Platform": "spotify",
@@ -3055,8 +3267,8 @@
     "TotalStreams": 815878,
     "KworbLink": "https://kworb.net/spotify/track/6NdAb6KYhbURP9UmAlRlCK.html",
     "SpotifyTrackID": "6NdAb6KYhbURP9UmAlRlCK",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3228,7 +3440,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Juli",
+        "SpotifyURL": "https://open.spotify.com/artist/4rj3KWaLAnuxgtMMkypZhf",
+        "ArtistID": 103985
+      },
+      {
+        "Artist": "Bresh",
+        "SpotifyURL": "https://open.spotify.com/artist/7FeObngbQ0GY3SojNwKdKn",
+        "ArtistID": 105668
+      }
+    ]
   },
   {
     "SongID": 14677,
@@ -3262,18 +3486,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      },
+      {
+        "Artist": "Capo Plaza",
+        "SpotifyURL": "https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n",
+        "ArtistID": 4096
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872125,
     "Position": 84,
     "Title": "Figli Di",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:31",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6yLR8P8re4VknGlBDPQYXp",
     "Platform": "spotify",
@@ -3290,8 +3526,8 @@
     "TotalStreams": 75900,
     "KworbLink": "https://kworb.net/spotify/track/6yLR8P8re4VknGlBDPQYXp.html",
     "SpotifyTrackID": "6yLR8P8re4VknGlBDPQYXp",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3430,15 +3666,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872126,
     "Position": 88,
     "Title": "Ginevra",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:53",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1sgrWTAXoJt6JruAU35Z9i",
     "Platform": "spotify",
@@ -3455,8 +3691,8 @@
     "TotalStreams": 73510,
     "KworbLink": "https://kworb.net/spotify/track/1sgrWTAXoJt6JruAU35Z9i.html",
     "SpotifyTrackID": "1sgrWTAXoJt6JruAU35Z9i",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3508,15 +3744,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872127,
     "Position": 90,
     "Title": "Cani Sciolti",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:07",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4ofg9VRDBAWkKaEWNArlDe",
     "Platform": "spotify",
@@ -3533,8 +3769,8 @@
     "TotalStreams": 72550,
     "KworbLink": "https://kworb.net/spotify/track/4ofg9VRDBAWkKaEWNArlDe.html",
     "SpotifyTrackID": "4ofg9VRDBAWkKaEWNArlDe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3694,18 +3930,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Madame",
+        "SpotifyURL": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3",
+        "ArtistID": 5324
+      },
+      {
+        "Artist": "Marracash",
+        "SpotifyURL": "https://open.spotify.com/artist/5AZuEF0feCXMkUCwQiQlW7",
+        "ArtistID": 1602
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871790,
     "Position": 95,
     "Title": "Burn This Shit Down (from GTAVI: The Album)",
     "Artist": "Travis Scott, Grand Theft Auto VI",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fa89435dbcfc1d7d4c2e30a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Burn This Shit Down (from GTAVI: The Album)",
+    "Duration": "4:20",
+    "Popularity": 86,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
@@ -3723,11 +3971,23 @@
     "TotalStreams": 888832,
     "KworbLink": "https://kworb.net/spotify/track/30YpKShBDGUAGfUx2BfVIb.html",
     "SpotifyTrackID": "30YpKShBDGUAGfUx2BfVIb",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Travis Scott",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+        "ArtistID": 40552
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1",
+        "ArtistID": 101085
+      }
+    ]
   },
   {
     "SongID": 473,
@@ -3918,18 +4178,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "22simba",
+        "SpotifyURL": "https://open.spotify.com/artist/4Xsf5hhfIyhTgiVymlPLA7",
+        "ArtistID": 23039
+      },
+      {
+        "Artist": "Sayf",
+        "SpotifyURL": "https://open.spotify.com/artist/3HAwumPgGOSXlZSyGWuLhB",
+        "ArtistID": 102758
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872128,
     "Position": 101,
     "Title": "Marika ₪ (con Artie 5ive)",
     "Artist": "MACE, Artie 5ive",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "3:11",
+    "Popularity": 66,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM",
     "Platform": "spotify",
@@ -3947,11 +4219,23 @@
     "TotalStreams": 795661,
     "KworbLink": "https://kworb.net/spotify/track/0ZPxhcWqqH8k9v1QJDoFbM.html",
     "SpotifyTrackID": "0ZPxhcWqqH8k9v1QJDoFbM",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "MACE",
+        "SpotifyURL": "https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1",
+        "ArtistID": 8184
+      },
+      {
+        "Artist": "Artie 5ive",
+        "SpotifyURL": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF",
+        "ArtistID": 1747
+      }
+    ]
   },
   {
     "SongID": 1245577,
@@ -4032,15 +4316,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872129,
     "Position": 104,
     "Title": "Splendida follia ཚེ (con centomilacarie e Gianna Nannini)",
     "Artist": "MACE, centomilacarie, Gianna Nannini",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "3:17",
+    "Popularity": 66,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6DkGeTHNIpVr59pgL2f4aU",
     "Platform": "spotify",
@@ -4058,8 +4342,8 @@
     "TotalStreams": 725628,
     "KworbLink": "https://kworb.net/spotify/track/6DkGeTHNIpVr59pgL2f4aU.html",
     "SpotifyTrackID": "6DkGeTHNIpVr59pgL2f4aU",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4327,7 +4611,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Justin Bieber",
+        "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+        "ArtistID": 27920
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh",
+        "ArtistID": 25484
+      }
+    ]
   },
   {
     "SongID": 1162351,
@@ -4408,15 +4704,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872130,
     "Position": 113,
     "Title": "Un mondo che non esiste più ᦄ (con Gemitaiz, Franco126, Angelica Bove)",
     "Artist": "MACE, Gemitaiz, Franco126, Angelica Bove",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "3:26",
+    "Popularity": 65,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5qY5tglvCt9iwYYpWco8yS",
     "Platform": "spotify",
@@ -4434,8 +4730,8 @@
     "TotalStreams": 713965,
     "KworbLink": "https://kworb.net/spotify/track/5qY5tglvCt9iwYYpWco8yS.html",
     "SpotifyTrackID": "5qY5tglvCt9iwYYpWco8yS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4700,15 +4996,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872131,
     "Position": 120,
     "Title": "Chi Non Muore Si Rivive",
     "Artist": "Pinguini Tattici Nucleari",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7a28615046bb32106523f1d",
+    "Album": "Replay",
+    "Duration": "3:22",
+    "Popularity": 53,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/318GzOa1QYfgGjg8Y96yJt",
     "Platform": "spotify",
@@ -4725,8 +5021,8 @@
     "TotalStreams": 65220,
     "KworbLink": "https://kworb.net/spotify/track/318GzOa1QYfgGjg8Y96yJt.html",
     "SpotifyTrackID": "318GzOa1QYfgGjg8Y96yJt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4808,7 +5104,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Geolier",
+        "SpotifyURL": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s",
+        "ArtistID": 1377
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
+        "ArtistID": 92734
+      }
+    ]
   },
   {
     "SongID": 34073,
@@ -4958,7 +5266,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ANOTR",
+        "SpotifyURL": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf",
+        "ArtistID": 1160
+      },
+      {
+        "Artist": "54 Ultra",
+        "SpotifyURL": "https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ",
+        "ArtistID": 67014
+      }
+    ]
   },
   {
     "SongID": 1274661,
@@ -5074,7 +5394,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 160756,
@@ -5146,7 +5478,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Izi",
+        "SpotifyURL": "https://open.spotify.com/artist/6289Bbkkk3gaCbh1K7Rv8F",
+        "ArtistID": 104843
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -5267,15 +5606,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872132,
     "Position": 135,
     "Title": "Quando Piove",
     "Artist": "Nabi",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731b9843105f2626b07f96db9f",
+    "Album": "Quando Piove",
+    "Duration": "3:01",
+    "Popularity": 51,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2ABaSNqe8ZLyVQWIH4Rslc",
     "Platform": "spotify",
@@ -5292,11 +5631,18 @@
     "TotalStreams": 61544,
     "KworbLink": "https://kworb.net/spotify/track/2ABaSNqe8ZLyVQWIH4Rslc.html",
     "SpotifyTrackID": "2ABaSNqe8ZLyVQWIH4Rslc",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Nabi",
+        "SpotifyURL": "https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd",
+        "ArtistID": 104223
+      }
+    ]
   },
   {
     "SongID": 1274849432,
@@ -5455,15 +5801,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1248515,
     "Position": 140,
     "Title": "Amica (con Madame)",
     "Artist": "Annalisa, Madame",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d06be30b3b2369fa85fb3f5c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "MA IO SONO FUOCO",
+    "Duration": "3:52",
+    "Popularity": 60,
+    "ReleaseDate": "2025-10-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0IcmLnCLCKhziTb54YR9g0",
     "Platform": "spotify",
@@ -5481,11 +5827,23 @@
     "TotalStreams": 1917106,
     "KworbLink": "https://kworb.net/spotify/track/0IcmLnCLCKhziTb54YR9g0.html",
     "SpotifyTrackID": "0IcmLnCLCKhziTb54YR9g0",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Annalisa",
+        "SpotifyURL": "https://open.spotify.com/artist/0EqkKYDK9EkKY5N7zU3FPv",
+        "ArtistID": 674
+      },
+      {
+        "Artist": "Madame",
+        "SpotifyURL": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3",
+        "ArtistID": 5324
+      }
+    ]
   },
   {
     "SongID": 1228383,
@@ -5599,7 +5957,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kid Yugi",
+        "SpotifyURL": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca",
+        "ArtistID": 5601
+      },
+      {
+        "Artist": "ANNA",
+        "SpotifyURL": "https://open.spotify.com/artist/7K80yOTC0Id95gRaOxDG5u",
+        "ArtistID": 50900
+      }
+    ]
   },
   {
     "SongID": 1292136,
@@ -5632,7 +6002,19 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kid Yugi",
+        "SpotifyURL": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca",
+        "ArtistID": 5601
+      },
+      {
+        "Artist": "Tony Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk",
+        "ArtistID": 3230
+      }
+    ]
   },
   {
     "SongID": 22688,
@@ -5876,18 +6258,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      },
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872133,
     "Position": 151,
     "Title": "Satellite ◑ (con Gemitaiz, Venerus, Promessa, iako, Izi)",
     "Artist": "MACE, Gemitaiz, Venerus, Promessa, iako, Izi",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
+    "Album": "SANGHA",
+    "Duration": "4:45",
+    "Popularity": 64,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1r2mnPNrn0b23yHUFfWW91",
     "Platform": "spotify",
@@ -5905,11 +6299,43 @@
     "TotalStreams": 1267222,
     "KworbLink": "https://kworb.net/spotify/track/1r2mnPNrn0b23yHUFfWW91.html",
     "SpotifyTrackID": "1r2mnPNrn0b23yHUFfWW91",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "MACE",
+        "SpotifyURL": "https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1",
+        "ArtistID": 8184
+      },
+      {
+        "Artist": "Gemitaiz",
+        "SpotifyURL": "https://open.spotify.com/artist/4upwdFMlZBmQ68jP9jPzjK",
+        "ArtistID": 7046
+      },
+      {
+        "Artist": "Venerus",
+        "SpotifyURL": "https://open.spotify.com/artist/49faW2w8eguUIAG5c85KcD",
+        "ArtistID": 18692
+      },
+      {
+        "Artist": "Promessa",
+        "SpotifyURL": "https://open.spotify.com/artist/57XSE1wSSI6Xnpx6LMWAKN",
+        "ArtistID": 88001
+      },
+      {
+        "Artist": "iako",
+        "SpotifyURL": "https://open.spotify.com/artist/5vb5OxjAG4MT01pnXSzOoX",
+        "ArtistID": 52196
+      },
+      {
+        "Artist": "Izi",
+        "SpotifyURL": "https://open.spotify.com/artist/6289Bbkkk3gaCbh1K7Rv8F",
+        "ArtistID": 104843
+      }
+    ]
   },
   {
     "SongID": 160511,
@@ -6031,15 +6457,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872134,
     "Position": 155,
     "Title": "Senza il cuore ≼≽ (con Samurai Jay, Sayf, Izi)",
     "Artist": "MACE, Samurai Jay, Sayf, Izi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "3:39",
+    "Popularity": 65,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/25ETQxefjMh95LYkZVA1eS",
     "Platform": "spotify",
@@ -6057,8 +6483,8 @@
     "TotalStreams": 653180,
     "KworbLink": "https://kworb.net/spotify/track/25ETQxefjMh95LYkZVA1eS.html",
     "SpotifyTrackID": "25ETQxefjMh95LYkZVA1eS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6160,15 +6586,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872135,
     "Position": 158,
     "Title": "Tutto il resto ‡ (con Promessa, centomilacarie)",
     "Artist": "MACE, Promessa, centomilacarie",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SANGHA",
+    "Duration": "2:55",
+    "Popularity": 65,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4olslJtVXZip1uSynxvy5r",
     "Platform": "spotify",
@@ -6186,8 +6612,8 @@
     "TotalStreams": 682720,
     "KworbLink": "https://kworb.net/spotify/track/4olslJtVXZip1uSynxvy5r.html",
     "SpotifyTrackID": "4olslJtVXZip1uSynxvy5r",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6250,15 +6676,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 160,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "spotify",
@@ -6275,8 +6701,8 @@
     "TotalStreams": 55466,
     "KworbLink": "https://kworb.net/spotify/track/0gWLY9naoQD8EHL1BWWGt6.html",
     "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6288,15 +6714,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872136,
     "Position": 161,
     "Title": "Volevo",
     "Artist": "PRACI, Promessa",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27344f8171d8f8fc13ee304cfa7",
+    "Album": "DAL GOLFO DEGLI ANGELI (La Sella Del Diavolo)",
+    "Duration": "2:32",
+    "Popularity": 51,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5Hz7J8twrH2lVYyz5sliXc",
     "Platform": "spotify",
@@ -6313,11 +6739,23 @@
     "TotalStreams": 55232,
     "KworbLink": "https://kworb.net/spotify/track/5Hz7J8twrH2lVYyz5sliXc.html",
     "SpotifyTrackID": "5Hz7J8twrH2lVYyz5sliXc",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "PRACI",
+        "SpotifyURL": "https://open.spotify.com/artist/4mW1PRTVIA38Yv9ZDezrj5",
+        "ArtistID": 103917
+      },
+      {
+        "Artist": "Promessa",
+        "SpotifyURL": "https://open.spotify.com/artist/57XSE1wSSI6Xnpx6LMWAKN",
+        "ArtistID": 88001
+      }
+    ]
   },
   {
     "SongID": 160577,
@@ -6950,7 +7388,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Olly",
+        "SpotifyURL": "https://open.spotify.com/artist/25u1DN0MwQVSav4XoJS7hl",
+        "ArtistID": 5600
+      },
+      {
+        "Artist": "Angelina Mango",
+        "SpotifyURL": "https://open.spotify.com/artist/1A6HBLulvBFzNtlMb7b08f",
+        "ArtistID": 49449
+      },
+      {
+        "Artist": "Juli",
+        "SpotifyURL": "https://open.spotify.com/artist/4rj3KWaLAnuxgtMMkypZhf",
+        "ArtistID": 103985
+      }
+    ]
   },
   {
     "SongID": 118677,
@@ -7063,18 +7518,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shablo",
+        "SpotifyURL": "https://open.spotify.com/artist/6hkKbkZGvAXuvle2FhCnxy",
+        "ArtistID": 2642
+      },
+      {
+        "Artist": "Geolier",
+        "SpotifyURL": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s",
+        "ArtistID": 1377
+      },
+      {
+        "Artist": "Sfera Ebbasta",
+        "SpotifyURL": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz",
+        "ArtistID": 789
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871786,
     "Position": 181,
     "Title": "CENTERSTAGE",
     "Artist": "Don Toliver, Roy Blair",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:15",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
     "Platform": "spotify",
@@ -7091,11 +7563,23 @@
     "TotalStreams": 52134,
     "KworbLink": "https://kworb.net/spotify/track/4yOhulDn0d2BiIfm0sgZGQ.html",
     "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Roy Blair",
+        "SpotifyURL": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67",
+        "ArtistID": 107092
+      }
+    ]
   },
   {
     "SongID": 160508,
@@ -7168,7 +7652,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shiva",
+        "SpotifyURL": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS",
+        "ArtistID": 49669
+      },
+      {
+        "Artist": "Tony Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk",
+        "ArtistID": 3230
+      }
+    ]
   },
   {
     "SongID": 619718,
@@ -7680,7 +8176,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Achille Lauro",
+        "SpotifyURL": "https://open.spotify.com/artist/0lI3rF4hi4op6UxqlLHPzv",
+        "ArtistID": 9149
+      },
+      {
+        "Artist": "Gow Tribe",
+        "SpotifyURL": "https://open.spotify.com/artist/2dAKW1tsAariQ0Ta2gqp8N",
+        "ArtistID": 68612
+      }
+    ]
   },
   {
     "SongID": 1274843369,

@@ -239,7 +239,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Abdul Hannan",
+        "SpotifyURL": "https://open.spotify.com/artist/5mWQT8CLTa4mAQAJdFjHb1",
+        "ArtistID": 6882
+      },
+      {
+        "Artist": "Samar Jafri",
+        "SpotifyURL": "https://open.spotify.com/artist/4UjFSd24FZluVytp1sk7qq",
+        "ArtistID": 12501
+      }
+    ]
   },
   {
     "SongID": 1274848294,
@@ -317,7 +329,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Murtaza Qizilbash",
+        "SpotifyURL": "https://open.spotify.com/artist/6hIXwlI4wny3zYuB6cDBBk",
+        "ArtistID": 80471
+      },
+      {
+        "Artist": "Samar Jafri",
+        "SpotifyURL": "https://open.spotify.com/artist/4UjFSd24FZluVytp1sk7qq",
+        "ArtistID": 12501
+      }
+    ]
   },
   {
     "SongID": 1272667,
@@ -796,7 +820,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "The Rish",
+        "SpotifyURL": "https://open.spotify.com/artist/0Eb38FY9vOjiRA10iXPGHI",
+        "ArtistID": 65561
+      },
+      {
+        "Artist": "Jubin Nautiyal",
+        "SpotifyURL": "https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa",
+        "ArtistID": 39538
+      }
+    ]
   },
   {
     "SongID": 1274571,
@@ -1210,7 +1246,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 1272625,
@@ -1544,18 +1592,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Madhur Sharma",
+        "SpotifyURL": "https://open.spotify.com/artist/2kfi47LWmlXzQ3p3kWonfQ",
+        "ArtistID": 1746
+      },
+      {
+        "Artist": "Moin",
+        "SpotifyURL": "https://open.spotify.com/artist/7xgtUknw8tyUhWkSnMjhti",
+        "ArtistID": 106033
+      },
+      {
+        "Artist": "ER",
+        "SpotifyURL": "https://open.spotify.com/artist/7uhWXYh7CNH1M9Dwko8qll",
+        "ArtistID": 106001
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872245,
     "Position": 39,
     "Title": "Diwanay Dil | Coke Studio Nu.WAV",
     "Artist": "Talha Anjum, Talhah Yunus, Sabaat Batin, Jokhay",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732bd27e598735ed8d10dc4746",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Diwanay Dil | Coke Studio Nu.WAV",
+    "Duration": "3:50",
+    "Popularity": 63,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5FTDjvIGEkugdKPrhGaHTu",
     "Platform": "spotify",
@@ -1573,8 +1638,8 @@
     "TotalStreams": 456457,
     "KworbLink": "https://kworb.net/spotify/track/5FTDjvIGEkugdKPrhGaHTu.html",
     "SpotifyTrackID": "5FTDjvIGEkugdKPrhGaHTu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1697,15 +1762,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872246,
     "Position": 42,
     "Title": "Ishqa (From \"Dar-E-Nijaat\")",
     "Artist": "Naveed Nashad, Osaf Fateh Ali Khan, Nabeel Shaukat Ali",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cfb37d53718ade1bc60df276",
+    "Album": "Ishqa (From \"Dar-E-Nijaat\")",
+    "Duration": "4:11",
+    "Popularity": 60,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2Hg73499AOqlGNPwpZF0wX",
     "Platform": "spotify",
@@ -1723,11 +1788,28 @@
     "TotalStreams": 34384,
     "KworbLink": "https://kworb.net/spotify/track/2Hg73499AOqlGNPwpZF0wX.html",
     "SpotifyTrackID": "2Hg73499AOqlGNPwpZF0wX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Naveed Nashad",
+        "SpotifyURL": "https://open.spotify.com/artist/22fO3UH96rJbcBGI0YN7Ue",
+        "ArtistID": 107218
+      },
+      {
+        "Artist": "Osaf Fateh Ali Khan",
+        "SpotifyURL": "https://open.spotify.com/artist/36lm7CPzdInNNC5HoQrMzq",
+        "ArtistID": 86461
+      },
+      {
+        "Artist": "Nabeel Shaukat Ali",
+        "SpotifyURL": "https://open.spotify.com/artist/1NkQbSzN7LhkURNg2ChZMp",
+        "ArtistID": 53761
+      }
+    ]
   },
   {
     "SongID": 1274870876,
@@ -1800,7 +1882,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Bayaan",
+        "SpotifyURL": "https://open.spotify.com/artist/3atMq790wQ7IqjeSO0HFeP",
+        "ArtistID": 19561
+      },
+      {
+        "Artist": "Hasan Raheem",
+        "SpotifyURL": "https://open.spotify.com/artist/6gIqKYKRmltKfkTnxhMv8V",
+        "ArtistID": 6792
+      },
+      {
+        "Artist": "Rovalio",
+        "SpotifyURL": "https://open.spotify.com/artist/01pFDtbY3k5uOmy0Pbg93C",
+        "ArtistID": 48161
+      }
+    ]
   },
   {
     "SongID": 1274801109,
@@ -1834,7 +1933,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Hasan Raheem",
+        "SpotifyURL": "https://open.spotify.com/artist/6gIqKYKRmltKfkTnxhMv8V",
+        "ArtistID": 6792
+      },
+      {
+        "Artist": "Umair",
+        "SpotifyURL": "https://open.spotify.com/artist/1n6pjRJkTY5v8RtUCAv5pi",
+        "ArtistID": 8394
+      },
+      {
+        "Artist": "Talwiinder",
+        "SpotifyURL": "https://open.spotify.com/artist/6QoCrBHsojKnOrsGNfRcTN",
+        "ArtistID": 6775
+      }
+    ]
   },
   {
     "SongID": 1274843782,
@@ -1868,7 +1984,29 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Asim Azhar",
+        "SpotifyURL": "https://open.spotify.com/artist/1ZChN8G1Y7CJ0TXbrvblwS",
+        "ArtistID": 96864
+      },
+      {
+        "Artist": "Noor",
+        "SpotifyURL": "https://open.spotify.com/artist/7F5LO6TFFBGkRhsQdCcLVm",
+        "ArtistID": 105661
+      },
+      {
+        "Artist": "Khan",
+        "SpotifyURL": "https://open.spotify.com/artist/6Pw5uJLhqmspnTuHchPnmS",
+        "ArtistID": 105087
+      },
+      {
+        "Artist": "Madhurxo",
+        "SpotifyURL": "https://open.spotify.com/artist/0o5KaItv2mU6ACmRP19Qc2",
+        "ArtistID": 100901
+      }
+    ]
   },
   {
     "SongID": 1274845919,
@@ -1921,7 +2059,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a661fd7143419e82c170ede8",
     "Album": "Hypnotic",
     "Duration": "2:27",
-    "Popularity": 0,
+    "Popularity": 72,
     "ReleaseDate": "2023-12-18",
     "Genre": "punjabi pop, punjabi hip hop",
     "Spotify_URL": "https://open.spotify.com/track/55nrl1ScrRDCv1ORLoEMlG",
@@ -1944,7 +2082,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Deep Dhaliwal",
+        "SpotifyURL": "https://open.spotify.com/artist/0westTqzCnTkVzfHwEsoUy",
+        "ArtistID": 97210
+      },
+      {
+        "Artist": "Anker Deol",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ft1jFojxoiQxAddH2o5ZF",
+        "ArtistID": 92802
+      }
+    ]
   },
   {
     "SongID": 1274857921,
@@ -1977,7 +2127,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Hasan Raheem",
+        "SpotifyURL": "https://open.spotify.com/artist/6gIqKYKRmltKfkTnxhMv8V",
+        "ArtistID": 6792
+      },
+      {
+        "Artist": "Izzchughtai",
+        "SpotifyURL": "https://open.spotify.com/artist/211ei6ZiUeBMIXUZGBaJ4S",
+        "ArtistID": 39208
+      },
+      {
+        "Artist": "Umair",
+        "SpotifyURL": "https://open.spotify.com/artist/1n6pjRJkTY5v8RtUCAv5pi",
+        "ArtistID": 8394
+      }
+    ]
   },
   {
     "SongID": 1202809,
@@ -2169,18 +2336,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Goldie Sohel",
+        "SpotifyURL": "https://open.spotify.com/artist/5Y9YGMxRoQYfJFj4kJ9TVv",
+        "ArtistID": 67945
+      },
+      {
+        "Artist": "Asees Kaur",
+        "SpotifyURL": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES",
+        "ArtistID": 18335
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871784,
     "Position": 55,
     "Title": "Love is Blind (Feat. Jung Kook of BTS)",
     "Artist": "CODE KUNST, Jung Kook",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a617f4bfa273f14588697d5",
+    "Album": "Prankstar",
+    "Duration": "3:18",
+    "Popularity": 87,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
     "Platform": "spotify",
@@ -2198,11 +2377,23 @@
     "TotalStreams": 50759,
     "KworbLink": "https://kworb.net/spotify/track/6DBSLZM0XwIeRtlb5RaFw7.html",
     "SpotifyTrackID": "6DBSLZM0XwIeRtlb5RaFw7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "CODE KUNST",
+        "SpotifyURL": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ",
+        "ArtistID": 20388
+      },
+      {
+        "Artist": "Jung Kook",
+        "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+        "ArtistID": 4
+      }
+    ]
   },
   {
     "SongID": 1274838596,
@@ -2235,7 +2426,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 1274871241,
@@ -2359,7 +2562,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Afusic",
+        "SpotifyURL": "https://open.spotify.com/artist/1pS0qiLG23HMMLFwsQALKx",
+        "ArtistID": 12337
+      },
+      {
+        "Artist": "Talwiinder",
+        "SpotifyURL": "https://open.spotify.com/artist/6QoCrBHsojKnOrsGNfRcTN",
+        "ArtistID": 6775
+      },
+      {
+        "Artist": "AliSoomroMusic",
+        "SpotifyURL": "https://open.spotify.com/artist/2hXbxDaLthfodvgEpP6Xpm",
+        "ArtistID": 66600
+      }
+    ]
   },
   {
     "SongID": 1285142,
@@ -2444,7 +2664,29 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ARJN",
+        "SpotifyURL": "https://open.spotify.com/artist/5j2JTk8JqepIgv1zxYOuIi",
+        "ArtistID": 65460
+      },
+      {
+        "Artist": "KDS",
+        "SpotifyURL": "https://open.spotify.com/artist/41opZo9bHh8CZoIdR3IgP7",
+        "ArtistID": 67590
+      },
+      {
+        "Artist": "FIFTY4",
+        "SpotifyURL": "https://open.spotify.com/artist/1NApv6DzDP19uLuxJ0CuuP",
+        "ArtistID": 101291
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy",
+        "ArtistID": 8079
+      }
+    ]
   },
   {
     "SongID": 1274871654,
@@ -2477,7 +2719,34 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO",
+        "ArtistID": 785
+      },
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      },
+      {
+        "Artist": "Kumaar",
+        "SpotifyURL": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk",
+        "ArtistID": 12697
+      },
+      {
+        "Artist": "Madhubanti Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h",
+        "ArtistID": 9269
+      }
+    ]
   },
   {
     "SongID": 1274547,
@@ -2561,18 +2830,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872247,
     "Position": 65,
     "Title": "Majaal",
     "Artist": "Tehseen, Joshwa Javaid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731444f4e3605faffb48c62298",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Majaal",
+    "Duration": "2:08",
+    "Popularity": 69,
+    "ReleaseDate": "2026-09-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3o3KPmpaI6QqLX9VOGF70Q",
     "Platform": "spotify",
@@ -2590,8 +2871,8 @@
     "TotalStreams": 391227,
     "KworbLink": "https://kworb.net/spotify/track/3o3KPmpaI6QqLX9VOGF70Q.html",
     "SpotifyTrackID": "3o3KPmpaI6QqLX9VOGF70Q",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2888,7 +3169,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Daddy Yankee",
+        "SpotifyURL": "https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m",
+        "ArtistID": 164
+      },
+      {
+        "Artist": "Diljit Dosanjh",
+        "SpotifyURL": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR",
+        "ArtistID": 646
+      }
+    ]
   },
   {
     "SongID": 1036717,
@@ -2965,7 +3258,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Talwiinder",
+        "SpotifyURL": "https://open.spotify.com/artist/6QoCrBHsojKnOrsGNfRcTN",
+        "ArtistID": 6775
+      },
+      {
+        "Artist": "NDS",
+        "SpotifyURL": "https://open.spotify.com/artist/5xh6szshoZ0UfZD1x6QzZG",
+        "ArtistID": 65847
+      },
+      {
+        "Artist": "Rippy Grewal",
+        "SpotifyURL": "https://open.spotify.com/artist/1RaZAbVB4yopz69N1XlZvj",
+        "ArtistID": 65907
+      }
+    ]
   },
   {
     "SongID": 1274827243,
@@ -3042,7 +3352,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 1287535,
@@ -3135,15 +3457,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872248,
     "Position": 79,
     "Title": "Udeekan Vich",
     "Artist": "Armaan Bedil, Amber, Naaz",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27392c22062271ec0c818025a2b",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Udeekan Vich",
+    "Duration": "2:46",
+    "Popularity": 73,
+    "ReleaseDate": "2026-04-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4KeexCKGpjkBJS633QgxS2",
     "Platform": "spotify",
@@ -3161,8 +3483,8 @@
     "TotalStreams": 438189,
     "KworbLink": "https://kworb.net/spotify/track/4KeexCKGpjkBJS633QgxS2.html",
     "SpotifyTrackID": "4KeexCKGpjkBJS633QgxS2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3212,7 +3534,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Abdul Hannan",
+        "SpotifyURL": "https://open.spotify.com/artist/5mWQT8CLTa4mAQAJdFjHb1",
+        "ArtistID": 6882
+      },
+      {
+        "Artist": "Murtaza Qizilbash",
+        "SpotifyURL": "https://open.spotify.com/artist/6hIXwlI4wny3zYuB6cDBBk",
+        "ArtistID": 80471
+      }
+    ]
   },
   {
     "SongID": 1286642,
@@ -3488,15 +3822,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872249,
     "Position": 87,
     "Title": "Rakhlo Tum Chupaake",
     "Artist": "Arpit Bala, Adil",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27393732df9ce62f28580bdb40e",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Keychain Laalu",
+    "Duration": "3:25",
+    "Popularity": 72,
+    "ReleaseDate": "2025-12-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2AnT5iXM8ET5kiqBuE8Mpi",
     "Platform": "spotify",
@@ -3514,8 +3848,8 @@
     "TotalStreams": 456336,
     "KworbLink": "https://kworb.net/spotify/track/2AnT5iXM8ET5kiqBuE8Mpi.html",
     "SpotifyTrackID": "2AnT5iXM8ET5kiqBuE8Mpi",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3644,7 +3978,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Baggh-e SMG",
+        "SpotifyURL": "https://open.spotify.com/artist/4eu7AyzvnafwOygTQlfAMu",
+        "ArtistID": 65086
+      },
+      {
+        "Artist": "BIG KAY SMG",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4Mzficie9vUzDmz4Hy9G",
+        "ArtistID": 65079
+      },
+      {
+        "Artist": "Farmaan SMG",
+        "SpotifyURL": "https://open.spotify.com/artist/3yXzSYXBOTZ0m1QAfjlzKK",
+        "ArtistID": 65163
+      }
+    ]
   },
   {
     "SongID": 618431,
@@ -3678,7 +4029,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Talha Anjum",
+        "SpotifyURL": "https://open.spotify.com/artist/69xcFpmqTOmFNOL08Bxyci",
+        "ArtistID": 6765
+      },
+      {
+        "Artist": "Umair",
+        "SpotifyURL": "https://open.spotify.com/artist/1n6pjRJkTY5v8RtUCAv5pi",
+        "ArtistID": 8394
+      }
+    ]
   },
   {
     "SongID": 1274838156,
@@ -3849,7 +4212,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      },
+      {
+        "Artist": "Harshdeep Kaur",
+        "SpotifyURL": "https://open.spotify.com/artist/3xU8YsNNkmWSPewlB18NUz",
+        "ArtistID": 26326
+      }
+    ]
   },
   {
     "SongID": 1274848372,
@@ -3882,7 +4257,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Farak",
+        "SpotifyURL": "https://open.spotify.com/artist/1gbYkP3zeoGen1itU6pO9a",
+        "ArtistID": 101538
+      },
+      {
+        "Artist": "10A",
+        "SpotifyURL": "https://open.spotify.com/artist/1qAdkJbLIPX8QCtNh6EJMh",
+        "ArtistID": 101664
+      },
+      {
+        "Artist": "Saswat Balan",
+        "SpotifyURL": "https://open.spotify.com/artist/32usn7ItgyYDjproXWuZMz",
+        "ArtistID": 102551
+      }
+    ]
   },
   {
     "SongID": 1168050,
@@ -3997,7 +4389,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU",
+        "ArtistID": 542
+      },
+      {
+        "Artist": "Mustafa Zahid",
+        "SpotifyURL": "https://open.spotify.com/artist/71oGOxg5ez52Hh1Ye41A98",
+        "ArtistID": 6832
+      },
+      {
+        "Artist": "Sayeed Quadri",
+        "SpotifyURL": "https://open.spotify.com/artist/2pGRniGOJSOvYoK3dGaBb8",
+        "ArtistID": 65908
+      }
+    ]
   },
   {
     "SongID": 1285140,
@@ -4117,7 +4526,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Gravero",
+        "SpotifyURL": "https://open.spotify.com/artist/0g4FyrO2K2vs07oAwWraAj",
+        "ArtistID": 100804
+      },
+      {
+        "Artist": "faizal",
+        "SpotifyURL": "https://open.spotify.com/artist/3iMtnIUSnojtxLhlP294k4",
+        "ArtistID": 103101
+      }
+    ]
   },
   {
     "SongID": 534818,
@@ -4193,7 +4614,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Baggh-e SMG",
+        "SpotifyURL": "https://open.spotify.com/artist/4eu7AyzvnafwOygTQlfAMu",
+        "ArtistID": 65086
+      },
+      {
+        "Artist": "Farmaan SMG",
+        "SpotifyURL": "https://open.spotify.com/artist/3yXzSYXBOTZ0m1QAfjlzKK",
+        "ArtistID": 65163
+      },
+      {
+        "Artist": "BIG KAY SMG",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4Mzficie9vUzDmz4Hy9G",
+        "ArtistID": 65079
+      }
+    ]
   },
   {
     "SongID": 157420,
@@ -4247,15 +4685,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872070,
     "Position": 106,
     "Title": "I Met Her Again",
     "Artist": "Maan Panu, tav",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3a744342451ed196bd93073",
+    "Album": "I Met Her Again",
+    "Duration": "3:36",
+    "Popularity": 74,
+    "ReleaseDate": "2026-09-30",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94",
     "Platform": "spotify",
@@ -4273,11 +4711,23 @@
     "TotalStreams": 69959,
     "KworbLink": "https://kworb.net/spotify/track/0iAV4HUaAXBZ4U1EBNVM94.html",
     "SpotifyTrackID": "0iAV4HUaAXBZ4U1EBNVM94",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Maan Panu",
+        "SpotifyURL": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ",
+        "ArtistID": 78088
+      },
+      {
+        "Artist": "tav",
+        "SpotifyURL": "https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy",
+        "ArtistID": 107168
+      }
+    ]
   },
   {
     "SongID": 1274849741,
@@ -4310,7 +4760,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 1274834722,
@@ -4382,7 +4844,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Atif Aslam",
+        "SpotifyURL": "https://open.spotify.com/artist/2oSONSC9zQ4UonDKnLqksx",
+        "ArtistID": 6691
+      },
+      {
+        "Artist": "Sunidhi Chauhan",
+        "SpotifyURL": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v",
+        "ArtistID": 6838
+      },
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU",
+        "ArtistID": 542
+      }
+    ]
   },
   {
     "SongID": 1226967,
@@ -4494,7 +4973,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kunwarr",
+        "SpotifyURL": "https://open.spotify.com/artist/6AnFaupnhQD1Ps8DX7Z7mV",
+        "ArtistID": 86261
+      },
+      {
+        "Artist": "Dishant",
+        "SpotifyURL": "https://open.spotify.com/artist/03NjaVnVwllxUUcSUDglNJ",
+        "ArtistID": 100339
+      }
+    ]
   },
   {
     "SongID": 1285163,
@@ -4653,7 +5144,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU",
+        "ArtistID": 542
+      },
+      {
+        "Artist": "Mustafa Zahid",
+        "SpotifyURL": "https://open.spotify.com/artist/71oGOxg5ez52Hh1Ye41A98",
+        "ArtistID": 6832
+      },
+      {
+        "Artist": "Sayeed Quadri",
+        "SpotifyURL": "https://open.spotify.com/artist/2pGRniGOJSOvYoK3dGaBb8",
+        "ArtistID": 65908
+      }
+    ]
   },
   {
     "SongID": 1274841929,
@@ -4725,7 +5233,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "AP Dhillon",
+        "SpotifyURL": "https://open.spotify.com/artist/6LEG9Ld1aLImEFEVHdWNSB",
+        "ArtistID": 245
+      },
+      {
+        "Artist": "Shinda Kahlon",
+        "SpotifyURL": "https://open.spotify.com/artist/6aQfrWHwAcuY8IYItbChZh",
+        "ArtistID": 86756
+      }
+    ]
   },
   {
     "SongID": 157599,
@@ -4758,7 +5278,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Bohemia",
+        "SpotifyURL": "https://open.spotify.com/artist/0SWOtgI95g7oVrP9halrmP",
+        "ArtistID": 6769
+      },
+      {
+        "Artist": "Sidhu Moose Wala",
+        "SpotifyURL": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ",
+        "ArtistID": 1297
+      }
+    ]
   },
   {
     "SongID": 157386,
@@ -4881,7 +5413,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Miss Pooja",
+        "SpotifyURL": "https://open.spotify.com/artist/0DyXyd0D6fMUsuD6yONANx",
+        "ArtistID": 67122
+      },
+      {
+        "Artist": "Millind Gaba",
+        "SpotifyURL": "https://open.spotify.com/artist/7hVmdlsJp0E2WQIvVl8ngN",
+        "ArtistID": 18327
+      }
+    ]
   },
   {
     "SongID": 1274804481,
@@ -4915,7 +5459,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shashwat Sachdev",
+        "SpotifyURL": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9",
+        "ArtistID": 12478
+      },
+      {
+        "Artist": "Jasmine Sandlas",
+        "SpotifyURL": "https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c",
+        "ArtistID": 6751
+      },
+      {
+        "Artist": "Satinder Sartaaj",
+        "SpotifyURL": "https://open.spotify.com/artist/4rgw8A5vcYinpZLDKHrEdV",
+        "ArtistID": 8930
+      }
+    ]
   },
   {
     "SongID": 1274857683,
@@ -4991,7 +5552,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Abdul Hannan",
+        "SpotifyURL": "https://open.spotify.com/artist/5mWQT8CLTa4mAQAJdFjHb1",
+        "ArtistID": 6882
+      },
+      {
+        "Artist": "Kaavish",
+        "SpotifyURL": "https://open.spotify.com/artist/6znPk9JRNmg6uyB6h8nJu3",
+        "ArtistID": 8395
+      }
+    ]
   },
   {
     "SongID": 1274820119,
@@ -5112,7 +5685,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Talwiinder",
+        "SpotifyURL": "https://open.spotify.com/artist/6QoCrBHsojKnOrsGNfRcTN",
+        "ArtistID": 6775
+      },
+      {
+        "Artist": "NDS",
+        "SpotifyURL": "https://open.spotify.com/artist/5xh6szshoZ0UfZD1x6QzZG",
+        "ArtistID": 65847
+      }
+    ]
   },
   {
     "SongID": 1274829650,
@@ -5322,7 +5907,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Umair",
+        "SpotifyURL": "https://open.spotify.com/artist/1n6pjRJkTY5v8RtUCAv5pi",
+        "ArtistID": 8394
+      },
+      {
+        "Artist": "Hasan Raheem",
+        "SpotifyURL": "https://open.spotify.com/artist/6gIqKYKRmltKfkTnxhMv8V",
+        "ArtistID": 6792
+      }
+    ]
   },
   {
     "SongID": 1274859109,
@@ -5356,7 +5953,39 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Mithoon",
+        "SpotifyURL": "https://open.spotify.com/artist/09UmIX92EUH9hAK4bxvHx6",
+        "ArtistID": 6743
+      },
+      {
+        "Artist": "Pritam",
+        "SpotifyURL": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU",
+        "ArtistID": 542
+      },
+      {
+        "Artist": "Mustafa Zahid",
+        "SpotifyURL": "https://open.spotify.com/artist/71oGOxg5ez52Hh1Ye41A98",
+        "ArtistID": 6832
+      },
+      {
+        "Artist": "Sayeed Quadri",
+        "SpotifyURL": "https://open.spotify.com/artist/2pGRniGOJSOvYoK3dGaBb8",
+        "ArtistID": 65908
+      },
+      {
+        "Artist": "Saaj Bhatt",
+        "SpotifyURL": "https://open.spotify.com/artist/5X6ShVeOR0RNA0QLpFksuj",
+        "ArtistID": 69062
+      },
+      {
+        "Artist": "Subodhh Sharma",
+        "SpotifyURL": "https://open.spotify.com/artist/1dWf4FUHnUgKHkSNmPofYx",
+        "ArtistID": 101487
+      }
+    ]
   },
   {
     "SongID": 1274857923,
@@ -5557,7 +6186,29 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Jawad Ahmad",
+        "SpotifyURL": "https://open.spotify.com/artist/2gXOOKY8mmJG6iwHrTq9gp",
+        "ArtistID": 6709
+      },
+      {
+        "Artist": "Shaarib Toshi",
+        "SpotifyURL": "https://open.spotify.com/artist/0FJz7XR37hH69traaHLijA",
+        "ArtistID": 6715
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy",
+        "ArtistID": 8079
+      }
+    ]
   },
   {
     "SongID": 1168817,
@@ -5693,15 +6344,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872068,
     "Position": 143,
     "Title": "Louie V",
     "Artist": "Cheema Y, Gur Sidhu, Gurlez Akhtar",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d5a957eac4e9a4aeb12f6c5c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Area 51",
+    "Duration": "2:29",
+    "Popularity": 77,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4cyO4zpZcaphy6ozoq40Ao",
     "Platform": "spotify",
@@ -5719,11 +6370,28 @@
     "TotalStreams": 91350,
     "KworbLink": "https://kworb.net/spotify/track/4cyO4zpZcaphy6ozoq40Ao.html",
     "SpotifyTrackID": "4cyO4zpZcaphy6ozoq40Ao",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      },
+      {
+        "Artist": "Gurlez Akhtar",
+        "SpotifyURL": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ",
+        "ArtistID": 31677
+      }
+    ]
   },
   {
     "SongID": 158507,
@@ -5807,7 +6475,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Alka Yagnik",
+        "SpotifyURL": "https://open.spotify.com/artist/3gBKY0y3dFFVRqicLnVZYz",
+        "ArtistID": 8918
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      }
+    ]
   },
   {
     "SongID": 1274864657,
@@ -5920,7 +6600,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 365,
@@ -6080,7 +6772,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Karan Aujla",
+        "SpotifyURL": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ",
+        "ArtistID": 1745
+      },
+      {
+        "Artist": "Ikky",
+        "SpotifyURL": "https://open.spotify.com/artist/3nqS8jzqmsPKFJTp0BOIel",
+        "ArtistID": 34546
+      }
+    ]
   },
   {
     "SongID": 1274871049,
@@ -6191,7 +6895,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      },
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO",
+        "ArtistID": 785
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx",
+        "ArtistID": 787
+      }
+    ]
   },
   {
     "SongID": 1274848535,
@@ -6224,7 +6945,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kalp",
+        "SpotifyURL": "https://open.spotify.com/artist/1d3lxYwtLfjAooYIg5RsUh",
+        "ArtistID": 101482
+      },
+      {
+        "Artist": "Harshh",
+        "SpotifyURL": "https://open.spotify.com/artist/4ef44L0Mil1sOD7Eu9kNkj",
+        "ArtistID": 103833
+      }
+    ]
   },
   {
     "SongID": 1274860309,
@@ -6347,7 +7080,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Deep Dhaliwal",
+        "SpotifyURL": "https://open.spotify.com/artist/0westTqzCnTkVzfHwEsoUy",
+        "ArtistID": 97210
+      },
+      {
+        "Artist": "Anker Deol",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ft1jFojxoiQxAddH2o5ZF",
+        "ArtistID": 92802
+      }
+    ]
   },
   {
     "SongID": 1260967,
@@ -6548,7 +7293,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Talhah Yunus",
+        "SpotifyURL": "https://open.spotify.com/artist/3mGW1eoqwNtCxd8R3hIOM5",
+        "ArtistID": 19592
+      },
+      {
+        "Artist": "Talha Anjum",
+        "SpotifyURL": "https://open.spotify.com/artist/69xcFpmqTOmFNOL08Bxyci",
+        "ArtistID": 6765
+      }
+    ]
   },
   {
     "SongID": 178391,
@@ -6624,7 +7381,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Hasan Raheem",
+        "SpotifyURL": "https://open.spotify.com/artist/6gIqKYKRmltKfkTnxhMv8V",
+        "ArtistID": 6792
+      },
+      {
+        "Artist": "Shehryar Khan",
+        "SpotifyURL": "https://open.spotify.com/artist/4QBidSQvLomFezTJ0aLQtp",
+        "ArtistID": 103648
+      }
+    ]
   },
   {
     "SongID": 1280108,
@@ -6696,7 +7465,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Navaan Sandhu",
+        "SpotifyURL": "https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1",
+        "ArtistID": 6840
+      },
+      {
+        "Artist": "Haakam",
+        "SpotifyURL": "https://open.spotify.com/artist/1gPdNRLkL8J1nZrck72moJ",
+        "ArtistID": 101534
+      }
+    ]
   },
   {
     "SongID": 1249341,
@@ -6729,7 +7510,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 178522,
@@ -6852,7 +7645,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Palak Muchhal",
+        "SpotifyURL": "https://open.spotify.com/artist/3yMmYEklQ7gLOZXEFNd3xr",
+        "ArtistID": 6772
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      }
+    ]
   },
   {
     "SongID": 1272658,
@@ -6932,7 +7737,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
     "SongID": 1274848368,
@@ -6965,7 +7782,24 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy",
+        "ArtistID": 8079
+      },
+      {
+        "Artist": "Farhan Saeed",
+        "SpotifyURL": "https://open.spotify.com/artist/1W67L8OH9z7C3b9YJJbVYq",
+        "ArtistID": 19579
+      },
+      {
+        "Artist": "Kumaar",
+        "SpotifyURL": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk",
+        "ArtistID": 12697
+      }
+    ]
   },
   {
     "SongID": 1274830967,
@@ -6998,7 +7832,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Zehr Vibe",
+        "SpotifyURL": "https://open.spotify.com/artist/48cVwD5hffidwvlxLCc2pm",
+        "ArtistID": 36221
+      },
+      {
+        "Artist": "Intense",
+        "SpotifyURL": "https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN",
+        "ArtistID": 18310
+      },
+      {
+        "Artist": "Sardar Khehra",
+        "SpotifyURL": "https://open.spotify.com/artist/3YhEUyspZuU7pfEzmpFCsP",
+        "ArtistID": 67670
+      }
+    ]
   },
   {
     "SongID": 611436,
@@ -7109,7 +7960,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "A.R. Rahman",
+        "SpotifyURL": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG",
+        "ArtistID": 6698
+      },
+      {
+        "Artist": "Irshad Kamil",
+        "SpotifyURL": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP",
+        "ArtistID": 8916
+      }
+    ]
   },
   {
     "SongID": 543772,
@@ -7260,18 +8123,30 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheema Y",
+        "SpotifyURL": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt",
+        "ArtistID": 42376
+      },
+      {
+        "Artist": "Gur Sidhu",
+        "SpotifyURL": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5",
+        "ArtistID": 18277
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872250,
     "Position": 184,
     "Title": "One In A Million",
     "Artist": "Jordan Sandhu, Avvy Sra, Kaptaan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732745068e26e33a96351664a0",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "One In A Million",
+    "Duration": "2:37",
+    "Popularity": 69,
+    "ReleaseDate": "2025-09-26",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4VfrGWF5qTSEIeli0aKvoJ",
     "Platform": "spotify",
@@ -7289,11 +8164,28 @@
     "TotalStreams": 95967,
     "KworbLink": "https://kworb.net/spotify/track/4VfrGWF5qTSEIeli0aKvoJ.html",
     "SpotifyTrackID": "4VfrGWF5qTSEIeli0aKvoJ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Jordan Sandhu",
+        "SpotifyURL": "https://open.spotify.com/artist/3TozxPbDes76aGFdfv7PMv",
+        "ArtistID": 6833
+      },
+      {
+        "Artist": "Avvy Sra",
+        "SpotifyURL": "https://open.spotify.com/artist/4qjiRRFcM4WZ0aJ3IHdWPN",
+        "ArtistID": 18289
+      },
+      {
+        "Artist": "Kaptaan",
+        "SpotifyURL": "https://open.spotify.com/artist/0F4kRjMBP6NrjpEBEoL0Xb",
+        "ArtistID": 46482
+      }
+    ]
   },
   {
     "SongID": 157424,
@@ -7501,15 +8393,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872251,
     "Position": 190,
     "Title": "G-Star",
     "Artist": "Cheema Y, Gur Sidhu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d5a957eac4e9a4aeb12f6c5c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Area 51",
+    "Duration": "1:57",
+    "Popularity": 74,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2HydLmi4QDdd1ME1HB3Wy4",
     "Platform": "spotify",
@@ -7527,8 +8419,8 @@
     "TotalStreams": 72665,
     "KworbLink": "https://kworb.net/spotify/track/2HydLmi4QDdd1ME1HB3Wy4.html",
     "SpotifyTrackID": "2HydLmi4QDdd1ME1HB3Wy4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -7630,15 +8522,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872252,
     "Position": 193,
     "Title": "Alfaaz - Acoustic",
     "Artist": "Hamza Malik, Zain Zohaib, Atif Khan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c9656c4c0638022af5e38b47",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Alfaaz - Acoustic",
+    "Duration": "3:55",
+    "Popularity": 68,
+    "ReleaseDate": "2026-10-24",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3OyVrKvDdLQ0RmYTjZBYSt",
     "Platform": "spotify",
@@ -7656,8 +8548,8 @@
     "TotalStreams": 384345,
     "KworbLink": "https://kworb.net/spotify/track/3OyVrKvDdLQ0RmYTjZBYSt.html",
     "SpotifyTrackID": "3OyVrKvDdLQ0RmYTjZBYSt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "acoustic",
     "VersionText": "acoustic",
     "IsRemix": 0,
@@ -7746,7 +8638,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Palak Muchhal",
+        "SpotifyURL": "https://open.spotify.com/artist/3yMmYEklQ7gLOZXEFNd3xr",
+        "ArtistID": 6772
+      },
+      {
+        "Artist": "Manoj Yadav",
+        "SpotifyURL": "https://open.spotify.com/artist/0qSfAhYhb7KWEuiLuooBaE",
+        "ArtistID": 65952
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      }
+    ]
   },
   {
     "SongID": 4462,
@@ -7822,7 +8731,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Navaan Sandhu",
+        "SpotifyURL": "https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1",
+        "ArtistID": 6840
+      },
+      {
+        "Artist": "JayB Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/3fQeAT5Oo93bKRwmOWo5HM",
+        "ArtistID": 66502
+      }
+    ]
   },
   {
     "SongID": 1647,
@@ -7855,7 +8776,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO",
+        "ArtistID": 785
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      },
+      {
+        "Artist": "Amitabh Bhattacharya",
+        "SpotifyURL": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx",
+        "ArtistID": 787
+      }
+    ]
   },
   {
     "SongID": 1274848533,
@@ -7887,7 +8825,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Anu Malik",
+        "SpotifyURL": "https://open.spotify.com/artist/71hjb5G92mGoKRSAW3Cj00",
+        "ArtistID": 18095
+      },
+      {
+        "Artist": "Amir Jamal",
+        "SpotifyURL": "https://open.spotify.com/artist/6fjlehmqzeqeDmRwnbvapd",
+        "ArtistID": 11551
+      }
+    ]
   },
   {
     "SongID": 538684,

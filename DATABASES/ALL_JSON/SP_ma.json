@@ -71,7 +71,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 1274835083,
@@ -158,15 +165,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872155,
     "Position": 5,
     "Title": "BALBOA",
     "Artist": "Ramoon, Shaw, Balti",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "3:38",
+    "Popularity": 48,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6g2jU67glYfRMmuaXafiPI",
     "Platform": "spotify",
@@ -183,22 +190,39 @@
     "TotalStreams": 39452,
     "KworbLink": "https://kworb.net/spotify/track/6g2jU67glYfRMmuaXafiPI.html",
     "SpotifyTrackID": "6g2jU67glYfRMmuaXafiPI",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      },
+      {
+        "Artist": "Balti",
+        "SpotifyURL": "https://open.spotify.com/artist/4cgw3nEf6uOQ2NqHwSXErR",
+        "ArtistID": 103810
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872156,
     "Position": 6,
     "Title": "PARANOÏAQUE",
     "Artist": "Shaw, Inkonnu",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27388c562a9c1da06856c47d863",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "PARANOÏAQUE",
+    "Duration": "3:19",
+    "Popularity": 64,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1UIxNpRP57J00xb8IQ6RyY",
     "Platform": "spotify",
@@ -217,8 +241,8 @@
     "TotalStreams": 580380,
     "KworbLink": "https://kworb.net/spotify/track/1UIxNpRP57J00xb8IQ6RyY.html",
     "SpotifyTrackID": "1UIxNpRP57J00xb8IQ6RyY",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -440,15 +464,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872157,
     "Position": 12,
     "Title": "AZMAT",
     "Artist": "Ramoon, Don Bigg",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:44",
+    "Popularity": 47,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7u12iuBmqwxdpS1vmiYkMW",
     "Platform": "spotify",
@@ -465,11 +489,23 @@
     "TotalStreams": 27294,
     "KworbLink": "https://kworb.net/spotify/track/7u12iuBmqwxdpS1vmiYkMW.html",
     "SpotifyTrackID": "7u12iuBmqwxdpS1vmiYkMW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Don Bigg",
+        "SpotifyURL": "https://open.spotify.com/artist/4h4gnapBHEWZMVzjeZ2Ywl",
+        "ArtistID": 17321
+      }
+    ]
   },
   {
     "SongID": 1274840633,
@@ -733,15 +769,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872158,
     "Position": 19,
     "Title": "Vie d’Artiste",
     "Artist": "ONZY",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "2:58",
+    "Popularity": 47,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6RW2p423yO2dtqreIFB4VA",
     "Platform": "spotify",
@@ -758,8 +794,8 @@
     "TotalStreams": 25070,
     "KworbLink": "https://kworb.net/spotify/track/6RW2p423yO2dtqreIFB4VA.html",
     "SpotifyTrackID": "6RW2p423yO2dtqreIFB4VA",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -771,15 +807,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872159,
     "Position": 20,
     "Title": "FUGA",
     "Artist": "Ramoon, Draganov",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:33",
+    "Popularity": 46,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02kbMNnKVEoHmF5VPvGcgA",
     "Platform": "spotify",
@@ -796,11 +832,23 @@
     "TotalStreams": 24925,
     "KworbLink": "https://kworb.net/spotify/track/02kbMNnKVEoHmF5VPvGcgA.html",
     "SpotifyTrackID": "02kbMNnKVEoHmF5VPvGcgA",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Draganov",
+        "SpotifyURL": "https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ",
+        "ArtistID": 19059
+      }
+    ]
   },
   {
     "SongID": 1274870969,
@@ -952,7 +1000,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 1274855041,
@@ -985,7 +1040,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tchubi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1",
+        "ArtistID": 26451
+      },
+      {
+        "Artist": "Hoba Hoba Spirit",
+        "SpotifyURL": "https://open.spotify.com/artist/2aZPgvcYQD2z4NIoO8x8Gi",
+        "ArtistID": 102212
+      }
+    ]
   },
   {
     "SongID": 1284388,
@@ -1032,15 +1099,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872160,
     "Position": 27,
     "Title": "Dame de Paris",
     "Artist": "ONZY",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "5:08",
+    "Popularity": 47,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2ttGHHODXSAPMbP9ZJaRCZ",
     "Platform": "spotify",
@@ -1057,8 +1124,8 @@
     "TotalStreams": 22436,
     "KworbLink": "https://kworb.net/spotify/track/2ttGHHODXSAPMbP9ZJaRCZ.html",
     "SpotifyTrackID": "2ttGHHODXSAPMbP9ZJaRCZ",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1101,7 +1168,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Manal",
+        "SpotifyURL": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F",
+        "ArtistID": 8306
+      },
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      }
+    ]
   },
   {
     "SongID": 1274870973,
@@ -1134,7 +1213,14 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "cheb hichem tgv",
+        "SpotifyURL": "https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs",
+        "ArtistID": 107190
+      }
+    ]
   },
   {
     "SongID": 1162430,
@@ -1168,18 +1254,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872161,
     "Position": 31,
     "Title": "La3ib Olympi",
     "Artist": "ONZY, Figoshin",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "3:25",
+    "Popularity": 46,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3MOt43yACL2Xq9cHfRQn0v",
     "Platform": "spotify",
@@ -1196,11 +1289,23 @@
     "TotalStreams": 20285,
     "KworbLink": "https://kworb.net/spotify/track/3MOt43yACL2Xq9cHfRQn0v.html",
     "SpotifyTrackID": "3MOt43yACL2Xq9cHfRQn0v",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ONZY",
+        "SpotifyURL": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD",
+        "ArtistID": 53516
+      },
+      {
+        "Artist": "Figoshin",
+        "SpotifyURL": "https://open.spotify.com/artist/7vg7wkmGzMEM7p2ZkMPHJS",
+        "ArtistID": 17337
+      }
+    ]
   },
   {
     "SongID": 168597,
@@ -1234,18 +1339,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Anys",
+        "SpotifyURL": "https://open.spotify.com/artist/1YjFEw5PirL57vHDoCMkhw",
+        "ArtistID": 19062
+      },
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872162,
     "Position": 33,
     "Title": "Mazal",
     "Artist": "ONZY, Insannee",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "2:40",
+    "Popularity": 45,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0EUUOKM8q8Ruafgeg5Yf07",
     "Platform": "spotify",
@@ -1262,11 +1379,23 @@
     "TotalStreams": 18569,
     "KworbLink": "https://kworb.net/spotify/track/0EUUOKM8q8Ruafgeg5Yf07.html",
     "SpotifyTrackID": "0EUUOKM8q8Ruafgeg5Yf07",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ONZY",
+        "SpotifyURL": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD",
+        "ArtistID": 53516
+      },
+      {
+        "Artist": "Insannee",
+        "SpotifyURL": "https://open.spotify.com/artist/5bB5Z4tIVRAw0EFIthh1RH",
+        "ArtistID": 107191
+      }
+    ]
   },
   {
     "SongID": 238758,
@@ -1308,15 +1437,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872163,
     "Position": 35,
     "Title": "Mounir Nasraoui",
     "Artist": "ONZY",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "2:35",
+    "Popularity": 44,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/04oMjW2a2qChPaOwqPioEX",
     "Platform": "spotify",
@@ -1333,8 +1462,8 @@
     "TotalStreams": 17660,
     "KworbLink": "https://kworb.net/spotify/track/04oMjW2a2qChPaOwqPioEX.html",
     "SpotifyTrackID": "04oMjW2a2qChPaOwqPioEX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1385,15 +1514,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872164,
     "Position": 37,
     "Title": "Sou2ali",
     "Artist": "ONZY",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "3:16",
+    "Popularity": 44,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5IkZft69yT2hx20E8Eh7ph",
     "Platform": "spotify",
@@ -1410,8 +1539,8 @@
     "TotalStreams": 17109,
     "KworbLink": "https://kworb.net/spotify/track/5IkZft69yT2hx20E8Eh7ph.html",
     "SpotifyTrackID": "5IkZft69yT2hx20E8Eh7ph",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -1454,7 +1583,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dizzy DROS",
+        "SpotifyURL": "https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh",
+        "ArtistID": 19061
+      },
+      {
+        "Artist": "Inkonnu",
+        "SpotifyURL": "https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4",
+        "ArtistID": 19060
+      }
+    ]
   },
   {
     "SongID": 168582,
@@ -1566,7 +1707,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Madd",
+        "SpotifyURL": "https://open.spotify.com/artist/7DBIKXxSh2BMPqSN7UB4rS",
+        "ArtistID": 105639
+      },
+      {
+        "Artist": "7ari",
+        "SpotifyURL": "https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6",
+        "ArtistID": 65057
+      }
+    ]
   },
   {
     "SongID": 1231871,
@@ -1599,18 +1757,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Najm",
+        "SpotifyURL": "https://open.spotify.com/artist/06zZhrjGip0peNfom4XCYI",
+        "ArtistID": 30363
+      },
+      {
+        "Artist": "Manal",
+        "SpotifyURL": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F",
+        "ArtistID": 8306
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872165,
     "Position": 43,
     "Title": "AL9ERCH",
     "Artist": "Ramoon, Wegz",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "3:17",
+    "Popularity": 45,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3mdJa2hsdvDomrU1Do1Xlv",
     "Platform": "spotify",
@@ -1627,11 +1797,23 @@
     "TotalStreams": 15361,
     "KworbLink": "https://kworb.net/spotify/track/3mdJa2hsdvDomrU1Do1Xlv.html",
     "SpotifyTrackID": "3mdJa2hsdvDomrU1Do1Xlv",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Wegz",
+        "SpotifyURL": "https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q",
+        "ArtistID": 6443
+      }
+    ]
   },
   {
     "SongID": 1274870971,
@@ -1824,7 +2006,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 168646,
@@ -1975,7 +2164,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      },
+      {
+        "Artist": "Hassa1",
+        "SpotifyURL": "https://open.spotify.com/artist/6g4L5CJkiMINgAzUQsb7fr",
+        "ArtistID": 19104
+      },
+      {
+        "Artist": "NAYRA",
+        "SpotifyURL": "https://open.spotify.com/artist/1hNiaDCXQvVRhVSJHsaDmZ",
+        "ArtistID": 101548
+      }
+    ]
   },
   {
     "SongID": 1274859532,
@@ -2022,15 +2228,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872166,
     "Position": 54,
     "Title": "DAVINA",
     "Artist": "Ramoon, Lartiste",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:41",
+    "Popularity": 42,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/67bsX3WsZb9zJQe8rc3l8b",
     "Platform": "spotify",
@@ -2047,11 +2253,23 @@
     "TotalStreams": 13084,
     "KworbLink": "https://kworb.net/spotify/track/67bsX3WsZb9zJQe8rc3l8b.html",
     "SpotifyTrackID": "67bsX3WsZb9zJQe8rc3l8b",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Lartiste",
+        "SpotifyURL": "https://open.spotify.com/artist/6HhnhnxLsowYuuejvku0Bz",
+        "ArtistID": 38744
+      }
+    ]
   },
   {
     "SongID": 1282223,
@@ -2124,7 +2342,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Gustavo 51",
+        "SpotifyURL": "https://open.spotify.com/artist/2rHNFU9YnHNRjqpcT6VxPY",
+        "ArtistID": 81894
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 1274849714,
@@ -2157,18 +2387,35 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Bayadis",
+        "SpotifyURL": "https://open.spotify.com/artist/3wH1WgRZB3Ld4EEriSqRfU",
+        "ArtistID": 78068
+      },
+      {
+        "Artist": "3robi",
+        "SpotifyURL": "https://open.spotify.com/artist/51MxI9mWmRMPLK9eNlyQ7o",
+        "ArtistID": 12389
+      },
+      {
+        "Artist": "Tawsen",
+        "SpotifyURL": "https://open.spotify.com/artist/76wDwepIombkHCdm0kas1h",
+        "ArtistID": 9166
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872167,
     "Position": 58,
     "Title": "DEM3A",
     "Artist": "Ramoon, Flenn",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:16",
+    "Popularity": 44,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QuGNlJx81q7CvHaQE5loS",
     "Platform": "spotify",
@@ -2185,11 +2432,23 @@
     "TotalStreams": 12463,
     "KworbLink": "https://kworb.net/spotify/track/3QuGNlJx81q7CvHaQE5loS.html",
     "SpotifyTrackID": "3QuGNlJx81q7CvHaQE5loS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Flenn",
+        "SpotifyURL": "https://open.spotify.com/artist/66OYzK2q18j4EVdMqRtf6L",
+        "ArtistID": 19109
+      }
+    ]
   },
   {
     "SongID": 1274800481,
@@ -2302,7 +2561,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Inkonnu",
+        "SpotifyURL": "https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4",
+        "ArtistID": 19060
+      },
+      {
+        "Artist": "Manal",
+        "SpotifyURL": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F",
+        "ArtistID": 8306
+      }
+    ]
   },
   {
     "SongID": 1274849711,
@@ -2345,15 +2616,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872168,
     "Position": 63,
     "Title": "ANAWANA",
     "Artist": "ONZY",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735de87f06fc1f1f89a5053d17",
+    "Album": "Salon Oscar",
+    "Duration": "3:39",
+    "Popularity": 42,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2wnLHfFMhThm1snAp6B0vG",
     "Platform": "spotify",
@@ -2370,8 +2641,8 @@
     "TotalStreams": 12180,
     "KworbLink": "https://kworb.net/spotify/track/2wnLHfFMhThm1snAp6B0vG.html",
     "SpotifyTrackID": "2wnLHfFMhThm1snAp6B0vG",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2413,7 +2684,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tchubi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1",
+        "ArtistID": 26451
+      },
+      {
+        "Artist": "Saintemin",
+        "SpotifyURL": "https://open.spotify.com/artist/6yeHGVO3MrzOipOFQ2mvAL",
+        "ArtistID": 86525
+      }
+    ]
   },
   {
     "SongID": 168987,
@@ -2701,15 +2984,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872169,
     "Position": 72,
     "Title": "YOUM",
     "Artist": "Ramoon, ZIAD ZAZA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:16",
+    "Popularity": 42,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1Mj8buRqRu3DMF3nwTAIGz",
     "Platform": "spotify",
@@ -2726,11 +3009,23 @@
     "TotalStreams": 11064,
     "KworbLink": "https://kworb.net/spotify/track/1Mj8buRqRu3DMF3nwTAIGz.html",
     "SpotifyTrackID": "1Mj8buRqRu3DMF3nwTAIGz",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "ZIAD ZAZA",
+        "SpotifyURL": "https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM",
+        "ArtistID": 17320
+      }
+    ]
   },
   {
     "SongID": 168575,
@@ -2803,18 +3098,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Marouane",
+        "SpotifyURL": "https://open.spotify.com/artist/0NOPgjB8SLX44CDPTaW0Be",
+        "ArtistID": 90363
+      },
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872170,
     "Position": 75,
     "Title": "NOUJOUM",
     "Artist": "Ramoon, MA3IZ",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "3:19",
+    "Popularity": 41,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6FwF4ECbQxWj8hFCyiX1zp",
     "Platform": "spotify",
@@ -2831,22 +3138,34 @@
     "TotalStreams": 10988,
     "KworbLink": "https://kworb.net/spotify/track/6FwF4ECbQxWj8hFCyiX1zp.html",
     "SpotifyTrackID": "6FwF4ECbQxWj8hFCyiX1zp",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "MA3IZ",
+        "SpotifyURL": "https://open.spotify.com/artist/6T4HJ0ayzxLWDbktdiBe3l",
+        "ArtistID": 19066
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872171,
     "Position": 76,
     "Title": "OUR LITTLE WORLD",
     "Artist": "Ramoon, Nora Fatehi",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:56",
+    "Popularity": 41,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/11ODH5Ey4SaEFS0eix5Y4X",
     "Platform": "spotify",
@@ -2863,11 +3182,23 @@
     "TotalStreams": 10971,
     "KworbLink": "https://kworb.net/spotify/track/11ODH5Ey4SaEFS0eix5Y4X.html",
     "SpotifyTrackID": "11ODH5Ey4SaEFS0eix5Y4X",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Nora Fatehi",
+        "SpotifyURL": "https://open.spotify.com/artist/76jfMJlfNPQsOBblO0ZaEA",
+        "ArtistID": 18337
+      }
+    ]
   },
   {
     "SongID": 1274800341,
@@ -2980,7 +3311,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "L'morphine",
+        "SpotifyURL": "https://open.spotify.com/artist/4vyibjuGePnrB7BzbHkA6u",
+        "ArtistID": 104040
+      }
+    ]
   },
   {
     "SongID": 947560,
@@ -3052,7 +3390,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dizzy DROS",
+        "SpotifyURL": "https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh",
+        "ArtistID": 19061
+      },
+      {
+        "Artist": "Nada",
+        "SpotifyURL": "https://open.spotify.com/artist/4SQSwL1HBTwXTLM7F1fj3G",
+        "ArtistID": 103670
+      }
+    ]
   },
   {
     "SongID": 1245592,
@@ -3085,7 +3435,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 1274812866,
@@ -3157,7 +3514,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      },
+      {
+        "Artist": "Inkonnu",
+        "SpotifyURL": "https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4",
+        "ArtistID": 19060
+      }
+    ]
   },
   {
     "SongID": 730370,
@@ -3190,7 +3559,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 1227341,
@@ -3397,7 +3773,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec4857c797a1493aacd5fb8b",
     "Album": "La Rue",
     "Duration": "4:14",
-    "Popularity": 0,
+    "Popularity": 60,
     "ReleaseDate": "2021-01-10",
     "Genre": "italian lounge",
     "Spotify_URL": "https://open.spotify.com/track/1ey9SSRveY6MZDmmYOKwX8",
@@ -3420,18 +3796,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Maestro",
+        "SpotifyURL": "https://open.spotify.com/artist/3AedzP6n5KkqwyseKI5XOF",
+        "ArtistID": 102679
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871833,
     "Position": 92,
     "Title": "EGLISE & GRILLZ",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:45",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6fanCXMDNYCPPFO1LOXPxT",
     "Platform": "spotify",
@@ -3448,8 +3836,8 @@
     "TotalStreams": 9591,
     "KworbLink": "https://kworb.net/spotify/track/6fanCXMDNYCPPFO1LOXPxT.html",
     "SpotifyTrackID": "6fanCXMDNYCPPFO1LOXPxT",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3491,7 +3879,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Momo",
+        "SpotifyURL": "https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM",
+        "ArtistID": 19098
+      }
+    ]
   },
   {
     "SongID": 1274855039,
@@ -3533,15 +3928,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872172,
     "Position": 95,
     "Title": "AMOUR",
     "Artist": "Ramoon, Zamdane",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "2:07",
+    "Popularity": 40,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0juE3DlA7ydxia4Ns71KMe",
     "Platform": "spotify",
@@ -3558,11 +3953,23 @@
     "TotalStreams": 9146,
     "KworbLink": "https://kworb.net/spotify/track/0juE3DlA7ydxia4Ns71KMe.html",
     "SpotifyTrackID": "0juE3DlA7ydxia4Ns71KMe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Zamdane",
+        "SpotifyURL": "https://open.spotify.com/artist/5CtPAGoxpJ4yLJLx6CSrO8",
+        "ArtistID": 12933
+      }
+    ]
   },
   {
     "SongID": 1274815923,
@@ -3595,7 +4002,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Bo9al",
+        "SpotifyURL": "https://open.spotify.com/artist/0DF2Pcrc3dY80zqbmgKHCF",
+        "ArtistID": 19072
+      },
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 1274838714,
@@ -3669,7 +4088,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Niro",
+        "SpotifyURL": "https://open.spotify.com/artist/1wAtSe79kItIb9nf5EhI2Q",
+        "ArtistID": 3655
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 238734,
@@ -3703,7 +4134,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      },
+      {
+        "Artist": "Dizzy DROS",
+        "SpotifyURL": "https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh",
+        "ArtistID": 19061
+      }
+    ]
   },
   {
     "SongID": 536081,
@@ -3746,15 +4189,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872173,
     "Position": 101,
     "Title": "GHARIBA",
     "Artist": "Ramoon, Kaso",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "3:01",
+    "Popularity": 40,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5hp6vnmxDsZ6Tu1Q6mQ2BM",
     "Platform": "spotify",
@@ -3771,11 +4214,23 @@
     "TotalStreams": 8808,
     "KworbLink": "https://kworb.net/spotify/track/5hp6vnmxDsZ6Tu1Q6mQ2BM.html",
     "SpotifyTrackID": "5hp6vnmxDsZ6Tu1Q6mQ2BM",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Kaso",
+        "SpotifyURL": "https://open.spotify.com/artist/1Brdq29oq6t0jyJeeLLMx0",
+        "ArtistID": 101151
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -3847,7 +4302,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Tchubi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1",
+        "ArtistID": 26451
+      },
+      {
+        "Artist": "Lina Guessoussi",
+        "SpotifyURL": "https://open.spotify.com/artist/6DFDylakhVHkuYqNhg1aBd",
+        "ArtistID": 106538
+      }
+    ]
   },
   {
     "SongID": 168696,
@@ -3920,7 +4387,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Najm",
+        "SpotifyURL": "https://open.spotify.com/artist/06zZhrjGip0peNfom4XCYI",
+        "ArtistID": 30363
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 1274848083,
@@ -4078,7 +4557,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      },
+      {
+        "Artist": "M Huncho",
+        "SpotifyURL": "https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r",
+        "ArtistID": 9036
+      }
+    ]
   },
   {
     "SongID": 169394,
@@ -4190,7 +4681,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Delarue",
+        "SpotifyURL": "https://open.spotify.com/artist/5k63RPpkbbyVuufLXS2GTe",
+        "ArtistID": 9168
+      },
+      {
+        "Artist": "Morad",
+        "SpotifyURL": "https://open.spotify.com/artist/4az97MtWmBQ5Db3GfDh9j9",
+        "ArtistID": 490
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 1273749,
@@ -4349,15 +4857,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872174,
     "Position": 117,
     "Title": "YA 3IN",
     "Artist": "Ramoon, Mortadha Ftiti",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "3:14",
+    "Popularity": 40,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7DzLJHlb1hXrxvYJxlQqrz",
     "Platform": "spotify",
@@ -4374,11 +4882,23 @@
     "TotalStreams": 8301,
     "KworbLink": "https://kworb.net/spotify/track/7DzLJHlb1hXrxvYJxlQqrz.html",
     "SpotifyTrackID": "7DzLJHlb1hXrxvYJxlQqrz",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Mortadha Ftiti",
+        "SpotifyURL": "https://open.spotify.com/artist/1JKD6r1BHHPW5UjN9JKwia",
+        "ArtistID": 34812
+      }
+    ]
   },
   {
     "SongID": 726848,
@@ -4530,7 +5050,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Demon324",
+        "SpotifyURL": "https://open.spotify.com/artist/4wbeaTvUNEa4WUdiF9iWom",
+        "ArtistID": 19086
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 1274840625,
@@ -4602,18 +5134,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "7ari",
+        "SpotifyURL": "https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6",
+        "ArtistID": 65057
+      },
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871835,
     "Position": 124,
     "Title": "MEGASTAR",
     "Artist": "Laylow, TH",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:54",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/43n5Fynj5p8vgWMiJfwrNl",
     "Platform": "spotify",
@@ -4630,11 +5174,23 @@
     "TotalStreams": 7919,
     "KworbLink": "https://kworb.net/spotify/track/43n5Fynj5p8vgWMiJfwrNl.html",
     "SpotifyTrackID": "43n5Fynj5p8vgWMiJfwrNl",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "TH",
+        "SpotifyURL": "https://open.spotify.com/artist/4k0UwfZq3WOpZiZosq3vQC",
+        "ArtistID": 107098
+      }
+    ]
   },
   {
     "SongID": 1274805964,
@@ -4710,7 +5266,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 1274815921,
@@ -4782,7 +5345,19 @@
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      },
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK",
+        "ArtistID": 1985
+      }
+    ]
   },
   {
     "SongID": 1274835085,
@@ -4864,15 +5439,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871836,
     "Position": 131,
     "Title": "TORO",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:30",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5YUmyIEsSyhpNH6NhLDHul",
     "Platform": "spotify",
@@ -4889,8 +5464,8 @@
     "TotalStreams": 7604,
     "KworbLink": "https://kworb.net/spotify/track/5YUmyIEsSyhpNH6NhLDHul.html",
     "SpotifyTrackID": "5YUmyIEsSyhpNH6NhLDHul",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4932,7 +5507,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "salvh",
+        "SpotifyURL": "https://open.spotify.com/artist/1bkYfYxCEkteuFFijyrRbT",
+        "ArtistID": 48846
+      },
+      {
+        "Artist": "Kira7",
+        "SpotifyURL": "https://open.spotify.com/artist/4Dx76KCxqLn2RB7fwtgW17",
+        "ArtistID": 19110
+      }
+    ]
   },
   {
     "SongID": 1274857886,
@@ -4965,7 +5552,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Abduh",
+        "SpotifyURL": "https://open.spotify.com/artist/3Urq8zrlV3dLnLnL40xqWk",
+        "ArtistID": 19099
+      },
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      }
+    ]
   },
   {
     "SongID": 1274802824,
@@ -5077,18 +5676,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "TIF",
+        "SpotifyURL": "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH",
+        "ArtistID": 102057
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871834,
     "Position": 137,
     "Title": "INTENSE",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "4:49",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0cfOjOqkcjZh4N61tKSyxp",
     "Platform": "spotify",
@@ -5105,8 +5716,8 @@
     "TotalStreams": 7449,
     "KworbLink": "https://kworb.net/spotify/track/0cfOjOqkcjZh4N61tKSyxp.html",
     "SpotifyTrackID": "0cfOjOqkcjZh4N61tKSyxp",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5266,7 +5877,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Draganov",
+        "SpotifyURL": "https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ",
+        "ArtistID": 19059
+      },
+      {
+        "Artist": "Hajib",
+        "SpotifyURL": "https://open.spotify.com/artist/4AJJyl9SLTjnRqzCGf0t6W",
+        "ArtistID": 103436
+      }
+    ]
   },
   {
     "SongID": 1272623,
@@ -5421,7 +6044,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dizzy DROS",
+        "SpotifyURL": "https://open.spotify.com/artist/5eA2wbwYcQ2iOJ3uc8byIh",
+        "ArtistID": 19061
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 1274857187,
@@ -5736,18 +6371,30 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ONZY",
+        "SpotifyURL": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD",
+        "ArtistID": 53516
+      },
+      {
+        "Artist": "7ari",
+        "SpotifyURL": "https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6",
+        "ArtistID": 65057
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871783,
     "Position": 154,
     "Title": "VOGUE",
     "Artist": "Don Toliver, Tame Impala, FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:07",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
     "Platform": "spotify",
@@ -5764,11 +6411,28 @@
     "TotalStreams": 7124,
     "KworbLink": "https://kworb.net/spotify/track/3QfpOyHrXIma6x7Im5n0MF.html",
     "SpotifyTrackID": "3QfpOyHrXIma6x7Im5n0MF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+        "ArtistID": 132
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+        "ArtistID": 94948
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": 1274870976,
@@ -5924,7 +6588,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      },
+      {
+        "Artist": "Hamza",
+        "SpotifyURL": "https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh",
+        "ArtistID": 3157
+      }
+    ]
   },
   {
     "SongID": 168585,
@@ -6076,7 +6752,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      },
+      {
+        "Artist": "Kira7",
+        "SpotifyURL": "https://open.spotify.com/artist/4Dx76KCxqLn2RB7fwtgW17",
+        "ArtistID": 19110
+      }
+    ]
   },
   {
     "SongID": 12959,
@@ -6310,7 +6998,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Momo",
+        "SpotifyURL": "https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM",
+        "ArtistID": 19098
+      }
+    ]
   },
   {
     "SongID": 1274857233,
@@ -6390,15 +7085,15 @@
     "PlatformCode": "spotify"
   },
   {
-    "SongID": null,
+    "SongID": 1274872175,
     "Position": 171,
     "Title": "غير ميمتي تبغيني",
     "Artist": "Cheb Faycal Cholé",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b13bf1f171871943a3dd428",
+    "Album": "غير ميمتي تبغيني",
+    "Duration": "4:30",
+    "Popularity": 49,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/06sxHeGoJV4I4XQA2ho8iB",
     "Platform": "spotify",
@@ -6416,11 +7111,18 @@
     "TotalStreams": 12682,
     "KworbLink": "https://kworb.net/spotify/track/06sxHeGoJV4I4XQA2ho8iB.html",
     "SpotifyTrackID": "06sxHeGoJV4I4XQA2ho8iB",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Faycal Cholé",
+        "SpotifyURL": "https://open.spotify.com/artist/61d5C0GZeAFO0RdaDbfDrO",
+        "ArtistID": 107192
+      }
+    ]
   },
   {
     "SongID": 1274819642,
@@ -6580,15 +7282,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871784,
     "Position": 176,
     "Title": "Love is Blind (Feat. Jung Kook of BTS)",
     "Artist": "CODE KUNST, Jung Kook",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a617f4bfa273f14588697d5",
+    "Album": "Prankstar",
+    "Duration": "3:18",
+    "Popularity": 87,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
     "Platform": "spotify",
@@ -6606,11 +7308,23 @@
     "TotalStreams": 17979,
     "KworbLink": "https://kworb.net/spotify/track/6DBSLZM0XwIeRtlb5RaFw7.html",
     "SpotifyTrackID": "6DBSLZM0XwIeRtlb5RaFw7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "CODE KUNST",
+        "SpotifyURL": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ",
+        "ArtistID": 20388
+      },
+      {
+        "Artist": "Jung Kook",
+        "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+        "ArtistID": 4
+      }
+    ]
   },
   {
     "SongID": 12934,
@@ -6644,7 +7358,19 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Morad",
+        "SpotifyURL": "https://open.spotify.com/artist/4az97MtWmBQ5Db3GfDh9j9",
+        "ArtistID": 490
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx",
+        "ArtistID": 6565
+      }
+    ]
   },
   {
     "SongID": 1274844162,
@@ -6795,7 +7521,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Dj Souhil",
+        "SpotifyURL": "https://open.spotify.com/artist/4HDgzUl8tuNZsn3WcH2Z39",
+        "ArtistID": 38950
+      },
+      {
+        "Artist": "Samira l'Oranaise",
+        "SpotifyURL": "https://open.spotify.com/artist/70ZW32efNPg9mj7P175hj9",
+        "ArtistID": 73481
+      }
+    ]
   },
   {
     "SongID": 1274800683,
@@ -7116,15 +7854,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871839,
     "Position": 190,
     "Title": "WATA",
     "Artist": "Laylow, Beenie Man",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:27",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2jH00QsIL2zcAgSPpdU0uu",
     "Platform": "spotify",
@@ -7141,11 +7879,23 @@
     "TotalStreams": 6254,
     "KworbLink": "https://kworb.net/spotify/track/2jH00QsIL2zcAgSPpdU0uu.html",
     "SpotifyTrackID": "2jH00QsIL2zcAgSPpdU0uu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "Beenie Man",
+        "SpotifyURL": "https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA",
+        "ArtistID": 5015
+      }
+    ]
   },
   {
     "SongID": 536195,
@@ -7256,7 +8006,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Shaw",
+        "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1",
+        "ArtistID": 101793
+      }
+    ]
   },
   {
     "SongID": 136783,
@@ -7328,7 +8085,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Momo",
+        "SpotifyURL": "https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM",
+        "ArtistID": 19098
+      }
+    ]
   },
   {
     "SongID": 238733,
@@ -7401,7 +8165,14 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "L'morphine",
+        "SpotifyURL": "https://open.spotify.com/artist/4vyibjuGePnrB7BzbHkA6u",
+        "ArtistID": 104040
+      }
+    ]
   },
   {
     "SongID": 168633,
@@ -7435,7 +8206,24 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Stormy",
+        "SpotifyURL": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh",
+        "ArtistID": 53485
+      },
+      {
+        "Artist": "Tagne",
+        "SpotifyURL": "https://open.spotify.com/artist/3977Z9BZCFbJQYwdIdVwgc",
+        "ArtistID": 19057
+      },
+      {
+        "Artist": "Smallx",
+        "SpotifyURL": "https://open.spotify.com/artist/4PgPJfNYhFaHAV5C5dFhYS",
+        "ArtistID": 103636
+      }
+    ]
   },
   {
     "SongID": 622182,
@@ -7477,15 +8265,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872176,
     "Position": 200,
     "Title": "Lowkey",
     "Artist": "Kawtar, FRIZZY",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec28cf68636aa4fc6415fb30",
+    "Album": "Lowkey",
+    "Duration": "3:26",
+    "Popularity": 38,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/31bBCEglwrfEm5YaFyGtEe",
     "Platform": "spotify",
@@ -7502,10 +8290,22 @@
     "TotalStreams": 6113,
     "KworbLink": "https://kworb.net/spotify/track/31bBCEglwrfEm5YaFyGtEe.html",
     "SpotifyTrackID": "31bBCEglwrfEm5YaFyGtEe",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_spotify_track_id",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "spotify"
+    "PlatformCode": "spotify",
+    "ArtistLinks": [
+      {
+        "Artist": "Kawtar",
+        "SpotifyURL": "https://open.spotify.com/artist/4B9s73FXhLx5FXLabyWa2m",
+        "ArtistID": 19146
+      },
+      {
+        "Artist": "FRIZZY",
+        "SpotifyURL": "https://open.spotify.com/artist/6lje8MItIXqiZ1fvg4ti3a",
+        "ArtistID": 107193
+      }
+    ]
   }
 ]
