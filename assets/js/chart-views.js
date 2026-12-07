@@ -76,14 +76,17 @@ function createChartViews(platform, select, reload) {
             if (!chart) throw new Error("Chart de Flamingo no disponible.");
             if (isNew) {
                 describe(newLabel, chart.Week);
-                throw new Error(chart.NewStatus === "PENDING_COMPARABLE_PANEL"
-                    ? "NEW pendiente: falta un panel comparable."
-                    : "NEW no está disponible para Flamingo.");
+                if (chart.NewStatus !== "AVAILABLE" || !chart.NewFile) {
+                    throw new Error("Todavía no hay ranking NEW de Flamingo.");
+                }
+                const edition = await read(chart.NewFile);
+                if (!Array.isArray(edition.Tracks)) throw new Error("Ranking NEW de Flamingo no válido.");
+                if (!edition.Tracks.length) throw new Error("No hubo entradas en esta edición.");
+                return edition.Tracks;
             }
             const edition = await read(chart.GeneralFile);
             const labels = { sp: "Spotify", am: "Apple Music", yt: "YouTube", billboard: "Billboard" };
-            describe(edition.Week, edition.Status === "PROVISIONAL" ? "Provisional" : edition.Status,
-                edition.Platforms?.map(key => labels[key] || key).join(", "));
+            describe(edition.Week, edition.Platforms?.map(key => labels[key] || key).join(", "));
             if (!Array.isArray(edition.Tracks)) throw new Error("Ranking de Flamingo no válido.");
             return edition.Tracks;
         }

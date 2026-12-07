@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   let songs = [], visible = 0, loading = false, version = 0;
   const batchSize = 25;
+  let flamingoArtistCatalog;
   const first = (...v) => v.find(x => x !== null && x !== undefined && String(x).trim() !== '')?.toString().trim() || '';
   const norm = x => first(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
   const key = x => norm(x).replace(/[^\p{L}\p{N}]/gu, '');
@@ -98,15 +99,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const ids = first(entry.ArtistID, siRow.ArtistID).split(',').map(s => s.trim()).filter(Boolean);
     const structured = Array.isArray(entry.ArtistLinks) ? entry.ArtistLinks :
       Array.isArray(siRow.ArtistLinks) ? siRow.ArtistLinks : [];
-    const names = splitArtists(artist, afMaps.byName);
+    const credited = new Map();
+    for (const item of structured) {
+      const name = key(first(item.Artist, item.Name, item.name));
+      if (name && validUrl(urlOf(item))) credited.set(name, item);
+    }
+    const names = splitArtists(artist, { get: name => credited.get(name) || afMaps.byName.get(name) });
     const used = new Set();
     return names.map(name => {
       const k = key(name);
       const possible = [];
       for (const item of structured) {
         if (key(first(item.Artist, item.Name, item.name)) === k) {
-          const a = afMaps.byID.get(idOf(item.ArtistID)) || item;
-          possible.push(a);
+          possible.push(item, afMaps.byID.get(idOf(item.ArtistID)));
         }
       }
       for (const id of ids) {
@@ -115,8 +120,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       const byName = afMaps.byName.get(k);
       if (byName) possible.push(byName);
-      const chosen = possible.find(a => validUrl(urlOf(a)) && !used.has(idOf(a.ArtistID))) || null;
-      if (chosen) used.add(idOf(chosen.ArtistID));
+      const chosen = possible.find(a => validUrl(urlOf(a)) && !used.has(urlOf(a))) || null;
+      if (chosen) used.add(urlOf(chosen));
       return { name, url: chosen ? urlOf(chosen) : null };
     });
   }
@@ -163,7 +168,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const [data, si, ts, sp, af] = await Promise.all([
         chartViews.load(code, general ? () => fetchJson("yt_general.json") : null),
         flamingo ? [] : optional(cfg.si), flamingo ? [] : optional(cfg.ts),
-        flamingo ? [] : optional(cfg.sp), flamingo ? [] : loadAllArtistCatalogs(cfg.artist)
+        flamingo ? [] : optional(cfg.sp),
+        flamingo ? (flamingoArtistCatalog ??= optional(["ARTIST_FEATURES.json"])) : loadAllArtistCatalogs(cfg.artist)
       ]);
       if (v !== version) return;
       if (!data.length) throw Error("Empty YouTube ranking");
