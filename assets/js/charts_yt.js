@@ -159,14 +159,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   async function loadCountry(code) {
     const v = ++version; songs = []; visible = 0; loading = false;
-    const general = code === "general";
     const list = document.getElementById('songList'); if (list) list.textContent = 'Loading YouTube Insights...';
-    const name = document.getElementById('countryName'); if (name) name.textContent = flamingo ? "FLAMINGO GLOBAL TOP 100" : general ? "Flamingo YouTube General" : `YOUTUBE INSIGHTS ${code.toUpperCase()}`;
+    const name = document.getElementById('countryName'); if (name) name.textContent = flamingo ? "FLAMINGO GLOBAL TOP 100" : `YOUTUBE INSIGHTS ${code.toUpperCase()}`;
     const logo = document.getElementById('platformLogo'); if (logo) { logo.src = flamingo ? 'images/logo.png' : 'https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg'; logo.alt = flamingo ? 'Flamingo' : 'YouTube Insights'; }
-    const icon = document.getElementById('countryIcon'); if (icon) { if (['general', 'global', 'us'].includes(code.toLowerCase())) icon.style.display = 'none'; else { icon.src = `https://flagcdn.com/w40/${code.toLowerCase()}.png`; icon.style.display = 'inline'; } }
+    const icon = document.getElementById('countryIcon'); if (icon) { if (['global', 'us'].includes(code.toLowerCase())) icon.style.display = 'none'; else { icon.src = `https://flagcdn.com/w40/${code.toLowerCase()}.png`; icon.style.display = 'inline'; } }
     try {
       const [data, si, ts, sp, af] = await Promise.all([
-        chartViews.load(code, general ? () => fetchJson("yt_general.json") : null),
+        chartViews.load(code),
         flamingo ? [] : optional(cfg.si), flamingo ? [] : optional(cfg.ts),
         flamingo ? [] : optional(cfg.sp),
         flamingo ? (flamingoArtistCatalog ??= optional(["ARTIST_FEATURES.json"])) : loadAllArtistCatalogs(cfg.artist)
@@ -194,5 +193,5 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', () => { if (scrollY + innerHeight >= document.documentElement.scrollHeight - 400) more(); }, { passive: true });
   const select = document.getElementById('countrySelect');
   const chartViews = createChartViews(flamingo ? 'flamingo' : 'yt', select, loadCountry);
-  loadCountry(select?.value || 'general');
+  loadCountry(select?.value || (flamingo ? 'global' : 'us'));
 });

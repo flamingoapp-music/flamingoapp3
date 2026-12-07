@@ -1,5 +1,24 @@
 "use strict";
 
+function formatChartWeekRange(week) {
+    const match = /^(\d{4})-W(0[1-9]|[1-4]\d|5[0-3])$/.exec(week ?? "");
+    if (!match) return "";
+    const year = Number(match[1]);
+    const start = new Date(Date.UTC(year, 0, 4));
+    start.setUTCDate(4 - (start.getUTCDay() + 6) % 7 + (Number(match[2]) - 1) * 7);
+    const thursday = new Date(start);
+    thursday.setUTCDate(thursday.getUTCDate() + 3);
+    if (thursday.getUTCFullYear() !== year) return "";
+    const end = new Date(start);
+    end.setUTCDate(end.getUTCDate() + 6);
+    const format = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+    const firstYear = start.getUTCFullYear(), lastYear = end.getUTCFullYear();
+    if (firstYear !== lastYear) {
+        return format.format(start) + " " + firstYear + " to " + format.format(end) + " " + lastYear;
+    }
+    return format.format(start) + " to " + format.format(end) + " - " + lastYear;
+}
+
 function createChartViews(platform, select, reload) {
     const base = "DATABASES/ALL_JSON/";
     const viewGroup = document.createElement("div");
@@ -16,6 +35,7 @@ function createChartViews(platform, select, reload) {
         const button = document.createElement("button");
         button.type = "button";
         button.textContent = view.toUpperCase();
+        if (view === "new") button.title = "Entradas de esta edición, incluidos regresos";
         button.setAttribute("aria-pressed", String(view === mode));
         button.addEventListener("click", () => {
             if (mode === view) return;
@@ -45,24 +65,15 @@ function createChartViews(platform, select, reload) {
         return response.json();
     }
 
-    async function load(market, loadDerived) {
+    async function load(market) {
         const request = ++version;
         const isNew = mode === "new";
         details.hidden = true;
         details.textContent = "";
-        function describe(...parts) {
+        function describe(week) {
             if (request !== version) return;
-            details.textContent = parts.filter(Boolean).join(" · ");
+            details.textContent = formatChartWeekRange(week);
             details.hidden = !details.textContent;
-        }
-
-        const newLabel = "Entradas de esta edición";
-        if (loadDerived) {
-            if (isNew) {
-                describe(newLabel);
-                throw new Error("NEW no está disponible para este ranking derivado de YouTube.");
-            }
-            return loadDerived();
         }
 
         manifestRequest ??= read("chart_views_manifest.json").catch(error => {
@@ -75,7 +86,7 @@ function createChartViews(platform, select, reload) {
             const chart = manifest.Flamingo;
             if (!chart) throw new Error("Chart de Flamingo no disponible.");
             if (isNew) {
-                describe(newLabel, chart.Week);
+                describe(chart.Week);
                 if (chart.NewStatus !== "AVAILABLE" || !chart.NewFile) {
                     throw new Error("Todavía no hay ranking NEW de Flamingo.");
                 }
@@ -85,8 +96,7 @@ function createChartViews(platform, select, reload) {
                 return edition.Tracks;
             }
             const edition = await read(chart.GeneralFile);
-            const labels = { sp: "Spotify", am: "Apple Music", yt: "YouTube", billboard: "Billboard" };
-            describe(edition.Week, edition.Platforms?.map(key => labels[key] || key).join(", "));
+            describe(edition.Week || chart.Week);
             if (!Array.isArray(edition.Tracks)) throw new Error("Ranking de Flamingo no válido.");
             return edition.Tracks;
         }
@@ -108,8 +118,7 @@ function createChartViews(platform, select, reload) {
         const code = String(market).toUpperCase();
         const chart = manifest.Charts?.find(row => row.Platform === platform && row.Market === code);
         if (!chart) throw new Error("Chart no disponible para este mercado (" + code + ").");
-        describe(isNew ? newLabel : "", chart.ChartDate, chart.Week,
-            isNew ? "Incluye regresos y excluye identidades pendientes" : "");
+        describe(chart.Week);
         if (isNew && chart.Status === "NO_COMPARABLE_EDITION") {
             throw new Error("NEW no disponible: falta una edición previa comparable.");
         }
