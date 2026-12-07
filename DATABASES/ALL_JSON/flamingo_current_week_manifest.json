@@ -1,0 +1,1318 @@
+{
+  "Week": "2026-W49",
+  "Status": "PROVISIONAL",
+  "Platforms": [
+    "sp",
+    "am"
+  ],
+  "ExcludedCharts": {
+    "am_be.json": "incomplete_or_duplicate_ranks",
+    "am_dz.json": "incomplete_or_duplicate_ranks",
+    "am_fr.json": "incomplete_or_duplicate_ranks",
+    "am_mg.json": "incomplete_or_duplicate_ranks",
+    "billboard_ar.json": "outside_week_or_empty",
+    "billboard_at.json": "outside_week_or_empty",
+    "billboard_au.json": "outside_week_or_empty",
+    "billboard_be.json": "outside_week_or_empty",
+    "billboard_bo.json": "outside_week_or_empty",
+    "billboard_br.json": "outside_week_or_empty",
+    "billboard_ca.json": "outside_week_or_empty",
+    "billboard_ch.json": "outside_week_or_empty",
+    "billboard_cl.json": "outside_week_or_empty",
+    "billboard_cz.json": "outside_week_or_empty",
+    "billboard_de.json": "outside_week_or_empty",
+    "billboard_dk.json": "outside_week_or_empty",
+    "billboard_ec.json": "outside_week_or_empty",
+    "billboard_es.json": "outside_week_or_empty",
+    "billboard_fi.json": "outside_week_or_empty",
+    "billboard_fr.json": "outside_week_or_empty",
+    "billboard_gb.json": "outside_week_or_empty",
+    "billboard_global.json": "outside_week_or_empty",
+    "billboard_gr.json": "outside_week_or_empty",
+    "billboard_hk.json": "outside_week_or_empty",
+    "billboard_hr.json": "outside_week_or_empty",
+    "billboard_hu.json": "outside_week_or_empty",
+    "billboard_id.json": "outside_week_or_empty",
+    "billboard_ie.json": "outside_week_or_empty",
+    "billboard_is.json": "outside_week_or_empty",
+    "billboard_it.json": "outside_week_or_empty",
+    "billboard_jp.json": "outside_week_or_empty",
+    "billboard_lu.json": "outside_week_or_empty",
+    "billboard_mx.json": "outside_week_or_empty",
+    "billboard_my.json": "outside_week_or_empty",
+    "billboard_nl.json": "outside_week_or_empty",
+    "billboard_no.json": "outside_week_or_empty",
+    "billboard_nz.json": "outside_week_or_empty",
+    "billboard_pe.json": "outside_week_or_empty",
+    "billboard_pl.json": "outside_week_or_empty",
+    "billboard_pt.json": "outside_week_or_empty",
+    "billboard_ro.json": "outside_week_or_empty",
+    "billboard_se.json": "outside_week_or_empty",
+    "billboard_sg.json": "outside_week_or_empty",
+    "BILLBOARD_SI.json": "outside_week_or_empty",
+    "billboard_sk.json": "outside_week_or_empty",
+    "BILLBOARD_SP.json": "outside_week_or_empty",
+    "billboard_th.json": "outside_week_or_empty",
+    "billboard_tr.json": "outside_week_or_empty",
+    "BILLBOARD_TS.json": "outside_week_or_empty",
+    "billboard_tw.json": "outside_week_or_empty",
+    "billboard_us.json": "outside_week_or_empty",
+    "billboard_za.json": "outside_week_or_empty",
+    "SP_be.json": "incomplete_or_duplicate_ranks",
+    "SP_ch.json": "incomplete_or_duplicate_ranks",
+    "SP_fr.json": "incomplete_or_duplicate_ranks",
+    "yt_ae.json": "outside_week_or_empty",
+    "yt_al.json": "outside_week_or_empty",
+    "yt_am.json": "outside_week_or_empty",
+    "yt_ao.json": "outside_week_or_empty",
+    "yt_ar.json": "outside_week_or_empty",
+    "yt_at.json": "outside_week_or_empty",
+    "yt_au.json": "outside_week_or_empty",
+    "yt_az.json": "outside_week_or_empty",
+    "yt_ba.json": "outside_week_or_empty",
+    "yt_bd.json": "outside_week_or_empty",
+    "yt_be.json": "outside_week_or_empty",
+    "yt_bf.json": "outside_week_or_empty",
+    "yt_bg.json": "outside_week_or_empty",
+    "yt_bh.json": "outside_week_or_empty",
+    "yt_bn.json": "outside_week_or_empty",
+    "yt_bo.json": "outside_week_or_empty",
+    "yt_br.json": "outside_week_or_empty",
+    "yt_bs.json": "outside_week_or_empty",
+    "yt_by.json": "outside_week_or_empty",
+    "yt_bz.json": "outside_week_or_empty",
+    "yt_ca.json": "outside_week_or_empty",
+    "yt_cd.json": "outside_week_or_empty",
+    "yt_ch.json": "outside_week_or_empty",
+    "yt_ci.json": "outside_week_or_empty",
+    "yt_cl.json": "outside_week_or_empty",
+    "yt_cm.json": "outside_week_or_empty",
+    "yt_co.json": "outside_week_or_empty",
+    "yt_cr.json": "outside_week_or_empty",
+    "yt_cv.json": "outside_week_or_empty",
+    "yt_cy.json": "outside_week_or_empty",
+    "yt_cz.json": "outside_week_or_empty",
+    "yt_de.json": "outside_week_or_empty",
+    "yt_dk.json": "outside_week_or_empty",
+    "yt_do.json": "outside_week_or_empty",
+    "yt_dz.json": "outside_week_or_empty",
+    "yt_ec.json": "outside_week_or_empty",
+    "yt_ee.json": "outside_week_or_empty",
+    "yt_eg.json": "outside_week_or_empty",
+    "yt_es.json": "outside_week_or_empty",
+    "yt_et.json": "outside_week_or_empty",
+    "yt_fi.json": "outside_week_or_empty",
+    "yt_fj.json": "outside_week_or_empty",
+    "yt_fr.json": "outside_week_or_empty",
+    "yt_gb.json": "outside_week_or_empty",
+    "yt_ge.json": "outside_week_or_empty",
+    "yt_gh.json": "outside_week_or_empty",
+    "yt_gr.json": "outside_week_or_empty",
+    "yt_gt.json": "outside_week_or_empty",
+    "yt_gy.json": "outside_week_or_empty",
+    "yt_hk.json": "outside_week_or_empty",
+    "yt_hn.json": "outside_week_or_empty",
+    "yt_hr.json": "outside_week_or_empty",
+    "yt_hu.json": "outside_week_or_empty",
+    "yt_id.json": "outside_week_or_empty",
+    "yt_ie.json": "outside_week_or_empty",
+    "yt_il.json": "outside_week_or_empty",
+    "yt_in.json": "outside_week_or_empty",
+    "yt_is.json": "outside_week_or_empty",
+    "yt_it.json": "outside_week_or_empty",
+    "yt_jm.json": "outside_week_or_empty",
+    "yt_jo.json": "outside_week_or_empty",
+    "yt_jp.json": "outside_week_or_empty",
+    "yt_ke.json": "outside_week_or_empty",
+    "yt_kg.json": "outside_week_or_empty",
+    "yt_kh.json": "outside_week_or_empty",
+    "yt_kr.json": "outside_week_or_empty",
+    "yt_kw.json": "outside_week_or_empty",
+    "yt_kz.json": "outside_week_or_empty",
+    "yt_la.json": "outside_week_or_empty",
+    "yt_lb.json": "outside_week_or_empty",
+    "yt_lk.json": "outside_week_or_empty",
+    "yt_lt.json": "outside_week_or_empty",
+    "yt_lu.json": "outside_week_or_empty",
+    "yt_lv.json": "outside_week_or_empty",
+    "yt_ly.json": "outside_week_or_empty",
+    "yt_ma.json": "outside_week_or_empty",
+    "yt_md.json": "outside_week_or_empty",
+    "yt_mg.json": "outside_week_or_empty",
+    "yt_mk.json": "outside_week_or_empty",
+    "yt_ml.json": "outside_week_or_empty",
+    "yt_mn.json": "outside_week_or_empty",
+    "yt_mr.json": "outside_week_or_empty",
+    "yt_mt.json": "outside_week_or_empty",
+    "yt_mu.json": "outside_week_or_empty",
+    "yt_mv.json": "outside_week_or_empty",
+    "yt_mx.json": "outside_week_or_empty",
+    "yt_my.json": "outside_week_or_empty",
+    "yt_mz.json": "outside_week_or_empty",
+    "yt_na.json": "outside_week_or_empty",
+    "yt_ng.json": "outside_week_or_empty",
+    "yt_ni.json": "outside_week_or_empty",
+    "yt_nl.json": "outside_week_or_empty",
+    "yt_no.json": "outside_week_or_empty",
+    "yt_np.json": "outside_week_or_empty",
+    "yt_nz.json": "outside_week_or_empty",
+    "yt_om.json": "outside_week_or_empty",
+    "yt_pa.json": "outside_week_or_empty",
+    "yt_pe.json": "outside_week_or_empty",
+    "yt_ph.json": "outside_week_or_empty",
+    "yt_pk.json": "outside_week_or_empty",
+    "yt_pl.json": "outside_week_or_empty",
+    "yt_pr.json": "outside_week_or_empty",
+    "yt_pt.json": "outside_week_or_empty",
+    "yt_py.json": "outside_week_or_empty",
+    "yt_qa.json": "outside_week_or_empty",
+    "yt_re.json": "outside_week_or_empty",
+    "yt_ro.json": "outside_week_or_empty",
+    "yt_rs.json": "outside_week_or_empty",
+    "yt_ru.json": "outside_week_or_empty",
+    "yt_sa.json": "outside_week_or_empty",
+    "yt_se.json": "outside_week_or_empty",
+    "yt_sg.json": "outside_week_or_empty",
+    "yt_si.json": "outside_week_or_empty",
+    "yt_sk.json": "outside_week_or_empty",
+    "yt_sn.json": "outside_week_or_empty",
+    "yt_sr.json": "outside_week_or_empty",
+    "yt_sv.json": "outside_week_or_empty",
+    "yt_th.json": "outside_week_or_empty",
+    "yt_tn.json": "outside_week_or_empty",
+    "yt_tr.json": "outside_week_or_empty",
+    "yt_tt.json": "outside_week_or_empty",
+    "yt_tw.json": "outside_week_or_empty",
+    "yt_tz.json": "outside_week_or_empty",
+    "yt_ua.json": "outside_week_or_empty",
+    "yt_us.json": "outside_week_or_empty",
+    "yt_uy.json": "outside_week_or_empty",
+    "yt_uz.json": "outside_week_or_empty",
+    "yt_ve.json": "outside_week_or_empty",
+    "yt_vn.json": "outside_week_or_empty",
+    "yt_xk.json": "outside_week_or_empty",
+    "yt_ye.json": "outside_week_or_empty",
+    "yt_za.json": "outside_week_or_empty"
+  },
+  "Charts": [
+    {
+      "file": "am_ae.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ag.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ai.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_am.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ao.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ar.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_at.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_au.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_az.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bb.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bf.json",
+      "date": "2026-12-06",
+      "rows": 100
+    },
+    {
+      "file": "am_bg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bh.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bj.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bn.json",
+      "date": "2026-12-06",
+      "rows": 100
+    },
+    {
+      "file": "am_bo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_br.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bs.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_bt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_by.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_bz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ca.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ch.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ci.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_co.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cy.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_cz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_de.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_dk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_dm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_do.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ec.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ee.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_eg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_es.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_fi.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_fj.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_fm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gd.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gh.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_global.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_gy.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_hu.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_id.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ie.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_il.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_in.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_is.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_it.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_jm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_jo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_jp.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ke.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kh.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kr.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_kw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ky.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_kz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_la.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lb.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lc.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_lk.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_lr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lu.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_lv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ly.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_md.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ml.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mm.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ms.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mx.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_my.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_mz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_na.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ne.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ng.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ni.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_nl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_no.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_np.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_nz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_om.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pe.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ph.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_pt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_py.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_qa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ro.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_rs.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_ru.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sb.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sc.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_se.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sg.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_si.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sk.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sr.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_sv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_sz.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tc.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_td.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_th.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tj.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tm.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tn.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tr.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tt.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tw.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_tz.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ua.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ug.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_uk.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_us.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_uy.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_uz.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_vc.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ve.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_vg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "am_vn.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_ye.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_za.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "am_zw.json",
+      "date": "2026-12-07",
+      "rows": 200
+    },
+    {
+      "file": "SP_ae.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ar.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_at.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_au.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_bg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_bo.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_br.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_by.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ca.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_cl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_co.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_cr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_cz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_de.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_dk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_do.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ec.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ee.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_eg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_es.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_fi.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_gb.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_global.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_gr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_gt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_hk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_hn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_hu.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_id.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ie.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_il.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_in.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_is.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_it.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_jp.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_kr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_kz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_lt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_lu.json",
+      "date": "2026-12-06",
+      "rows": 76
+    },
+    {
+      "file": "SP_lv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ma.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_mx.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_my.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ng.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ni.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_nl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_no.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_nz.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pe.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ph.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pl.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_pt.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_py.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ro.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sa.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_se.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sg.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sk.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_sv.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_th.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_tr.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_tw.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ua.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_us.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_uy.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_ve.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_vn.json",
+      "date": "2026-12-06",
+      "rows": 200
+    },
+    {
+      "file": "SP_za.json",
+      "date": "2026-12-06",
+      "rows": 200
+    }
+  ],
+  "UnresolvedInputRows": 5758,
+  "SongCandidates": 17225,
+  "ArtistCandidates": 7597,
+  "CanonicalSongsWithoutEligibleCredits": 817
+}
