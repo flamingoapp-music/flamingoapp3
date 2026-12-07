@@ -59,7 +59,9 @@
         "Artist": "BLOK3",
         "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
       }
-    ]
+    ],
+    "ISRC": "FRX202644889",
+    "DurationMs": 153230
   },
   {
     "SongID": 1274871223,
@@ -95,7 +97,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": 1274843843,
@@ -185,7 +189,9 @@
         "Artist": "madk1d",
         "SpotifyURL": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2626371",
+    "DurationMs": 150425
   },
   {
     "SongID": null,
@@ -251,7 +257,9 @@
         "Artist": "Poizi",
         "SpotifyURL": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
       }
-    ]
+    ],
+    "ISRC": "FRX202644896",
+    "DurationMs": 240782
   },
   {
     "SongID": null,
@@ -376,7 +384,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1231766,
@@ -446,7 +456,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274843846,
@@ -502,7 +514,9 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX452536356",
+    "DurationMs": 163960
   },
   {
     "SongID": 1274843840,
@@ -533,7 +547,9 @@
         "Artist": "BLOK3",
         "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
       }
-    ]
+    ],
+    "ISRC": "FRX202644893",
+    "DurationMs": 155024
   },
   {
     "SongID": 10073,
@@ -561,10 +577,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": null,
@@ -613,7 +637,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 604780,
@@ -765,6 +803,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -1062,7 +1104,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1498,6 +1550,10 @@
       {
         "Artist": "Serdar Çaryýew",
         "SpotifyURL": "https://open.spotify.com/artist/1bCnJYzml0uwMuKcEoaNX8"
+      },
+      {
+        "Artist": "Dawut Çaryýew",
+        "SpotifyURL": "https://open.spotify.com/artist/4AhBQqpUygU3bf8JDEDi1j"
       }
     ]
   },
@@ -1584,7 +1640,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Argy",
+        "SpotifyURL": "https://open.spotify.com/artist/1NaQOKgddaJipUtmptb7GI"
+      },
+      {
+        "Artist": "Omnya",
+        "SpotifyURL": "https://open.spotify.com/artist/4zPg2ECAB9rHtMAx8faWfc"
+      }
+    ]
   },
   {
     "SongID": 1238969,
@@ -1750,7 +1816,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Junior",
+        "SpotifyURL": "https://open.spotify.com/artist/2CqBudxR54cljsPxq3iwX1"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1990,7 +2062,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274829376,
@@ -2608,7 +2682,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HYO",
+        "SpotifyURL": "https://open.spotify.com/artist/4AGwPDdh1y8hochNzHy5HC"
+      },
+      {
+        "Artist": "Andro",
+        "SpotifyURL": "https://open.spotify.com/artist/1RklNDIiYVZ3dYdEUnB0cS"
+      }
+    ]
   },
   {
     "SongID": 1228578,
@@ -2633,7 +2717,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": 1274820275,
@@ -2765,7 +2863,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USSM11703478",
+    "DurationMs": 233901
   },
   {
     "SongID": 1274818930,
@@ -2852,7 +2952,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jeren Halnazarowa",
+        "SpotifyURL": "https://open.spotify.com/artist/0vC0i4nwFrmQmmmfitgbOK"
+      }
+    ]
   },
   {
     "SongID": 265764,
@@ -3116,7 +3222,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": null,
@@ -3176,7 +3284,9 @@
         "Artist": "Alicia Keys",
         "SpotifyURL": "https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa"
       }
-    ]
+    ],
+    "ISRC": "USJZ10900031",
+    "DurationMs": 276920
   },
   {
     "SongID": null,
@@ -3458,6 +3568,10 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
+        "Artist": "ABBA",
+        "SpotifyURL": "https://open.spotify.com/artist/0LcJLqbBmaGUft1e9Mm8HV"
+      },
+      {
         "Artist": "Diskoteka Avariya",
         "SpotifyURL": "https://open.spotify.com/artist/2NL5u7aIFrmuOHbYBYWjun"
       }
@@ -3729,7 +3843,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Xamdam Sobirov",
+        "SpotifyURL": "https://open.spotify.com/artist/2McZmrjB0tJ7gBOj3S64b2"
+      }
+    ]
   },
   {
     "SongID": 1161766,
@@ -3883,6 +4003,10 @@
       {
         "Artist": "DZ-ED",
         "SpotifyURL": "https://open.spotify.com/artist/2TaQEStnRWVAiezodX9MiN"
+      },
+      {
+        "Artist": "Guwanç Satlykgulyjow",
+        "SpotifyURL": "https://open.spotify.com/artist/5zana61OsRXF1ektqp9JL3"
       }
     ]
   },
@@ -3944,7 +4068,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274835327,
@@ -4004,7 +4137,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274862489,
@@ -4045,7 +4188,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b9fa34773b324eb86b34b4c",
     "Album": "Комета",
     "Duration": "2:41",
-    "Popularity": 0,
+    "Popularity": 56,
     "ReleaseDate": "2019-09-18",
     "Genre": "russian dance, russian pop",
     "Spotify_URL": "https://open.spotify.com/track/1tjM9dP8GWkYl4orF7yLWD",
@@ -4091,7 +4234,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Meylis Halbayew",
+        "SpotifyURL": "https://open.spotify.com/artist/4abi1XL5TrGVwqPXcWLNZx"
+      },
+      {
+        "Artist": "DZ-ED BKMEDIASHOW",
+        "SpotifyURL": "https://open.spotify.com/artist/0OziybkZdfy393ZBvDoAkm"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4169,6 +4322,10 @@
       {
         "Artist": "Eypio",
         "SpotifyURL": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
+      },
+      {
+        "Artist": "Burak King",
+        "SpotifyURL": "https://open.spotify.com/artist/18hpynG63scJYxOSDYHUVN"
       }
     ]
   },
@@ -4634,6 +4791,14 @@
       {
         "Artist": "Abdy Dayy",
         "SpotifyURL": "https://open.spotify.com/artist/5vkzaojXrwz3EeySqTZ1VO"
+      },
+      {
+        "Artist": "Vagrant",
+        "SpotifyURL": "https://open.spotify.com/artist/6MgZ7zFAoJETJ6m0LKvbYC"
+      },
+      {
+        "Artist": "Syke Däli",
+        "SpotifyURL": "https://open.spotify.com/artist/6HuQ1TAM0cEqDo64MMECao"
       }
     ]
   },
@@ -4666,7 +4831,9 @@
         "Artist": "DJ Goja",
         "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg"
       }
-    ]
+    ],
+    "ISRC": "QZTAW2663977",
+    "DurationMs": 117053
   },
   {
     "SongID": null,
@@ -4947,8 +5114,14 @@
       {
         "Artist": "Jennifer Lopez",
         "SpotifyURL": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+      },
+      {
+        "Artist": "Pitbull",
+        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
       }
-    ]
+    ],
+    "ISRC": "USUM71104034",
+    "DurationMs": 284866
   },
   {
     "SongID": 502748,
@@ -5271,11 +5444,11 @@
     "Title": "Космос",
     "Artist": "Skryptonite, Charusha",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273666f45319fbd2f9085712cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Romantic Collection",
+    "Duration": "03:47",
+    "Popularity": 53,
+    "ReleaseDate": "2023-12-29",
+    "Genre": "central asian hip hop, kazakh hip hop, russian hip hop, russian trap",
     "Spotify_URL": "https://open.spotify.com/track/4s3aziytzzf7gBafKcYcLX",
     "Platform": "apple_music",
     "CountryName": "Turkmenistan",
@@ -5309,10 +5482,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -5332,7 +5505,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1147,
@@ -5423,9 +5598,17 @@
     "ArtistLinks": [
       {
         "Artist": "Eartha Kitt",
-        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC"
+        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC",
+        "ArtistID": 1645
+      },
+      {
+        "Artist": "Henri René and His Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/0oK8UXKZbQezeRhE0KeBAV",
+        "ArtistID": 89619
       }
-    ]
+    ],
+    "ISRC": "USBB10101085",
+    "DurationMs": 209000
   },
   {
     "SongID": 7052,
@@ -5611,7 +5794,9 @@
         "Artist": "Eypio",
         "SpotifyURL": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
       }
-    ]
+    ],
+    "ISRC": "FRX872638473",
+    "DurationMs": 182218
   },
   {
     "SongID": null,
@@ -5995,6 +6180,8 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   }
 ]

@@ -22,7 +22,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bien",
+        "SpotifyURL": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -605,7 +611,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUYG1797126",
+    "DurationMs": 163055,
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg",
+        "ArtistID": 103002
+      },
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4",
+        "ArtistID": 257
+      }
+    ]
   },
   {
     "SongID": 11071,
@@ -613,11 +633,11 @@
     "Title": "Ginger (feat. Burna Boy)",
     "Artist": "Wizkid, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5b1023769a6bf19b14d66ab",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Made In Lagos",
+    "Duration": "03:16",
+    "Popularity": 68,
+    "ReleaseDate": "2020-10-29",
+    "Genre": "afrobeats, afropop, azonto, nigerian hip hop, nigerian pop",
     "Spotify_URL": "https://open.spotify.com/track/51mLQ3w7yR7vjdSTFLWaY5",
     "Platform": "apple_music",
     "CountryName": "Kenya",
@@ -827,7 +847,9 @@
         "Artist": "Al Xapo",
         "SpotifyURL": "https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2582261",
+    "DurationMs": 333451
   },
   {
     "SongID": 1274871307,
@@ -862,7 +884,9 @@
         "Artist": "BNYX®",
         "SpotifyURL": "https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG"
       }
-    ]
+    ],
+    "ISRC": "NGUM72600109",
+    "DurationMs": 171408
   },
   {
     "SongID": null,
@@ -923,7 +947,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 6824,
@@ -1049,7 +1075,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1098,7 +1134,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZZA0Z2665776",
+    "DurationMs": 197288,
+    "ArtistLinks": [
+      {
+        "Artist": "Blaqbonez",
+        "SpotifyURL": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W",
+        "ArtistID": 12488
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg",
+        "ArtistID": 103002
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1251,7 +1301,9 @@
         "Artist": "Joeboy",
         "SpotifyURL": "https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF"
       }
-    ]
+    ],
+    "ISRC": "QZQAY2680290",
+    "DurationMs": 136593
   },
   {
     "SongID": null,
@@ -1322,25 +1374,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 43,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1349,7 +1401,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274846258,
@@ -2017,11 +2072,11 @@
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
     "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Grateful",
+    "Duration": "03:24",
+    "Popularity": 79,
+    "ReleaseDate": "2017-06-22",
+    "Genre": "hip hop, miami hip hop, pop rap, rap",
     "Spotify_URL": "https://open.spotify.com/track/1OAh8uOEOvTDqkKFsKksCi",
     "Platform": "apple_music",
     "CountryName": "Kenya",
@@ -2409,7 +2464,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1227096,
@@ -2455,25 +2512,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 79,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2482,7 +2539,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1285274,
@@ -2573,7 +2633,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBARL2600853",
+    "DurationMs": 166150,
+    "ArtistLinks": [
+      {
+        "Artist": "Davido",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh",
+        "ArtistID": 916
+      },
+      {
+        "Artist": "Mayorkun",
+        "SpotifyURL": "https://open.spotify.com/artist/3DNCUaKdMZcMVJIS7yTskd",
+        "ArtistID": 23645
+      },
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
+        "ArtistID": 100484
+      }
+    ]
   },
   {
     "SongID": 1274863093,
@@ -2680,7 +2759,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mavo",
+        "SpotifyURL": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+      },
+      {
+        "Artist": "SSSoundGawd",
+        "SpotifyURL": "https://open.spotify.com/artist/3rCVow8RScBBIyrdceDOiw"
+      }
+    ]
   },
   {
     "SongID": 1606,
@@ -3071,25 +3160,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 98,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3098,7 +3187,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": 1274865119,
@@ -3560,7 +3652,9 @@
         "Artist": "BNXN",
         "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
       }
-    ]
+    ],
+    "ISRC": "USUYG1826808",
+    "DurationMs": 162284
   },
   {
     "SongID": 1274803459,
@@ -3941,7 +4035,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Victony",
+        "SpotifyURL": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+      },
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      },
+      {
+        "Artist": "Tempoe",
+        "SpotifyURL": "https://open.spotify.com/artist/1X7glgDhqNq1qn0Qv9g3K4"
+      },
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      }
+    ]
   },
   {
     "SongID": 2884,
@@ -4028,7 +4140,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bien",
+        "SpotifyURL": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
+      }
+    ]
   },
   {
     "SongID": 1274871257,
@@ -4053,7 +4171,26 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZNJY2692519",
+    "DurationMs": 151456,
+    "ArtistLinks": [
+      {
+        "Artist": "Peruzzi",
+        "SpotifyURL": "https://open.spotify.com/artist/5ywjxFhmhHGQBsK3DundNf",
+        "ArtistID": 104803
+      },
+      {
+        "Artist": "Zlatan",
+        "SpotifyURL": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep",
+        "ArtistID": 12316
+      },
+      {
+        "Artist": "Shoday",
+        "SpotifyURL": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW",
+        "ArtistID": 10073
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4218,25 +4355,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 133,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4245,7 +4382,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 1274831453,
@@ -4514,7 +4654,9 @@
         "Artist": "MOLIY",
         "SpotifyURL": "https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK"
       }
-    ]
+    ],
+    "ISRC": "QZS7J2667566",
+    "DurationMs": 146054
   },
   {
     "SongID": 1274805242,
@@ -5040,25 +5182,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 156,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Kenya",
     "CountryCode": "ke",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-52",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5067,7 +5209,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": 1274803003,
@@ -5268,7 +5413,9 @@
         "Artist": "Drake",
         "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
       }
-    ]
+    ],
+    "ISRC": "USUG12604801",
+    "DurationMs": 130329
   },
   {
     "SongID": 2016,
@@ -5330,7 +5477,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
     "SongID": null,
@@ -5496,7 +5645,9 @@
         "Artist": "FAVE",
         "SpotifyURL": "https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG"
       }
-    ]
+    ],
+    "ISRC": "GBARL2300327",
+    "DurationMs": 194040
   },
   {
     "SongID": 923,
@@ -5707,10 +5858,10 @@
     "Title": "Jam (feat. Wizkid)",
     "Artist": "StarBoy, Chronixx, Wizkid",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b591226670a8cb4a4cecc3cb",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "SoundMan Vol. 1",
+    "Duration": "03:18",
+    "Popularity": 55,
+    "ReleaseDate": "2019-12-06",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6eHqU8ntHGzddACoxlfDX0",
     "Platform": "apple_music",
@@ -5975,7 +6126,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUG12604795",
+    "DurationMs": 218388
   },
   {
     "SongID": null,
@@ -6102,7 +6255,9 @@
         "Artist": "Gabzy",
         "SpotifyURL": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
       }
-    ]
+    ],
+    "ISRC": "USUYG1839121",
+    "DurationMs": 187500
   },
   {
     "SongID": null,
@@ -6167,7 +6322,9 @@
         "Artist": "Asake",
         "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
       }
-    ]
+    ],
+    "ISRC": "USUYG1822798",
+    "DurationMs": 158108
   },
   {
     "SongID": 1192,
@@ -6508,6 +6665,20 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "NGUM72600110",
+    "DurationMs": 229757,
+    "ArtistLinks": [
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS",
+        "ArtistID": 51
+      },
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp",
+        "ArtistID": 96824
+      }
+    ]
   }
 ]

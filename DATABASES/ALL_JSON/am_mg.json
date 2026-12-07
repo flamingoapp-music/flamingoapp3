@@ -72,7 +72,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FR9W12651215",
+    "DurationMs": 173800
   },
   {
     "SongID": 1274857696,
@@ -97,7 +99,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12630649",
+    "DurationMs": 181000,
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+        "ArtistID": 724
+      }
+    ]
   },
   {
     "SongID": 1274848799,
@@ -214,7 +230,9 @@
         "Artist": "Tiakola",
         "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
       }
-    ]
+    ],
+    "ISRC": "FR9W12700093",
+    "DurationMs": 156066
   },
   {
     "SongID": 1274857697,
@@ -276,7 +294,9 @@
         "Artist": "Rim-Ka",
         "SpotifyURL": "https://open.spotify.com/artist/7FAwbuwWPTj1THBSMDQiEY"
       }
-    ]
+    ],
+    "ISRC": "QT6652698951",
+    "DurationMs": 184797
   },
   {
     "SongID": 1274842005,
@@ -477,7 +497,9 @@
         "Artist": "Ruthee",
         "SpotifyURL": "https://open.spotify.com/artist/43Lkhar9oQ9sIpFXzwhe0T"
       }
-    ]
+    ],
+    "ISRC": "FR9W12639738",
+    "DurationMs": 160474
   },
   {
     "SongID": 1274862157,
@@ -654,7 +676,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 1274846258,
@@ -1111,25 +1143,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871833,
     "Position": 35,
     "Title": "EGLISE & GRILLZ",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:45",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6fanCXMDNYCPPFO1LOXPxT",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1138,7 +1170,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600010",
+    "DurationMs": 225053,
+    "SpotifyTrackID": "6fanCXMDNYCPPFO1LOXPxT"
   },
   {
     "SongID": 1228237,
@@ -1198,7 +1233,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FXR792600001",
+    "DurationMs": 156254,
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1259,7 +1308,9 @@
         "Artist": "Zed",
         "SpotifyURL": "https://open.spotify.com/artist/4reog9Hn84AuUWvGX5a2Yq"
       }
-    ]
+    ],
+    "ISRC": "FR9W12646357",
+    "DurationMs": 134493
   },
   {
     "SongID": 1274799718,
@@ -1481,7 +1532,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274804083,
@@ -1742,7 +1803,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678282",
+    "DurationMs": 187880
   },
   {
     "SongID": 1274800683,
@@ -1812,7 +1875,9 @@
         "Artist": "Shay",
         "SpotifyURL": "https://open.spotify.com/artist/3MNnSV5hDd2UzZzgqD8xlU"
       }
-    ]
+    ],
+    "ISRC": "FRZ082600372",
+    "DurationMs": 183720
   },
   {
     "SongID": 1274799704,
@@ -1913,7 +1978,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12601724",
+    "DurationMs": 223013
   },
   {
     "SongID": 1281434,
@@ -2031,7 +2098,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Melo",
+        "SpotifyURL": "https://open.spotify.com/artist/6tdMlsFXJEytU0VF4SdXlr"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2089,25 +2162,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872004,
     "Position": 66,
     "Title": "The End Of The World (From “Avengers: Doomsday”)",
     "Artist": "SIENNA SPIRO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+    "Album": "The End Of The World (From “Avengers: Doomsday”)",
+    "Duration": "2:50",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2116,28 +2189,31 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12611684",
+    "DurationMs": 170718,
+    "SpotifyTrackID": "5TD9DWILo3k2FG7GmxyXML"
   },
   {
-    "SongID": null,
+    "SongID": 1274871834,
     "Position": 67,
     "Title": "INTENSE",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "4:49",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0cfOjOqkcjZh4N61tKSyxp",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2146,7 +2222,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600080",
+    "DurationMs": 289426,
+    "SpotifyTrackID": "0cfOjOqkcjZh4N61tKSyxp"
   },
   {
     "SongID": 723855,
@@ -2212,7 +2291,9 @@
         "Artist": "Mauvais djo",
         "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
       }
-    ]
+    ],
+    "ISRC": "FRX282661554",
+    "DurationMs": 184186
   },
   {
     "SongID": null,
@@ -2297,7 +2378,9 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 1274828912,
@@ -2496,7 +2579,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FRUM72602396",
+    "DurationMs": 178645
   },
   {
     "SongID": 1274848093,
@@ -2807,7 +2892,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274851346,
@@ -2838,7 +2925,9 @@
         "Artist": "Genezio",
         "SpotifyURL": "https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz"
       }
-    ]
+    ],
+    "ISRC": "FR9IX2602040",
+    "DurationMs": 144000
   },
   {
     "SongID": 1274805423,
@@ -3402,6 +3491,14 @@
       {
         "Artist": "Ratsilahy",
         "SpotifyURL": "https://open.spotify.com/artist/7Lv6ZfwIz51ODtUflUV7hy"
+      },
+      {
+        "Artist": "Ryan Anthony",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZJc0wpx6Qoi0nzC74Qmrj"
+      },
+      {
+        "Artist": "GIDRO",
+        "SpotifyURL": "https://open.spotify.com/artist/2V9u8Kdujadbgm7x60lCih"
       }
     ]
   },
@@ -3521,7 +3618,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3587,7 +3698,9 @@
         "Artist": "TK",
         "SpotifyURL": "https://open.spotify.com/artist/5vnUF9uAL0ly7qw25ERLuC"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2610030",
+    "DurationMs": 154460
   },
   {
     "SongID": 1228578,
@@ -3612,7 +3725,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": 1274803922,
@@ -3743,7 +3870,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273017a902a582ead9bb6bd4995",
     "Album": "Commando",
     "Duration": "2:50",
-    "Popularity": 0,
+    "Popularity": 64,
     "ReleaseDate": "2017-09-22",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/0uBu60Wd7yzm2sFrj2hSr6",
@@ -3774,7 +3901,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c74337c2a73309e5a0ab090",
     "Album": "N'y pense plus",
     "Duration": "3:32",
-    "Popularity": 0,
+    "Popularity": 71,
     "ReleaseDate": "2020-06-19",
     "Genre": "pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/0RUavidTwACAYUoNhAxNNp",
@@ -3861,28 +3988,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871835,
     "Position": 124,
     "Title": "MEGASTAR",
     "Artist": "Laylow & TH",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:54",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/43n5Fynj5p8vgWMiJfwrNl",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-17",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600180",
+    "DurationMs": 174532,
+    "SpotifyTrackID": "43n5Fynj5p8vgWMiJfwrNl",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "TH",
+        "SpotifyURL": "https://open.spotify.com/artist/4k0UwfZq3WOpZiZosq3vQC",
+        "ArtistID": 107098
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -4095,25 +4237,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871836,
     "Position": 131,
     "Title": "TORO",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:30",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5YUmyIEsSyhpNH6NhLDHul",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4122,7 +4264,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600020",
+    "DurationMs": 150906,
+    "SpotifyTrackID": "5YUmyIEsSyhpNH6NhLDHul"
   },
   {
     "SongID": 1274804080,
@@ -4184,7 +4329,9 @@
         "Artist": "Lord Huron",
         "SpotifyURL": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
       }
-    ]
+    ],
+    "ISRC": "US53Q1200103",
+    "DurationMs": 208211
   },
   {
     "SongID": 118993,
@@ -4260,7 +4407,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273017a902a582ead9bb6bd4995",
     "Album": "Commando",
     "Duration": "3:16",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2017-09-22",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/2nY6MRHWpW0AGXMoGDJOjX",
@@ -4328,7 +4475,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 113457,
@@ -4369,7 +4518,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27368697a26268b49e425dc6cc0",
     "Album": "Fleur froide",
     "Duration": "2:55",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2020-12-04",
     "Genre": "pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/75HWFzU6ewwvJkliCw37fM",
@@ -4445,32 +4594,51 @@
       {
         "Artist": "Jorja Smith",
         "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+      },
+      {
+        "Artist": "Burna Boy",
+        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
       }
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871839,
     "Position": 142,
     "Title": "WATA",
     "Artist": "Laylow & Beenie Man",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:27",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2jH00QsIL2zcAgSPpdU0uu",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600190",
+    "DurationMs": 147000,
+    "SpotifyTrackID": "2jH00QsIL2zcAgSPpdU0uu",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "Beenie Man",
+        "SpotifyURL": "https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA",
+        "ArtistID": 5015
+      }
+    ]
   },
   {
     "SongID": 1274846397,
@@ -4519,7 +4687,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cbc77fea67eae84bdc54a086",
     "Album": "Fleur froide (Donum Novae)",
     "Duration": "3:17",
-    "Popularity": 0,
+    "Popularity": 72,
     "ReleaseDate": "2021-02-26",
     "Genre": "pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/360oH1CqXe9XXzbbi6hvyr",
@@ -4596,7 +4764,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BE6JP2500008",
+    "DurationMs": 215813,
+    "ArtistLinks": [
+      {
+        "Artist": "Damso",
+        "SpotifyURL": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie",
+        "ArtistID": 3597
+      },
+      {
+        "Artist": "SARAH SEY",
+        "SpotifyURL": "https://open.spotify.com/artist/3PSGIWWzhs6TnocrDnG2qs",
+        "ArtistID": 66688
+      }
+    ]
   },
   {
     "SongID": 1274849184,
@@ -4723,7 +4905,21 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX452678285",
+    "DurationMs": 190960,
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
+      }
+    ]
   },
   {
     "SongID": 1239809,
@@ -4841,7 +5037,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Gradur",
+        "SpotifyURL": "https://open.spotify.com/artist/2tcoLkA9Hexz70Kuc1NTUl"
+      },
+      {
+        "Artist": "L2B",
+        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+      }
+    ]
   },
   {
     "SongID": 1272904,
@@ -5120,7 +5326,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Basta Lion",
+        "SpotifyURL": "https://open.spotify.com/artist/0QhsKMpgJqVMX95TI4yvFE"
+      },
+      {
+        "Artist": "GaEi",
+        "SpotifyURL": "https://open.spotify.com/artist/4lMK5SXdehLUfNvdb9Ah59"
+      }
+    ]
   },
   {
     "SongID": 1274870809,
@@ -5151,7 +5367,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678287",
+    "DurationMs": 181093
   },
   {
     "SongID": 540177,
@@ -5262,7 +5480,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc9fad485abfb872602f1836",
     "Album": "OCHO (Deluxe)",
     "Duration": "3:02",
-    "Popularity": 0,
+    "Popularity": 50,
     "ReleaseDate": "2021-12-09",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/2YTUKh6mMy1RSPmXwYTuHZ",
@@ -5379,7 +5597,9 @@
         "Artist": "SAINT KID",
         "SpotifyURL": "https://open.spotify.com/artist/6wNRpXdQs13mKyXxyVFvxP"
       }
-    ]
+    ],
+    "ISRC": "QTA2Y2678578",
+    "DurationMs": 160000
   },
   {
     "SongID": 1272920,
@@ -5404,7 +5624,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12550711",
+    "DurationMs": 176213,
+    "ArtistLinks": [
+      {
+        "Artist": "disiz",
+        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
+        "ArtistID": 3889
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
+      }
+    ]
   },
   {
     "SongID": 1274857803,
@@ -5617,11 +5851,11 @@
     "Title": "Dégaine (feat. Damso)",
     "Artist": "Aya Nakamura, Damso",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273082f7d6628daeb0aa83cafec",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Dégaine (feat. Damso)",
+    "Duration": "03:30",
+    "Popularity": 61,
+    "ReleaseDate": "2022-03-09",
+    "Genre": "basshall, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/5cqLFudVQryezmVFmmyRJN",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
@@ -5867,6 +6101,10 @@
       {
         "Artist": "Daniel Caesar",
         "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
+      },
+      {
+        "Artist": "H.E.R.",
+        "SpotifyURL": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
       }
     ]
   },
@@ -6036,7 +6274,8 @@
         "Artist": "Kokosvoice",
         "SpotifyURL": "https://open.spotify.com/artist/2z7DJIoCCkzCqCjBhKXzHB"
       }
-    ]
+    ],
+    "DurationMs": 193933
   },
   {
     "SongID": 1274799702,
@@ -6189,7 +6428,9 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052603328",
+    "DurationMs": 185217
   },
   {
     "SongID": 300,

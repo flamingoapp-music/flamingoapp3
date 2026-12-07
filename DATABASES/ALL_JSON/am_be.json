@@ -91,7 +91,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FR9W12651215",
+    "DurationMs": 173800
   },
   {
     "SongID": 1274861930,
@@ -138,7 +140,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 13005,
@@ -293,7 +297,9 @@
         "Artist": "Tiakola",
         "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
       }
-    ]
+    ],
+    "ISRC": "FR9W12700093",
+    "DurationMs": 156066
   },
   {
     "SongID": 578,
@@ -358,28 +364,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871844,
     "Position": 12,
     "Title": "Gandhi",
     "Artist": "Mous-K & Lagui",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:43",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR6P12603420",
+    "DurationMs": 163361,
+    "SpotifyTrackID": "4ApPNtwTmw8FKyUGaWXZKi",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "Lagui",
+        "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4",
+        "ArtistID": 102920
+      }
+    ]
   },
   {
     "SongID": 1277459,
@@ -477,7 +498,9 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1274857696,
@@ -502,7 +525,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12630649",
+    "DurationMs": 181000,
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+        "ArtistID": 724
+      }
+    ]
   },
   {
     "SongID": 1274870660,
@@ -534,7 +571,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678282",
+    "DurationMs": 187880
   },
   {
     "SongID": 1274871245,
@@ -560,7 +599,21 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX452678285",
+    "DurationMs": 190960,
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
+      }
+    ]
   },
   {
     "SongID": 1285218,
@@ -594,25 +647,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871833,
     "Position": 20,
     "Title": "EGLISE & GRILLZ",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:45",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6fanCXMDNYCPPFO1LOXPxT",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-12",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -621,7 +674,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600010",
+    "DurationMs": 225053,
+    "SpotifyTrackID": "6fanCXMDNYCPPFO1LOXPxT"
   },
   {
     "SongID": 1274857187,
@@ -686,25 +742,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871828,
     "Position": 23,
     "Title": "Blauwdruk",
     "Artist": "Pommelien Thijs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c9117df91362cf00b00a3219",
+    "Album": "Wachten op Gedoe (DELUXE)",
+    "Duration": "3:39",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -713,7 +769,10 @@
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600003",
+    "DurationMs": 219480,
+    "SpotifyTrackID": "1rsoDbDMs5xmTYEPSSj8lO"
   },
   {
     "SongID": 1274844048,
@@ -747,25 +806,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871834,
     "Position": 25,
     "Title": "INTENSE",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "4:49",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0cfOjOqkcjZh4N61tKSyxp",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -774,7 +833,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600080",
+    "DurationMs": 289426,
+    "SpotifyTrackID": "0cfOjOqkcjZh4N61tKSyxp"
   },
   {
     "SongID": 1272920,
@@ -799,7 +861,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12550711",
+    "DurationMs": 176213,
+    "ArtistLinks": [
+      {
+        "Artist": "disiz",
+        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
+        "ArtistID": 3889
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
+      }
+    ]
   },
   {
     "SongID": null,
@@ -854,7 +930,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FXR792600001",
+    "DurationMs": 156254,
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
+      }
+    ]
   },
   {
     "SongID": 1274842005,
@@ -995,7 +1085,9 @@
         "Artist": "Lagui",
         "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2620500",
+    "DurationMs": 151384
   },
   {
     "SongID": 34661,
@@ -1060,25 +1152,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871829,
     "Position": 35,
     "Title": "Een vrouw die gewoon bestaat",
     "Artist": "Pommelien Thijs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c9117df91362cf00b00a3219",
+    "Album": "Wachten op Gedoe (DELUXE)",
+    "Duration": "3:06",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7Kv4GK7HpdOki9K6d2E6Ho",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1087,7 +1179,10 @@
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600004",
+    "DurationMs": 186360,
+    "SpotifyTrackID": "7Kv4GK7HpdOki9K6d2E6Ho"
   },
   {
     "SongID": 1274848079,
@@ -1118,7 +1213,9 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 1274849432,
@@ -1212,7 +1309,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274870659,
@@ -1243,7 +1342,9 @@
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600001",
+    "DurationMs": 171493
   },
   {
     "SongID": null,
@@ -1276,25 +1377,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871830,
     "Position": 42,
     "Title": "Ondergrens",
     "Artist": "Pommelien Thijs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c9117df91362cf00b00a3219",
+    "Album": "Wachten op Gedoe (DELUXE)",
+    "Duration": "3:06",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5zdbhSoheXfjNCgWmZYoiC",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-22",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1303,7 +1404,10 @@
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600002",
+    "DurationMs": 186200,
+    "SpotifyTrackID": "5zdbhSoheXfjNCgWmZYoiC"
   },
   {
     "SongID": 1274833124,
@@ -1336,25 +1440,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871831,
     "Position": 44,
     "Title": "Gaat het goed?",
     "Artist": "Pommelien Thijs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c9117df91362cf00b00a3219",
+    "Album": "Wachten op Gedoe (DELUXE)",
+    "Duration": "2:46",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5sk1pSdTwVdf0Ku97e4duV",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1363,7 +1467,10 @@
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600006",
+    "DurationMs": 166680,
+    "SpotifyTrackID": "5sk1pSdTwVdf0Ku97e4duV"
   },
   {
     "SongID": 6247,
@@ -1492,7 +1599,9 @@
         "Artist": "TK",
         "SpotifyURL": "https://open.spotify.com/artist/5vnUF9uAL0ly7qw25ERLuC"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2610030",
+    "DurationMs": 154460
   },
   {
     "SongID": 1228192,
@@ -1557,25 +1666,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871832,
     "Position": 51,
     "Title": "3 euro",
     "Artist": "Pommelien Thijs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c9117df91362cf00b00a3219",
+    "Album": "Wachten op Gedoe (DELUXE)",
+    "Duration": "3:20",
+    "Popularity": 54,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4tzu1XzikKhdZvwd8ZStMu",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-25",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1584,31 +1693,49 @@
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600005",
+    "DurationMs": 200013,
+    "SpotifyTrackID": "4tzu1XzikKhdZvwd8ZStMu"
   },
   {
-    "SongID": null,
+    "SongID": 1274871835,
     "Position": 52,
     "Title": "MEGASTAR",
     "Artist": "Laylow & TH",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:54",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/43n5Fynj5p8vgWMiJfwrNl",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-30",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600180",
+    "DurationMs": 174532,
+    "SpotifyTrackID": "43n5Fynj5p8vgWMiJfwrNl",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "TH",
+        "SpotifyURL": "https://open.spotify.com/artist/4k0UwfZq3WOpZiZosq3vQC",
+        "ArtistID": 107098
+      }
+    ]
   },
   {
     "SongID": 12106,
@@ -1670,7 +1797,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 7945,
@@ -1704,25 +1833,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871984,
     "Position": 56,
     "Title": "Maniac",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:40",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/65yAGPxPEzzfxRVJfCqvcQ",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1731,7 +1860,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680847",
+    "DurationMs": 160440,
+    "SpotifyTrackID": "65yAGPxPEzzfxRVJfCqvcQ"
   },
   {
     "SongID": 22688,
@@ -1796,25 +1928,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871838,
     "Position": 59,
     "Title": "LES AILES",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:55",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6whuF141rn9OzJcYMC924K",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1823,7 +1955,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600070",
+    "DurationMs": 175778,
+    "SpotifyTrackID": "6whuF141rn9OzJcYMC924K"
   },
   {
     "SongID": 10658,
@@ -1919,25 +2054,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871836,
     "Position": 63,
     "Title": "TORO",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:30",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5YUmyIEsSyhpNH6NhLDHul",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-38",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1946,7 +2081,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600020",
+    "DurationMs": 150906,
+    "SpotifyTrackID": "5YUmyIEsSyhpNH6NhLDHul"
   },
   {
     "SongID": 147430,
@@ -1980,25 +2118,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871992,
     "Position": 65,
     "Title": "Hushpuppi",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:36",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3O71W79X9l1FZixvwP7EBJ",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2007,7 +2145,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603450",
+    "DurationMs": 156804,
+    "SpotifyTrackID": "3O71W79X9l1FZixvwP7EBJ"
   },
   {
     "SongID": 2730,
@@ -2399,7 +2540,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FRUM72602396",
+    "DurationMs": 178645
   },
   {
     "SongID": 1249892,
@@ -2424,7 +2567,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274845604,
@@ -2489,25 +2642,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871985,
     "Position": 82,
     "Title": "J'peux pas reculer",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "3:18",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6Y2HBhxUf9xAzkstrlnDty",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2516,7 +2669,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680845",
+    "DurationMs": 198813,
+    "SpotifyTrackID": "6Y2HBhxUf9xAzkstrlnDty"
   },
   {
     "SongID": 914,
@@ -2572,7 +2728,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274803368,
@@ -2632,7 +2802,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052603330",
+    "DurationMs": 155796,
+    "ArtistLinks": [
+      {
+        "Artist": "Leto",
+        "SpotifyURL": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY",
+        "ArtistID": 105001
+      },
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2665,25 +2849,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871840,
     "Position": 88,
     "Title": "GEUSHTOWN",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:52",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3q7mDMd2Mx41pH5rzauXsS",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-37",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2692,7 +2876,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600060",
+    "DurationMs": 172973,
+    "SpotifyTrackID": "3q7mDMd2Mx41pH5rzauXsS"
   },
   {
     "SongID": 22929,
@@ -2757,28 +2944,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871839,
     "Position": 91,
     "Title": "WATA",
     "Artist": "Laylow & Beenie Man",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "2:27",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2jH00QsIL2zcAgSPpdU0uu",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-43",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600190",
+    "DurationMs": 147000,
+    "SpotifyTrackID": "2jH00QsIL2zcAgSPpdU0uu",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "Beenie Man",
+        "SpotifyURL": "https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA",
+        "ArtistID": 5015
+      }
+    ]
   },
   {
     "SongID": 1295284,
@@ -2813,7 +3015,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "FR9Z12600956",
+    "DurationMs": 164307
   },
   {
     "SongID": 1278665,
@@ -2838,28 +3042,38 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872001,
     "Position": 94,
     "Title": "Ma cause",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:24",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5QVIBu7N75bDyfbwSI8pJx",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2868,31 +3082,49 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680849",
+    "DurationMs": 144053,
+    "SpotifyTrackID": "5QVIBu7N75bDyfbwSI8pJx"
   },
   {
-    "SongID": null,
+    "SongID": 1274871837,
     "Position": 95,
     "Title": "LE COMMUN DES MORTELS",
     "Artist": "Laylow & Snuggle",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:23",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6RylbNLcJxC2mwdbV984Tt",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-34",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600090",
+    "DurationMs": 203000,
+    "SpotifyTrackID": "6RylbNLcJxC2mwdbV984Tt",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "snuggle",
+        "SpotifyURL": "https://open.spotify.com/artist/3hD5jCWM1Kzj6BqhnwICTa",
+        "ArtistID": 107099
+      }
+    ]
   },
   {
     "SongID": 1272907,
@@ -2917,28 +3149,36 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR8FB2513800",
+    "DurationMs": 158859,
+    "ArtistLinks": [
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872000,
     "Position": 97,
     "Title": "Tout est bon",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:43",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3eRsErh9LMxJX3K1JBsJd9",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2947,7 +3187,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680848",
+    "DurationMs": 163133,
+    "SpotifyTrackID": "3eRsErh9LMxJX3K1JBsJd9"
   },
   {
     "SongID": 1274832174,
@@ -3007,29 +3250,33 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871990,
     "Position": 100,
     "Title": "Emilio",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:49",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2oYVpVfvbMmUkf3XeaogDv",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-30",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3038,7 +3285,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603430",
+    "DurationMs": 169846,
+    "SpotifyTrackID": "2oYVpVfvbMmUkf3XeaogDv"
   },
   {
     "SongID": null,
@@ -3093,7 +3343,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052642316",
+    "DurationMs": 123253,
+    "ArtistLinks": [
+      {
+        "Artist": "Jul",
+        "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy",
+        "ArtistID": 102779
+      },
+      {
+        "Artist": "J Balvin",
+        "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5",
+        "ArtistID": 165
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3186,7 +3450,9 @@
         "Artist": "Shay",
         "SpotifyURL": "https://open.spotify.com/artist/3MNnSV5hDd2UzZzgqD8xlU"
       }
-    ]
+    ],
+    "ISRC": "FRZ082600372",
+    "DurationMs": 183720
   },
   {
     "SongID": 1274804551,
@@ -3211,7 +3477,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274864972,
@@ -3245,25 +3520,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871843,
     "Position": 108,
     "Title": "4EVER",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:46",
+    "Popularity": 60,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/05LYaatG59VIW7HVCU6t8e",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-25",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3272,7 +3547,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600120",
+    "DurationMs": 226453,
+    "SpotifyTrackID": "05LYaatG59VIW7HVCU6t8e"
   },
   {
     "SongID": 118993,
@@ -3306,25 +3584,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872002,
     "Position": 110,
     "Title": "Piranha",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:45",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7gvZ2kHWzmA8wjJ5lEW2nl",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3333,7 +3611,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680850",
+    "DurationMs": 165013,
+    "SpotifyTrackID": "7gvZ2kHWzmA8wjJ5lEW2nl"
   },
   {
     "SongID": 1593,
@@ -3425,7 +3706,9 @@
         "Artist": "Zed",
         "SpotifyURL": "https://open.spotify.com/artist/4reog9Hn84AuUWvGX5a2Yq"
       }
-    ]
+    ],
+    "ISRC": "FR9W12646357",
+    "DurationMs": 134493
   },
   {
     "SongID": 1272908,
@@ -3459,25 +3742,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871842,
     "Position": 115,
     "Title": "GWOAAH",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:59",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0eqeU6AIHw1i6MWDMkA0bv",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-44",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3486,7 +3769,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600100",
+    "DurationMs": 239213,
+    "SpotifyTrackID": "0eqeU6AIHw1i6MWDMkA0bv"
   },
   {
     "SongID": null,
@@ -3759,25 +4045,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871972,
     "Position": 125,
     "Title": "Paixão",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "2:36",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/60D27jhVYy14SZDFRcDJza",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3786,7 +4072,10 @@
         "Artist": "Jul",
         "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy"
       }
-    ]
+    ],
+    "ISRC": "DGA052642320",
+    "DurationMs": 156000,
+    "SpotifyTrackID": "60D27jhVYy14SZDFRcDJza"
   },
   {
     "SongID": 1274867100,
@@ -3794,10 +4083,10 @@
     "Title": "Wonderwall (Remastered)",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+    "Duration": "258773",
+    "Popularity": 85,
+    "ReleaseDate": "1995",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
     "Platform": "apple_music",
@@ -3817,7 +4106,8 @@
         "Artist": "Oasis",
         "SpotifyURL": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4"
       }
-    ]
+    ],
+    "ISRC": "GBQCP1400109"
   },
   {
     "SongID": 1274857693,
@@ -3842,31 +4132,56 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871841,
     "Position": 128,
     "Title": "NO DESTINATION",
     "Artist": "Laylow & Blackhaine",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "1:24",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2fmzQdbd735DG3p6aALMeP",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-66",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600200",
+    "DurationMs": 84000,
+    "SpotifyTrackID": "2fmzQdbd735DG3p6aALMeP",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "Blackhaine",
+        "SpotifyURL": "https://open.spotify.com/artist/5YUsQAApp3PLKOyhdyKPw5",
+        "ArtistID": 107100
+      }
+    ]
   },
   {
     "SongID": 1272929,
@@ -4167,7 +4482,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 1272684,
@@ -4284,28 +4601,30 @@
         "Artist": "Theodora",
         "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
       }
-    ]
+    ],
+    "ISRC": "QZFYY2132759",
+    "DurationMs": 193072
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 142,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-36",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4314,7 +4633,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274848100,
@@ -4411,7 +4733,9 @@
         "Artist": "Mauvais djo",
         "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
       }
-    ]
+    ],
+    "ISRC": "FRX282661554",
+    "DurationMs": 184186
   },
   {
     "SongID": 17297,
@@ -4572,7 +4896,9 @@
         "Artist": "Ninho",
         "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
       }
-    ]
+    ],
+    "ISRC": "FR9W12644244",
+    "DurationMs": 202860
   },
   {
     "SongID": 1274848093,
@@ -4606,25 +4932,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871994,
     "Position": 152,
     "Title": "Présidentielle",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:56",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1aACxtpjjieZwcsQETgH61",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-62",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4633,7 +4959,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603400",
+    "DurationMs": 176146,
+    "SpotifyTrackID": "1aACxtpjjieZwcsQETgH61"
   },
   {
     "SongID": 1272932,
@@ -4729,25 +5058,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871995,
     "Position": 156,
     "Title": "La rue me tuera",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:44",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7cpubJAOWbaTbXmDtA8hsu",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-61",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4756,7 +5085,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603410",
+    "DurationMs": 164032,
+    "SpotifyTrackID": "7cpubJAOWbaTbXmDtA8hsu"
   },
   {
     "SongID": 113593,
@@ -4818,7 +5150,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 146786,
@@ -4828,7 +5162,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc9fad485abfb872602f1836",
     "Album": "OCHO (Deluxe)",
     "Duration": "3:02",
-    "Popularity": 0,
+    "Popularity": 50,
     "ReleaseDate": "2021-12-09",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/2YTUKh6mMy1RSPmXwYTuHZ",
@@ -4945,31 +5279,48 @@
         "Artist": "Lagui",
         "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2618400",
+    "DurationMs": 178000
   },
   {
-    "SongID": null,
+    "SongID": 1274871975,
     "Position": 163,
     "Title": "Xavi/Iniesta",
     "Artist": "Jul & KVRA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "3:06",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/45YexuiftL6sKv78PHMUcZ",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052642322",
+    "DurationMs": 186000,
+    "SpotifyTrackID": "45YexuiftL6sKv78PHMUcZ",
+    "ArtistLinks": [
+      {
+        "Artist": "Jul",
+        "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy",
+        "ArtistID": 102779
+      },
+      {
+        "Artist": "KVRA",
+        "SpotifyURL": "https://open.spotify.com/artist/34pX7kbCxF40ZOzaqrd5mM",
+        "ArtistID": 107151
+      }
+    ]
   },
   {
     "SongID": 1274839364,
@@ -5000,7 +5351,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 31572,
@@ -5437,31 +5790,48 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
-    "SongID": null,
+    "SongID": 1274871986,
     "Position": 179,
     "Title": "Essonnes G",
     "Artist": "Mous-K & Niska",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:58",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6pLY40eo81aIbukL5HE82b",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-61",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR6P12603490",
+    "DurationMs": 178285,
+    "SpotifyTrackID": "6pLY40eo81aIbukL5HE82b",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "Niska",
+        "SpotifyURL": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV",
+        "ArtistID": 4658
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5618,31 +5988,48 @@
         "Artist": "Lagui",
         "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2609340",
+    "DurationMs": 166779
   },
   {
-    "SongID": null,
+    "SongID": 1274871971,
     "Position": 185,
     "Title": "SIGN",
     "Artist": "Laylow & FKA twigs",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:47",
+    "Popularity": 60,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0qEN5wxVts8LtxTf6OhQIe",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-70",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRDN42600210",
+    "DurationMs": 227293,
+    "SpotifyTrackID": "0qEN5wxVts8LtxTf6OhQIe",
+    "ArtistLinks": [
+      {
+        "Artist": "Laylow",
+        "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S",
+        "ArtistID": 99594
+      },
+      {
+        "Artist": "FKA twigs",
+        "SpotifyURL": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH",
+        "ArtistID": 9693
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5890,25 +6277,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871973,
     "Position": 194,
     "Title": "SURF",
     "Artist": "Laylow",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+    "Album": "Intense",
+    "Duration": "3:32",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1nh3YFsUqZavQXq7vPBkWZ",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-62",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5917,7 +6304,10 @@
         "Artist": "Laylow",
         "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
       }
-    ]
+    ],
+    "ISRC": "FRDN42600220",
+    "DurationMs": 212186,
+    "SpotifyTrackID": "1nh3YFsUqZavQXq7vPBkWZ"
   },
   {
     "SongID": 203722,
@@ -5927,7 +6317,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e81bf206d9ec5bbcab4d39d",
     "Album": "Ipséité",
     "Duration": "5:05",
-    "Popularity": 0,
+    "Popularity": 61,
     "ReleaseDate": "2017-04-28",
     "Genre": "belgian hip hop, french hip hop, pop urbaine, r&b francais, rap belge, rap conscient",
     "Spotify_URL": "https://open.spotify.com/track/1E3zyoTHtJzsu5CjwIFIhY",
@@ -5982,25 +6372,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871974,
     "Position": 197,
     "Title": "Inguérissable",
     "Artist": "Jul",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6",
+    "Album": "Rien à prouver",
+    "Duration": "2:15",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5pf4cxj9Aa2sQNFxMJWjMR",
     "Platform": "apple_music",
     "CountryName": "Belgium",
     "CountryCode": "be",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-42",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6009,7 +6399,10 @@
         "Artist": "Jul",
         "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy"
       }
-    ]
+    ],
+    "ISRC": "DGA052642318",
+    "DurationMs": 135000,
+    "SpotifyTrackID": "5pf4cxj9Aa2sQNFxMJWjMR"
   },
   {
     "SongID": 1274802337,
@@ -6116,6 +6509,20 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   }
 ]

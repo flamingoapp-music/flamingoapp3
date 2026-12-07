@@ -28,9 +28,16 @@
     "ArtistLinks": [
       {
         "Artist": "KKevin",
-        "SpotifyURL": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
+        "SpotifyURL": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5",
+        "ArtistID": 8996
+      },
+      {
+        "Artist": "VINI",
+        "SpotifyURL": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV",
+        "ArtistID": 105611
       }
-    ]
+    ],
+    "DurationMs": 186876
   },
   {
     "SongID": 1274857835,
@@ -55,7 +62,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX762616046",
+    "DurationMs": 180000,
+    "ArtistLinks": [
+      {
+        "Artist": "Marics Peti",
+        "SpotifyURL": "https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp",
+        "ArtistID": 52967
+      },
+      {
+        "Artist": "KKevin",
+        "SpotifyURL": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5",
+        "ArtistID": 8996
+      },
+      {
+        "Artist": "DZSINDZSER",
+        "SpotifyURL": "https://open.spotify.com/artist/21KbSlLTB46SibVsHzOMp7",
+        "ArtistID": 106141
+      }
+    ]
   },
   {
     "SongID": 1274849347,
@@ -176,7 +202,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": null,
@@ -238,7 +266,9 @@
         "Artist": "T. Danny",
         "SpotifyURL": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
       }
-    ]
+    ],
+    "ISRC": "DGA062606263",
+    "DurationMs": 262941
   },
   {
     "SongID": 1274871320,
@@ -277,7 +307,9 @@
         "Artist": "millair",
         "SpotifyURL": "https://open.spotify.com/artist/1lHJW23ltScRJsdJmadkLC"
       }
-    ]
+    ],
+    "ISRC": "FRX872653769",
+    "DurationMs": 146363
   },
   {
     "SongID": 1274854990,
@@ -647,7 +679,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "T. Danny",
+        "SpotifyURL": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -817,7 +855,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1274804551,
@@ -842,7 +882,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1271,
@@ -978,7 +1027,9 @@
         "Artist": "VINI",
         "SpotifyURL": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
       }
-    ]
+    ],
+    "ISRC": "HUA612605655",
+    "DurationMs": 115926
   },
   {
     "SongID": 9713,
@@ -1079,7 +1130,9 @@
         "Artist": "Hundred Sins",
         "SpotifyURL": "https://open.spotify.com/artist/1hvixOq3kh8xqWm5ytcK28"
       }
-    ]
+    ],
+    "ISRC": "FR10S2679519",
+    "DurationMs": 130285
   },
   {
     "SongID": 1274861091,
@@ -1113,25 +1166,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 34,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1140,7 +1193,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 502001,
@@ -1475,7 +1531,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 502000,
@@ -1584,7 +1642,9 @@
         "Artist": "ByeAlex és a Slepp",
         "SpotifyURL": "https://open.spotify.com/artist/2dmFGufs1lJpgKnb5NyPNS"
       }
-    ]
+    ],
+    "ISRC": "DGA092439921",
+    "DurationMs": 177600
   },
   {
     "SongID": 1274354,
@@ -1683,7 +1743,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 1274848326,
@@ -1708,7 +1782,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BELANO",
+        "SpotifyURL": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
+      },
+      {
+        "Artist": "VINI",
+        "SpotifyURL": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
+      }
+    ]
   },
   {
     "SongID": 1274827501,
@@ -1995,7 +2079,9 @@
         "Artist": "Carson Coma",
         "SpotifyURL": "https://open.spotify.com/artist/1q7g5SBAxtjizS3Vcof6Y6"
       }
-    ]
+    ],
+    "ISRC": "HUAMV2100488",
+    "DurationMs": 263341
   },
   {
     "SongID": 1274840166,
@@ -2051,7 +2137,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274851166,
@@ -2182,7 +2282,9 @@
         "Artist": "RZMVS",
         "SpotifyURL": "https://open.spotify.com/artist/2OFqNrzP6JRCfsX9xglMH4"
       }
-    ]
+    ],
+    "ISRC": "FRX282671368",
+    "DurationMs": 202919
   },
   {
     "SongID": null,
@@ -2278,7 +2380,9 @@
         "Artist": "Nagy Bogi",
         "SpotifyURL": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
       }
-    ]
+    ],
+    "ISRC": "DGA0S2437436",
+    "DurationMs": 154571
   },
   {
     "SongID": 1274802058,
@@ -2344,7 +2448,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
     "SongID": 502004,
@@ -2474,25 +2580,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 76,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2501,7 +2607,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1274840167,
@@ -2692,30 +2801,37 @@
     "ArtistLinks": [
       {
         "Artist": "imago mundi",
-        "SpotifyURL": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO"
+        "SpotifyURL": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO",
+        "ArtistID": 103949
+      },
+      {
+        "Artist": "Mehringer",
+        "SpotifyURL": "https://open.spotify.com/artist/2onsfuh37zW0OHB3lFa3t1",
+        "ArtistID": 18144
       }
-    ]
+    ],
+    "DurationMs": 160403
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 83,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2724,7 +2840,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": 1274844115,
@@ -2916,7 +3035,26 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "HUAMV2100432",
+    "DurationMs": 209597,
+    "ArtistLinks": [
+      {
+        "Artist": "DESH",
+        "SpotifyURL": "https://open.spotify.com/artist/4dqqy9z09htrVsRiJpoQmw",
+        "ArtistID": 3724
+      },
+      {
+        "Artist": "Young Fly",
+        "SpotifyURL": "https://open.spotify.com/artist/0zmW213tzA7NFv6ESRso7N",
+        "ArtistID": 50621
+      },
+      {
+        "Artist": "Azahriah",
+        "SpotifyURL": "https://open.spotify.com/artist/6EIriUxo7vznEgJtTDlXpq",
+        "ArtistID": 4254
+      }
+    ]
   },
   {
     "SongID": 1274325,
@@ -3487,7 +3625,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 154593,
@@ -3556,25 +3696,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 110,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3583,7 +3723,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 1274848335,
@@ -3667,7 +3810,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27317346f887d2627682648ed9a",
     "Album": "Megáll Az Idő",
     "Duration": "3:12",
-    "Popularity": 0,
+    "Popularity": 60,
     "ReleaseDate": "2023-02-25",
     "Genre": "magyar trap",
     "Spotify_URL": "https://open.spotify.com/track/2KViM7OZzQU9mLWxJxHJWG",
@@ -3728,7 +3871,8 @@
         "Artist": "KKevin",
         "SpotifyURL": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
       }
-    ]
+    ],
+    "DurationMs": 162555
   },
   {
     "SongID": 154778,
@@ -3738,7 +3882,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273109e572deeb71e7ba3cc47ad",
     "Album": "Hello",
     "Duration": "2:43",
-    "Popularity": 0,
+    "Popularity": 38,
     "ReleaseDate": "2018-10-03",
     "Genre": "hungarian edm, hungarian hip hop, hungarian pop, magyar trap",
     "Spotify_URL": "https://open.spotify.com/track/1q7VPiBFlBF7PMtmI6mWyM",
@@ -3890,25 +4034,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 120,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3917,7 +4061,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": 28486,
@@ -4049,28 +4196,30 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
-    "SongID": null,
+    "SongID": 1274871803,
     "Position": 125,
     "Title": "Let's Get Back",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:06",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4079,7 +4228,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608982",
+    "DurationMs": 126378,
+    "SpotifyTrackID": "0nYZvrBhLzMN4PC6VMOM1K"
   },
   {
     "SongID": null,
@@ -4526,7 +4678,8 @@
         "Artist": "T. Danny",
         "SpotifyURL": "https://open.spotify.com/artist/3RDALl5RyRDHPryF1uyWwG"
       }
-    ]
+    ],
+    "DurationMs": 107432
   },
   {
     "SongID": 1277859,
@@ -4551,7 +4704,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Heronwater",
+        "SpotifyURL": "https://open.spotify.com/artist/6694OnEnGJ9QPSS9q7Bu33"
+      }
+    ]
   },
   {
     "SongID": 5527,
@@ -4651,10 +4810,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -4674,7 +4833,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": null,
@@ -4987,7 +5148,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052553082",
+    "DurationMs": 144069,
+    "ArtistLinks": [
+      {
+        "Artist": "Bruno X Spacc",
+        "SpotifyURL": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv",
+        "ArtistID": 5002
+      },
+      {
+        "Artist": "mollywood",
+        "SpotifyURL": "https://open.spotify.com/artist/4JUoajUgI0mmICMBpV6iEP",
+        "ArtistID": 35382
+      }
+    ]
   },
   {
     "SongID": 34955,
@@ -5052,6 +5227,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -5144,7 +5323,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1226765,
@@ -5237,25 +5426,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274872042,
     "Position": 163,
     "Title": "SOHA NE FÉLJ",
     "Artist": "Moriones",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334e3d57c90f43f27414024fb",
+    "Album": "SOHA NE FÉLJ",
+    "Duration": "3:32",
+    "Popularity": 46,
+    "ReleaseDate": "2026-11-26",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6KRBZkYk0Fs9z3laJTu7pu",
     "Platform": "apple_music",
     "CountryName": "Hungary",
     "CountryCode": "hu",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+36",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5264,7 +5453,10 @@
         "Artist": "Moriones",
         "SpotifyURL": "https://open.spotify.com/artist/5Y82XghASZwxaZGe7tJVUJ"
       }
-    ]
+    ],
+    "ISRC": "HUA612605938",
+    "DurationMs": 212093,
+    "SpotifyTrackID": "6KRBZkYk0Fs9z3laJTu7pu"
   },
   {
     "SongID": 78395,
@@ -5330,7 +5522,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1284680,
@@ -5355,7 +5549,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Perry Como",
+        "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
+      }
+    ]
   },
   {
     "SongID": 1274870657,
@@ -5386,7 +5586,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 154491,
@@ -5542,7 +5744,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "HUAMV2100471",
+    "DurationMs": 187245,
+    "ArtistLinks": [
+      {
+        "Artist": "Dzsúdló",
+        "SpotifyURL": "https://open.spotify.com/artist/3PMRY3PR5xAe5UpRfPPuaG",
+        "ArtistID": 8998
+      },
+      {
+        "Artist": "gyuris",
+        "SpotifyURL": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9",
+        "ArtistID": 38452
+      }
+    ]
   },
   {
     "SongID": 1274840171,
@@ -5825,7 +6041,9 @@
         "Artist": "Szilver",
         "SpotifyURL": "https://open.spotify.com/artist/4XsRVYfQgld2414XL85ApN"
       }
-    ]
+    ],
+    "ISRC": "HUA612605910",
+    "DurationMs": 139693
   },
   {
     "SongID": 1274849667,
@@ -5868,7 +6086,9 @@
         "Artist": "Bruno X Spacc",
         "SpotifyURL": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
       }
-    ]
+    ],
+    "ISRC": "FRX202695022",
+    "DurationMs": 144666
   },
   {
     "SongID": 34233,
@@ -6187,10 +6407,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": 502003,
@@ -6250,7 +6478,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX872570871",
+    "DurationMs": 154666,
+    "ArtistLinks": [
+      {
+        "Artist": "Beton.Hofi",
+        "SpotifyURL": "https://open.spotify.com/artist/5x9gQC3VztdH5mQO5EEi9y",
+        "ArtistID": 12475
+      },
+      {
+        "Artist": "ANUBII$",
+        "SpotifyURL": "https://open.spotify.com/artist/13Et80WfHLQ1cBn2YTQ7Zd",
+        "ArtistID": 101054
+      }
+    ]
   },
   {
     "SongID": 802969,

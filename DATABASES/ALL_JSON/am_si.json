@@ -341,7 +341,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "HRAD32600012",
+    "DurationMs": 214444
   },
   {
     "SongID": 1281423,
@@ -372,7 +374,9 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1274862005,
@@ -407,7 +411,9 @@
         "Artist": "Buba Corelli",
         "SpotifyURL": "https://open.spotify.com/artist/3ekwV8Mt8DgZvmuK2futxG"
       }
-    ]
+    ],
+    "ISRC": "QT47X2604268",
+    "DurationMs": 126118
   },
   {
     "SongID": 804551,
@@ -603,7 +609,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735624f811adaea3024caf283f",
     "Album": "#99",
     "Duration": "2:53",
-    "Popularity": 0,
+    "Popularity": 50,
     "ReleaseDate": "2019-09-09",
     "Genre": "balkan hip hop, turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/4xuXlbg8VPLUytXi3cFFyv",
@@ -656,10 +662,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -679,7 +685,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274801505,
@@ -846,7 +854,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274804551,
@@ -871,7 +881,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 6247,
@@ -1009,7 +1028,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": null,
@@ -1119,7 +1140,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 1274800702,
@@ -1242,7 +1277,9 @@
         "Artist": "Jakov Jozinović",
         "SpotifyURL": "https://open.spotify.com/artist/4H4vGracMapJrFXdnXbFDP"
       }
-    ]
+    ],
+    "ISRC": "HRAD32600106",
+    "DurationMs": 228555
   },
   {
     "SongID": 1274805432,
@@ -1267,7 +1304,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "White Noise",
+        "SpotifyURL": "https://open.spotify.com/artist/0vGsBGlk5awWNjhaHKKmBn"
+      }
+    ]
   },
   {
     "SongID": 22688,
@@ -1694,7 +1737,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731a7c67c9fa61d862f3e7b33d",
     "Album": "Irina Shayk",
     "Duration": "3:26",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2021-07-08",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/2VxJbKWCcw2jTfhkCckeU3",
@@ -1836,7 +1879,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1931,7 +1988,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273836d6fd93ef0b0b4ce1f7469",
     "Album": "Automatti",
     "Duration": "2:25",
-    "Popularity": 0,
+    "Popularity": 56,
     "ReleaseDate": "2023-01-24",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/2qNhNNk9EymM2BSVZmvGAH",
@@ -2213,7 +2270,9 @@
         "Artist": "Alexandra Matrix",
         "SpotifyURL": "https://open.spotify.com/artist/0hsKimiyETNpI8V9PRgzpN"
       }
-    ]
+    ],
+    "ISRC": "ATAJ11800225",
+    "DurationMs": 166000
   },
   {
     "SongID": 118797,
@@ -2432,7 +2491,9 @@
         "Artist": "Relja",
         "SpotifyURL": "https://open.spotify.com/artist/6WDICXAWOWnKzhABntLJ09"
       }
-    ]
+    ],
+    "ISRC": "RSA222600693",
+    "DurationMs": 190758
   },
   {
     "SongID": null,
@@ -2493,7 +2554,9 @@
         "Artist": "Devito",
         "SpotifyURL": "https://open.spotify.com/artist/0JQ4vokBBqHxHzRb36fSWN"
       }
-    ]
+    ],
+    "ISRC": "FRX282618314",
+    "DurationMs": 168750
   },
   {
     "SongID": 35816,
@@ -2602,11 +2665,11 @@
     "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
     "Artist": "Gwen Stefani, Blake Shelton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "You Make It Feel Like Christmas",
+    "Duration": "02:36",
+    "Popularity": 74,
+    "ReleaseDate": "2017-10-06",
+    "Genre": "dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
     "Platform": "apple_music",
     "CountryName": "Slovenia",
@@ -3328,7 +3391,9 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 22624,
@@ -3421,7 +3486,9 @@
         "Artist": "Aleksandra Prijovic",
         "SpotifyURL": "https://open.spotify.com/artist/4yvRXgtIPiDMzH3wb1JPh7"
       }
-    ]
+    ],
+    "ISRC": "RSA222600213",
+    "DurationMs": 207321
   },
   {
     "SongID": 1274804821,
@@ -3586,7 +3653,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9a8ae1e34b32bfe3b73c893",
     "Album": "Localo",
     "Duration": "2:07",
-    "Popularity": 0,
+    "Popularity": 54,
     "ReleaseDate": "2021-11-27",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/5w4SD8yKp2GerHGWkh3lLL",
@@ -3775,25 +3842,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 121,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Slovenia",
     "CountryCode": "si",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-53",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3802,7 +3869,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274801518,
@@ -3932,6 +4002,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -4062,7 +4136,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 1274804387,
@@ -4101,11 +4177,11 @@
     "Title": "Oh Santa! (feat. Ariana Grande & Jennifer Hudson)",
     "Artist": "Mariah Carey, Ariana Grande, Jennifer Hudson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731e8ba88adaabdc01b6870896",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Oh Santa! (feat. Ariana Grande & Jennifer Hudson)",
+    "Duration": "03:20",
+    "Popularity": 51,
+    "ReleaseDate": "2020-12-04",
+    "Genre": "dance pop, pop, urban contemporary",
     "Spotify_URL": "https://open.spotify.com/track/2VkuxjlbnbaBiWYpdBGVol",
     "Platform": "apple_music",
     "CountryName": "Slovenia",
@@ -4349,7 +4425,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1274871501,
@@ -4380,7 +4458,9 @@
         "Artist": "Maus Maki",
         "SpotifyURL": "https://open.spotify.com/artist/7fH8HZBz435AiH0uDiM3fd"
       }
-    ]
+    ],
+    "ISRC": "RSA221600198",
+    "DurationMs": 199681
   },
   {
     "SongID": 1274848083,
@@ -4419,7 +4499,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 7052,
@@ -4855,7 +4937,9 @@
         "Artist": "Jakov Jozinović",
         "SpotifyURL": "https://open.spotify.com/artist/4H4vGracMapJrFXdnXbFDP"
       }
-    ]
+    ],
+    "ISRC": "HRAD32600107",
+    "DurationMs": 239555
   },
   {
     "SongID": 1272666,
@@ -5174,7 +5258,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379036e242768c70b92261223",
     "Album": "Mišići",
     "Duration": "3:06",
-    "Popularity": 0,
+    "Popularity": 53,
     "ReleaseDate": "2019-04-27",
     "Genre": "balkan hip hop, slovenian pop, turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/3wAbGoPmwSflsNuLJFUkty",
@@ -5351,7 +5435,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274848762,
@@ -5438,7 +5532,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Donny Hathaway",
+        "SpotifyURL": "https://open.spotify.com/artist/0HU0U9kdXEHZVxUNbuQe8S"
+      }
+    ]
   },
   {
     "SongID": 602380,
@@ -5477,10 +5577,10 @@
     "Title": "Wonderwall (Remastered)",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+    "Duration": "258773",
+    "Popularity": 85,
+    "ReleaseDate": "1995",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
     "Platform": "apple_music",
@@ -5500,7 +5600,8 @@
         "Artist": "Oasis",
         "SpotifyURL": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4"
       }
-    ]
+    ],
+    "ISRC": "GBQCP1400109"
   },
   {
     "SongID": 606554,
@@ -5565,28 +5666,39 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 10071,
     "Position": 178,
     "Title": "Mele Kalikimaka (Merry Christmas)",
     "Artist": "Bing Crosby & The Andrews Sisters",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738004cd6b343732b0e1e666f5",
+    "Album": "White Christmas",
+    "Duration": "02:55",
+    "Popularity": 69,
+    "ReleaseDate": "1945-01-01",
+    "Genre": "adult standards, easy listening, lounge",
+    "Spotify_URL": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
     "Platform": "apple_music",
     "CountryName": "Slovenia",
     "CountryCode": "si",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "SpotifyTrackID": "04vLj9QUXoKdRlsp3gkURo",
+    "ArtistLinks": [
+      {
+        "Artist": "Bing Crosby",
+        "SpotifyURL": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+      },
+      {
+        "Artist": "The Andrews Sisters",
+        "SpotifyURL": "https://open.spotify.com/artist/2NCGI6dLTxLdI9XHdv7QfM"
+      }
+    ]
   },
   {
     "SongID": 118879,
@@ -5647,6 +5759,10 @@
       {
         "Artist": "Drill",
         "SpotifyURL": "https://open.spotify.com/artist/7EP2VHQy9UtNx8edVUKfKD"
+      },
+      {
+        "Artist": "Erik Felicijan",
+        "SpotifyURL": "https://open.spotify.com/artist/5iubx52t02yk6Bh7ZDPz0F"
       }
     ]
   },
@@ -5988,25 +6104,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 123711,
     "Position": 192,
     "Title": "Wonderful Christmastime (Edited Version)",
     "Artist": "Paul McCartney",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
+    "Album": "McCartney II (Special Edition)",
+    "Duration": "03:47",
+    "Popularity": 50,
+    "ReleaseDate": "1980-05-16",
+    "Genre": "classic rock, mellow gold, rock, soft rock",
+    "Spotify_URL": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
     "Platform": "apple_music",
     "CountryName": "Slovenia",
     "CountryCode": "si",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6015,7 +6131,8 @@
         "Artist": "Paul McCartney",
         "SpotifyURL": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
       }
-    ]
+    ],
+    "SpotifyTrackID": "1SV1fxF65n9NhRHp3KlBuu"
   },
   {
     "SongID": 1227620,

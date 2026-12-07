@@ -44,7 +44,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1281434,
@@ -111,7 +113,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": null,
@@ -295,7 +299,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -449,7 +467,9 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1274851182,
@@ -557,7 +577,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356356e3af821500007cc0bd1",
     "Album": "Pasaka",
     "Duration": "2:14",
-    "Popularity": 0,
+    "Popularity": 57,
     "ReleaseDate": "2023-03-10",
     "Genre": "lithuanian pop",
     "Spotify_URL": "https://open.spotify.com/track/0hcY1gJD8yQWdgi2oGVZCG",
@@ -640,7 +660,9 @@
         "Artist": "Jessica Shy",
         "SpotifyURL": "https://open.spotify.com/artist/0CinAWYkte8opxVAPI3nMu"
       }
-    ]
+    ],
+    "ISRC": "LTV102600018",
+    "DurationMs": 156052
   },
   {
     "SongID": null,
@@ -825,7 +847,9 @@
         "Artist": "МАЯК X",
         "SpotifyURL": "https://open.spotify.com/artist/0WRdR5OBXWtkOHZrOsf5Zq"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2638980",
+    "DurationMs": 181240
   },
   {
     "SongID": 237444,
@@ -891,7 +915,9 @@
         "Artist": "madk1d",
         "SpotifyURL": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2626371",
+    "DurationMs": 150425
   },
   {
     "SongID": 1274871453,
@@ -923,7 +949,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": null,
@@ -978,7 +1006,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274801625,
@@ -1228,25 +1265,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 40,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Lithuania",
     "CountryCode": "lt",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1255,7 +1292,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 6247,
@@ -1513,7 +1553,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d214f238a26e67dc523143a2",
     "Album": "Apkabinti Prisiminimus",
     "Duration": "2:36",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2022-01-25",
     "Genre": "lithuanian pop",
     "Spotify_URL": "https://open.spotify.com/track/149qQkZez6yujONJspKw7U",
@@ -1608,7 +1648,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1249892,
@@ -1633,7 +1675,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1694,7 +1746,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1274871455,
@@ -1725,7 +1779,9 @@
         "Artist": "Tove Lo",
         "SpotifyURL": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
       }
-    ]
+    ],
+    "ISRC": "USAT22606582",
+    "DurationMs": 161219
   },
   {
     "SongID": 1162395,
@@ -1787,7 +1843,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274832162,
@@ -1847,10 +1905,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": 151,
@@ -2008,7 +2074,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356356e3af821500007cc0bd1",
     "Album": "Pasaka",
     "Duration": "2:54",
-    "Popularity": 0,
+    "Popularity": 52,
     "ReleaseDate": "2023-03-10",
     "Genre": "lithuanian pop",
     "Spotify_URL": "https://open.spotify.com/track/0NfRszAHHTci3p02z41Gra",
@@ -2090,7 +2156,9 @@
         "Artist": "Jessica Shy",
         "SpotifyURL": "https://open.spotify.com/artist/0CinAWYkte8opxVAPI3nMu"
       }
-    ]
+    ],
+    "ISRC": "LTV102600021",
+    "DurationMs": 169600
   },
   {
     "SongID": null,
@@ -2290,7 +2358,9 @@
         "Artist": "Monika LIU",
         "SpotifyURL": "https://open.spotify.com/artist/2YLwIrzSnsbpBMKWzwu6JD"
       }
-    ]
+    ],
+    "ISRC": "FIWMA2400113",
+    "DurationMs": 265423
   },
   {
     "SongID": 925,
@@ -2352,7 +2422,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1243660,
@@ -2482,7 +2554,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 108652,
@@ -2512,6 +2586,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -2637,7 +2715,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 1274840323,
@@ -2927,10 +3007,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -2950,7 +3030,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274810171,
@@ -3133,7 +3215,9 @@
         "Artist": "Slayyyter",
         "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
       }
-    ]
+    ],
+    "ISRC": "USQX92603227",
+    "DurationMs": 238505
   },
   {
     "SongID": 2782,
@@ -3199,7 +3283,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
     "SongID": 1274871471,
@@ -3224,7 +3310,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606565",
+    "DurationMs": 195840
   },
   {
     "SongID": 7052,
@@ -3375,7 +3463,9 @@
         "Artist": "Gabija Li",
         "SpotifyURL": "https://open.spotify.com/artist/47PNsVmpFDCiCx6WbXwMw7"
       }
-    ]
+    ],
+    "ISRC": "LTV102600023",
+    "DurationMs": 174000
   },
   {
     "SongID": 9931,
@@ -3437,7 +3527,9 @@
         "Artist": "Aleksandras Makejevas",
         "SpotifyURL": "https://open.spotify.com/artist/3etaMu3TB2mHZLYN0WLfP7"
       }
-    ]
+    ],
+    "ISRC": "LTA050400001",
+    "DurationMs": 238080
   },
   {
     "SongID": 166402,
@@ -3595,7 +3687,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356356e3af821500007cc0bd1",
     "Album": "Pasaka",
     "Duration": "3:08",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2023-03-10",
     "Genre": "lithuanian pop",
     "Spotify_URL": "https://open.spotify.com/track/2DAYE1jtbM0UNeYyPCC2z1",
@@ -3717,7 +3809,9 @@
         "Artist": "Remis Retro",
         "SpotifyURL": "https://open.spotify.com/artist/14DnMswKGQIr7vgwyiiLKI"
       }
-    ]
+    ],
+    "ISRC": "BGA472319733",
+    "DurationMs": 161250
   },
   {
     "SongID": 1274811823,
@@ -3814,7 +3908,9 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766",
+    "DurationMs": 145698
   },
   {
     "SongID": null,
@@ -3847,25 +3943,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 124,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Lithuania",
     "CountryCode": "lt",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-19",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3874,7 +3970,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1274815205,
@@ -3924,7 +4023,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274800463,
@@ -3934,7 +4043,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273406b18c3a07ee08f838ffa4b",
     "Album": "Rudenį Rūkai",
     "Duration": "3:05",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2025-11-21",
     "Genre": "lithuanian, lithuania, lithuanian pop, pop, electronic, electropop, indie, indie pop, lithuanian electronic, lithuanian electropop, lithuanian indie, lithuanian indie pop",
     "Spotify_URL": "https://open.spotify.com/track/0uhYeLOHXc1XxTxlYT5x6r",
@@ -3959,7 +4068,9 @@
         "Artist": "Jessica Shy",
         "SpotifyURL": "https://open.spotify.com/artist/0CinAWYkte8opxVAPI3nMu"
       }
-    ]
+    ],
+    "ISRC": "QT6F32587781",
+    "DurationMs": 185394
   },
   {
     "SongID": 200,
@@ -4042,7 +4153,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   },
   {
     "SongID": null,
@@ -4194,7 +4307,9 @@
         "Artist": "Travis Scott",
         "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
       }
-    ]
+    ],
+    "ISRC": "USAT22608389",
+    "DurationMs": 260000
   },
   {
     "SongID": 1228578,
@@ -4219,7 +4334,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4341,7 +4470,9 @@
         "Artist": "KATSEYE",
         "SpotifyURL": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
       }
-    ]
+    ],
+    "ISRC": "USUM72602757",
+    "DurationMs": 158494
   },
   {
     "SongID": null,
@@ -4462,7 +4593,9 @@
         "Artist": "Jessica Shy",
         "SpotifyURL": "https://open.spotify.com/artist/0CinAWYkte8opxVAPI3nMu"
       }
-    ]
+    ],
+    "ISRC": "LTV102600022",
+    "DurationMs": 153684
   },
   {
     "SongID": null,
@@ -4704,9 +4837,17 @@
     "ArtistLinks": [
       {
         "Artist": "Tate McRae",
-        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym",
+        "ArtistID": 115
+      },
+      {
+        "Artist": "F1 The Album",
+        "SpotifyURL": "https://open.spotify.com/artist/3aly4xJOy3LVznzvRIvFYC",
+        "ArtistID": 65752
       }
-    ]
+    ],
+    "ISRC": "USAT22503497",
+    "DurationMs": 142550
   },
   {
     "SongID": 1274845604,
@@ -4802,28 +4943,38 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871889,
     "Position": 155,
     "Title": "red flag",
     "Artist": "MACAN",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738caabecb73727f3513d06a23",
+    "Album": "red flag",
+    "Duration": "1:55",
+    "Popularity": 59,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5Vr11ldeH30RbTBK7ecpTq",
     "Platform": "apple_music",
     "CountryName": "Lithuania",
     "CountryCode": "lt",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUAGV2643825",
+    "DurationMs": 115200,
+    "SpotifyTrackID": "5Vr11ldeH30RbTBK7ecpTq",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU",
+        "ArtistID": 3994
+      }
+    ]
   },
   {
     "SongID": 1274870052,
@@ -4854,7 +5005,9 @@
         "Artist": "Travis Scott",
         "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
       }
-    ]
+    ],
+    "ISRC": "USAT22606564",
+    "DurationMs": 180000
   },
   {
     "SongID": 130782,
@@ -4888,25 +5041,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871963,
     "Position": 158,
     "Title": "nekromantik!",
     "Artist": "Slayyyter",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
+    "Album": "WOR$T GIRL IN AMERICA / wor$t man in america",
+    "Duration": "3:12",
+    "Popularity": 70,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW",
     "Platform": "apple_music",
     "CountryName": "Lithuania",
     "CountryCode": "lt",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4915,7 +5068,10 @@
         "Artist": "Slayyyter",
         "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
       }
-    ]
+    ],
+    "ISRC": "USQX92605571",
+    "DurationMs": 192881,
+    "SpotifyTrackID": "0k3ApX3VF03NJgxN0K5JfW"
   },
   {
     "SongID": 1272623,
@@ -4985,11 +5141,11 @@
     "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
     "Artist": "Gwen Stefani, Blake Shelton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "You Make It Feel Like Christmas",
+    "Duration": "02:36",
+    "Popularity": 74,
+    "ReleaseDate": "2017-10-06",
+    "Genre": "dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
     "Platform": "apple_music",
     "CountryName": "Lithuania",
@@ -5323,9 +5479,17 @@
     "ArtistLinks": [
       {
         "Artist": "OG Version",
-        "SpotifyURL": "https://open.spotify.com/artist/0Y2zzjMum7MSOCvI0GNbv5"
+        "SpotifyURL": "https://open.spotify.com/artist/0Y2zzjMum7MSOCvI0GNbv5",
+        "ArtistID": 14812
+      },
+      {
+        "Artist": "Olialia Pupytės",
+        "SpotifyURL": "https://open.spotify.com/artist/06WFSCykPOavscg11Pi0rf",
+        "ArtistID": 100372
       }
-    ]
+    ],
+    "ISRC": "QZWFM2633258",
+    "DurationMs": 218880
   },
   {
     "SongID": 1274859099,
@@ -5356,7 +5520,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12602391",
+    "DurationMs": 225868
   },
   {
     "SongID": 1274814936,
@@ -5381,7 +5547,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5636,7 +5816,9 @@
         "Artist": "Aistè",
         "SpotifyURL": "https://open.spotify.com/artist/1aGjmnCN164ZJ1t5rqfd14"
       }
-    ]
+    ],
+    "ISRC": "QTA7T2668525",
+    "DurationMs": 170200
   },
   {
     "SongID": 19918,
@@ -5644,11 +5826,11 @@
     "Title": "Go",
     "Artist": "The Chemical Brothers, Q-Tip",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273befecaa2c30a3302c88cbe88",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Born In The Echoes",
+    "Duration": "04:20",
+    "Popularity": 79,
+    "ReleaseDate": "2015-07-17",
+    "Genre": "alternative dance, big beat, breakbeat, electronica, rave, trip hop",
     "Spotify_URL": "https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE",
     "Platform": "apple_music",
     "CountryName": "Lithuania",
@@ -6181,6 +6363,10 @@
       {
         "Artist": "Lady Gaga",
         "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Colby O'Donis",
+        "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
       }
     ]
   },

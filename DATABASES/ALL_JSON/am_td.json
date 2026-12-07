@@ -118,8 +118,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "JZyNO",
+        "Artist": "JZyNo",
         "SpotifyURL": "https://open.spotify.com/artist/3gYUwwn7FiiBMKHe36OUaQ"
+      },
+      {
+        "Artist": "Lasmid",
+        "SpotifyURL": "https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI"
       }
     ]
   },
@@ -146,7 +150,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 7694,
@@ -202,7 +220,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "RnBoi",
+        "SpotifyURL": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
+      },
+      {
+        "Artist": "ElGrandeToto",
+        "SpotifyURL": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx"
+      }
+    ]
   },
   {
     "SongID": 1214,
@@ -258,7 +286,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 1274800683,
@@ -560,7 +598,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TRIANGLE DES BERMUDES",
+        "SpotifyURL": "https://open.spotify.com/artist/3HmSuQk0VaGhv9hX22h10J"
+      },
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -650,7 +698,9 @@
         "Artist": "FAVE",
         "SpotifyURL": "https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG"
       }
-    ]
+    ],
+    "ISRC": "GBARL2300327",
+    "DurationMs": 194040
   },
   {
     "SongID": 1274850030,
@@ -751,7 +801,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USSM11703478",
+    "DurationMs": 233901
   },
   {
     "SongID": 9638,
@@ -985,7 +1037,15 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR8FB2513800",
+    "DurationMs": 158859,
+    "ArtistLinks": [
+      {
+        "Artist": "GIMS",
+        "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
+      }
+    ]
   },
   {
     "SongID": 1274842003,
@@ -1378,7 +1438,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FXR792600001",
+    "DurationMs": 156254,
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
+      }
+    ]
   },
   {
     "SongID": 2280,
@@ -1454,7 +1528,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a0ce26f367eee6b8e383dea7",
     "Album": "Gentleman 2.0 (Réédition)",
     "Duration": "3:30",
-    "Popularity": 0,
+    "Popularity": 50,
     "ReleaseDate": "2018-10-05",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/0TB0NShGSeMFsoOixp2vs5",
@@ -1505,6 +1579,14 @@
       {
         "Artist": "Dadju",
         "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
       }
     ]
   },
@@ -1688,7 +1770,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c17aca6de35be36509718f82",
     "Album": "MHD",
     "Duration": "3:23",
-    "Popularity": 0,
+    "Popularity": 45,
     "ReleaseDate": "2016-04-15",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/6eB0OjBglqL9KmouIfJ9hn",
@@ -1781,7 +1863,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eda085c0d74177461fd95ee",
     "Album": "البعد موتي",
     "Duration": "4:06",
-    "Popularity": 0,
+    "Popularity": 42,
     "ReleaseDate": "2020-11-10",
     "Genre": "khaliji, sheilat",
     "Spotify_URL": "https://open.spotify.com/track/3rHrXOocY0wrgqLjpZITJv",
@@ -2613,7 +2695,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "هدى عربي",
+        "SpotifyURL": "https://open.spotify.com/artist/3kjq8gbAi8b65bJnrBiRc3"
+      }
+    ]
   },
   {
     "SongID": 1295966,
@@ -2992,7 +3080,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731a1ebe58eaa7b961dbc13e05",
     "Album": "Gentleman 2.0",
     "Duration": "3:34",
-    "Popularity": 0,
+    "Popularity": 64,
     "ReleaseDate": "2017-11-24",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/6L6yn9GeVqnlWX1npp6rAK",
@@ -3178,7 +3266,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 1274827663,
@@ -3327,7 +3417,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 2132,
@@ -3377,7 +3481,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bidemi Olaoba",
+        "SpotifyURL": "https://open.spotify.com/artist/6zgGhksQtJmJzAOalAeUSV"
+      },
+      {
+        "Artist": "Mercy Chinwo",
+        "SpotifyURL": "https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp"
+      }
+    ]
   },
   {
     "SongID": 1272716,
@@ -3480,7 +3594,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12550711",
+    "DurationMs": 176213,
+    "ArtistLinks": [
+      {
+        "Artist": "disiz",
+        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
+        "ArtistID": 3889
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
+      }
+    ]
   },
   {
     "SongID": 1272666,
@@ -3541,6 +3669,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -3735,6 +3867,10 @@
       {
         "Artist": "USHER",
         "SpotifyURL": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+      },
+      {
+        "Artist": "will.i.am",
+        "SpotifyURL": "https://open.spotify.com/artist/085pc2PYOi8bGKj0PNjekA"
       }
     ]
   },
@@ -4041,7 +4177,21 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CA5KR2603887",
+    "DurationMs": 129565,
+    "ArtistLinks": [
+      {
+        "Artist": "HAVEN.",
+        "SpotifyURL": "https://open.spotify.com/artist/7ouEqUl1PCVPlNninecdcz",
+        "ArtistID": 105919
+      },
+      {
+        "Artist": "Kaitlin Aragon",
+        "SpotifyURL": "https://open.spotify.com/artist/29G5je6tT7As2ZFY72CdXs",
+        "ArtistID": 89895
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4090,7 +4240,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kungs",
+        "SpotifyURL": "https://open.spotify.com/artist/7keGfmQR4X5w0two1xKZ7d"
+      },
+      {
+        "Artist": "Theophilus London",
+        "SpotifyURL": "https://open.spotify.com/artist/4EMtGVFvfCSrEmWaGV0roE"
+      },
+      {
+        "Artist": "Mind Enterprises",
+        "SpotifyURL": "https://open.spotify.com/artist/5pN1DJhPFDKso4OtC0QhnB"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4288,7 +4452,9 @@
         "Artist": "Mauvais djo",
         "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
       }
-    ]
+    ],
+    "ISRC": "FRX282661554",
+    "DurationMs": 184186
   },
   {
     "SongID": null,
@@ -4344,11 +4510,11 @@
     "Title": "Dégaine (feat. Damso)",
     "Artist": "Aya Nakamura, Damso",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273082f7d6628daeb0aa83cafec",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Dégaine (feat. Damso)",
+    "Duration": "03:30",
+    "Popularity": 61,
+    "ReleaseDate": "2022-03-09",
+    "Genre": "basshall, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/5cqLFudVQryezmVFmmyRJN",
     "Platform": "apple_music",
     "CountryName": "Chad",
@@ -4374,25 +4540,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872303,
     "Position": 148,
     "Title": "Yalan",
     "Artist": "Eypio",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fb8ef0ae6160c3e704084e6",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Yalan",
+    "Duration": "2:07",
+    "Popularity": 65,
+    "ReleaseDate": "2026-11-26",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1kFU0WmaR0R4db69nfb4SS",
     "Platform": "apple_music",
     "CountryName": "Chad",
     "CountryCode": "td",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-134",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4401,7 +4567,10 @@
         "Artist": "Eypio",
         "SpotifyURL": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
       }
-    ]
+    ],
+    "ISRC": "DGA062615057",
+    "DurationMs": 127500,
+    "SpotifyTrackID": "1kFU0WmaR0R4db69nfb4SS"
   },
   {
     "SongID": 1274800675,
@@ -4500,7 +4669,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Fally Ipupa",
+        "SpotifyURL": "https://open.spotify.com/artist/6IflU2YrY5Cyw7YoBICosV"
+      },
+      {
+        "Artist": "DJ Maphorisa",
+        "SpotifyURL": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
+      },
+      {
+        "Artist": "TRESOR",
+        "SpotifyURL": "https://open.spotify.com/artist/5tYaRVYbV1anmzyxqMVdHi"
+      }
+    ]
   },
   {
     "SongID": 121139,
@@ -4572,7 +4755,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732488e22b1bbe6b321942864e",
     "Album": "Fleur froide - Second état : la cristallisation",
     "Duration": "2:40",
-    "Popularity": 0,
+    "Popularity": 62,
     "ReleaseDate": "2021-11-19",
     "Genre": "pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/3vmz5p8yz0M8R2rPP8dsSN",
@@ -4625,11 +4808,11 @@
     "Title": "Ginger (feat. Burna Boy)",
     "Artist": "Wizkid, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5b1023769a6bf19b14d66ab",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Made In Lagos",
+    "Duration": "03:16",
+    "Popularity": 68,
+    "ReleaseDate": "2020-10-29",
+    "Genre": "afrobeats, afropop, azonto, nigerian hip hop, nigerian pop",
     "Spotify_URL": "https://open.spotify.com/track/51mLQ3w7yR7vjdSTFLWaY5",
     "Platform": "apple_music",
     "CountryName": "Chad",
@@ -4890,7 +5073,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GXLER2654143",
+    "DurationMs": 173155,
+    "ArtistLinks": [
+      {
+        "Artist": "Darkoo",
+        "SpotifyURL": "https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR",
+        "ArtistID": 8375
+      },
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
+        "ArtistID": 100484
+      }
+    ]
   },
   {
     "SongID": 1274810733,
@@ -4915,7 +5112,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "هدى عربي",
+        "SpotifyURL": "https://open.spotify.com/artist/5Eo7OuHdhbhbcJVWE7Y0iY"
+      }
+    ]
   },
   {
     "SongID": 13433,
@@ -4976,6 +5179,10 @@
       {
         "Artist": "Dadju",
         "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+      },
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
       }
     ]
   },
@@ -5259,11 +5466,11 @@
     "Title": "Jolie madame (feat. Ronisia)",
     "Artist": "Joé Dwèt Filé, Ronisia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b281869c6d4df037a15096fd",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Calypso",
+    "Duration": "03:04",
+    "Popularity": 52,
+    "ReleaseDate": "2021-06-04",
+    "Genre": "r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/6gblTHN7eKFPvm4XxnYhl8",
     "Platform": "apple_music",
     "CountryName": "Chad",
@@ -5463,6 +5670,14 @@
       {
         "Artist": "Hillsong Worship",
         "SpotifyURL": "https://open.spotify.com/artist/3SgHzT552wy2W8pNLaLk24"
+      },
+      {
+        "Artist": "Joel Houston",
+        "SpotifyURL": "https://open.spotify.com/artist/4VJSN1kOmlYi5A6FEmGu64"
+      },
+      {
+        "Artist": "Matt Crocker",
+        "SpotifyURL": "https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec"
       }
     ]
   },
@@ -5681,7 +5896,9 @@
         "Artist": "Eypio",
         "SpotifyURL": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
       }
-    ]
+    ],
+    "ISRC": "FRX872638473",
+    "DurationMs": 182218
   },
   {
     "SongID": 1274800727,
@@ -5706,7 +5923,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA0S2478496",
+    "DurationMs": 188571,
+    "ArtistLinks": [
+      {
+        "Artist": "Fido",
+        "SpotifyURL": "https://open.spotify.com/artist/5HmfRnwYc5vNyWxRfP9U74",
+        "ArtistID": 104279
+      }
+    ]
   },
   {
     "SongID": 1274841005,
@@ -5767,6 +5993,10 @@
       {
         "Artist": "Rema",
         "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
       }
     ]
   },
@@ -5856,7 +6086,21 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marama",
+        "SpotifyURL": "https://open.spotify.com/artist/4GepMkTgrIZECoCC55vqjW"
+      },
+      {
+        "Artist": "Emanero",
+        "SpotifyURL": "https://open.spotify.com/artist/2BTS8Np1YzPQuXjgdlqsBB"
+      },
+      {
+        "Artist": "Rafaga",
+        "SpotifyURL": "https://open.spotify.com/artist/0CBKUzrf6yGdTgxAQbUUHS"
+      }
+    ]
   },
   {
     "SongID": 1274805793,
@@ -5960,6 +6204,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+      },
+      {
+        "Artist": "Ayra Starr",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+      }
+    ]
   }
 ]

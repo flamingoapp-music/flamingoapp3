@@ -139,7 +139,9 @@
         "Artist": "HatemBas",
         "SpotifyURL": "https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU"
       }
-    ]
+    ],
+    "ISRC": "QMDA62633812",
+    "DurationMs": 209491
   },
   {
     "SongID": 1274857769,
@@ -199,7 +201,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "EGA012604258",
+    "DurationMs": 162121,
+    "ArtistLinks": [
+      {
+        "Artist": "Amr Mostafa",
+        "SpotifyURL": "https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg",
+        "ArtistID": 105188
+      },
+      {
+        "Artist": "حمو المرشدي",
+        "SpotifyURL": "https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY",
+        "ArtistID": 103344
+      },
+      {
+        "Artist": "Wezza Montaser",
+        "SpotifyURL": "https://open.spotify.com/artist/7nMcSzdtvLtrKIXIuLnxmj",
+        "ArtistID": 40277
+      }
+    ]
   },
   {
     "SongID": 1274848247,
@@ -255,7 +276,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "EGA072600297",
+    "DurationMs": 141714,
+    "ArtistLinks": [
+      {
+        "Artist": "Afroto",
+        "SpotifyURL": "https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR",
+        "ArtistID": 9401
+      },
+      {
+        "Artist": "حمو المرشدي",
+        "SpotifyURL": "https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY",
+        "ArtistID": 103344
+      },
+      {
+        "Artist": "Coolpix",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZMiLbKwMsHFQekTHnBBdZ",
+        "ArtistID": 102990
+      }
+    ]
   },
   {
     "SongID": null,
@@ -427,28 +467,30 @@
         "Artist": "TUL8TE",
         "SpotifyURL": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
       }
-    ]
+    ],
+    "ISRC": "DGA052673218",
+    "DurationMs": 265600
   },
   {
-    "SongID": null,
+    "SongID": 1274869993,
     "Position": 16,
     "Title": "Khalik Maaya",
     "Artist": "Amr Diab",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27352844eedf8e893e678a8a906",
+    "Album": "El Lilady (Tonight)",
+    "Duration": "3:52",
+    "Popularity": 67,
+    "ReleaseDate": "2007-07-16",
+    "Genre": "egyptian pop, khaleeji",
+    "Spotify_URL": "https://open.spotify.com/track/6YYjo0Q9iYlG3KrUOPr1kt",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -457,7 +499,10 @@
         "Artist": "Amr Diab",
         "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
       }
-    ]
+    ],
+    "ISRC": "LBA081104547",
+    "DurationMs": 232411,
+    "SpotifyTrackID": "6YYjo0Q9iYlG3KrUOPr1kt"
   },
   {
     "SongID": 1274848576,
@@ -546,25 +591,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871939,
     "Position": 20,
     "Title": "يا حبيبنا | ريدبُل مزيكا صالونات",
     "Artist": "Red Bull Sika, Hakim, Houda & Ahmed Tarek Yehia",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273906a6a7686949ceb7089dc71",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "يا حبيبنا | ريدبُل مزيكا صالونات",
+    "Duration": "3:39",
+    "Popularity": 65,
+    "ReleaseDate": "2026-08-20",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5oPC64i6f85E7NkyImgKP9",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -585,7 +630,10 @@
         "Artist": "Ahmed Tarek Yehia",
         "SpotifyURL": "https://open.spotify.com/artist/2gJAYtCYYkaS4XorQve3Gk"
       }
-    ]
+    ],
+    "ISRC": "EGWKS2660967",
+    "DurationMs": 219544,
+    "SpotifyTrackID": "5oPC64i6f85E7NkyImgKP9"
   },
   {
     "SongID": 1274848448,
@@ -620,7 +668,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "DEXC82600064",
+    "DurationMs": 158502
   },
   {
     "SongID": null,
@@ -858,25 +908,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871947,
     "Position": 30,
     "Title": "HARAMY",
     "Artist": "ZIAD ZAZA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aad6c2bd3db2093e88626721",
+    "Album": "OSSOL",
+    "Duration": "2:48",
+    "Popularity": 49,
+    "ReleaseDate": "2026-12-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2s7qYLtSqrqaPyR2c23jQR",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -885,7 +935,10 @@
         "Artist": "ZIAD ZAZA",
         "SpotifyURL": "https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM"
       }
-    ]
+    ],
+    "ISRC": "EGA012605310",
+    "DurationMs": 168632,
+    "SpotifyTrackID": "2s7qYLtSqrqaPyR2c23jQR"
   },
   {
     "SongID": 1274845790,
@@ -926,7 +979,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379c25db5aa28dc81e7f475d1",
     "Album": "M3a Nafsi",
     "Duration": "3:32",
-    "Popularity": 0,
+    "Popularity": 47,
     "ReleaseDate": "2022-02-20",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/4U5UIEpRVxQWEoq1KqOZ18",
@@ -988,7 +1041,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273477710b297411eb12928835d",
     "Album": "Ahla W Ahla",
     "Duration": "3:29",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2016-05-02",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/2oKbg2MSHXn4L12WY6q3Xr",
@@ -1043,49 +1096,64 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871944,
     "Position": 36,
     "Title": "ANA HASSANA",
     "Artist": "ZIAD ZAZA & DAPL M",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aad6c2bd3db2093e88626721",
+    "Album": "OSSOL",
+    "Duration": "2:48",
+    "Popularity": 50,
+    "ReleaseDate": "2026-12-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5YLvY4OEUABRYGfQ9yLSHq",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "EGA012605309",
+    "DurationMs": 168250,
+    "SpotifyTrackID": "5YLvY4OEUABRYGfQ9yLSHq",
+    "ArtistLinks": [
+      {
+        "Artist": "ZIAD ZAZA",
+        "SpotifyURL": "https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM",
+        "ArtistID": 17320
+      },
+      {
+        "Artist": "DAPL M",
+        "SpotifyURL": "https://open.spotify.com/artist/2YHEVt8OerujSExgkKKkbu",
+        "ArtistID": 107142
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871946,
     "Position": 37,
     "Title": "MASHY",
     "Artist": "ZIAD ZAZA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aad6c2bd3db2093e88626721",
+    "Album": "OSSOL",
+    "Duration": "3:12",
+    "Popularity": 49,
+    "ReleaseDate": "2026-12-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7jR7dkhWFvgCatqwfE8bi8",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1094,7 +1162,10 @@
         "Artist": "ZIAD ZAZA",
         "SpotifyURL": "https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM"
       }
-    ]
+    ],
+    "ISRC": "EGA012605307",
+    "DurationMs": 192038,
+    "SpotifyTrackID": "7jR7dkhWFvgCatqwfE8bi8"
   },
   {
     "SongID": 1273768,
@@ -1337,7 +1408,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737c607f5d6a8f657998ad9936",
     "Album": "Meaddy El Nas",
     "Duration": "4:41",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2017-08-14",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/0aGmjPcdSl5edkQSdfdjVs",
@@ -1669,7 +1740,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273477710b297411eb12928835d",
     "Album": "Ahla W Ahla",
     "Duration": "3:18",
-    "Popularity": 0,
+    "Popularity": 35,
     "ReleaseDate": "2016-05-02",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/4aFXqrd5qmJsli38ldN04N",
@@ -1920,7 +1991,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a136127385a174cf5d901859",
     "Album": "Ana Kteer",
     "Duration": "4:59",
-    "Popularity": 0,
+    "Popularity": 59,
     "ReleaseDate": "2014-01-16",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/7ygixJ8FptOv80Ot2KadAN",
@@ -1972,7 +2043,9 @@
         "Artist": "Houda",
         "SpotifyURL": "https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH"
       }
-    ]
+    ],
+    "ISRC": "LBA0H2014604",
+    "DurationMs": 228750
   },
   {
     "SongID": 1273779,
@@ -2038,7 +2111,9 @@
         "Artist": "Orange",
         "SpotifyURL": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
       }
-    ]
+    ],
+    "ISRC": "AEA182600077",
+    "DurationMs": 212692
   },
   {
     "SongID": 1274848248,
@@ -2069,7 +2144,9 @@
         "Artist": "Amr Diab",
         "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
       }
-    ]
+    ],
+    "ISRC": "AEA182600079",
+    "DurationMs": 236846
   },
   {
     "SongID": 1274798961,
@@ -2156,7 +2233,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Lucky Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/11HepfI1lj6KJHj651rZhM"
+      }
+    ]
   },
   {
     "SongID": 1274870173,
@@ -2187,7 +2270,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "LBA081120003",
+    "DurationMs": 344659
   },
   {
     "SongID": 1274861930,
@@ -2234,7 +2319,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 619477,
@@ -2259,7 +2346,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CAQ8S1618937",
+    "DurationMs": 235368,
+    "ArtistLinks": [
+      {
+        "Artist": "Fadel Chaker",
+        "SpotifyURL": "https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs",
+        "ArtistID": 36792
+      }
+    ]
   },
   {
     "SongID": 1274849100,
@@ -2603,7 +2699,9 @@
         "Artist": "Amr Diab",
         "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
       }
-    ]
+    ],
+    "ISRC": "LBA081103605",
+    "DurationMs": 211591
   },
   {
     "SongID": 1274861111,
@@ -2634,7 +2732,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 136825,
@@ -2705,7 +2805,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302bbd4aa17fd72d2fc2320b5",
     "Album": "Yaah",
     "Duration": "3:32",
-    "Popularity": 0,
+    "Popularity": 46,
     "ReleaseDate": "2025-01-15",
     "Genre": "egyptian pop, khaleeji, mahraganat",
     "Spotify_URL": "https://open.spotify.com/track/01O9Ijz8tcyllso5VJ6w75",
@@ -2781,7 +2881,9 @@
         "Artist": "Eslam Kabonga",
         "SpotifyURL": "https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB"
       }
-    ]
+    ],
+    "ISRC": "DGA052626749",
+    "DurationMs": 205048
   },
   {
     "SongID": 533607,
@@ -2843,7 +2945,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "LBA081104686",
+    "DurationMs": 245002
   },
   {
     "SongID": 1274849128,
@@ -2908,28 +3012,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872165,
     "Position": 97,
     "Title": "AL9ERCH",
     "Artist": "Ramoon & Wegz",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302e25227dbff938db9fc29ad",
+    "Album": "POLARIS",
+    "Duration": "3:17",
+    "Popularity": 45,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3mdJa2hsdvDomrU1Do1Xlv",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+26",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QMFMG2636312",
+    "DurationMs": 197142,
+    "SpotifyTrackID": "3mdJa2hsdvDomrU1Do1Xlv",
+    "ArtistLinks": [
+      {
+        "Artist": "Ramoon",
+        "SpotifyURL": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja",
+        "ArtistID": 105974
+      },
+      {
+        "Artist": "Wegz",
+        "SpotifyURL": "https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q",
+        "ArtistID": 6443
+      }
+    ]
   },
   {
     "SongID": 212830,
@@ -3141,7 +3260,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "DGA052603813",
+    "DurationMs": 245934
   },
   {
     "SongID": null,
@@ -3212,7 +3333,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e046b64c2498064f2f60d423",
     "Album": "Omroh Ma Yeghib",
     "Duration": "4:08",
-    "Popularity": 0,
+    "Popularity": 52,
     "ReleaseDate": "2015-08-12",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/40BMID1JwcJZYeTS1t6stp",
@@ -3264,7 +3385,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "DGA052603810",
+    "DurationMs": 232483
   },
   {
     "SongID": 600575,
@@ -3608,7 +3731,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e33e51cc66ef3d4f45f4e6c8",
     "Album": "Kol Yom Men Dah",
     "Duration": "4:38",
-    "Popularity": 0,
+    "Popularity": 52,
     "ReleaseDate": "2019-01-25",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/2j9B8YHcnxDwiDNZg6UXFl",
@@ -3863,7 +3986,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273496a9d16e5d5656194623d27",
     "Album": "Amaken El Sahar",
     "Duration": "4:11",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2020-08-19",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/7lYXrmbJhunVGUYDGvZcL5",
@@ -4047,7 +4170,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737ba0181a47223d10e602bb2a",
     "Album": "RACORE",
     "Duration": "2:56",
-    "Popularity": 0,
+    "Popularity": 53,
     "ReleaseDate": "2022-05-08",
     "Genre": "egyptian hip hop, egyptian trap",
     "Spotify_URL": "https://open.spotify.com/track/3JFB9ZJ8vZrKL8AJiRspLZ",
@@ -4179,7 +4302,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aabf2f3ed036c5a0ab15750b",
     "Album": "LELLY YAH",
     "Duration": "3:09",
-    "Popularity": 0,
+    "Popularity": 55,
     "ReleaseDate": "2023-03-13",
     "Genre": "egyptian hip hop, egyptian trap",
     "Spotify_URL": "https://open.spotify.com/track/1SSymcmcSI1oYQtwOA8mOJ",
@@ -4292,7 +4415,9 @@
         "Artist": "Houda",
         "SpotifyURL": "https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH"
       }
-    ]
+    ],
+    "ISRC": "LBA0H2014372",
+    "DurationMs": 175485
   },
   {
     "SongID": 972439,
@@ -4302,7 +4427,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302bbd4aa17fd72d2fc2320b5",
     "Album": "Yaah",
     "Duration": "4:03",
-    "Popularity": 0,
+    "Popularity": 43,
     "ReleaseDate": "2025-01-15",
     "Genre": "egyptian pop, khaleeji, mahraganat",
     "Spotify_URL": "https://open.spotify.com/track/6EBKXT2EYYX4f0hqJCuDT0",
@@ -4333,7 +4458,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304074c46e6a2e6b4da9da3ce",
     "Album": "Musicana 15",
     "Duration": "4:21",
-    "Popularity": 0,
+    "Popularity": 56,
     "ReleaseDate": "2006-06-20",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/4QK6jHClZV5Bu0dWLLMs8b",
@@ -4388,7 +4513,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b989426c336c1d1cf89502a",
     "Album": "Sahran",
     "Duration": "3:23",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2020-02-12",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/0sBlL6G2SWW34V0Ykwj8kc",
@@ -4513,25 +4638,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 149,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4540,7 +4665,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274870185,
@@ -4571,7 +4699,9 @@
         "Artist": "Angham",
         "SpotifyURL": "https://open.spotify.com/artist/0IiR4LJwslf6HBSdk9W3Dg"
       }
-    ]
+    ],
+    "ISRC": "LBA081124074",
+    "DurationMs": 332531
   },
   {
     "SongID": null,
@@ -4991,7 +5121,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -5114,7 +5246,9 @@
         "Artist": "Elyanna",
         "SpotifyURL": "https://open.spotify.com/artist/0jIWKlfmD4Ew7HeVVrq03g"
       }
-    ]
+    ],
+    "ISRC": "USA2P2682524",
+    "DurationMs": 191219
   },
   {
     "SongID": 137031,
@@ -5124,7 +5258,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b989426c336c1d1cf89502a",
     "Album": "Sahran",
     "Duration": "4:35",
-    "Popularity": 0,
+    "Popularity": 63,
     "ReleaseDate": "2020-02-12",
     "Genre": "arab pop, belly dance, egyptian pop, persian pop, rif",
     "Spotify_URL": "https://open.spotify.com/track/62cVreHHzIORKsd8duIDCd",
@@ -5155,7 +5289,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734270c7479304618db6621e02",
     "Album": "ايام",
     "Duration": "4:00",
-    "Popularity": 0,
+    "Popularity": 64,
     "ReleaseDate": "2019-08-16",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/2O2hU1rXahBqqJsWuYGFDE",
@@ -5207,7 +5341,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "LBA081120004",
+    "DurationMs": 303777
   },
   {
     "SongID": 1274829647,
@@ -5310,7 +5446,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27340accce3564c0289373519c0",
     "Album": "Yaah",
     "Duration": "4:10",
-    "Popularity": 0,
+    "Popularity": 46,
     "ReleaseDate": "2024-12-19",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/70dKMd8vTYyNZ0UBbtrT00",
@@ -5411,7 +5547,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kraftklub",
+        "SpotifyURL": "https://open.spotify.com/artist/0MZ55DwuMQ1B2TXq9lcrE4"
+      },
+      {
+        "Artist": "Nasser",
+        "SpotifyURL": "https://open.spotify.com/artist/2oVmRIBicoQpEtrwww7dJO"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5521,7 +5667,9 @@
         "Artist": "Amr Diab",
         "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
       }
-    ]
+    ],
+    "ISRC": "LBA081106697",
+    "DurationMs": 200751
   },
   {
     "SongID": 1274857774,
@@ -5897,25 +6045,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871940,
     "Position": 194,
     "Title": "اشاور تجيلي (مشاغب وراعب)",
     "Artist": "Eslam Kabonga",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302056215742e798b012ad633",
+    "Album": "اشاور تجيلي (مشاغب وراعب)",
+    "Duration": "4:26",
+    "Popularity": 53,
+    "ReleaseDate": "2026-11-15",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0yGPeb0d7UdAdBoqHaZJc2",
     "Platform": "apple_music",
     "CountryName": "Egypt",
     "CountryCode": "eg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5924,7 +6072,10 @@
         "Artist": "Eslam Kabonga",
         "SpotifyURL": "https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB"
       }
-    ]
+    ],
+    "ISRC": "DGA052692072",
+    "DurationMs": 266213,
+    "SpotifyTrackID": "0yGPeb0d7UdAdBoqHaZJc2"
   },
   {
     "SongID": 1274870191,
@@ -5955,7 +6106,9 @@
         "Artist": "Amr Diab",
         "SpotifyURL": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
       }
-    ]
+    ],
+    "ISRC": "LBA081121182",
+    "DurationMs": 198817
   },
   {
     "SongID": 136756,
@@ -5965,7 +6118,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bd89ff4362477429248c812",
     "Album": "Agzakhana",
     "Duration": "3:26",
-    "Popularity": 0,
+    "Popularity": 53,
     "ReleaseDate": "2020-05-20",
     "Genre": "egyptian hip hop, egyptian trap",
     "Spotify_URL": "https://open.spotify.com/track/5SSh0fKEEkyaBGOhQG47AE",
@@ -6011,7 +6164,31 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "EGWKS2674825",
+    "DurationMs": 165792,
+    "ArtistLinks": [
+      {
+        "Artist": "Amr Mostafa",
+        "SpotifyURL": "https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg",
+        "ArtistID": 105188
+      },
+      {
+        "Artist": "Wezza Montaser",
+        "SpotifyURL": "https://open.spotify.com/artist/7nMcSzdtvLtrKIXIuLnxmj",
+        "ArtistID": 40277
+      },
+      {
+        "Artist": "حمو المرشدي",
+        "SpotifyURL": "https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY",
+        "ArtistID": 103344
+      },
+      {
+        "Artist": "Red Bull Sika",
+        "SpotifyURL": "https://open.spotify.com/artist/2V1MWcYHvKbyzBxqy0rryW",
+        "ArtistID": 102149
+      }
+    ]
   },
   {
     "SongID": 1273727,

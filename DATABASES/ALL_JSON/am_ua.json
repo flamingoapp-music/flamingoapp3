@@ -33,7 +33,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": 1274858006,
@@ -150,31 +152,48 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
-    "SongID": null,
+    "SongID": 1274872319,
     "Position": 5,
     "Title": "Де буде дім",
     "Artist": "Golubenko & Shmiska",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735d0c4d6686cfd8cb01f0aaa3",
+    "Album": "Будинок Художника",
+    "Duration": "2:46",
+    "Popularity": 50,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/16jemScjbTdjZ99UCZK5n5",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "UAEO12601317",
+    "DurationMs": 166500,
+    "SpotifyTrackID": "16jemScjbTdjZ99UCZK5n5",
+    "ArtistLinks": [
+      {
+        "Artist": "Golubenko",
+        "SpotifyURL": "https://open.spotify.com/artist/5XPjmh7BsTQfSfp9wqSoJQ",
+        "ArtistID": 25275
+      },
+      {
+        "Artist": "Shmiska",
+        "SpotifyURL": "https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY",
+        "ArtistID": 43980
+      }
+    ]
   },
   {
     "SongID": 1274857152,
@@ -261,7 +280,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274871194,
@@ -292,7 +325,9 @@
         "Artist": "Alena Omargalieva",
         "SpotifyURL": "https://open.spotify.com/artist/1gg8DiQzv8QV2Ej1lWGIQV"
       }
-    ]
+    ],
+    "ISRC": "UABM12600843",
+    "DurationMs": 166336
   },
   {
     "SongID": 1274857139,
@@ -326,25 +361,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872323,
     "Position": 11,
     "Title": "В бокалі Асті",
     "Artist": "Анна Трінчер",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357580eb415461dce343efd6b",
+    "Album": "В бокалі Асті",
+    "Duration": "2:58",
+    "Popularity": 40,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6rc35rCODCKDwvo4OywEgF",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -353,7 +388,10 @@
         "Artist": "Анна Трінчер",
         "SpotifyURL": "https://open.spotify.com/artist/71Lczal1i7u1Emcp0UfY9E"
       }
-    ]
+    ],
+    "ISRC": "DGA062617529",
+    "DurationMs": 178512,
+    "SpotifyTrackID": "6rc35rCODCKDwvo4OywEgF"
   },
   {
     "SongID": 1274861188,
@@ -384,7 +422,9 @@
         "Artist": "МАЯК X",
         "SpotifyURL": "https://open.spotify.com/artist/0WRdR5OBXWtkOHZrOsf5Zq"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2638980",
+    "DurationMs": 181240
   },
   {
     "SongID": 1274856006,
@@ -450,7 +490,9 @@
         "Artist": "madk1d",
         "SpotifyURL": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2626371",
+    "DurationMs": 150425
   },
   {
     "SongID": 1274871377,
@@ -485,7 +527,9 @@
         "Artist": "Baby Lasagna",
         "SpotifyURL": "https://open.spotify.com/artist/1ncWEkB4AQh1rxC8ObpBoH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2612336",
+    "DurationMs": 189085
   },
   {
     "SongID": 1274861111,
@@ -516,7 +560,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1281434,
@@ -800,10 +846,10 @@
     "Title": "Не сам",
     "Artist": "Povin' & Фабрика Зірок",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b8a70cd4ce75a0143e5d154",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Не сам",
+    "Duration": "3:02",
+    "Popularity": 44,
+    "ReleaseDate": "2026-10-20",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/2mXA07JWWCbq4pJwlCM5j7",
     "Platform": "apple_music",
@@ -923,25 +969,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872320,
     "Position": 30,
     "Title": "Не кажи нікому",
     "Artist": "MAX BARSKIH",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a769aa55280b6f2fc6560037",
+    "Album": "Не кажи нікому",
+    "Duration": "2:56",
+    "Popularity": 42,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/17MIFCd3682zuUj19Lgq1q",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -950,7 +996,10 @@
         "Artist": "MAX BARSKIH",
         "SpotifyURL": "https://open.spotify.com/artist/5zXGVPJHUzQPUXKA7AlTi5"
       }
-    ]
+    ],
+    "ISRC": "DGA062610057",
+    "DurationMs": 176500,
+    "SpotifyTrackID": "17MIFCd3682zuUj19Lgq1q"
   },
   {
     "SongID": 13005,
@@ -1142,28 +1191,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872321,
     "Position": 37,
     "Title": "Привиди",
     "Artist": "Golubenko & Shmiska",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735d0c4d6686cfd8cb01f0aaa3",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Будинок Художника",
+    "Duration": "2:36",
+    "Popularity": 51,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6TAh7usxRITlesov4pgS09",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "UAEO12601314",
+    "DurationMs": 156470,
+    "SpotifyTrackID": "6TAh7usxRITlesov4pgS09",
+    "ArtistLinks": [
+      {
+        "Artist": "Golubenko",
+        "SpotifyURL": "https://open.spotify.com/artist/5XPjmh7BsTQfSfp9wqSoJQ",
+        "ArtistID": 25275
+      },
+      {
+        "Artist": "Shmiska",
+        "SpotifyURL": "https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY",
+        "ArtistID": 43980
+      }
+    ]
   },
   {
     "SongID": 1274839271,
@@ -1202,11 +1266,11 @@
     "Title": "Go",
     "Artist": "The Chemical Brothers, Q-Tip",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273befecaa2c30a3302c88cbe88",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Born In The Echoes",
+    "Duration": "04:20",
+    "Popularity": 79,
+    "ReleaseDate": "2015-07-17",
+    "Genre": "alternative dance, big beat, breakbeat, electronica, rave, trip hop",
     "Spotify_URL": "https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
@@ -1293,7 +1357,9 @@
         "Artist": "Weeka",
         "SpotifyURL": "https://open.spotify.com/artist/4s4yoiOQypgEro1fpJVydb"
       }
-    ]
+    ],
+    "ISRC": "FRX872646398",
+    "DurationMs": 120000
   },
   {
     "SongID": 1274871193,
@@ -1324,7 +1390,9 @@
         "Artist": "PANI BABLOVSKA",
         "SpotifyURL": "https://open.spotify.com/artist/3N4S8SceZGKDpljDs4tUKf"
       }
-    ]
+    ],
+    "ISRC": "DGA052635508",
+    "DurationMs": 183712
   },
   {
     "SongID": null,
@@ -1379,7 +1447,9 @@
         "Artist": "MAX BARSKIH",
         "SpotifyURL": "https://open.spotify.com/artist/5zXGVPJHUzQPUXKA7AlTi5"
       }
-    ]
+    ],
+    "ISRC": "FRX202662202",
+    "DurationMs": 201714
   },
   {
     "SongID": 1295520,
@@ -1477,7 +1547,9 @@
         "Artist": "MATRANG",
         "SpotifyURL": "https://open.spotify.com/artist/7MVKH9fm8zwRycJpRU1UGc"
       }
-    ]
+    ],
+    "ISRC": "DGA052691947",
+    "DurationMs": 166875
   },
   {
     "SongID": 198463,
@@ -1637,10 +1709,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": 1274800363,
@@ -1836,28 +1916,38 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871889,
     "Position": 59,
     "Title": "red flag",
     "Artist": "MACAN",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738caabecb73727f3513d06a23",
+    "Album": "red flag",
+    "Duration": "1:55",
+    "Popularity": 59,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5Vr11ldeH30RbTBK7ecpTq",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUAGV2643825",
+    "DurationMs": 115200,
+    "SpotifyTrackID": "5Vr11ldeH30RbTBK7ecpTq",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU",
+        "ArtistID": 3994
+      }
+    ]
   },
   {
     "SongID": 1274803356,
@@ -2039,28 +2129,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871891,
     "Position": 65,
     "Title": "Кого ты ждала?",
     "Artist": "YASMI & T-Fest",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273880a9f82c017d60e2d39ca81",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Кого ты ждала?",
+    "Duration": "2:22",
+    "Popularity": 60,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6LNjMzEqzwnpAw2v67bCyU",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052667392",
+    "DurationMs": 142588,
+    "SpotifyTrackID": "6LNjMzEqzwnpAw2v67bCyU",
+    "ArtistLinks": [
+      {
+        "Artist": "YASMI",
+        "SpotifyURL": "https://open.spotify.com/artist/0ltb3ImYKP1qewcChFzM1x",
+        "ArtistID": 100881
+      },
+      {
+        "Artist": "T-Fest",
+        "SpotifyURL": "https://open.spotify.com/artist/01lZudgXsojt5TBHuygB8r",
+        "ArtistID": 21357
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2311,7 +2416,9 @@
         "Artist": "Даник",
         "SpotifyURL": "https://open.spotify.com/artist/3vzBldtyAs7V04rceF6WTJ"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2643941",
+    "DurationMs": 116869
   },
   {
     "SongID": 1274848646,
@@ -2342,7 +2449,9 @@
         "Artist": "Нікіта Кісельов",
         "SpotifyURL": "https://open.spotify.com/artist/0OK2yr1GTqeX6ND3TlWnAp"
       }
-    ]
+    ],
+    "ISRC": "FRX202684772",
+    "DurationMs": 198000
   },
   {
     "SongID": null,
@@ -2561,7 +2670,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273238068415391ca8a93787b8f",
     "Album": "boy",
     "Duration": "2:26",
-    "Popularity": 0,
+    "Popularity": 58,
     "ReleaseDate": "2025-11-27",
     "Genre": "alternative pop, dance-pop, pop, pop rap, synth-pop, synthwave, trap, ukraine, ukrainian, ukrainian pop",
     "Spotify_URL": "https://open.spotify.com/track/0Un8tNJLPWNoU3b7wXuSA2",
@@ -2855,7 +2964,9 @@
         "Artist": "DOROFEEVA",
         "SpotifyURL": "https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM"
       }
-    ]
+    ],
+    "ISRC": "QMFMF2653921",
+    "DurationMs": 160421
   },
   {
     "SongID": 1274871268,
@@ -2890,7 +3001,9 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766",
+    "DurationMs": 145698
   },
   {
     "SongID": 1274871196,
@@ -2921,7 +3034,9 @@
         "Artist": "MAX BARSKIH",
         "SpotifyURL": "https://open.spotify.com/artist/5zXGVPJHUzQPUXKA7AlTi5"
       }
-    ]
+    ],
+    "ISRC": "DGA062617776",
+    "DurationMs": 201907
   },
   {
     "SongID": 1274827640,
@@ -3046,7 +3161,9 @@
         "Artist": "Tatiana Bulanova",
         "SpotifyURL": "https://open.spotify.com/artist/2Agn1HUbcTPcPHwy7WAfHs"
       }
-    ]
+    ],
+    "ISRC": "QMFMG1412732",
+    "DurationMs": 266573
   },
   {
     "SongID": 1274802444,
@@ -3148,7 +3265,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386532453f37fed6853372c19",
     "Album": "Зірочка палай",
     "Duration": "2:08",
-    "Popularity": 0,
+    "Popularity": 56,
     "ReleaseDate": "2025-04-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/4J7GqAqdOfYrcOKJIp4m8U",
@@ -3506,7 +3623,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274850766,
@@ -3545,10 +3671,10 @@
     "Title": "Земляк",
     "Artist": "Koss & ПЛУТТО",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8f421ab734174d81c277dc7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Земляк",
+    "Duration": "2:42",
+    "Popularity": 55,
+    "ReleaseDate": "2026-09-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7uPOnWGKajCRMnaK98UNkI",
     "Platform": "apple_music",
@@ -4063,25 +4189,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871890,
     "Position": 130,
     "Title": "То одно, то другое",
     "Artist": "kizaru",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308b0c08bef5b561ab2ff297e",
+    "Album": "То одно, то другое",
+    "Duration": "2:58",
+    "Popularity": 48,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6NFWcsuoYdgkE72X4GSNtI",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4090,7 +4216,10 @@
         "Artist": "kizaru",
         "SpotifyURL": "https://open.spotify.com/artist/5NipqMGsY4AUeb7kGT8aVz"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2650120",
+    "DurationMs": 178604,
+    "SpotifyTrackID": "6NFWcsuoYdgkE72X4GSNtI"
   },
   {
     "SongID": null,
@@ -4145,7 +4274,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274836725,
@@ -4220,7 +4359,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3291d618e37e05580824057",
     "Album": "Врубай",
     "Duration": "2:30",
-    "Popularity": 0,
+    "Popularity": 45,
     "ReleaseDate": "2024-10-31",
     "Genre": "ukrainian pop, ukrainian viral pop",
     "Spotify_URL": "https://open.spotify.com/track/41hRWgoaw67f4VGMbNSfoZ",
@@ -4405,7 +4544,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274804841,
@@ -4439,25 +4580,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 142,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4466,7 +4607,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 267425,
@@ -4673,7 +4817,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUAGW2511213",
+    "DurationMs": 142325,
+    "ArtistLinks": [
+      {
+        "Artist": "BUSHIDO ZHO",
+        "SpotifyURL": "https://open.spotify.com/artist/27kGBCjiz5OXojkKX4xQ6R",
+        "ArtistID": 5615
+      },
+      {
+        "Artist": "Scally Milano",
+        "SpotifyURL": "https://open.spotify.com/artist/1nnaE1FllcW0TlDdPVmdPg",
+        "ArtistID": 13529
+      },
+      {
+        "Artist": "Полка",
+        "SpotifyURL": "https://open.spotify.com/artist/5VxeSwDCDsUT35ggejgYo2",
+        "ArtistID": 27687
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4877,7 +5040,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5094,7 +5267,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 1274837445,
@@ -5226,7 +5401,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1282823,
@@ -5260,25 +5437,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871733,
     "Position": 169,
     "Title": "Пожар",
     "Artist": "Полка",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dd328393aed6f93018f4719",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Пожар",
+    "Duration": "1:44",
+    "Popularity": 60,
+    "ReleaseDate": "2026-10-30",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/59VTtAfj6NniBKSnsut7qd",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+26",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5287,7 +5464,10 @@
         "Artist": "Полка",
         "SpotifyURL": "https://open.spotify.com/artist/5VxeSwDCDsUT35ggejgYo2"
       }
-    ]
+    ],
+    "ISRC": "RUAGV2638931",
+    "DurationMs": 104796,
+    "SpotifyTrackID": "59VTtAfj6NniBKSnsut7qd"
   },
   {
     "SongID": 1248024,
@@ -5355,25 +5535,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872322,
     "Position": 172,
     "Title": "Незнайомці",
     "Artist": "Golubenko & Shmiska",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735d0c4d6686cfd8cb01f0aaa3",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Будинок Художника",
+    "Duration": "2:36",
+    "Popularity": 47,
+    "ReleaseDate": "2026-11-19",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7hxS2CGV94heTyEdiKDwsO",
     "Platform": "apple_music",
     "CountryName": "Ukraine",
     "CountryCode": "ua",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5386,7 +5566,10 @@
         "Artist": "Shmiska",
         "SpotifyURL": "https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY"
       }
-    ]
+    ],
+    "ISRC": "UAEO12601219",
+    "DurationMs": 156831,
+    "SpotifyTrackID": "7hxS2CGV94heTyEdiKDwsO"
   },
   {
     "SongID": null,
@@ -5457,7 +5640,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4a7ed1b4fbe27509c11d671",
     "Album": "вотсап",
     "Duration": "2:49",
-    "Popularity": 0,
+    "Popularity": 49,
     "ReleaseDate": "2023-01-26",
     "Genre": "ukrainian pop",
     "Spotify_URL": "https://open.spotify.com/track/7iGdK8FeeKfWiLR3Ax6phw",
@@ -5538,9 +5721,17 @@
     "ArtistLinks": [
       {
         "Artist": "Eartha Kitt",
-        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC"
+        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC",
+        "ArtistID": 1645
+      },
+      {
+        "Artist": "Henri René and His Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/0oK8UXKZbQezeRhE0KeBAV",
+        "ArtistID": 89619
       }
-    ]
+    ],
+    "ISRC": "USBB10101085",
+    "DurationMs": 209000
   },
   {
     "SongID": 1273311,
@@ -5754,7 +5945,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "TCAGT2345275",
+    "DurationMs": 166500,
+    "ArtistLinks": [
+      {
+        "Artist": "Adam",
+        "SpotifyURL": "https://open.spotify.com/artist/19JYV5zLhGkyqClNjdSfdb",
+        "ArtistID": 101129
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5874,6 +6074,10 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
+        "Artist": "Woohox",
+        "SpotifyURL": "https://open.spotify.com/artist/4AJ8rIUUiF1DmoVE5ZKc0T"
+      },
+      {
         "Artist": "MAX BARSKIH",
         "SpotifyURL": "https://open.spotify.com/artist/5zXGVPJHUzQPUXKA7AlTi5"
       }
@@ -5907,6 +6111,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -6173,7 +6381,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736ce71829bd0d66284bd21f0a",
     "Album": "#ПОШТА",
     "Duration": "2:48",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2022-02-04",
     "Genre": "ukrainian pop",
     "Spotify_URL": "https://open.spotify.com/track/1n7AVWNbLx5OUhItzDTj4A",

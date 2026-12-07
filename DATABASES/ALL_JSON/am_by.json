@@ -78,7 +78,31 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877,
+    "ArtistLinks": [
+      {
+        "Artist": "Justice",
+        "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+      },
+      {
+        "Artist": "Tame Impala",
+        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+      },
+      {
+        "Artist": "SZA",
+        "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+      },
+      {
+        "Artist": "Grand Theft Auto VI",
+        "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+      },
+      {
+        "Artist": "King Gizzard & The Lizard Wizard",
+        "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
+      }
+    ]
   },
   {
     "SongID": 1274861188,
@@ -109,7 +133,9 @@
         "Artist": "МАЯК X",
         "SpotifyURL": "https://open.spotify.com/artist/0WRdR5OBXWtkOHZrOsf5Zq"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2638980",
+    "DurationMs": 181240
   },
   {
     "SongID": 1274799558,
@@ -143,28 +169,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274819113,
     "Position": 6,
     "Title": "Seven",
     "Artist": "Jung Kook & Latto",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273741fd4807f442af3f7359316",
+    "Album": "GOLDEN",
+    "Duration": "3:03",
+    "Popularity": 83,
+    "ReleaseDate": "2023-11-03",
+    "Genre": "k-pop",
+    "Spotify_URL": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
     "Platform": "apple_music",
     "CountryName": "Belarus",
     "CountryCode": "by",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USA2P2330093",
+    "DurationMs": 183550,
+    "SpotifyTrackID": "2HRgqmZQC0MC7GeNuDIXHN",
+    "ArtistLinks": [
+      {
+        "Artist": "Jung Kook",
+        "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+        "ArtistID": 4
+      },
+      {
+        "Artist": "Latto",
+        "SpotifyURL": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ",
+        "ArtistID": 5
+      }
+    ]
   },
   {
     "SongID": 1274838900,
@@ -189,7 +230,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1281434,
@@ -442,10 +497,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": 113593,
@@ -566,7 +629,9 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766",
+    "DurationMs": 145698
   },
   {
     "SongID": 1249930,
@@ -786,31 +851,48 @@
         "Artist": "BTS",
         "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
       }
-    ]
+    ],
+    "ISRC": "USA2P2634929",
+    "DurationMs": 178603
   },
   {
-    "SongID": null,
+    "SongID": 1274871884,
     "Position": 27,
     "Title": "Трилогия",
     "Artist": "Ваня Дмитриенко & BUSHIDO ZHO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27372db8d620d45899299b3b68c",
+    "Album": "Трилогия",
+    "Duration": "2:51",
+    "Popularity": 48,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6b4NdsNd7eleMYrMZNmBNX",
     "Platform": "apple_music",
     "CountryName": "Belarus",
     "CountryCode": "by",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUACR2305569",
+    "DurationMs": 171851,
+    "SpotifyTrackID": "6b4NdsNd7eleMYrMZNmBNX",
+    "ArtistLinks": [
+      {
+        "Artist": "Ваня Дмитриенко",
+        "SpotifyURL": "https://open.spotify.com/artist/1kxqshyCqWuOQJNCTgHKzM",
+        "ArtistID": 48032
+      },
+      {
+        "Artist": "BUSHIDO ZHO",
+        "SpotifyURL": "https://open.spotify.com/artist/27kGBCjiz5OXojkKX4xQ6R",
+        "ArtistID": 5615
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1034,10 +1116,10 @@
     "Title": "Земляк",
     "Artist": "Koss & ПЛУТТО",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8f421ab734174d81c277dc7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Земляк",
+    "Duration": "2:42",
+    "Popularity": 55,
+    "ReleaseDate": "2026-09-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7uPOnWGKajCRMnaK98UNkI",
     "Platform": "apple_music",
@@ -1071,7 +1153,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a590e5396970aa9b3a18aea0",
     "Album": "Vinyl #1",
     "Duration": "3:04",
-    "Popularity": 0,
+    "Popularity": 49,
     "ReleaseDate": "2019-09-27",
     "Genre": "russian pop",
     "Spotify_URL": "https://open.spotify.com/track/7cGY487fgXfyy3gT3LsbvX",
@@ -1239,6 +1321,10 @@
       {
         "Artist": "The Chemical Brothers",
         "SpotifyURL": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+      },
+      {
+        "Artist": "Q-Tip",
+        "SpotifyURL": "https://open.spotify.com/artist/3ZotbHeyVQKxQCPDJuQ4SU"
       }
     ]
   },
@@ -1513,7 +1599,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a590e5396970aa9b3a18aea0",
     "Album": "Vinyl #1",
     "Duration": "3:39",
-    "Popularity": 0,
+    "Popularity": 53,
     "ReleaseDate": "2019-09-27",
     "Genre": "russian pop",
     "Spotify_URL": "https://open.spotify.com/track/0EwolAxaweC2ptBlzDHYo5",
@@ -1640,7 +1726,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731c58c876424f873dcf951575",
     "Album": "Венера-Юпитер",
     "Duration": "2:07",
-    "Popularity": 0,
+    "Popularity": 48,
     "ReleaseDate": "2021-01-01",
     "Genre": "russian pop, russian viral pop",
     "Spotify_URL": "https://open.spotify.com/track/0Ot69EEAbZaZohRSYYu0I7",
@@ -1918,7 +2004,9 @@
         "Artist": "Tatiana Bulanova",
         "SpotifyURL": "https://open.spotify.com/artist/2Agn1HUbcTPcPHwy7WAfHs"
       }
-    ]
+    ],
+    "ISRC": "QMFMG1412732",
+    "DurationMs": 266573
   },
   {
     "SongID": 105,
@@ -2589,7 +2677,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      }
+    ]
   },
   {
     "SongID": 1271,
@@ -3020,7 +3114,9 @@
         "Artist": "Daft Punk",
         "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
-    ]
+    ],
+    "ISRC": "USUG11600976",
+    "DurationMs": 230453
   },
   {
     "SongID": null,
@@ -3228,7 +3324,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ваня Дмитриенко",
+        "SpotifyURL": "https://open.spotify.com/artist/1kxqshyCqWuOQJNCTgHKzM"
+      },
+      {
+        "Artist": "Malbec",
+        "SpotifyURL": "https://open.spotify.com/artist/5BwfcZdtiyHLvxKi7JrNMz"
+      },
+      {
+        "Artist": "Siuzanna",
+        "SpotifyURL": "https://open.spotify.com/artist/6Gk9dBiOslC7BfljIWmzj2"
+      }
+    ]
   },
   {
     "SongID": 1283681,
@@ -3346,7 +3456,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3386,7 +3506,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730a18f0330e3d0826896847a1",
     "Album": "Король и Шут (Будь как дома, путник...)",
     "Duration": "3:11",
-    "Popularity": 0,
+    "Popularity": 54,
     "ReleaseDate": "1997-01-01",
     "Genre": "classic russian rock, horror punk, russian folk rock, russian metal, russian punk, russian punk rock, russian rock, russian ska",
     "Spotify_URL": "https://open.spotify.com/track/2sxdC5eX9f5VmtDsb857Sg",
@@ -3501,11 +3621,11 @@
     "Title": "Космос",
     "Artist": "Skryptonite, Charusha",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273666f45319fbd2f9085712cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Romantic Collection",
+    "Duration": "03:47",
+    "Popularity": 53,
+    "ReleaseDate": "2023-12-29",
+    "Genre": "central asian hip hop, kazakh hip hop, russian hip hop, russian trap",
     "Spotify_URL": "https://open.spotify.com/track/4s3aziytzzf7gBafKcYcLX",
     "Platform": "apple_music",
     "CountryName": "Belarus",
@@ -3895,7 +4015,9 @@
         "Artist": "Ray Dalton",
         "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
       }
-    ]
+    ],
+    "ISRC": "GMM881200002",
+    "DurationMs": 258431
   },
   {
     "SongID": 1593,
@@ -4428,9 +4550,17 @@
     "ArtistLinks": [
       {
         "Artist": "Eartha Kitt",
-        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC"
+        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC",
+        "ArtistID": 1645
+      },
+      {
+        "Artist": "Henri René and His Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/0oK8UXKZbQezeRhE0KeBAV",
+        "ArtistID": 89619
       }
-    ]
+    ],
+    "ISRC": "USBB10101085",
+    "DurationMs": 209000
   },
   {
     "SongID": null,
@@ -4464,7 +4594,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27394bb7eb0a0acbbe54b1d7048",
     "Album": "Феникс",
     "Duration": "3:57",
-    "Popularity": 0,
+    "Popularity": 61,
     "ReleaseDate": "2022-06-24",
     "Genre": "russian pop",
     "Spotify_URL": "https://open.spotify.com/track/4zOLAk87gHl97sbqmntbJG",
@@ -4550,7 +4680,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6f1ade459affcb42a10077e",
     "Album": "Царица",
     "Duration": "3:35",
-    "Popularity": 0,
+    "Popularity": 65,
     "ReleaseDate": "2023-09-29",
     "Genre": "russian pop",
     "Spotify_URL": "https://open.spotify.com/track/1sgGy5HcUAdYoWGj3RXmYb",
@@ -4703,7 +4833,9 @@
         "Artist": "ATEEZ",
         "SpotifyURL": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
       }
-    ]
+    ],
+    "ISRC": "KRD442600010",
+    "DurationMs": 156034
   },
   {
     "SongID": 1274838253,
@@ -4713,7 +4845,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738753e399225e733398006d98",
     "Album": "Рок будет жить",
     "Duration": "3:08",
-    "Popularity": 0,
+    "Popularity": 6,
     "ReleaseDate": "2025-10-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0qpDVr9jHzJBVfPAKhowST",
@@ -4840,7 +4972,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dd444f84d3c088895125a82d",
     "Album": "Против правил",
     "Duration": "3:09",
-    "Popularity": 0,
+    "Popularity": 54,
     "ReleaseDate": "2008-06-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3ZrfBZASzUdMCEaG7osALe",
@@ -5135,7 +5267,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27394515ed61119b8543431ea89",
     "Album": "Звезда по имени Солнце",
     "Duration": "3:45",
-    "Popularity": 0,
+    "Popularity": 55,
     "ReleaseDate": "1989-01-01",
     "Genre": "classic russian rock, russian post-punk, russian rock",
     "Spotify_URL": "https://open.spotify.com/track/4g87T7h8coshsA1zJjFFbG",
@@ -5441,7 +5573,9 @@
         "Artist": "Ellie Goulding",
         "SpotifyURL": "https://open.spotify.com/artist/0X2BH1fck6amBIoJhDVmmJ"
       }
-    ]
+    ],
+    "ISRC": "GBARL1401201",
+    "DurationMs": 227266
   },
   {
     "SongID": null,
@@ -5606,7 +5740,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 1274823364,
@@ -5667,6 +5815,10 @@
       {
         "Artist": "Lady Gaga",
         "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+        "Artist": "Colby O'Donis",
+        "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
       }
     ]
   },
@@ -5911,7 +6063,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+      }
+    ]
   },
   {
     "SongID": 202211,
@@ -6003,6 +6161,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -6101,7 +6263,9 @@
         "Artist": "Calvin Harris",
         "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
       }
-    ]
+    ],
+    "ISRC": "USUM71115507",
+    "DurationMs": 215226
   },
   {
     "SongID": 236484,
@@ -6111,7 +6275,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349ec2dfddae275afa41278e7",
     "Album": "Сияй",
     "Duration": "2:01",
-    "Popularity": 0,
+    "Popularity": 55,
     "ReleaseDate": "2020-07-10",
     "Genre": "russian pop",
     "Spotify_URL": "https://open.spotify.com/track/5ct1HcejSSMlu6vCyWGNXM",

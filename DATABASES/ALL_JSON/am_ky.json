@@ -91,7 +91,9 @@
         "Artist": "Attomatic",
         "SpotifyURL": "https://open.spotify.com/artist/5QkYxKkEofNkQc82SgamSb"
       }
-    ]
+    ],
+    "ISRC": "QZHZ52611134",
+    "DurationMs": 141187
   },
   {
     "SongID": 1274859236,
@@ -224,7 +226,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274859313,
@@ -443,7 +447,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -594,7 +604,9 @@
         "Artist": "Drake",
         "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
       }
-    ]
+    ],
+    "ISRC": "USUG12604801",
+    "DurationMs": 130329
   },
   {
     "SongID": null,
@@ -661,7 +673,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -874,7 +888,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": 1274804630,
@@ -1210,6 +1230,10 @@
       {
         "Artist": "Drake",
         "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Lil Baby",
+        "SpotifyURL": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
       }
     ]
   },
@@ -1435,25 +1459,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 47,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
     "CountryCode": "ky",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1462,7 +1486,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": null,
@@ -1638,7 +1665,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": 1274804643,
@@ -1799,7 +1832,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1274849127,
@@ -1824,7 +1863,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1274862092,
@@ -2122,25 +2167,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 69,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
     "CountryCode": "ky",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2149,7 +2194,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1274798893,
@@ -2205,7 +2253,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2442,7 +2496,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1274803791,
@@ -2567,7 +2627,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mariah the Scientist",
+        "SpotifyURL": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2809,7 +2875,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2997,7 +3077,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -3028,7 +3114,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 10163,
@@ -3136,25 +3224,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 102,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
     "CountryCode": "ky",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-25",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3163,7 +3251,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": 1274863166,
@@ -3199,7 +3290,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUG12604795",
+    "DurationMs": 218388
   },
   {
     "SongID": 1274802773,
@@ -3244,7 +3337,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c3b8934ffe9065c45b9914ab",
     "Album": "King Of The Dancehall",
     "Duration": "3:24",
-    "Popularity": 0,
+    "Popularity": 65,
     "ReleaseDate": "2016-06-10",
     "Genre": "dancehall, jamaican dancehall, reggae fusion",
     "Spotify_URL": "https://open.spotify.com/track/4C1Smq2t3MVOPzsUPWW0oX",
@@ -3290,7 +3383,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3376,7 +3479,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1274804551,
@@ -3401,7 +3510,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3680,7 +3798,9 @@
         "Artist": "Masicka",
         "SpotifyURL": "https://open.spotify.com/artist/2Gzy8TYJ5xrEMDyUjZuDsK"
       }
-    ]
+    ],
+    "ISRC": "QMDA62620316",
+    "DurationMs": 207215
   },
   {
     "SongID": 1274805235,
@@ -3799,7 +3919,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": 1274849016,
@@ -4131,7 +4257,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 1272382,
@@ -4227,25 +4359,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 138,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
     "CountryCode": "ky",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-17",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4254,7 +4386,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": null,
@@ -4292,11 +4427,11 @@
     "Title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
     "Artist": "Gwen Stefani, Blake Shelton",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "You Make It Feel Like Christmas",
+    "Duration": "02:36",
+    "Popularity": 74,
+    "ReleaseDate": "2017-10-06",
+    "Genre": "dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
@@ -4322,25 +4457,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871803,
     "Position": 141,
     "Title": "Let's Get Back",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:06",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
     "CountryCode": "ky",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+27",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4349,7 +4484,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608982",
+    "DurationMs": 126378,
+    "SpotifyTrackID": "0nYZvrBhLzMN4PC6VMOM1K"
   },
   {
     "SongID": 1274803950,
@@ -4388,10 +4526,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -4411,7 +4549,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274799115,
@@ -4436,7 +4576,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Armanii",
+        "SpotifyURL": "https://open.spotify.com/artist/48ZXHIYtqeBiklzhu3lAey"
+      },
+      {
+        "Artist": "cjthechemist",
+        "SpotifyURL": "https://open.spotify.com/artist/6RDY4LRYno0UwPMHsxOKAe"
+      }
+    ]
   },
   {
     "SongID": 1274848079,
@@ -4467,7 +4617,9 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 1274799815,
@@ -4620,7 +4772,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": 1136834,
@@ -4777,7 +4935,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Malie Donn",
+        "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
+      }
+    ]
   },
   {
     "SongID": 67560,
@@ -5037,7 +5201,8 @@
         "Artist": "Gyptian",
         "SpotifyURL": "https://open.spotify.com/artist/2JX4h8xm0hNxCB0aNBWzyi"
       }
-    ]
+    ],
+    "ISRC": "USVPR0920101"
   },
   {
     "SongID": 300,
@@ -5129,7 +5294,9 @@
         "Artist": "Morgan Wallen",
         "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
       }
-    ]
+    ],
+    "ISRC": "USUG12607376",
+    "DurationMs": 213805
   },
   {
     "SongID": 1274827478,
@@ -5163,25 +5330,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 168,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
     "CountryCode": "ky",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5190,7 +5357,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 2092,
@@ -5198,11 +5368,11 @@
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
     "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Grateful",
+    "Duration": "03:24",
+    "Popularity": 79,
+    "ReleaseDate": "2017-06-22",
+    "Genre": "hip hop, miami hip hop, pop rap, rap",
     "Spotify_URL": "https://open.spotify.com/track/1OAh8uOEOvTDqkKFsKksCi",
     "Platform": "apple_music",
     "CountryName": "Cayman Islands",
@@ -5316,7 +5486,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": 4540,
@@ -5597,7 +5773,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Prince Swanny",
+        "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+      }
+    ]
   },
   {
     "SongID": 1274848163,
@@ -6051,8 +6233,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Morgan Wallen",
-        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+        "Artist": "Wallen Walker",
+        "SpotifyURL": "https://open.spotify.com/artist/6oguSI6MGQRz4A2YEEIzyF"
+      },
+      {
+        "Artist": "Chase Morgan",
+        "SpotifyURL": "https://open.spotify.com/artist/1JuBxvHTXcjAWhKg6omR15"
       }
     ]
   },

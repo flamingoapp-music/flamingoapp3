@@ -63,7 +63,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KRMIM2655904",
+    "DurationMs": 208000
   },
   {
     "SongID": null,
@@ -218,7 +220,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "JPWP02670574",
+    "DurationMs": 166000
   },
   {
     "SongID": null,
@@ -453,7 +457,9 @@
         "Artist": "GOT7",
         "SpotifyURL": "https://open.spotify.com/artist/6nfDaffa50mKtEOwR8g4df"
       }
-    ]
+    ],
+    "ISRC": "US5TA1400110",
+    "DurationMs": 196701
   },
   {
     "SongID": 1281434,
@@ -604,11 +610,21 @@
     "IsRemix": 0,
     "ArtistLinks": [
       {
-        "Artist": "양홍원",
+        "Artist": "YANGHONGWON",
         "SpotifyURL": "https://open.spotify.com/artist/1SsVqqC31h54Hg08g7uQhM"
+      },
+      {
+        "Artist": "Skinny Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/0E0fq98DMHhkAgiXWpCViX"
+      },
+      {
+        "Artist": "Homeboy",
+        "SpotifyURL": "https://open.spotify.com/artist/7ocuKBIqxHfc5m49bY7hO7"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KRA381900423",
+    "DurationMs": 267330
   },
   {
     "SongID": 1274845893,
@@ -639,7 +655,9 @@
         "Artist": "Hearts2Hearts",
         "SpotifyURL": "https://open.spotify.com/artist/1ZLU77nRzQIaP23mVSYpCQ"
       }
-    ]
+    ],
+    "ISRC": "KRA302600232",
+    "DurationMs": 163000
   },
   {
     "SongID": null,
@@ -1584,7 +1602,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KRA491600449",
+    "DurationMs": 226128,
+    "ArtistLinks": [
+      {
+        "Artist": "Heize",
+        "SpotifyURL": "https://open.spotify.com/artist/5dCvSnVduaFleCnyy98JMo",
+        "ArtistID": 104533
+      },
+      {
+        "Artist": "DEAN",
+        "SpotifyURL": "https://open.spotify.com/artist/3eCd0TZrBPm2n9cDG6yWfF",
+        "ArtistID": 103060
+      },
+      {
+        "Artist": "dj friz",
+        "SpotifyURL": "https://open.spotify.com/artist/0js3wKXyi7RL11sfOykRt1",
+        "ArtistID": 100851
+      }
+    ]
   },
   {
     "SongID": 1274848762,
@@ -1952,7 +1989,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KRA492600218",
+    "DurationMs": 218796,
+    "ArtistLinks": [
+      {
+        "Artist": "NOWIMYOUNG",
+        "SpotifyURL": "https://open.spotify.com/artist/66LxteaHD7NvxCnkQoyw2G",
+        "ArtistID": 86285
+      },
+      {
+        "Artist": "Royal 44",
+        "SpotifyURL": "https://open.spotify.com/artist/6I5eyZiVUpuPwE8mTXp7hC",
+        "ArtistID": 54187
+      },
+      {
+        "Artist": "SUNWOO",
+        "SpotifyURL": "https://open.spotify.com/artist/27Uaxd3EmAW0Hl3Atpf74q",
+        "ArtistID": 87899
+      }
+    ]
   },
   {
     "SongID": 1274860556,
@@ -1977,7 +2033,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KSA002652375",
+    "DurationMs": 172978,
+    "ArtistLinks": [
+      {
+        "Artist": "ALLDAY PROJECT",
+        "SpotifyURL": "https://open.spotify.com/artist/4gEMn0YPOdotLOygnk0Ng2",
+        "ArtistID": 48834
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2011,7 +2076,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302d5813d371933a362092372",
     "Album": "yours",
     "Duration": "2:45",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2019-04-10",
     "Genre": "korean ost",
     "Spotify_URL": "https://open.spotify.com/track/24ISyrkOgpc0IodIEUokog",
@@ -2026,7 +2091,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "데이먼스 이어 Damons year",
+        "SpotifyURL": "https://open.spotify.com/artist/2T5KKZuEEudb7alCJ1pCus"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2323,7 +2394,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27312abd3348ebe29860370ea6e",
     "Album": "민승아 최신 명품 디스코",
     "Duration": "2:31",
-    "Popularity": 0,
+    "Popularity": 3,
     "ReleaseDate": "2023-04-19",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/09KcTWZt7BxKfLnIqUikh2",
@@ -2338,7 +2409,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "민승아",
+        "SpotifyURL": "https://open.spotify.com/artist/2kjThnHNj07MYAEvdtcXIk"
+      }
+    ]
   },
   {
     "SongID": 5580,
@@ -2624,7 +2701,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 1274870835,
@@ -2656,7 +2735,9 @@
         "Artist": "BIGBANG",
         "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
       }
-    ]
+    ],
+    "ISRC": "KRA402600062",
+    "DurationMs": 164145
   },
   {
     "SongID": null,
@@ -2801,7 +2882,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USUM71814888",
+    "DurationMs": 157560
   },
   {
     "SongID": null,
@@ -2911,7 +2994,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3140,6 +3232,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -3718,7 +3814,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -3859,7 +3957,9 @@
         "Artist": "NCT WISH",
         "SpotifyURL": "https://open.spotify.com/artist/4FqmqIspLaUGtxAFFLsZxc"
       }
-    ]
+    ],
+    "ISRC": "KRA302600400",
+    "DurationMs": 185000
   },
   {
     "SongID": null,
@@ -4144,7 +4244,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "데이먼스 이어 Damons year",
+        "SpotifyURL": "https://open.spotify.com/artist/2T5KKZuEEudb7alCJ1pCus"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4612,25 +4718,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 164,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "South Korea",
     "CountryCode": "kr",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+11",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4639,7 +4745,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": null,
@@ -4839,7 +4948,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "데이먼스 이어 Damons year",
+        "SpotifyURL": "https://open.spotify.com/artist/2T5KKZuEEudb7alCJ1pCus"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4894,7 +5009,9 @@
         "Artist": "XG",
         "SpotifyURL": "https://open.spotify.com/artist/0LOK81e9H5lr61HlGGHqwA"
       }
-    ]
+    ],
+    "ISRC": "JPB602602723",
+    "DurationMs": 185229
   },
   {
     "SongID": null,
@@ -5058,7 +5175,9 @@
         "Artist": "NCT DREAM",
         "SpotifyURL": "https://open.spotify.com/artist/1gBUSTR3TyDdTVFIaQnc02"
       }
-    ]
+    ],
+    "ISRC": "KRA302600455",
+    "DurationMs": 192133
   },
   {
     "SongID": null,
@@ -5236,7 +5355,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27365fcac4708f8719ea408bc8b",
     "Album": "D",
     "Duration": "4:24",
-    "Popularity": 0,
+    "Popularity": 62,
     "ReleaseDate": "2015-07-01",
     "Genre": "k-pop, k-pop boy group",
     "Spotify_URL": "https://open.spotify.com/track/77IZ5gbHrUR6lp9gE9QqYb",

@@ -28,7 +28,9 @@
         "Artist": "Felipe e Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
       }
-    ]
+    ],
+    "ISRC": "QRVEB2600067",
+    "DurationMs": 175577
   },
   {
     "SongID": null,
@@ -95,7 +97,9 @@
         "Artist": "MC Marsha",
         "SpotifyURL": "https://open.spotify.com/artist/6jlX5Md4XM8Qpz86CRnwxP"
       }
-    ]
+    ],
+    "ISRC": "BRSME2601202",
+    "DurationMs": 127764
   },
   {
     "SongID": 1274848128,
@@ -120,7 +124,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BKGNR2600051",
+    "DurationMs": 143371,
+    "ArtistLinks": [
+      {
+        "Artist": "João Gustavo e Murilo",
+        "SpotifyURL": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
+      },
+      {
+        "Artist": "Grelo",
+        "SpotifyURL": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
+      }
+    ]
   },
   {
     "SongID": 11178,
@@ -198,7 +214,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 205263,
@@ -317,7 +335,8 @@
         "Artist": "Honaiser",
         "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
       }
-    ]
+    ],
+    "DurationMs": 243692
   },
   {
     "SongID": 1274857713,
@@ -342,7 +361,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BKU822600055",
+    "DurationMs": 153721,
+    "ArtistLinks": [
+      {
+        "Artist": "Netto Brito",
+        "SpotifyURL": "https://open.spotify.com/artist/1slHyPE5gIYlHAKLiLv9PU",
+        "ArtistID": 67844
+      },
+      {
+        "Artist": "Luan Pereira",
+        "SpotifyURL": "https://open.spotify.com/artist/5kVgcCdPbeUwxBqWxi2Ktl",
+        "ArtistID": 304
+      }
+    ]
   },
   {
     "SongID": null,
@@ -395,7 +428,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Panda",
+        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
+      },
+      {
+        "Artist": "MJ Records",
+        "SpotifyURL": "https://open.spotify.com/artist/0oAZhL6hFrM3YRr6QzjlOf"
+      }
+    ]
   },
   {
     "SongID": 1274861091,
@@ -451,7 +494,15 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BRRGE2500260",
+    "DurationMs": 192367,
+    "ArtistLinks": [
+      {
+        "Artist": "Grupo Menos É Mais",
+        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+      }
+    ]
   },
   {
     "SongID": 1274849971,
@@ -482,7 +533,9 @@
         "Artist": "Slayyyter",
         "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
       }
-    ]
+    ],
+    "ISRC": "USQX92603227",
+    "DurationMs": 238505
   },
   {
     "SongID": 121856,
@@ -544,7 +597,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1287544,
@@ -618,7 +673,9 @@
         "Artist": "Zé Vaqueiro",
         "SpotifyURL": "https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt"
       }
-    ]
+    ],
+    "ISRC": "BKSGS2600138",
+    "DurationMs": 157814
   },
   {
     "SongID": 538690,
@@ -745,25 +802,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871864,
     "Position": 24,
     "Title": "O Que Eu Faço Amanhã (Ao Vivo)",
     "Artist": "Ferrugem",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733de551dbc8f4805702110011",
+    "Album": "Legado: Ferrugem Canta Alcione (Ao Vivo)",
+    "Duration": "5:07",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2RholJSxEimfDpUMw8bd5E",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -772,7 +829,10 @@
         "Artist": "Ferrugem",
         "SpotifyURL": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
       }
-    ]
+    ],
+    "ISRC": "BXG3O2500531",
+    "DurationMs": 307755,
+    "SpotifyTrackID": "2RholJSxEimfDpUMw8bd5E"
   },
   {
     "SongID": 1274848133,
@@ -797,7 +857,41 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MC Jvila",
+        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+      },
+      {
+        "Artist": "KayBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy"
+      },
+      {
+        "Artist": "Veigh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
+      },
+      {
+        "Artist": "Vulgo FK",
+        "SpotifyURL": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
+      },
+      {
+        "Artist": "Honaiser",
+        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
+      },
+      {
+        "Artist": "Nagalli",
+        "SpotifyURL": "https://open.spotify.com/artist/6TPJK8tv3AKKSsw0lENTQk"
+      },
+      {
+        "Artist": "Stick",
+        "SpotifyURL": "https://open.spotify.com/artist/06DkLIR1RQFV7kEom04Frt"
+      },
+      {
+        "Artist": "Toledo",
+        "SpotifyURL": "https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30"
+      }
+    ]
   },
   {
     "SongID": 1274857714,
@@ -928,25 +1022,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871854,
     "Position": 30,
     "Title": "Devagarinho",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:15",
+    "Popularity": 70,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3ZvpLoyAxsL9wvlaeKi4qr",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -955,7 +1049,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600031",
+    "DurationMs": 135226,
+    "SpotifyTrackID": "3ZvpLoyAxsL9wvlaeKi4qr"
   },
   {
     "SongID": 1274839364,
@@ -986,7 +1083,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 1274845596,
@@ -1082,25 +1181,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871863,
     "Position": 35,
     "Title": "Além da Cama (Ao Vivo)",
     "Artist": "Ferrugem",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733de551dbc8f4805702110011",
+    "Album": "Legado: Ferrugem Canta Alcione (Ao Vivo)",
+    "Duration": "4:02",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6VPqojnj9rfimR9NOwVnKZ",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1109,7 +1208,10 @@
         "Artist": "Ferrugem",
         "SpotifyURL": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
       }
-    ]
+    ],
+    "ISRC": "BXG3O2500528",
+    "DurationMs": 242946,
+    "SpotifyTrackID": "6VPqojnj9rfimR9NOwVnKZ"
   },
   {
     "SongID": 1274842415,
@@ -1164,7 +1266,9 @@
         "Artist": "Dj Aladin GDB",
         "SpotifyURL": "https://open.spotify.com/artist/1IVneWn4g15GupVFKwNdGJ"
       }
-    ]
+    ],
+    "ISRC": "BK44R2600030",
+    "DurationMs": 459212
   },
   {
     "SongID": 501603,
@@ -1348,7 +1452,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Grupo Menos É Mais",
+        "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+      },
+      {
+        "Artist": "NATTAN",
+        "SpotifyURL": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+      }
+    ]
   },
   {
     "SongID": 1274845646,
@@ -1448,25 +1562,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871859,
     "Position": 46,
     "Title": "Vai Toma",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:07",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2VVZ5hwN2jOEs0pxukZBIu",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1475,7 +1589,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600032",
+    "DurationMs": 127513,
+    "SpotifyTrackID": "2VVZ5hwN2jOEs0pxukZBIu"
   },
   {
     "SongID": null,
@@ -1530,7 +1647,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BRWNV2000237",
+    "DurationMs": 205586,
+    "ArtistLinks": [
+      {
+        "Artist": "Marília Mendonça",
+        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8",
+        "ArtistID": 729
+      }
+    ]
   },
   {
     "SongID": 22419,
@@ -1555,7 +1681,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marília Mendonça",
+        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+      }
+    ]
   },
   {
     "SongID": 1274867100,
@@ -1563,10 +1695,10 @@
     "Title": "Wonderwall (Remastered)",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+    "Duration": "258773",
+    "Popularity": 85,
+    "ReleaseDate": "1995",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
     "Platform": "apple_music",
@@ -1586,7 +1718,8 @@
         "Artist": "Oasis",
         "SpotifyURL": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4"
       }
-    ]
+    ],
+    "ISRC": "GBQCP1400109"
   },
   {
     "SongID": 1274802815,
@@ -1677,7 +1810,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Japa NK",
+        "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
+      },
+      {
+        "Artist": "MC Meno K",
+        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+      },
+      {
+        "Artist": "MC Ryan SP",
+        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
+      },
+      {
+        "Artist": "Mc Jacaré",
+        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
+      },
+      {
+        "Artist": "DJ DAVI DOGDOG",
+        "SpotifyURL": "https://open.spotify.com/artist/5ffbqOCrcxCejQ7oqfWXm9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1767,28 +1922,30 @@
         "Artist": "Pietro Zucaratto",
         "SpotifyURL": "https://open.spotify.com/artist/1NYy1PKT7lckH0Uph0xsD6"
       }
-    ]
+    ],
+    "ISRC": "BRWMB2601539",
+    "DurationMs": 192022
   },
   {
-    "SongID": null,
+    "SongID": 1274871861,
     "Position": 57,
     "Title": "Baile do W",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:05",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/69CD4YGi2zBoX5N9BmEAoo",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1797,7 +1954,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600039",
+    "DurationMs": 125941,
+    "SpotifyTrackID": "69CD4YGi2zBoX5N9BmEAoo"
   },
   {
     "SongID": 1431,
@@ -1822,7 +1982,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marília Mendonça",
+        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+      }
+    ]
   },
   {
     "SongID": 1239704,
@@ -1909,7 +2075,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "PEDRO SAMPAIO",
+        "SpotifyURL": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
+      }
+    ]
   },
   {
     "SongID": 1274801145,
@@ -1947,25 +2119,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871862,
     "Position": 63,
     "Title": "Ritmo do Encaixa",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:12",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3Y7j2zHxvyz58PQBRNw6DC",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1974,7 +2146,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600041",
+    "DurationMs": 132597,
+    "SpotifyTrackID": "3Y7j2zHxvyz58PQBRNw6DC"
   },
   {
     "SongID": null,
@@ -2152,7 +2327,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": 1274861811,
@@ -2177,7 +2366,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marília Mendonça",
+        "SpotifyURL": "https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2210,25 +2405,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871963,
     "Position": 72,
     "Title": "nekromantik!",
     "Artist": "Slayyyter",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
+    "Album": "WOR$T GIRL IN AMERICA / wor$t man in america",
+    "Duration": "3:12",
+    "Popularity": 70,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-35",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2237,7 +2432,10 @@
         "Artist": "Slayyyter",
         "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
       }
-    ]
+    ],
+    "ISRC": "USQX92605571",
+    "DurationMs": 192881,
+    "SpotifyTrackID": "0k3ApX3VF03NJgxN0K5JfW"
   },
   {
     "SongID": 108652,
@@ -2267,6 +2465,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -2330,7 +2532,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 914,
@@ -2448,7 +2652,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BC7SK2600050",
+    "DurationMs": 156579,
+    "ArtistLinks": [
+      {
+        "Artist": "NATTAN",
+        "SpotifyURL": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT",
+        "ArtistID": 101353
+      },
+      {
+        "Artist": "Zé Vaqueiro",
+        "SpotifyURL": "https://open.spotify.com/artist/5K8Rmjmf4RZFffz94EmBRt",
+        "ArtistID": 5836
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2575,7 +2793,9 @@
         "Artist": "Grupo Menos É Mais",
         "SpotifyURL": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
       }
-    ]
+    ],
+    "ISRC": "BXTUP2000035",
+    "DurationMs": 216818
   },
   {
     "SongID": 198183,
@@ -2767,25 +2987,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871865,
     "Position": 90,
     "Title": "Mulherada na Lancha",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:51",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6c05mlRBQ0dR1p2Ut2Wa78",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2794,7 +3014,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600043",
+    "DurationMs": 171338,
+    "SpotifyTrackID": "6c05mlRBQ0dR1p2Ut2Wa78"
   },
   {
     "SongID": 199,
@@ -2828,25 +3051,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871869,
     "Position": 92,
     "Title": "Na Frente do Cabaré / To Nem Aí / Cachorrão na Madrugada / Que Swing É Esse / Carro de Playboy",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "4:32",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3oyuic4HPDcFN5mv2E2cdk",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2855,7 +3078,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600045",
+    "DurationMs": 272673,
+    "SpotifyTrackID": "3oyuic4HPDcFN5mv2E2cdk"
   },
   {
     "SongID": 1274837542,
@@ -2943,7 +3169,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BCVV82500025",
+    "DurationMs": 170658,
+    "ArtistLinks": [
+      {
+        "Artist": "Guilherme & Benuto",
+        "SpotifyURL": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu",
+        "ArtistID": 399
+      },
+      {
+        "Artist": "Panda",
+        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz",
+        "ArtistID": 5398
+      }
+    ]
   },
   {
     "SongID": 205427,
@@ -2953,7 +3193,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397e177cf27a7833d6f9082ce",
     "Album": "Ao Vivo no Ibirapuera, Vol. 2",
     "Duration": "3:03",
-    "Popularity": 0,
+    "Popularity": 59,
     "ReleaseDate": "2020-03-20",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/42ynW96YtyRkp1nx2vE4g9",
@@ -3326,25 +3566,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871871,
     "Position": 108,
     "Title": "Boy do Carrão",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:47",
+    "Popularity": 63,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7ISiUEnqPDgA2gQJ6Dd4LC",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3353,7 +3593,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600047",
+    "DurationMs": 167441,
+    "SpotifyTrackID": "7ISiUEnqPDgA2gQJ6Dd4LC"
   },
   {
     "SongID": 204864,
@@ -3363,7 +3606,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4bcb493feeb9ac25cbfa023",
     "Album": "Diego & Victor Hugo Ao Vivo em Brasília - EP1",
     "Duration": "3:10",
-    "Popularity": 0,
+    "Popularity": 59,
     "ReleaseDate": "2019-03-22",
     "Genre": "arrocha, sertanejo, sertanejo pop, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/2PqPSf3gtTED79rWGwVtYg",
@@ -3423,7 +3666,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274848136,
@@ -3713,7 +3958,9 @@
         "Artist": "Matheus Fernandes",
         "SpotifyURL": "https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c"
       }
-    ]
+    ],
+    "ISRC": "BCM8E2300013",
+    "DurationMs": 159322
   },
   {
     "SongID": 1284108,
@@ -3761,7 +4008,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   },
   {
     "SongID": 1274819447,
@@ -3940,7 +4189,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BX2DO2600001",
+    "DurationMs": 269600,
+    "ArtistLinks": [
+      {
+        "Artist": "Baco Exu do Blues",
+        "SpotifyURL": "https://open.spotify.com/artist/78nr1pVnDR7qZH6QbVMYZf",
+        "ArtistID": 2464
+      },
+      {
+        "Artist": "Marina Sena",
+        "SpotifyURL": "https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L",
+        "ArtistID": 3899
+      }
+    ]
   },
   {
     "SongID": 12447,
@@ -4194,25 +4457,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871879,
     "Position": 135,
     "Title": "Louquinha",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:36",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3SAXao6gFYLok5Fo4DlceR",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4221,7 +4484,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600049",
+    "DurationMs": 156409,
+    "SpotifyTrackID": "3SAXao6gFYLok5Fo4DlceR"
   },
   {
     "SongID": 130782,
@@ -4333,7 +4599,8 @@
         "Artist": "DJ Menor PR",
         "SpotifyURL": "https://open.spotify.com/artist/6dGVV3sQ1UpurvUsxob4hu"
       }
-    ]
+    ],
+    "DurationMs": 526153
   },
   {
     "SongID": 1274844058,
@@ -4673,25 +4940,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871881,
     "Position": 149,
     "Title": "Permanecer",
     "Artist": "Wesley Safadão",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f267127d3fd0ad1126b4226",
+    "Album": "Viva WS no Modo Prime",
+    "Duration": "2:40",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0IO4xOAIThCVu00I5tqqjj",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4700,7 +4967,10 @@
         "Artist": "Wesley Safadão",
         "SpotifyURL": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
       }
-    ]
+    ],
+    "ISRC": "BX12K2600051",
+    "DurationMs": 160564,
+    "SpotifyTrackID": "0IO4xOAIThCVu00I5tqqjj"
   },
   {
     "SongID": 1273949,
@@ -4828,7 +5098,9 @@
         "Artist": "Felipe e Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/7gZu6kPnY9enEi5FvgTO4F"
       }
-    ]
+    ],
+    "ISRC": "QRVEB2600070",
+    "DurationMs": 168485
   },
   {
     "SongID": 1224,
@@ -4902,7 +5174,9 @@
         "Artist": "Mc Lele JP",
         "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
       }
-    ]
+    ],
+    "ISRC": "BKC3C2600020",
+    "DurationMs": 228923
   },
   {
     "SongID": null,
@@ -4942,7 +5216,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bccf7bd68398aa587d3232fe",
     "Album": "O Céu Explica Tudo (Ao Vivo)",
     "Duration": "2:24",
-    "Popularity": 0,
+    "Popularity": 58,
     "ReleaseDate": "2017-07-07",
     "Genre": "agronejo, arrocha, musica tocantinense, sertanejo, sertanejo universitario",
     "Spotify_URL": "https://open.spotify.com/track/2RL74ODWD3YGcHIhNeJvNN",
@@ -5019,7 +5293,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Jão",
+        "SpotifyURL": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5057,11 +5337,11 @@
     "Title": "Pot-Pourri: Amor Perfeito / Tô Fazendo Falta / As Quatro Estações - Ao Vivo",
     "Artist": "Hugo & Guilherme, Marília Mendonça, Henrique & Juliano",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e6b330ecbaa177b6017a996",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "No Pelo Em Campo Grande (ao Vivo)",
+    "Duration": "4:30",
+    "Popularity": 65,
+    "ReleaseDate": "2018-12-07",
+    "Genre": "sertanejo, sertanejo universitário, agronejo, arrocha, forró",
     "Spotify_URL": "https://open.spotify.com/track/02ZKDw25OeDJ4WDU7pOZso",
     "Platform": "apple_music",
     "CountryName": "Brazil",
@@ -5127,7 +5407,9 @@
         "Artist": "MJ Records",
         "SpotifyURL": "https://open.spotify.com/artist/0oAZhL6hFrM3YRr6QzjlOf"
       }
-    ]
+    ],
+    "ISRC": "QZW9M2408761",
+    "DurationMs": 146750
   },
   {
     "SongID": null,
@@ -5281,7 +5563,25 @@
     "IsRemix": 0,
     "ISRC": "BKZZW2600024",
     "CoverSourceURL": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "DurationMs": 133913,
+    "ArtistLinks": [
+      {
+        "Artist": "Zé Felipe",
+        "SpotifyURL": "https://open.spotify.com/artist/7cmuxPnXRJxwuYDHfbD8Eu",
+        "ArtistID": 5304
+      },
+      {
+        "Artist": "Felipe Amorim",
+        "SpotifyURL": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U",
+        "ArtistID": 240
+      },
+      {
+        "Artist": "ARIA VEGA",
+        "SpotifyURL": "https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X",
+        "ArtistID": 86204
+      }
+    ]
   },
   {
     "SongID": 12959,
@@ -5357,7 +5657,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dfefeed04de5dd5e04e8f8d",
     "Album": "Churrasquinho do Menos É Mais (Ao Vivo)",
     "Duration": "8:41",
-    "Popularity": 0,
+    "Popularity": 71,
     "ReleaseDate": "2020-04-23",
     "Genre": "pagode, pagode novo",
     "Spotify_URL": "https://open.spotify.com/track/2ptHQBO7TQhEkXOeK9ST59",
@@ -5502,25 +5802,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 175,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-27",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5529,7 +5829,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": null,
@@ -5694,7 +5997,27 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BK4DA2637309",
+    "DurationMs": 230625,
+    "ArtistLinks": [
+      {
+        "Artist": "MC Jvila",
+        "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+      },
+      {
+        "Artist": "MC Meno K",
+        "SpotifyURL": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+      },
+      {
+        "Artist": "Mc Rodrigo do CN",
+        "SpotifyURL": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
+      },
+      {
+        "Artist": "DJ Glenner",
+        "SpotifyURL": "https://open.spotify.com/artist/6XX6KGpomRDPmGGm7bofCK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5721,49 +6044,69 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871880,
     "Position": 183,
     "Title": "Bi Festinha",
     "Artist": "LUDMILLA, HITMAKER & Puterrier",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737df0acee61252cbf9d840682",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Bi Festinha",
+    "Duration": "2:28",
+    "Popularity": 75,
+    "ReleaseDate": "2026-11-28",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4TODvJGQ6l1HmtpgyPrGbl",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BKSQE2600035",
+    "DurationMs": 148288,
+    "SpotifyTrackID": "4TODvJGQ6l1HmtpgyPrGbl",
+    "ArtistLinks": [
+      {
+        "Artist": "LUDMILLA",
+        "SpotifyURL": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi",
+        "ArtistID": 1145
+      },
+      {
+        "Artist": "HITMAKER",
+        "SpotifyURL": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg",
+        "ArtistID": 107116
+      },
+      {
+        "Artist": "Puterrier",
+        "SpotifyURL": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB",
+        "ArtistID": 3903
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871867,
     "Position": 184,
     "Title": "Tô Bem (Ao Vivo)",
     "Artist": "Simaria",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273482726462bee31aa41a8bada",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Tô Bem (Ao Vivo)",
+    "Duration": "2:57",
+    "Popularity": 76,
+    "ReleaseDate": "2026-11-12",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1EM8eeis0fqn5HKtaxYIv8",
     "Platform": "apple_music",
     "CountryName": "Brazil",
     "CountryCode": "br",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5772,7 +6115,10 @@
         "Artist": "Simaria",
         "SpotifyURL": "https://open.spotify.com/artist/1DvMyNx25NgalSWBp0kZWF"
       }
-    ]
+    ],
+    "ISRC": "QRSPG2600001",
+    "DurationMs": 177968,
+    "SpotifyTrackID": "1EM8eeis0fqn5HKtaxYIv8"
   },
   {
     "SongID": 619506,
@@ -5877,7 +6223,9 @@
         "Artist": "DJ Japa NK",
         "SpotifyURL": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
       }
-    ]
+    ],
+    "ISRC": "BK4DA2602832",
+    "DurationMs": 216000
   },
   {
     "SongID": 1228357,
@@ -6034,7 +6382,9 @@
         "Artist": "Henrique & Juliano",
         "SpotifyURL": "https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT"
       }
-    ]
+    ],
+    "ISRC": "BCVDD2200002",
+    "DurationMs": 172005
   },
   {
     "SongID": null,
@@ -6095,7 +6445,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -6212,7 +6564,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12602391",
+    "DurationMs": 225868
   },
   {
     "SongID": 1274813277,

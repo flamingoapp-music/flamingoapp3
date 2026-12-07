@@ -59,7 +59,8 @@
         "Artist": "Britney Spears",
         "SpotifyURL": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
       }
-    ]
+    ],
+    "ISRC": "USJI10000100"
   },
   {
     "SongID": 1274817343,
@@ -580,7 +581,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Hensonn",
+        "SpotifyURL": "https://open.spotify.com/artist/0snouHYzOWSgxRBYMQsa3H"
+      }
+    ]
   },
   {
     "SongID": 1274809520,
@@ -606,7 +613,13 @@
     "VersionType": "slowed",
     "VersionText": "slowed",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "glwzbll",
+        "SpotifyURL": "https://open.spotify.com/artist/4xNuIo74R6m1eXaz7RlpZ6"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1611,7 +1624,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Meghan Trainor",
+        "SpotifyURL": "https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1769,7 +1788,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "DEXC82600064",
+    "DurationMs": 158502
   },
   {
     "SongID": 1295904,
@@ -1939,7 +1960,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 20053,
@@ -1964,7 +1987,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anam",
+        "SpotifyURL": "https://open.spotify.com/artist/7att5BiR7AQzBfXMTrnLIu"
+      },
+      {
+        "Artist": "Noizy",
+        "SpotifyURL": "https://open.spotify.com/artist/2SabhGDiBSyaM6QSuBUVqB"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2073,6 +2106,10 @@
       {
         "Artist": "Clean Bandit",
         "SpotifyURL": "https://open.spotify.com/artist/6MDME20pz9RveH9rEXvrOM"
+      },
+      {
+        "Artist": "Zara Larsson",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
       }
     ]
   },
@@ -2135,6 +2172,10 @@
       {
         "Artist": "Eminem",
         "SpotifyURL": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+      },
+      {
+        "Artist": "Joyner Lucas",
+        "SpotifyURL": "https://open.spotify.com/artist/6C1ohJrd5VydigQtaGy5Wa"
       }
     ]
   },
@@ -2312,7 +2353,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kaso",
+        "SpotifyURL": "https://open.spotify.com/artist/1Brdq29oq6t0jyJeeLLMx0"
+      }
+    ]
   },
   {
     "SongID": 205,
@@ -2399,7 +2446,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bebe Rexha",
+        "SpotifyURL": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+      }
+    ]
   },
   {
     "SongID": 1274830863,
@@ -2594,7 +2647,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a411404c0777a89e7af7698f",
     "Album": "Lammah",
     "Duration": "3:41",
-    "Popularity": 0,
+    "Popularity": 59,
     "ReleaseDate": "2024-07-25",
     "Genre": "khaliji",
     "Spotify_URL": "https://open.spotify.com/track/0Hk9OFVAxB6mxTtLmmFdkT",
@@ -2747,7 +2800,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622fb223fab3f7471f948273",
     "Album": "Sbart ou tal adabi",
     "Duration": "5:46",
-    "Popularity": 0,
+    "Popularity": 32,
     "ReleaseDate": "1985",
     "Genre": "raï, moroccan chaabi, gnawa",
     "Spotify_URL": "https://open.spotify.com/track/66T3S4U0pEiuhj1kIWWBLp",
@@ -2762,7 +2815,13 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Hasni",
+        "SpotifyURL": "https://open.spotify.com/artist/6AqjzYRx9TeJDzKhkSSHFx"
+      }
+    ]
   },
   {
     "SongID": 613794,
@@ -2787,7 +2846,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Oualid",
+        "SpotifyURL": "https://open.spotify.com/artist/60tsxRkHtGIlk3IW8U8O2y"
+      }
+    ]
   },
   {
     "SongID": 1579,
@@ -3052,14 +3117,24 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wegz",
+        "SpotifyURL": "https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q"
+      },
+      {
+        "Artist": "Ash",
+        "SpotifyURL": "https://open.spotify.com/artist/4nkuNzBcYGlNmAqFWbHLqS"
+      }
+    ]
   },
   {
     "SongID": 1274803089,
     "Position": 106,
     "Title": "Aaouf El Denia",
     "Artist": "Mohamed Alsalim",
-    "CoverImage": "",
+    "CoverImage": "No Cover Image Available",
     "Album": "Ana Al Basma",
     "Duration": "3:46",
     "Popularity": 60,
@@ -3269,6 +3344,10 @@
       {
         "Artist": "Arash",
         "SpotifyURL": "https://open.spotify.com/artist/7hQmAXAzWI6D350VTgkKTG"
+      },
+      {
+        "Artist": "Helena",
+        "SpotifyURL": "https://open.spotify.com/artist/1AF5cgNny2BBAf4RGQOa03"
       }
     ]
   },
@@ -3649,7 +3728,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CAQ8S1618937",
+    "DurationMs": 235368,
+    "ArtistLinks": [
+      {
+        "Artist": "Fadel Chaker",
+        "SpotifyURL": "https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs",
+        "ArtistID": 36792
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3704,7 +3792,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SA",
+        "SpotifyURL": "https://open.spotify.com/artist/3eaS0SB97IZ1TVFv4XiTdm"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3961,6 +4055,10 @@
       {
         "Artist": "The Weeknd",
         "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "Lana Del Rey",
+        "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
       }
     ]
   },
@@ -4086,6 +4184,10 @@
       {
         "Artist": "Lil Nas X",
         "SpotifyURL": "https://open.spotify.com/artist/7jVv8c5Fj3E9VhNjxT4snq"
+      },
+      {
+        "Artist": "Billy Ray Cyrus",
+        "SpotifyURL": "https://open.spotify.com/artist/60rpJ9SgigSd16DOAG7GSa"
       }
     ]
   },
@@ -4499,7 +4601,9 @@
         "Artist": "Oumaima Taleb",
         "SpotifyURL": "https://open.spotify.com/artist/0SGQMQQEypFWC2f4ei4nZe"
       }
-    ]
+    ],
+    "ISRC": "LBA082200137",
+    "DurationMs": 285291
   },
   {
     "SongID": 1274859008,
@@ -4850,7 +4954,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Kygo",
+        "SpotifyURL": "https://open.spotify.com/artist/23fqKkggKUBHNkbKtXEls4"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
+      }
+    ]
   },
   {
     "SongID": 185489,
@@ -5038,7 +5152,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Faces",
+        "SpotifyURL": "https://open.spotify.com/artist/3v4feUQnU3VEUqFrjmtekL"
+      }
+    ]
   },
   {
     "SongID": 1274823711,
@@ -5277,6 +5397,14 @@
       {
         "Artist": "David Guetta",
         "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+      },
+      {
+        "Artist": "Akon",
+        "SpotifyURL": "https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV"
+      },
+      {
+        "Artist": "Ne-Yo",
+        "SpotifyURL": "https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj"
       }
     ]
   },
@@ -5396,7 +5524,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Avicii",
+        "SpotifyURL": "https://open.spotify.com/artist/1vCWHaC5f2uS3yhpwWbIA6"
+      }
+    ]
   },
   {
     "SongID": 1274827316,
@@ -5627,6 +5761,10 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
+        "Artist": "Artie Kane",
+        "SpotifyURL": "https://open.spotify.com/artist/6RwUkJwCo9vHoolEopAr3m"
+      },
+      {
         "Artist": "Kanye West",
         "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
       }
@@ -5655,7 +5793,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Cheb Hichem TGV",
+        "SpotifyURL": "https://open.spotify.com/artist/3EJQjKomRx3gpoYmP1bEIl"
+      }
+    ]
   },
   {
     "SongID": 1273785,

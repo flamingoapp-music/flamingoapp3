@@ -22,7 +22,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "HRAD32600012",
+    "DurationMs": 214444
   },
   {
     "SongID": 1274862009,
@@ -225,7 +227,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735624f811adaea3024caf283f",
     "Album": "#99",
     "Duration": "2:53",
-    "Popularity": 0,
+    "Popularity": 50,
     "ReleaseDate": "2019-09-09",
     "Genre": "balkan hip hop, turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/4xuXlbg8VPLUytXi3cFFyv",
@@ -436,7 +438,9 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1274861930,
@@ -483,7 +487,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274801495,
@@ -588,7 +594,9 @@
         "Artist": "Buba Corelli",
         "SpotifyURL": "https://open.spotify.com/artist/3ekwV8Mt8DgZvmuK2futxG"
       }
-    ]
+    ],
+    "ISRC": "QT47X2604268",
+    "DurationMs": 126118
   },
   {
     "SongID": 1274846640,
@@ -619,7 +627,9 @@
         "Artist": "Aleksandra Prijovic",
         "SpotifyURL": "https://open.spotify.com/artist/4yvRXgtIPiDMzH3wb1JPh7"
       }
-    ]
+    ],
+    "ISRC": "RSA222600213",
+    "DurationMs": 207321
   },
   {
     "SongID": 1274801505,
@@ -998,7 +1008,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273836d6fd93ef0b0b4ce1f7469",
     "Album": "Automatti",
     "Duration": "2:25",
-    "Popularity": 0,
+    "Popularity": 56,
     "ReleaseDate": "2023-01-24",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/2qNhNNk9EymM2BSVZmvGAH",
@@ -1160,7 +1170,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731a7c67c9fa61d862f3e7b33d",
     "Album": "Irina Shayk",
     "Duration": "3:26",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2021-07-08",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/2VxJbKWCcw2jTfhkCckeU3",
@@ -1191,7 +1201,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273537e3cb3d54979ebd24068bd",
     "Album": "Intime",
     "Duration": "3:15",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2020-08-07",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/2CQqPUYN8gJiQ0iOlZomCF",
@@ -1499,7 +1509,9 @@
         "Artist": "Jakov Jozinović",
         "SpotifyURL": "https://open.spotify.com/artist/4H4vGracMapJrFXdnXbFDP"
       }
-    ]
+    ],
+    "ISRC": "HRAD32600106",
+    "DurationMs": 228555
   },
   {
     "SongID": 1274819589,
@@ -2266,7 +2278,9 @@
         "Artist": "Relja",
         "SpotifyURL": "https://open.spotify.com/artist/6WDICXAWOWnKzhABntLJ09"
       }
-    ]
+    ],
+    "ISRC": "RSA222600693",
+    "DurationMs": 190758
   },
   {
     "SongID": 1274809134,
@@ -3226,7 +3240,9 @@
         "Artist": "Alexandra Matrix",
         "SpotifyURL": "https://open.spotify.com/artist/0hsKimiyETNpI8V9PRgzpN"
       }
-    ]
+    ],
+    "ISRC": "ATAJ11800225",
+    "DurationMs": 166000
   },
   {
     "SongID": 31248,
@@ -3236,7 +3252,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9a8ae1e34b32bfe3b73c893",
     "Album": "Localo",
     "Duration": "2:07",
-    "Popularity": 0,
+    "Popularity": 54,
     "ReleaseDate": "2021-11-27",
     "Genre": "turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/5w4SD8yKp2GerHGWkh3lLL",
@@ -3448,7 +3464,9 @@
         "Artist": "Jakov Jozinović",
         "SpotifyURL": "https://open.spotify.com/artist/4H4vGracMapJrFXdnXbFDP"
       }
-    ]
+    ],
+    "ISRC": "HRAD32600107",
+    "DurationMs": 239555
   },
   {
     "SongID": 1274798970,
@@ -3698,7 +3716,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "White Noise",
+        "SpotifyURL": "https://open.spotify.com/artist/0vGsBGlk5awWNjhaHKKmBn"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4062,7 +4086,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274808752,
@@ -4312,7 +4350,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6055b1ec7a97c504174e0f7",
     "Album": "Marina",
     "Duration": "2:20",
-    "Popularity": 0,
+    "Popularity": 53,
     "ReleaseDate": "2022-05-29",
     "Genre": "balkan trap, turbo folk",
     "Spotify_URL": "https://open.spotify.com/track/7KKNrjeKHv2tITzR3K9kKq",
@@ -4631,7 +4669,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Aleksandra Prijovic",
+        "SpotifyURL": "https://open.spotify.com/artist/4yvRXgtIPiDMzH3wb1JPh7"
+      },
+      {
+        "Artist": "Grand Production",
+        "SpotifyURL": "https://open.spotify.com/artist/0TQPTssnGiG6NUznNG4W86"
+      }
+    ]
   },
   {
     "SongID": 1274799978,
@@ -5069,7 +5117,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Marko Perković Thompson",
+        "SpotifyURL": "https://open.spotify.com/artist/5kA5yw8TqGXqQ9Lk7fFYhb"
+      }
+    ]
   },
   {
     "SongID": 1274810147,
@@ -5835,6 +5889,14 @@
       {
         "Artist": "Maya Berovic",
         "SpotifyURL": "https://open.spotify.com/artist/4rDcBPP6ea23Vaix3EFFWO"
+      },
+      {
+        "Artist": "Buba Corelli",
+        "SpotifyURL": "https://open.spotify.com/artist/3ekwV8Mt8DgZvmuK2futxG"
+      },
+      {
+        "Artist": "Jala Brat",
+        "SpotifyURL": "https://open.spotify.com/artist/6C1X5Uh3DPIkC2gaVq00BL"
       }
     ]
   },
@@ -5999,7 +6061,9 @@
         "Artist": "Devito",
         "SpotifyURL": "https://open.spotify.com/artist/0JQ4vokBBqHxHzRb36fSWN"
       }
-    ]
+    ],
+    "ISRC": "FRX282618314",
+    "DurationMs": 168750
   },
   {
     "SongID": 1274848762,
@@ -6181,7 +6245,9 @@
         "Artist": "Jakov Jozinović",
         "SpotifyURL": "https://open.spotify.com/artist/4H4vGracMapJrFXdnXbFDP"
       }
-    ]
+    ],
+    "ISRC": "HRAD32600104",
+    "DurationMs": 200555
   },
   {
     "SongID": 1274846656,

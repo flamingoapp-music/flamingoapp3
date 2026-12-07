@@ -33,7 +33,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22607218",
+    "DurationMs": 111655
   },
   {
     "SongID": 789,
@@ -129,7 +131,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFME2696666",
+    "DurationMs": 290372
   },
   {
     "SongID": 1274864595,
@@ -164,7 +168,9 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "USANG2633552",
+    "DurationMs": 149729
   },
   {
     "SongID": 1227664,
@@ -265,7 +271,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 516,
@@ -529,28 +537,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872023,
     "Position": 17,
     "Title": "La Noche Perfecta",
     "Artist": "Fuerza Regida & Neton Vega",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:08",
+    "Popularity": 71,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3TG6Wsd3CLkUXncNFc0Kgc",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+14",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4HX2502884",
+    "DurationMs": 188825,
+    "SpotifyTrackID": "3TG6Wsd3CLkUXncNFc0Kgc",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      },
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa",
+        "ArtistID": 3953
+      }
+    ]
   },
   {
     "SongID": null,
@@ -621,25 +644,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872024,
     "Position": 20,
     "Title": "Que No Quede Huella",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "2:56",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6hsMzcmik2SuwHNigY6vmy",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -648,7 +671,10 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QT4HX2502875",
+    "DurationMs": 176992,
+    "SpotifyTrackID": "6hsMzcmik2SuwHNigY6vmy"
   },
   {
     "SongID": 1081,
@@ -683,7 +709,9 @@
         "Artist": "Haze",
         "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
       }
-    ]
+    ],
+    "ISRC": "USDXS1806044",
+    "DurationMs": 190004
   },
   {
     "SongID": 1227690,
@@ -717,25 +745,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872026,
     "Position": 23,
     "Title": "El Próximo Viernes",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:36",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/260mos9GwmraGSVrE2plES",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+13",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -744,7 +772,10 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QT4HX2502880",
+    "DurationMs": 216713,
+    "SpotifyTrackID": "260mos9GwmraGSVrE2plES"
   },
   {
     "SongID": 1257882,
@@ -779,7 +810,9 @@
         "Artist": "Bomba Estéreo",
         "SpotifyURL": "https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2"
       }
-    ]
+    ],
+    "ISRC": "QM6MZ2214888",
+    "DurationMs": 258298
   },
   {
     "SongID": 1227695,
@@ -875,7 +908,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMBZ92656954",
+    "DurationMs": 159840
   },
   {
     "SongID": 1274222,
@@ -909,25 +944,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872182,
     "Position": 29,
     "Title": "Piensa en Mí",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "2:57",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1I0TEuMT3RznZoHsTONMM4",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -936,7 +971,10 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QT4HX2502877",
+    "DurationMs": 177474,
+    "SpotifyTrackID": "1I0TEuMT3RznZoHsTONMM4"
   },
   {
     "SongID": 948814,
@@ -1045,25 +1083,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872177,
     "Position": 33,
     "Title": "Es de Tejas",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:21",
+    "Popularity": 71,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5OneiOd8Li4l7azBIiPkMF",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+19",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1072,7 +1110,10 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QT4HX2502874",
+    "DurationMs": 201692,
+    "SpotifyTrackID": "5OneiOd8Li4l7azBIiPkMF"
   },
   {
     "SongID": null,
@@ -1271,25 +1312,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872025,
     "Position": 40,
     "Title": "Y Todo Para Qué",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:16",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7rrtinKUBiydgVXhjfH4ag",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+23",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1298,7 +1339,10 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QT4HX2502876",
+    "DurationMs": 196670,
+    "SpotifyTrackID": "7rrtinKUBiydgVXhjfH4ag"
   },
   {
     "SongID": 18861,
@@ -1364,7 +1408,9 @@
         "Artist": "Bad Bunny",
         "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
       }
-    ]
+    ],
+    "ISRC": "USQX92404984",
+    "DurationMs": 191018
   },
   {
     "SongID": 1274803671,
@@ -1430,7 +1476,9 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QZ9QQ2400535",
+    "DurationMs": 225880
   },
   {
     "SongID": null,
@@ -1492,52 +1540,69 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2615826",
+    "DurationMs": 261818
   },
   {
-    "SongID": null,
+    "SongID": 1274872181,
     "Position": 47,
     "Title": "Para Que Regreses",
     "Artist": "Fuerza Regida & Calle 24",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "3:31",
+    "Popularity": 68,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4c5R3zUfCtoBw0Hq1ifk2n",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+28",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4HX2502886",
+    "DurationMs": 211622,
+    "SpotifyTrackID": "4c5R3zUfCtoBw0Hq1ifk2n",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt",
+        "ArtistID": 19
+      },
+      {
+        "Artist": "Calle 24",
+        "SpotifyURL": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR",
+        "ArtistID": 142
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872184,
     "Position": 48,
     "Title": "Sentimental",
     "Artist": "Fuerza Regida",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399949350953295f0c171db27",
+    "Album": "Pisteando Con La Regida, Vol. 4",
+    "Duration": "2:48",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6FcXAcGKSzBGgpSlH3A8z0",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+21",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1546,7 +1611,10 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "QT4HX2502879",
+    "DurationMs": 168266,
+    "SpotifyTrackID": "6FcXAcGKSzBGgpSlH3A8z0"
   },
   {
     "SongID": 3653,
@@ -1777,25 +1845,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871850,
     "Position": 56,
     "Title": "LNMLDM",
     "Artist": "Hades66",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330c6441076b24df8cbb57445",
+    "Album": "LNMLDM",
+    "Duration": "2:44",
+    "Popularity": 72,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1804,7 +1872,10 @@
         "Artist": "Hades66",
         "SpotifyURL": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
       }
-    ]
+    ],
+    "ISRC": "QT92D2600798",
+    "DurationMs": 164642,
+    "SpotifyTrackID": "1de7emDdxWXW0muEv8Jkmq"
   },
   {
     "SongID": 1015,
@@ -1839,7 +1910,9 @@
         "Artist": "Bad Bunny",
         "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
       }
-    ]
+    ],
+    "ISRC": "QM4TX2084345",
+    "DurationMs": 246000
   },
   {
     "SongID": null,
@@ -1973,7 +2046,9 @@
         "Artist": "Bad Bunny",
         "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
       }
-    ]
+    ],
+    "ISRC": "USA2P2331985",
+    "DurationMs": 232131
   },
   {
     "SongID": 86364,
@@ -2159,7 +2234,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676849",
+    "DurationMs": 181395
   },
   {
     "SongID": 1295568,
@@ -2194,7 +2271,9 @@
         "Artist": "ROA",
         "SpotifyURL": "https://open.spotify.com/artist/4cYbf45YbZptNISnhay0xH"
       }
-    ]
+    ],
+    "ISRC": "QM4TX2648905",
+    "DurationMs": 269596
   },
   {
     "SongID": 1274871225,
@@ -2220,7 +2299,26 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QMFMG2676784",
+    "DurationMs": 280000,
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
+        "ArtistID": 92734
+      },
+      {
+        "Artist": "Cosculluela",
+        "SpotifyURL": "https://open.spotify.com/artist/00me4Ke1LsvMxt5kydlMyU",
+        "ArtistID": 5925
+      },
+      {
+        "Artist": "Chris Jedi",
+        "SpotifyURL": "https://open.spotify.com/artist/0qTZZWLzuD59Un5r1speHm",
+        "ArtistID": 2129
+      }
+    ]
   },
   {
     "SongID": 59,
@@ -2477,7 +2575,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USQX92403929",
+    "DurationMs": 206066
   },
   {
     "SongID": 1295566,
@@ -2540,7 +2640,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676862",
+    "DurationMs": 149647
   },
   {
     "SongID": 536692,
@@ -2637,7 +2739,9 @@
         "Artist": "Grupo Frontera",
         "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
       }
-    ]
+    ],
+    "ISRC": "QZ9QQ2400747",
+    "DurationMs": 241648
   },
   {
     "SongID": 1274801632,
@@ -2895,7 +2999,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USWL12605493",
+    "DurationMs": 180000,
+    "ArtistLinks": [
+      {
+        "Artist": "Rey Quinto",
+        "SpotifyURL": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0",
+        "ArtistID": 68715
+      },
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      }
+    ]
   },
   {
     "SongID": 1240356,
@@ -2994,7 +3112,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676944",
+    "DurationMs": 248807
   },
   {
     "SongID": 1227704,
@@ -3092,7 +3212,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676791",
+    "DurationMs": 200869
   },
   {
     "SongID": 836,
@@ -3558,7 +3680,9 @@
         "Artist": "Ovy On The Drums",
         "SpotifyURL": "https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA"
       }
-    ]
+    ],
+    "ISRC": "USWL12605233",
+    "DurationMs": 186000
   },
   {
     "SongID": 1274803991,
@@ -3649,7 +3773,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tainy",
+        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+      },
+      {
+        "Artist": "Bad Bunny",
+        "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+      },
+      {
+        "Artist": "Julieta Venegas",
+        "SpotifyURL": "https://open.spotify.com/artist/2QWIScpFDNxmS6ZEMIUvgm"
+      }
+    ]
   },
   {
     "SongID": 1274801415,
@@ -3789,7 +3927,9 @@
         "Artist": "Fred again..",
         "SpotifyURL": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
       }
-    ]
+    ],
+    "ISRC": "GBAHS2600518",
+    "DurationMs": 193637
   },
   {
     "SongID": 1274870637,
@@ -3821,7 +3961,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676884",
+    "DurationMs": 237073
   },
   {
     "SongID": 177,
@@ -4024,7 +4166,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676888",
+    "DurationMs": 187142
   },
   {
     "SongID": 1227185,
@@ -4301,7 +4445,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tainy",
+        "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+      },
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
+      },
+      {
+        "Artist": "Ozuna",
+        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY"
+      }
+    ]
   },
   {
     "SongID": 1239825,
@@ -4311,7 +4469,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734107490542510657f3b926d3",
     "Album": "De Fiesta Todo El Día",
     "Duration": "4:09",
-    "Popularity": 0,
+    "Popularity": 83,
     "ReleaseDate": "2025-01-24",
     "Genre": "reggaeton, latin",
     "Spotify_URL": "https://open.spotify.com/track/07ltFeGPxt6bc7HN3ZqsHV",
@@ -4469,7 +4627,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676872",
+    "DurationMs": 168888
   },
   {
     "SongID": 1227692,
@@ -4589,7 +4749,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+      },
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
+      }
+    ]
   },
   {
     "SongID": 5168,
@@ -4822,7 +4992,9 @@
         "Artist": "Ñengo Flow",
         "SpotifyURL": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz"
       }
-    ]
+    ],
+    "ISRC": "QM4TW2642193",
+    "DurationMs": 226533
   },
   {
     "SongID": 1274811270,
@@ -4852,6 +5024,14 @@
       {
         "Artist": "Tainy",
         "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+      },
+      {
+        "Artist": "Alvaro Diaz",
+        "SpotifyURL": "https://open.spotify.com/artist/5J7rXWjtn5HzUkJ4Jet8Fr"
+      },
+      {
+        "Artist": "Feid",
+        "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
       }
     ]
   },
@@ -4922,28 +5102,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871818,
     "Position": 153,
     "Title": "Malas Ideas",
     "Artist": "Ozuna & De La Rose",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736dbcd18ee367f7a4603cb9ba",
+    "Album": "Malas Ideas (feat. De La Rose)",
+    "Duration": "3:37",
+    "Popularity": 70,
+    "ReleaseDate": "2026-12-02",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZYTZ2600104",
+    "DurationMs": 217374,
+    "SpotifyTrackID": "5CeDoSrPFGkXnShucHydZv",
+    "ArtistLinks": [
+      {
+        "Artist": "Ozuna",
+        "SpotifyURL": "https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY",
+        "ArtistID": 163
+      },
+      {
+        "Artist": "De La Rose",
+        "SpotifyURL": "https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo",
+        "ArtistID": 9267
+      }
+    ]
   },
   {
     "SongID": 1274800830,
@@ -5010,7 +5205,9 @@
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676939",
+    "DurationMs": 168000
   },
   {
     "SongID": 1274847904,
@@ -5132,7 +5329,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Omar Courtz",
+        "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+      },
+      {
+        "Artist": "KARBeats",
+        "SpotifyURL": "https://open.spotify.com/artist/3KdCAZSWpRrPO0GTPnzsYV"
+      }
+    ]
   },
   {
     "SongID": 3968,
@@ -5443,7 +5650,9 @@
         "Artist": "Wisin & Yandel",
         "SpotifyURL": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
       }
-    ]
+    ],
+    "ISRC": "USUM70603927",
+    "DurationMs": 235626
   },
   {
     "SongID": 7517,
@@ -5577,7 +5786,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72222541",
+    "DurationMs": 197933
   },
   {
     "SongID": 1294003,
@@ -5765,7 +5976,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Clave Especial",
+        "SpotifyURL": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      }
+    ]
   },
   {
     "SongID": 729578,
@@ -5874,7 +6095,9 @@
         "Artist": "Los Money Makers",
         "SpotifyURL": "https://open.spotify.com/artist/3xqON5f18PRtZ7jqPIXOHx"
       }
-    ]
+    ],
+    "ISRC": "QZZ3N2600027",
+    "DurationMs": 212783
   },
   {
     "SongID": 605582,
@@ -5922,7 +6145,9 @@
         "Artist": "Wisin",
         "SpotifyURL": "https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz"
       }
-    ]
+    ],
+    "ISRC": "USDXS1600316",
+    "DurationMs": 307910
   },
   {
     "SongID": 1274870672,
@@ -5953,7 +6178,9 @@
         "Artist": "Alleh",
         "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
       }
-    ]
+    ],
+    "ISRC": "QTAKV2610001",
+    "DurationMs": 210281
   },
   {
     "SongID": 502390,
@@ -6329,25 +6556,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871815,
     "Position": 196,
     "Title": "Mi Gran Amor",
     "Artist": "Luis Miguel",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1a2e8a82c262954849578f9",
+    "Album": "Mi Gran Amor",
+    "Duration": "3:55",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7wwu8ZYoChhwrsyrUQMzoW",
     "Platform": "apple_music",
     "CountryName": "El Salvador",
     "CountryCode": "sv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-98",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6356,7 +6583,10 @@
         "Artist": "Luis Miguel",
         "SpotifyURL": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
       }
-    ]
+    ],
+    "ISRC": "MXF152603442",
+    "DurationMs": 235000,
+    "SpotifyTrackID": "7wwu8ZYoChhwrsyrUQMzoW"
   },
   {
     "SongID": 1297,
@@ -6463,7 +6693,26 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZWDD2619453",
+    "DurationMs": 162857,
+    "ArtistLinks": [
+      {
+        "Artist": "Køddy G",
+        "SpotifyURL": "https://open.spotify.com/artist/4N1uqOIvymj2CbBSH33cks",
+        "ArtistID": 103604
+      },
+      {
+        "Artist": "THE FAVORITES",
+        "SpotifyURL": "https://open.spotify.com/artist/7xCeAo7w31Gmz29052qZ5I",
+        "ArtistID": 106025
+      },
+      {
+        "Artist": "Fharid On the Beat",
+        "SpotifyURL": "https://open.spotify.com/artist/5OK9NPDzd0KKaqTxH1XJdZ",
+        "ArtistID": 107082
+      }
+    ]
   },
   {
     "SongID": 1274862733,
@@ -6488,6 +6737,30 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72201829",
+    "DurationMs": 254117,
+    "ArtistLinks": [
+      {
+        "Artist": "Anuel AA",
+        "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
+        "ArtistID": 92734
+      },
+      {
+        "Artist": "Chris Jedi",
+        "SpotifyURL": "https://open.spotify.com/artist/0qTZZWLzuD59Un5r1speHm",
+        "ArtistID": 2129
+      },
+      {
+        "Artist": "Chencho Corleone",
+        "SpotifyURL": "https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU",
+        "ArtistID": 101
+      },
+      {
+        "Artist": "Ñengo Flow",
+        "SpotifyURL": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz",
+        "ArtistID": 379
+      }
+    ]
   }
 ]

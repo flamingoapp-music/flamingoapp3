@@ -28,7 +28,9 @@
         "Artist": "BNXN",
         "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
       }
-    ]
+    ],
+    "ISRC": "USUYG1826808",
+    "DurationMs": 162284
   },
   {
     "SongID": 1274828883,
@@ -220,7 +222,9 @@
         "Artist": "Asake",
         "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
       }
-    ]
+    ],
+    "ISRC": "USUYG1822798",
+    "DurationMs": 158108
   },
   {
     "SongID": 1274848925,
@@ -276,7 +280,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZZA0Z2665776",
+    "DurationMs": 197288,
+    "ArtistLinks": [
+      {
+        "Artist": "Blaqbonez",
+        "SpotifyURL": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W",
+        "ArtistID": 12488
+      },
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg",
+        "ArtistID": 103002
+      }
+    ]
   },
   {
     "SongID": null,
@@ -355,7 +373,26 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZNJY2692519",
+    "DurationMs": 151456,
+    "ArtistLinks": [
+      {
+        "Artist": "Peruzzi",
+        "SpotifyURL": "https://open.spotify.com/artist/5ywjxFhmhHGQBsK3DundNf",
+        "ArtistID": 104803
+      },
+      {
+        "Artist": "Zlatan",
+        "SpotifyURL": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep",
+        "ArtistID": 12316
+      },
+      {
+        "Artist": "Shoday",
+        "SpotifyURL": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW",
+        "ArtistID": 10073
+      }
+    ]
   },
   {
     "SongID": null,
@@ -413,28 +450,38 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872187,
     "Position": 15,
     "Title": "Banku Riddim",
     "Artist": "Zinoleesky",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731085087833d95fabd9db53c9",
+    "Album": "Euphoria",
+    "Duration": "2:43",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2QUmX2ANSVh93ziymqNvRc",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZA56E2642085",
+    "DurationMs": 163539,
+    "SpotifyTrackID": "2QUmX2ANSVh93ziymqNvRc",
+    "ArtistLinks": [
+      {
+        "Artist": "Zinoleesky",
+        "SpotifyURL": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g",
+        "ArtistID": 9177
+      }
+    ]
   },
   {
     "SongID": 1274870994,
@@ -465,7 +512,9 @@
         "Artist": "Zinoleesky",
         "SpotifyURL": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
       }
-    ]
+    ],
+    "ISRC": "ZA56E2641587",
+    "DurationMs": 148000
   },
   {
     "SongID": 175052,
@@ -624,31 +673,43 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835434",
+    "DurationMs": 150302
   },
   {
-    "SongID": null,
+    "SongID": 1274872189,
     "Position": 22,
     "Title": "Activate",
     "Artist": "Zinoleesky",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731085087833d95fabd9db53c9",
+    "Album": "Euphoria",
+    "Duration": "2:10",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4mU8EOwr9A7UzJzAh8xOF6",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZA56E2642087",
+    "DurationMs": 130586,
+    "SpotifyTrackID": "4mU8EOwr9A7UzJzAh8xOF6",
+    "ArtistLinks": [
+      {
+        "Artist": "Zinoleesky",
+        "SpotifyURL": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g",
+        "ArtistID": 9177
+      }
+    ]
   },
   {
     "SongID": 1274859327,
@@ -673,7 +734,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBARL2600853",
+    "DurationMs": 166150,
+    "ArtistLinks": [
+      {
+        "Artist": "Davido",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh",
+        "ArtistID": 916
+      },
+      {
+        "Artist": "Mayorkun",
+        "SpotifyURL": "https://open.spotify.com/artist/3DNCUaKdMZcMVJIS7yTskd",
+        "ArtistID": 23645
+      },
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
+        "ArtistID": 100484
+      }
+    ]
   },
   {
     "SongID": null,
@@ -706,25 +786,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872195,
     "Position": 25,
     "Title": "Make Sense",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:15",
+    "Popularity": 59,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0ehCyTUkzZcJ4gnKqDUBy6",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -733,7 +813,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672519",
+    "DurationMs": 135929,
+    "SpotifyTrackID": "0ehCyTUkzZcJ4gnKqDUBy6"
   },
   {
     "SongID": 1274805458,
@@ -793,7 +876,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZA56E2639836",
+    "DurationMs": 171111,
+    "ArtistLinks": [
+      {
+        "Artist": "Zinoleesky",
+        "SpotifyURL": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g",
+        "ArtistID": 9177
+      }
+    ]
   },
   {
     "SongID": 1274828884,
@@ -832,11 +924,11 @@
     "Title": "Ginger (feat. Burna Boy)",
     "Artist": "Wizkid, Burna Boy",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5b1023769a6bf19b14d66ab",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Made In Lagos",
+    "Duration": "03:16",
+    "Popularity": 68,
+    "ReleaseDate": "2020-10-29",
+    "Genre": "afrobeats, afropop, azonto, nigerian hip hop, nigerian pop",
     "Spotify_URL": "https://open.spotify.com/track/51mLQ3w7yR7vjdSTFLWaY5",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
@@ -884,7 +976,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUYG1797126",
+    "DurationMs": 163055,
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg",
+        "ArtistID": 103002
+      },
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4",
+        "ArtistID": 257
+      }
+    ]
   },
   {
     "SongID": 1274857122,
@@ -964,7 +1070,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "NGUM72600110",
+    "DurationMs": 229757,
+    "ArtistLinks": [
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS",
+        "ArtistID": 51
+      },
+      {
+        "Artist": "Wizkid",
+        "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp",
+        "ArtistID": 96824
+      }
+    ]
   },
   {
     "SongID": 6824,
@@ -1030,7 +1150,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835436",
+    "DurationMs": 161500
   },
   {
     "SongID": 1274857169,
@@ -1095,28 +1217,38 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872190,
     "Position": 38,
     "Title": "Voices",
     "Artist": "Zinoleesky",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731085087833d95fabd9db53c9",
+    "Album": "Euphoria",
+    "Duration": "2:35",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5nfw69fImr6s2nrwoWRTsb",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZA56E2642090",
+    "DurationMs": 155294,
+    "SpotifyTrackID": "5nfw69fImr6s2nrwoWRTsb",
+    "ArtistLinks": [
+      {
+        "Artist": "Zinoleesky",
+        "SpotifyURL": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g",
+        "ArtistID": 9177
+      }
+    ]
   },
   {
     "SongID": 1274800036,
@@ -1220,25 +1352,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872196,
     "Position": 42,
     "Title": "Corna",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "1:38",
+    "Popularity": 58,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1ohrNfHdgvBGUx9C1D3MGD",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1247,7 +1379,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672526",
+    "DurationMs": 98461,
+    "SpotifyTrackID": "1ohrNfHdgvBGUx9C1D3MGD"
   },
   {
     "SongID": 804752,
@@ -1379,28 +1514,30 @@
         "Artist": "Davido",
         "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835432",
+    "DurationMs": 184000
   },
   {
-    "SongID": null,
+    "SongID": 1274872197,
     "Position": 47,
     "Title": "Jus better",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:23",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3mFKuQPYZEmdq2KLnwRN0C",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1409,7 +1546,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672517",
+    "DurationMs": 143551,
+    "SpotifyTrackID": "3mFKuQPYZEmdq2KLnwRN0C"
   },
   {
     "SongID": 1274826101,
@@ -1475,7 +1615,9 @@
         "Artist": "EF Moon",
         "SpotifyURL": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2639488",
+    "DurationMs": 141762
   },
   {
     "SongID": 536326,
@@ -1535,7 +1677,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT6632652560",
+    "DurationMs": 176000,
+    "ArtistLinks": [
+      {
+        "Artist": "Zinoleesky",
+        "SpotifyURL": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g",
+        "ArtistID": 9177
+      }
+    ]
   },
   {
     "SongID": 1274871000,
@@ -1566,7 +1717,9 @@
         "Artist": "Terry Apala",
         "SpotifyURL": "https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM"
       }
-    ]
+    ],
+    "ISRC": "UK43Q1805882",
+    "DurationMs": 230315
   },
   {
     "SongID": 1274843166,
@@ -1725,7 +1878,9 @@
         "Artist": "Rema",
         "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
       }
-    ]
+    ],
+    "ISRC": "NGUM72600107",
+    "DurationMs": 167057
   },
   {
     "SongID": 1274826386,
@@ -1759,25 +1914,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872198,
     "Position": 59,
     "Title": "Bottles on me",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:13",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0LqhCJGBiqVqfKQa9Oos44",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1786,7 +1941,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672516",
+    "DurationMs": 133565,
+    "SpotifyTrackID": "0LqhCJGBiqVqfKQa9Oos44"
   },
   {
     "SongID": 1226904,
@@ -1811,7 +1969,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "BNXN",
+        "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
+      },
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+      }
+    ]
   },
   {
     "SongID": 1236685,
@@ -1845,25 +2013,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872199,
     "Position": 62,
     "Title": "Fall",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:15",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0bxFQbeL897a7EpQHHuT4u",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1872,7 +2040,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672515",
+    "DurationMs": 135929,
+    "SpotifyTrackID": "0bxFQbeL897a7EpQHHuT4u"
   },
   {
     "SongID": 1274855059,
@@ -1897,7 +2068,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUYG1828845",
+    "DurationMs": 190972,
+    "ArtistLinks": [
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
+        "ArtistID": 100484
+      },
+      {
+        "Artist": "Bella Shmurda",
+        "SpotifyURL": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM",
+        "ArtistID": 12318
+      },
+      {
+        "Artist": "Zlatan",
+        "SpotifyURL": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep",
+        "ArtistID": 12316
+      }
+    ]
   },
   {
     "SongID": 174738,
@@ -1993,25 +2183,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872200,
     "Position": 67,
     "Title": "Gbona 2",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:13",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0VUGoxXP4Sn0fUEC9Sn9DZ",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2020,7 +2210,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672525",
+    "DurationMs": 133333,
+    "SpotifyTrackID": "0VUGoxXP4Sn0fUEC9Sn9DZ"
   },
   {
     "SongID": 1274861524,
@@ -2055,28 +2248,30 @@
         "Artist": "BNXN",
         "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835438",
+    "DurationMs": 135858
   },
   {
-    "SongID": null,
+    "SongID": 1274872201,
     "Position": 69,
     "Title": "Kiss my baby",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:02",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1SuCyuEmn96jwnKan0MWSk",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2085,28 +2280,31 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672520",
+    "DurationMs": 122033,
+    "SpotifyTrackID": "1SuCyuEmn96jwnKan0MWSk"
   },
   {
-    "SongID": null,
+    "SongID": 1274872202,
     "Position": 70,
     "Title": "Choco",
     "Artist": "Zaylevelten",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27387babc797d5569d8308ae528",
+    "Album": "BBL #Leaks",
+    "Duration": "2:12",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0f7rrhSinokANIH5AHDmoX",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2115,7 +2313,10 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2672529",
+    "DurationMs": 132413,
+    "SpotifyTrackID": "0f7rrhSinokANIH5AHDmoX"
   },
   {
     "SongID": 1289970,
@@ -2335,7 +2536,9 @@
         "Artist": "Zaylevelten",
         "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2637977",
+    "DurationMs": 112000
   },
   {
     "SongID": 1274857119,
@@ -2514,7 +2717,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1826807",
+    "DurationMs": 161096
   },
   {
     "SongID": 1274871307,
@@ -2549,7 +2754,9 @@
         "Artist": "BNYX®",
         "SpotifyURL": "https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG"
       }
-    ]
+    ],
+    "ISRC": "NGUM72600109",
+    "DurationMs": 171408
   },
   {
     "SongID": 1243049,
@@ -2684,7 +2891,9 @@
         "Artist": "BNXN",
         "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
       }
-    ]
+    ],
+    "ISRC": "USUYG1826805",
+    "DurationMs": 203014
   },
   {
     "SongID": 174712,
@@ -2746,7 +2955,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835435",
+    "DurationMs": 165619
   },
   {
     "SongID": 1274848464,
@@ -2934,7 +3145,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QMFMG2614203",
+    "DurationMs": 154124,
+    "ArtistLinks": [
+      {
+        "Artist": "Abefe",
+        "SpotifyURL": "https://open.spotify.com/artist/3I2EdUYrhKmG2ghjrSPojl",
+        "ArtistID": 102772
+      },
+      {
+        "Artist": "Muyeez",
+        "SpotifyURL": "https://open.spotify.com/artist/58JKLeDfIeeOYujvF1UMQS",
+        "ArtistID": 23635
+      }
+    ]
   },
   {
     "SongID": 1274870991,
@@ -2965,7 +3190,9 @@
         "Artist": "Shoday",
         "SpotifyURL": "https://open.spotify.com/artist/23R4AtMwVv0pbJYB1joioW"
       }
-    ]
+    ],
+    "ISRC": "ZA56E2641270",
+    "DurationMs": 162352
   },
   {
     "SongID": 1269896,
@@ -3065,25 +3292,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872206,
     "Position": 100,
     "Title": "Permit Me",
     "Artist": "2Baba",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27302194647a89c90997888ad6d",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Oldest Young Man",
+    "Duration": "3:29",
+    "Popularity": 62,
+    "ReleaseDate": "2026-11-27",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0Pyno9WAm703iCnuXJJmp7",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3092,7 +3319,10 @@
         "Artist": "2Baba",
         "SpotifyURL": "https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp"
       }
-    ]
+    ],
+    "ISRC": "QZNJZ2622319",
+    "DurationMs": 209625,
+    "SpotifyTrackID": "0Pyno9WAm703iCnuXJJmp7"
   },
   {
     "SongID": 1274861529,
@@ -3123,7 +3353,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835431",
+    "DurationMs": 165587
   },
   {
     "SongID": 1274871251,
@@ -3148,7 +3380,9 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZNJZ2685698",
+    "DurationMs": 145777
   },
   {
     "SongID": 1274861527,
@@ -3179,7 +3413,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835437",
+    "DurationMs": 163050
   },
   {
     "SongID": 1274870993,
@@ -3210,7 +3446,9 @@
         "Artist": "scottyolorin",
         "SpotifyURL": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
       }
-    ]
+    ],
+    "ISRC": "QZNN22670700",
+    "DurationMs": 130000
   },
   {
     "SongID": 1274800034,
@@ -3270,7 +3508,9 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GB45A2600228",
+    "DurationMs": 151909
   },
   {
     "SongID": 1274848812,
@@ -3609,7 +3849,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Mavo",
+        "SpotifyURL": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+      },
+      {
+        "Artist": "SSSoundGawd",
+        "SpotifyURL": "https://open.spotify.com/artist/3rCVow8RScBBIyrdceDOiw"
+      }
+    ]
   },
   {
     "SongID": 175100,
@@ -3706,7 +3956,9 @@
         "Artist": "BNXN",
         "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
       }
-    ]
+    ],
+    "ISRC": "USUYG1826806",
+    "DurationMs": 154210
   },
   {
     "SongID": 1274861541,
@@ -3737,28 +3989,30 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835433",
+    "DurationMs": 174058
   },
   {
-    "SongID": null,
+    "SongID": 1274872205,
     "Position": 122,
     "Title": "Shonba",
     "Artist": "Bella Shmurda",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b85e64edaa8679c90fb587c9",
+    "Album": "Shonba",
+    "Duration": "2:24",
+    "Popularity": 53,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4V0GPGZRxpoJ3rvbG7bhlp",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3767,7 +4021,10 @@
         "Artist": "Bella Shmurda",
         "SpotifyURL": "https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM"
       }
-    ]
+    ],
+    "ISRC": "QZNJZ2660215",
+    "DurationMs": 144000,
+    "SpotifyTrackID": "4V0GPGZRxpoJ3rvbG7bhlp"
   },
   {
     "SongID": 1274861563,
@@ -3798,7 +4055,9 @@
         "Artist": "Double Gee2x",
         "SpotifyURL": "https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C"
       }
-    ]
+    ],
+    "ISRC": "QMFMF2617763",
+    "DurationMs": 155400
   },
   {
     "SongID": 1237751,
@@ -3891,7 +4150,9 @@
         "Artist": "T.I BLAZE",
         "SpotifyURL": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
       }
-    ]
+    ],
+    "ISRC": "ZA56E2641516",
+    "DurationMs": 151926
   },
   {
     "SongID": 1274871331,
@@ -3916,7 +4177,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GXLER2654143",
+    "DurationMs": 173155,
+    "ArtistLinks": [
+      {
+        "Artist": "Darkoo",
+        "SpotifyURL": "https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR",
+        "ArtistID": 8375
+      },
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
+        "ArtistID": 100484
+      }
+    ]
   },
   {
     "SongID": 1274841844,
@@ -4134,7 +4409,9 @@
         "Artist": "Olamide",
         "SpotifyURL": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
       }
-    ]
+    ],
+    "ISRC": "USUYG1843070",
+    "DurationMs": 195348
   },
   {
     "SongID": 1274848466,
@@ -4261,7 +4538,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835430",
+    "DurationMs": 185364
   },
   {
     "SongID": 1274857120,
@@ -4409,7 +4688,9 @@
         "Artist": "Al Xapo",
         "SpotifyURL": "https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2582261",
+    "DurationMs": 333451
   },
   {
     "SongID": 7140,
@@ -4527,7 +4808,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274870999,
@@ -4558,7 +4849,9 @@
         "Artist": "Olamide",
         "SpotifyURL": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
       }
-    ]
+    ],
+    "ISRC": "USUYG1843068",
+    "DurationMs": 147610
   },
   {
     "SongID": 1274828888,
@@ -4655,7 +4948,9 @@
         "Artist": "Rema",
         "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
       }
-    ]
+    ],
+    "ISRC": "NGUM72600108",
+    "DurationMs": 171428
   },
   {
     "SongID": 242072,
@@ -4760,7 +5055,9 @@
         "Artist": "Wave Choir",
         "SpotifyURL": "https://open.spotify.com/artist/6CKSrDs4vniJIYpAUgWLaO"
       }
-    ]
+    ],
+    "ISRC": "USUYG1833765",
+    "DurationMs": 177610
   },
   {
     "SongID": 1274871005,
@@ -4791,7 +5088,9 @@
         "Artist": "Olamide",
         "SpotifyURL": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
       }
-    ]
+    ],
+    "ISRC": "USUYG1843075",
+    "DurationMs": 172380
   },
   {
     "SongID": 1274845981,
@@ -4816,7 +5115,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Davido",
+        "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+      },
+      {
+        "Artist": "JAZZWRLD",
+        "SpotifyURL": "https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz"
+      },
+      {
+        "Artist": "GL_Ceejay",
+        "SpotifyURL": "https://open.spotify.com/artist/3KC80ll13daYYiCUGEoXSh"
+      }
+    ]
   },
   {
     "SongID": 1274804042,
@@ -4903,7 +5216,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUYG1718408",
+    "DurationMs": 168082,
+    "ArtistLinks": [
+      {
+        "Artist": "FOLA",
+        "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
+        "ArtistID": 100484
+      },
+      {
+        "Artist": "Kizz Daniel",
+        "SpotifyURL": "https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV",
+        "ArtistID": 6585
+      }
+    ]
   },
   {
     "SongID": 1274861552,
@@ -4938,7 +5265,9 @@
         "Artist": "Darkoo",
         "SpotifyURL": "https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835439",
+    "DurationMs": 160603
   },
   {
     "SongID": 1274828887,
@@ -5157,11 +5486,11 @@
     "Title": "NO SLEEP $$$ (feat. Young Jonn)",
     "Artist": "Blaqbonez, Young Jonn",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273841410aad3e649ce09038268",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Emeka Must Shine",
+    "Duration": "03:07",
+    "Popularity": 55,
+    "ReleaseDate": "2023-10-27",
+    "Genre": "afrobeats, nigerian hip hop, nigerian pop",
     "Spotify_URL": "https://open.spotify.com/track/7ydy7ryXw7XM5QtE3bNYaW",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
@@ -5495,28 +5824,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872212,
     "Position": 178,
     "Title": "BALI",
     "Artist": "DJ Mali & T.I BLAZE",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735b70ed977788464c7959a0c8",
+    "Album": "BALI",
+    "Duration": "2:50",
+    "Popularity": 52,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3eCf1ByxtodjzECogoytnK",
     "Platform": "apple_music",
     "CountryName": "Nigeria",
     "CountryCode": "ng",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ZA56E2644304",
+    "DurationMs": 170443,
+    "SpotifyTrackID": "3eCf1ByxtodjzECogoytnK",
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Mali",
+        "SpotifyURL": "https://open.spotify.com/artist/4v7u0wO71lCQ84GnhhZ2qN",
+        "ArtistID": 107200
+      },
+      {
+        "Artist": "T.I BLAZE",
+        "SpotifyURL": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC",
+        "ArtistID": 12320
+      }
+    ]
   },
   {
     "SongID": 536360,
@@ -5577,6 +5921,10 @@
       {
         "Artist": "BBO",
         "SpotifyURL": "https://open.spotify.com/artist/2uaQ0i7hnhD1rRwDOSCkOd"
+      },
+      {
+        "Artist": "Tope Alabi",
+        "SpotifyURL": "https://open.spotify.com/artist/1WDoaSGtFrO4ZPMZqLiaEU"
       }
     ]
   },
@@ -5634,7 +5982,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Zaylevelten",
+        "SpotifyURL": "https://open.spotify.com/artist/6eEW31SqGa8zKe3ibfTCdH"
+      },
+      {
+        "Artist": "Mavo",
+        "SpotifyURL": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+      }
+    ]
   },
   {
     "SongID": 1274861547,
@@ -5755,7 +6113,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Victony",
+        "SpotifyURL": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+      },
+      {
+        "Artist": "Rema",
+        "SpotifyURL": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
+      },
+      {
+        "Artist": "Tempoe",
+        "SpotifyURL": "https://open.spotify.com/artist/1X7glgDhqNq1qn0Qv9g3K4"
+      },
+      {
+        "Artist": "Don Toliver",
+        "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      }
+    ]
   },
   {
     "SongID": 1242646,
@@ -5848,7 +6224,9 @@
         "Artist": "Tml Vibez",
         "SpotifyURL": "https://open.spotify.com/artist/4x4ggvlhCaj5oNqKRRwOAL"
       }
-    ]
+    ],
+    "ISRC": "USA2P2655438",
+    "DurationMs": 151578
   },
   {
     "SongID": 1241623,
@@ -5910,7 +6288,9 @@
         "Artist": "Olamide",
         "SpotifyURL": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
       }
-    ]
+    ],
+    "ISRC": "USUYG1843067",
+    "DurationMs": 206548
   },
   {
     "SongID": 19440,
@@ -6128,7 +6508,9 @@
         "Artist": "Olamide",
         "SpotifyURL": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
       }
-    ]
+    ],
+    "ISRC": "USUYG1843069",
+    "DurationMs": 229513
   },
   {
     "SongID": null,

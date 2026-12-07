@@ -33,7 +33,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": 1274861930,
@@ -80,7 +82,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274848140,
@@ -115,7 +119,9 @@
         "Artist": "madk1d",
         "SpotifyURL": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2626371",
+    "DurationMs": 150425
   },
   {
     "SongID": 1281434,
@@ -177,7 +183,9 @@
         "Artist": "МАЯК X",
         "SpotifyURL": "https://open.spotify.com/artist/0WRdR5OBXWtkOHZrOsf5Zq"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2638980",
+    "DurationMs": 181240
   },
   {
     "SongID": null,
@@ -325,7 +333,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1282823,
@@ -387,31 +409,43 @@
         "Artist": "Weeka",
         "SpotifyURL": "https://open.spotify.com/artist/4s4yoiOQypgEro1fpJVydb"
       }
-    ]
+    ],
+    "ISRC": "FRX872646398",
+    "DurationMs": 120000
   },
   {
-    "SongID": null,
+    "SongID": 1274871889,
     "Position": 13,
     "Title": "red flag",
     "Artist": "MACAN",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738caabecb73727f3513d06a23",
+    "Album": "red flag",
+    "Duration": "1:55",
+    "Popularity": 59,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5Vr11ldeH30RbTBK7ecpTq",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUAGV2643825",
+    "DurationMs": 115200,
+    "SpotifyTrackID": "5Vr11ldeH30RbTBK7ecpTq",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU",
+        "ArtistID": 3994
+      }
+    ]
   },
   {
     "SongID": 1274834460,
@@ -593,25 +627,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 20,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -620,7 +654,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274871786,
@@ -657,7 +694,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -741,34 +780,57 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
-    "SongID": null,
+    "SongID": 1274871884,
     "Position": 25,
     "Title": "Трилогия",
     "Artist": "Ваня Дмитриенко & BUSHIDO ZHO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27372db8d620d45899299b3b68c",
+    "Album": "Трилогия",
+    "Duration": "2:51",
+    "Popularity": 48,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6b4NdsNd7eleMYrMZNmBNX",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUACR2305569",
+    "DurationMs": 171851,
+    "SpotifyTrackID": "6b4NdsNd7eleMYrMZNmBNX",
+    "ArtistLinks": [
+      {
+        "Artist": "Ваня Дмитриенко",
+        "SpotifyURL": "https://open.spotify.com/artist/1kxqshyCqWuOQJNCTgHKzM",
+        "ArtistID": 48032
+      },
+      {
+        "Artist": "BUSHIDO ZHO",
+        "SpotifyURL": "https://open.spotify.com/artist/27kGBCjiz5OXojkKX4xQ6R",
+        "ArtistID": 5615
+      }
+    ]
   },
   {
     "SongID": 1274848095,
@@ -895,7 +957,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1274841900,
@@ -962,7 +1026,9 @@
         "Artist": "MATRANG",
         "SpotifyURL": "https://open.spotify.com/artist/7MVKH9fm8zwRycJpRU1UGc"
       }
-    ]
+    ],
+    "ISRC": "DGA052691947",
+    "DurationMs": 166875
   },
   {
     "SongID": 578,
@@ -1055,31 +1121,48 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
-    "SongID": null,
+    "SongID": 1274871891,
     "Position": 35,
     "Title": "Кого ты ждала?",
     "Artist": "YASMI & T-Fest",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273880a9f82c017d60e2d39ca81",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Кого ты ждала?",
+    "Duration": "2:22",
+    "Popularity": 60,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6LNjMzEqzwnpAw2v67bCyU",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052667392",
+    "DurationMs": 142588,
+    "SpotifyTrackID": "6LNjMzEqzwnpAw2v67bCyU",
+    "ArtistLinks": [
+      {
+        "Artist": "YASMI",
+        "SpotifyURL": "https://open.spotify.com/artist/0ltb3ImYKP1qewcChFzM1x",
+        "ArtistID": 100881
+      },
+      {
+        "Artist": "T-Fest",
+        "SpotifyURL": "https://open.spotify.com/artist/01lZudgXsojt5TBHuygB8r",
+        "ArtistID": 21357
+      }
+    ]
   },
   {
     "SongID": 1274871293,
@@ -1114,7 +1197,9 @@
         "Artist": "Даник",
         "SpotifyURL": "https://open.spotify.com/artist/3vzBldtyAs7V04rceF6WTJ"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2643941",
+    "DurationMs": 116869
   },
   {
     "SongID": 1274835960,
@@ -1420,7 +1505,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+      }
+    ]
   },
   {
     "SongID": 802525,
@@ -1513,28 +1604,30 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 50,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1543,7 +1636,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": 1274804998,
@@ -2038,25 +2134,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 67,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2065,7 +2161,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 1274840323,
@@ -2218,7 +2317,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274858742,
@@ -2350,7 +2459,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1291857,
@@ -2384,25 +2495,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 78,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2411,7 +2522,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1274804551,
@@ -2436,7 +2550,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2474,10 +2597,10 @@
     "Title": "Земляк",
     "Artist": "Koss & ПЛУТТО",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8f421ab734174d81c277dc7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Земляк",
+    "Duration": "2:42",
+    "Popularity": 55,
+    "ReleaseDate": "2026-09-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7uPOnWGKajCRMnaK98UNkI",
     "Platform": "apple_music",
@@ -2720,7 +2843,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274846601,
@@ -2786,7 +2911,9 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766",
+    "DurationMs": 145698
   },
   {
     "SongID": 108652,
@@ -2816,6 +2943,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -3088,25 +3219,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 101,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3115,7 +3246,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": 1274848141,
@@ -3150,7 +3284,9 @@
         "Artist": "Aarne",
         "SpotifyURL": "https://open.spotify.com/artist/5B5qmrbTFvA7TAxWruuwbo"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2625239",
+    "DurationMs": 126967
   },
   {
     "SongID": 1273311,
@@ -3649,10 +3785,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -3672,7 +3808,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 605245,
@@ -3742,11 +3880,11 @@
     "Title": "Go",
     "Artist": "The Chemical Brothers, Q-Tip",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273befecaa2c30a3302c88cbe88",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Born In The Echoes",
+    "Duration": "04:20",
+    "Popularity": 79,
+    "ReleaseDate": "2015-07-17",
+    "Genre": "alternative dance, big beat, breakbeat, electronica, rave, trip hop",
     "Spotify_URL": "https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE",
     "Platform": "apple_music",
     "CountryName": "Latvia",
@@ -3828,7 +3966,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUAGW2511213",
+    "DurationMs": 142325,
+    "ArtistLinks": [
+      {
+        "Artist": "BUSHIDO ZHO",
+        "SpotifyURL": "https://open.spotify.com/artist/27kGBCjiz5OXojkKX4xQ6R",
+        "ArtistID": 5615
+      },
+      {
+        "Artist": "Scally Milano",
+        "SpotifyURL": "https://open.spotify.com/artist/1nnaE1FllcW0TlDdPVmdPg",
+        "ArtistID": 13529
+      },
+      {
+        "Artist": "Полка",
+        "SpotifyURL": "https://open.spotify.com/artist/5VxeSwDCDsUT35ggejgYo2",
+        "ArtistID": 27687
+      }
+    ]
   },
   {
     "SongID": 734,
@@ -3997,25 +4154,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871803,
     "Position": 130,
     "Title": "Let's Get Back",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:06",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4024,7 +4181,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608982",
+    "DurationMs": 126378,
+    "SpotifyTrackID": "0nYZvrBhLzMN4PC6VMOM1K"
   },
   {
     "SongID": 1274850409,
@@ -4209,7 +4369,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1226523,
@@ -4250,7 +4412,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dd444f84d3c088895125a82d",
     "Album": "Против правил",
     "Duration": "3:09",
-    "Popularity": 0,
+    "Popularity": 54,
     "ReleaseDate": "2008-06-10",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3ZrfBZASzUdMCEaG7osALe",
@@ -4302,7 +4464,9 @@
         "Artist": "Big Baby Tape",
         "SpotifyURL": "https://open.spotify.com/artist/5NMwoStnfHT4LdETlJSwDT"
       }
-    ]
+    ],
+    "ISRC": "QTAGD2635911",
+    "DurationMs": 110943
   },
   {
     "SongID": 200,
@@ -4399,7 +4563,9 @@
         "Artist": "Tatiana Bulanova",
         "SpotifyURL": "https://open.spotify.com/artist/2Agn1HUbcTPcPHwy7WAfHs"
       }
-    ]
+    ],
+    "ISRC": "QMFMG1412732",
+    "DurationMs": 266573
   },
   {
     "SongID": 1272684,
@@ -4523,7 +4689,9 @@
         "Artist": "Slayyyter",
         "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
       }
-    ]
+    ],
+    "ISRC": "USQX92603227",
+    "DurationMs": 238505
   },
   {
     "SongID": null,
@@ -4735,7 +4903,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 1504,
@@ -5044,7 +5214,9 @@
         "Artist": "OG Buda",
         "SpotifyURL": "https://open.spotify.com/artist/1H1zBr7TXFwTwsHU5kX9gW"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2644964",
+    "DurationMs": 144347
   },
   {
     "SongID": 1274810171,
@@ -5193,7 +5365,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606565",
+    "DurationMs": 195840
   },
   {
     "SongID": null,
@@ -5272,7 +5446,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": 1278665,
@@ -5297,7 +5485,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 35816,
@@ -5936,7 +6134,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a590e5396970aa9b3a18aea0",
     "Album": "Vinyl #1",
     "Duration": "3:04",
-    "Popularity": 0,
+    "Popularity": 49,
     "ReleaseDate": "2019-09-27",
     "Genre": "russian pop",
     "Spotify_URL": "https://open.spotify.com/track/7cGY487fgXfyy3gT3LsbvX",
@@ -6083,25 +6281,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871890,
     "Position": 198,
     "Title": "То одно, то другое",
     "Artist": "kizaru",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308b0c08bef5b561ab2ff297e",
+    "Album": "То одно, то другое",
+    "Duration": "2:58",
+    "Popularity": 48,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6NFWcsuoYdgkE72X4GSNtI",
     "Platform": "apple_music",
     "CountryName": "Latvia",
     "CountryCode": "lv",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-62",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6110,7 +6308,10 @@
         "Artist": "kizaru",
         "SpotifyURL": "https://open.spotify.com/artist/5NipqMGsY4AUeb7kGT8aVz"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2650120",
+    "DurationMs": 178604,
+    "SpotifyTrackID": "6NFWcsuoYdgkE72X4GSNtI"
   },
   {
     "SongID": 118690,

@@ -22,7 +22,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12630649",
+    "DurationMs": 181000,
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+        "ArtistID": 724
+      }
+    ]
   },
   {
     "SongID": 1274845628,
@@ -53,7 +67,9 @@
         "Artist": "Tiakola",
         "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
       }
-    ]
+    ],
+    "ISRC": "FR9W12700093",
+    "DurationMs": 156066
   },
   {
     "SongID": 1274870658,
@@ -85,7 +101,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FR9W12651215",
+    "DurationMs": 173800
   },
   {
     "SongID": 1274858331,
@@ -317,7 +335,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 1274858332,
@@ -409,7 +437,21 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX452678285",
+    "DurationMs": 190960,
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
+      }
+    ]
   },
   {
     "SongID": 1274848799,
@@ -471,7 +513,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FRUM72602396",
+    "DurationMs": 178645
   },
   {
     "SongID": null,
@@ -874,25 +918,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871984,
     "Position": 30,
     "Title": "Maniac",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:40",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/65yAGPxPEzzfxRVJfCqvcQ",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -901,7 +945,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680847",
+    "DurationMs": 160440,
+    "SpotifyTrackID": "65yAGPxPEzzfxRVJfCqvcQ"
   },
   {
     "SongID": 1274857806,
@@ -1057,7 +1104,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678282",
+    "DurationMs": 187880
   },
   {
     "SongID": 1274813305,
@@ -1449,28 +1498,43 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871844,
     "Position": 48,
     "Title": "Gandhi",
     "Artist": "Mous-K & Lagui",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:43",
+    "Popularity": 61,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR6P12603420",
+    "DurationMs": 163361,
+    "SpotifyTrackID": "4ApPNtwTmw8FKyUGaWXZKi",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "Lagui",
+        "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4",
+        "ArtistID": 102920
+      }
+    ]
   },
   {
     "SongID": 1274805320,
@@ -1495,28 +1559,34 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "VJ",
+        "SpotifyURL": "https://open.spotify.com/artist/5MDNhC2R2lHAGrUg0ztgao"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871985,
     "Position": 50,
     "Title": "J'peux pas reculer",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "3:18",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6Y2HBhxUf9xAzkstrlnDty",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1525,7 +1595,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680845",
+    "DurationMs": 198813,
+    "SpotifyTrackID": "6Y2HBhxUf9xAzkstrlnDty"
   },
   {
     "SongID": 1274850197,
@@ -1593,25 +1666,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872000,
     "Position": 53,
     "Title": "Tout est bon",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:43",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3eRsErh9LMxJX3K1JBsJd9",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1620,7 +1693,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680848",
+    "DurationMs": 163133,
+    "SpotifyTrackID": "3eRsErh9LMxJX3K1JBsJd9"
   },
   {
     "SongID": 1288582,
@@ -1753,7 +1829,9 @@
         "Artist": "Ninho",
         "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
       }
-    ]
+    ],
+    "ISRC": "FR9W12644244",
+    "DurationMs": 202860
   },
   {
     "SongID": 1274857256,
@@ -1818,25 +1896,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872001,
     "Position": 60,
     "Title": "Ma cause",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:24",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5QVIBu7N75bDyfbwSI8pJx",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-13",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1845,7 +1923,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680849",
+    "DurationMs": 144053,
+    "SpotifyTrackID": "5QVIBu7N75bDyfbwSI8pJx"
   },
   {
     "SongID": 1274828884,
@@ -2129,7 +2210,9 @@
         "Artist": "Mauvais djo",
         "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
       }
-    ]
+    ],
+    "ISRC": "FRX282661554",
+    "DurationMs": 184186
   },
   {
     "SongID": 1274857813,
@@ -2312,7 +2395,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FXR792600001",
+    "DurationMs": 156254,
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
+      }
+    ]
   },
   {
     "SongID": 540177,
@@ -2434,7 +2531,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2522,25 +2633,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872002,
     "Position": 83,
     "Title": "Piranha",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:45",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7gvZ2kHWzmA8wjJ5lEW2nl",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2549,7 +2660,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680850",
+    "DurationMs": 165013,
+    "SpotifyTrackID": "7gvZ2kHWzmA8wjJ5lEW2nl"
   },
   {
     "SongID": 1274858349,
@@ -2710,25 +2824,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871992,
     "Position": 89,
     "Title": "Hushpuppi",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:36",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3O71W79X9l1FZixvwP7EBJ",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2737,7 +2851,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603450",
+    "DurationMs": 156804,
+    "SpotifyTrackID": "3O71W79X9l1FZixvwP7EBJ"
   },
   {
     "SongID": 1288589,
@@ -3061,7 +3178,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "VJ",
+        "SpotifyURL": "https://open.spotify.com/artist/5MDNhC2R2lHAGrUg0ztgao"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3116,7 +3239,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274861151,
@@ -3151,7 +3284,9 @@
         "Artist": "La Rvfleuze",
         "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
       }
-    ]
+    ],
+    "ISRC": "FR9W12644242",
+    "DurationMs": 170000
   },
   {
     "SongID": null,
@@ -3646,28 +3781,34 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ashs The Best",
+        "SpotifyURL": "https://open.spotify.com/artist/0VLSACiskWZ7DUL0TJHXFx"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871990,
     "Position": 119,
     "Title": "Emilio",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:49",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2oYVpVfvbMmUkf3XeaogDv",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-31",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3676,7 +3817,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603430",
+    "DurationMs": 169846,
+    "SpotifyTrackID": "2oYVpVfvbMmUkf3XeaogDv"
   },
   {
     "SongID": 1274805391,
@@ -3701,7 +3845,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wally B. Seck",
+        "SpotifyURL": "https://open.spotify.com/artist/5SVxYNSZjum1qCdVczQScc"
+      }
+    ]
   },
   {
     "SongID": 1261653,
@@ -3899,25 +4049,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871993,
     "Position": 127,
     "Title": "Hypnotisé",
     "Artist": "Bouss",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a7d7043340816f89c570112b",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Hypnotisé",
+    "Duration": "2:33",
+    "Popularity": 64,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2VAxMDjBB96ipJGxMVCVZ5",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3926,7 +4076,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680855",
+    "DurationMs": 153173,
+    "SpotifyTrackID": "2VAxMDjBB96ipJGxMVCVZ5"
   },
   {
     "SongID": 13262,
@@ -4013,7 +4166,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ashs The Best",
+        "SpotifyURL": "https://open.spotify.com/artist/0VLSACiskWZ7DUL0TJHXFx"
+      }
+    ]
   },
   {
     "SongID": 1274870805,
@@ -4044,7 +4203,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678280",
+    "DurationMs": 146373
   },
   {
     "SongID": 1274870808,
@@ -4075,28 +4236,30 @@
         "Artist": "Leto",
         "SpotifyURL": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY"
       }
-    ]
+    ],
+    "ISRC": "DGA052603310",
+    "DurationMs": 143045
   },
   {
-    "SongID": null,
+    "SongID": 1274871995,
     "Position": 133,
     "Title": "La rue me tuera",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:44",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7cpubJAOWbaTbXmDtA8hsu",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-40",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4105,7 +4268,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603410",
+    "DurationMs": 164032,
+    "SpotifyTrackID": "7cpubJAOWbaTbXmDtA8hsu"
   },
   {
     "SongID": 145583,
@@ -4196,7 +4362,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wally B. Seck",
+        "SpotifyURL": "https://open.spotify.com/artist/5SVxYNSZjum1qCdVczQScc"
+      }
+    ]
   },
   {
     "SongID": 27940,
@@ -4322,25 +4494,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871994,
     "Position": 141,
     "Title": "Présidentielle",
     "Artist": "Mous-K",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:56",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1aACxtpjjieZwcsQETgH61",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-54",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4349,7 +4521,10 @@
         "Artist": "Mous-K",
         "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO"
       }
-    ]
+    ],
+    "ISRC": "FR6P12603400",
+    "DurationMs": 176146,
+    "SpotifyTrackID": "1aACxtpjjieZwcsQETgH61"
   },
   {
     "SongID": null,
@@ -4466,7 +4641,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUYG1797126",
+    "DurationMs": 163055,
+    "ArtistLinks": [
+      {
+        "Artist": "Asake",
+        "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg",
+        "ArtistID": 103002
+      },
+      {
+        "Artist": "DJ Snake",
+        "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4",
+        "ArtistID": 257
+      }
+    ]
   },
   {
     "SongID": 1274803364,
@@ -4560,10 +4749,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Ninho",
-        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ",
+        "ArtistID": 12466
+      },
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL",
+        "ArtistID": 5720
       }
-    ]
+    ],
+    "ISRC": "BK4DA2561491",
+    "DurationMs": 175681
   },
   {
     "SongID": 1274851878,
@@ -5067,7 +5264,9 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12649836",
+    "DurationMs": 218571
   },
   {
     "SongID": 1274801472,
@@ -5097,6 +5296,10 @@
       {
         "Artist": "Jahman X-Press",
         "SpotifyURL": "https://open.spotify.com/artist/3EmEVhfs5YO9XVr5EIPWdc"
+      },
+      {
+        "Artist": "Jahman",
+        "SpotifyURL": "https://open.spotify.com/artist/36AFRPwhSm2dufdUZ6rXTU"
       },
       {
         "Artist": "Souleymane Faye",
@@ -5196,7 +5399,9 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052603328",
+    "DurationMs": 185217
   },
   {
     "SongID": 1274801470,
@@ -5257,6 +5462,14 @@
       {
         "Artist": "Dip Doundou Guiss",
         "SpotifyURL": "https://open.spotify.com/artist/42A1uhQc0Rln9VlVGsll0m"
+      },
+      {
+        "Artist": "ELzo Jamdong",
+        "SpotifyURL": "https://open.spotify.com/artist/0LqztUHSxpGwxRoxNV7BNz"
+      },
+      {
+        "Artist": "Idrissa Sow",
+        "SpotifyURL": "https://open.spotify.com/artist/3rPcNaHx3z4cJs33aXZv67"
       }
     ]
   },
@@ -5411,7 +5624,9 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052603313",
+    "DurationMs": 145074
   },
   {
     "SongID": null,
@@ -5506,28 +5721,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871986,
     "Position": 178,
     "Title": "Essonnes G",
     "Artist": "Mous-K & Niska",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
+    "Album": "Mode de vie",
+    "Duration": "2:58",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6pLY40eo81aIbukL5HE82b",
     "Platform": "apple_music",
     "CountryName": "Senegal",
     "CountryCode": "sn",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-61",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR6P12603490",
+    "DurationMs": 178285,
+    "SpotifyTrackID": "6pLY40eo81aIbukL5HE82b",
+    "ArtistLinks": [
+      {
+        "Artist": "Mous-K",
+        "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
+        "ArtistID": 102753
+      },
+      {
+        "Artist": "Niska",
+        "SpotifyURL": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV",
+        "ArtistID": 4658
+      }
+    ]
   },
   {
     "SongID": 1274799142,
@@ -5552,7 +5782,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ashs The Best",
+        "SpotifyURL": "https://open.spotify.com/artist/0VLSACiskWZ7DUL0TJHXFx"
+      }
+    ]
   },
   {
     "SongID": 1295284,
@@ -5587,7 +5823,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "FR9Z12600956",
+    "DurationMs": 164307
   },
   {
     "SongID": 1288585,
@@ -5728,7 +5966,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e81bf206d9ec5bbcab4d39d",
     "Album": "Ipséité",
     "Duration": "5:05",
-    "Popularity": 0,
+    "Popularity": 61,
     "ReleaseDate": "2017-04-28",
     "Genre": "belgian hip hop, french hip hop, pop urbaine, r&b francais, rap belge, rap conscient",
     "Spotify_URL": "https://open.spotify.com/track/1E3zyoTHtJzsu5CjwIFIhY",
@@ -5945,7 +6183,13 @@
     "VersionType": "live",
     "VersionText": "live",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Wally B. Seck",
+        "SpotifyURL": "https://open.spotify.com/artist/5SVxYNSZjum1qCdVczQScc"
+      }
+    ]
   },
   {
     "SongID": 1274839761,

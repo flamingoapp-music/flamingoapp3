@@ -119,7 +119,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "DGA052662789",
+    "DurationMs": 165755,
+    "ArtistLinks": [
+      {
+        "Artist": "P T K",
+        "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz",
+        "ArtistID": 104588
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 1274845700,
@@ -150,7 +164,9 @@
         "Artist": "Ewa Farna",
         "SpotifyURL": "https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC"
       }
-    ]
+    ],
+    "ISRC": "CZP682600005",
+    "DurationMs": 172000
   },
   {
     "SongID": 722604,
@@ -240,7 +256,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CZP682600001",
+    "DurationMs": 205440,
+    "ArtistLinks": [
+      {
+        "Artist": "Ewa Farna",
+        "SpotifyURL": "https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC",
+        "ArtistID": 15788
+      },
+      {
+        "Artist": "Mirai",
+        "SpotifyURL": "https://open.spotify.com/artist/5m2pDQbSRuWbxRR1FUcHle",
+        "ArtistID": 104644
+      }
+    ]
   },
   {
     "SongID": 12514,
@@ -388,7 +418,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274848946,
@@ -593,25 +625,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871905,
     "Position": 19,
     "Title": "Sliby se maj plnit o Vánocích",
     "Artist": "Janek Ledecký",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399bf021271de3e40a623cb57",
+    "Album": "Právě teď",
+    "Duration": "4:02",
+    "Popularity": 54,
+    "ReleaseDate": "1993-01-01",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6NrF748CUGYJ7wS7GXUL7r",
     "Platform": "apple_music",
     "CountryName": "Czech Republic",
     "CountryCode": "cz",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+13",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -620,7 +652,10 @@
         "Artist": "Janek Ledecký",
         "SpotifyURL": "https://open.spotify.com/artist/79bOGlqgcX5k0XF1giVvNO"
       }
-    ]
+    ],
+    "ISRC": "CZUM71800046",
+    "DurationMs": 242893,
+    "SpotifyTrackID": "6NrF748CUGYJ7wS7GXUL7r"
   },
   {
     "SongID": 22688,
@@ -998,7 +1033,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 66075,
@@ -1405,7 +1449,9 @@
         "Artist": "Janek Ledecký",
         "SpotifyURL": "https://open.spotify.com/artist/79bOGlqgcX5k0XF1giVvNO"
       }
-    ]
+    ],
+    "ISRC": "CZA540685303",
+    "DurationMs": 249813
   },
   {
     "SongID": 1285218,
@@ -1547,7 +1593,9 @@
         "Artist": "P T K",
         "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
       }
-    ]
+    ],
+    "ISRC": "DGA052649994",
+    "DurationMs": 150612
   },
   {
     "SongID": 1274848762,
@@ -1675,10 +1723,10 @@
     "Title": "Cozy Little Christmas",
     "Artist": "Katy Perry",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Cozy Little Christmas",
+    "Duration": "3:02",
+    "Popularity": 80,
+    "ReleaseDate": "2018-11-15",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
     "Platform": "apple_music",
@@ -1698,7 +1746,9 @@
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 4221,
@@ -1727,9 +1777,17 @@
     "ArtistLinks": [
       {
         "Artist": "Eartha Kitt",
-        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC"
+        "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC",
+        "ArtistID": 1645
+      },
+      {
+        "Artist": "Henri René and His Orchestra",
+        "SpotifyURL": "https://open.spotify.com/artist/0oK8UXKZbQezeRhE0KeBAV",
+        "ArtistID": 89619
       }
-    ]
+    ],
+    "ISRC": "USBB10101085",
+    "DurationMs": 209000
   },
   {
     "SongID": null,
@@ -1813,7 +1871,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Stepan Konicek",
+        "SpotifyURL": "https://open.spotify.com/artist/6hanC5m590BGQMCsmJZJBN"
+      }
+    ]
   },
   {
     "SongID": 208587,
@@ -2027,7 +2091,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 67896,
@@ -2083,7 +2161,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX202693080",
+    "DurationMs": 193288,
+    "ArtistLinks": [
+      {
+        "Artist": "Yzomandias",
+        "SpotifyURL": "https://open.spotify.com/artist/721o1Z0J6jQupyzLt9RnEk",
+        "ArtistID": 5539
+      }
+    ]
   },
   {
     "SongID": 1274838900,
@@ -2108,7 +2195,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 618714,
@@ -2383,25 +2484,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 77,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Czech Republic",
     "CountryCode": "cz",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-23",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2410,7 +2511,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 208617,
@@ -2784,7 +2888,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CZCG22600011",
+    "DurationMs": 229811,
+    "ArtistLinks": [
+      {
+        "Artist": "Ben Cristovao",
+        "SpotifyURL": "https://open.spotify.com/artist/1bpca6RQE5kp92pIwPMBE8",
+        "ArtistID": 36723
+      },
+      {
+        "Artist": "Separ",
+        "SpotifyURL": "https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO",
+        "ArtistID": 5077
+      }
+    ]
   },
   {
     "SongID": 804332,
@@ -2846,7 +2964,9 @@
         "Artist": "P T K",
         "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
       }
-    ]
+    ],
+    "ISRC": "DGA052662788",
+    "DurationMs": 158918
   },
   {
     "SongID": 1274870692,
@@ -2877,7 +2997,9 @@
         "Artist": "P T K",
         "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
       }
-    ]
+    ],
+    "ISRC": "DGA052662787",
+    "DurationMs": 145655
   },
   {
     "SongID": null,
@@ -3064,7 +3186,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 1261361,
@@ -3095,7 +3219,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1274864369,
@@ -3305,7 +3431,9 @@
         "Artist": "P T K",
         "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
       }
-    ]
+    ],
+    "ISRC": "DGA052662790",
+    "DurationMs": 138000
   },
   {
     "SongID": 49156,
@@ -3452,7 +3580,9 @@
         "Artist": "Ewa Farna",
         "SpotifyURL": "https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC"
       }
-    ]
+    ],
+    "ISRC": "CZP682600006",
+    "DurationMs": 183693
   },
   {
     "SongID": 133989,
@@ -3462,7 +3592,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d22124e265b5bb023ae603a2",
     "Album": "Na ostří nože",
     "Duration": "3:42",
-    "Popularity": 0,
+    "Popularity": 44,
     "ReleaseDate": "2016-04-12",
     "Genre": "czech pop, polish pop",
     "Spotify_URL": "https://open.spotify.com/track/7jkGzGRcQI3nBDdVE2MpXg",
@@ -3789,7 +3919,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dd221971daf25e034de40f8",
     "Album": "Merry Christmas",
     "Duration": "2:23",
-    "Popularity": 0,
+    "Popularity": 77,
     "ReleaseDate": "1970-01-01",
     "Genre": "motown, soul",
     "Spotify_URL": "https://open.spotify.com/track/6a1hzBiTkgqTsDA0Xgfh9z",
@@ -3840,6 +3970,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -3875,7 +4009,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c738b324fbf03910e8ec8ef5",
     "Album": "Černobílej svět",
     "Duration": "3:15",
-    "Popularity": 0,
+    "Popularity": 48,
     "ReleaseDate": "2019-05-16",
     "Genre": "czech drill, czech hip hop, czsk hip hop",
     "Spotify_URL": "https://open.spotify.com/track/6MlldqBpDJty0FAqJOi8EY",
@@ -4208,25 +4342,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 123711,
     "Position": 137,
     "Title": "Wonderful Christmastime (Edited Version)",
     "Artist": "Paul McCartney",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
+    "Album": "McCartney II (Special Edition)",
+    "Duration": "03:47",
+    "Popularity": 50,
+    "ReleaseDate": "1980-05-16",
+    "Genre": "classic rock, mellow gold, rock, soft rock",
+    "Spotify_URL": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
     "Platform": "apple_music",
     "CountryName": "Czech Republic",
     "CountryCode": "cz",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+42",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4235,7 +4369,8 @@
         "Artist": "Paul McCartney",
         "SpotifyURL": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
       }
-    ]
+    ],
+    "SpotifyTrackID": "1SV1fxF65n9NhRHp3KlBuu"
   },
   {
     "SongID": 40243,
@@ -4315,7 +4450,13 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Elvis Presley",
+        "SpotifyURL": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE"
+      }
+    ]
   },
   {
     "SongID": 601139,
@@ -4420,7 +4561,9 @@
         "Artist": "P T K",
         "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
       }
-    ]
+    ],
+    "ISRC": "QZN882345558",
+    "DurationMs": 155520
   },
   {
     "SongID": 29846,
@@ -4445,7 +4588,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CZA232300016",
+    "DurationMs": 124615,
+    "ArtistLinks": [
+      {
+        "Artist": "Calin",
+        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd",
+        "ArtistID": 3721
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4472,25 +4629,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871902,
     "Position": 146,
     "Title": "DDM",
     "Artist": "RICO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd0ee24ff1198ce239f0630e",
+    "Album": "DDM",
+    "Duration": "2:46",
+    "Popularity": 56,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2FI3niCKeu91iN80u6kxsi",
     "Platform": "apple_music",
     "CountryName": "Czech Republic",
     "CountryCode": "cz",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-43",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4499,7 +4656,10 @@
         "Artist": "RICO",
         "SpotifyURL": "https://open.spotify.com/artist/4Vmja4orT3sZ2F3x3DanBZ"
       }
-    ]
+    ],
+    "ISRC": "CZUM72601490",
+    "DurationMs": 166794,
+    "SpotifyTrackID": "2FI3niCKeu91iN80u6kxsi"
   },
   {
     "SongID": 1677,
@@ -4781,7 +4941,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CZA232300018",
+    "DurationMs": 162711,
+    "ArtistLinks": [
+      {
+        "Artist": "Calin",
+        "SpotifyURL": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd",
+        "ArtistID": 3721
+      },
+      {
+        "Artist": "Viktor Sheen",
+        "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i",
+        "ArtistID": 3799
+      }
+    ]
   },
   {
     "SongID": 1274836725,
@@ -4908,7 +5082,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1274845604,
@@ -4947,10 +5123,10 @@
     "Title": "Wonderwall (Remastered)",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+    "Duration": "258773",
+    "Popularity": 85,
+    "ReleaseDate": "1995",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
     "Platform": "apple_music",
@@ -4970,7 +5146,8 @@
         "Artist": "Oasis",
         "SpotifyURL": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4"
       }
-    ]
+    ],
+    "ISRC": "GBQCP1400109"
   },
   {
     "SongID": null,
@@ -5024,6 +5201,10 @@
       {
         "Artist": "Viktor Sheen",
         "SpotifyURL": "https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i"
+      },
+      {
+        "Artist": "Saul",
+        "SpotifyURL": "https://open.spotify.com/artist/6xg3PSVEwviVyfnx3mtsPL"
       }
     ]
   },
@@ -5210,7 +5391,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": 1239704,
@@ -5487,7 +5670,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   },
   {
     "SongID": 925,
@@ -5557,28 +5742,30 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 181,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Czech Republic",
     "CountryCode": "cz",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-56",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5587,7 +5774,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1593,
@@ -5643,7 +5833,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CZUM72600121",
+    "DurationMs": 169600,
+    "ArtistLinks": [
+      {
+        "Artist": "Robin Zoot",
+        "SpotifyURL": "https://open.spotify.com/artist/28oxY7ZfDt1BJFf8FVfpEh",
+        "ArtistID": 50316
+      },
+      {
+        "Artist": "BUKA",
+        "SpotifyURL": "https://open.spotify.com/artist/5hXMMzNyqGj17MtUASdtnI",
+        "ArtistID": 80235
+      }
+    ]
   },
   {
     "SongID": 208567,
@@ -5825,9 +6029,17 @@
     "ArtistLinks": [
       {
         "Artist": "Tate McRae",
-        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym",
+        "ArtistID": 115
+      },
+      {
+        "Artist": "F1 The Album",
+        "SpotifyURL": "https://open.spotify.com/artist/3aly4xJOy3LVznzvRIvFYC",
+        "ArtistID": 65752
       }
-    ]
+    ],
+    "ISRC": "USAT22503497",
+    "DurationMs": 142550
   },
   {
     "SongID": 1227620,
@@ -6039,25 +6251,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 197,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Czech Republic",
     "CountryCode": "cz",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-65",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6066,7 +6278,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": 1273473,
@@ -6128,7 +6343,9 @@
         "Artist": "Sara Rikas",
         "SpotifyURL": "https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo"
       }
-    ]
+    ],
+    "ISRC": "CZUM72601445",
+    "DurationMs": 236065
   },
   {
     "SongID": null,

@@ -33,7 +33,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": 1274843842,
@@ -64,7 +66,9 @@
         "Artist": "BLOK3",
         "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
       }
-    ]
+    ],
+    "ISRC": "FRX202644889",
+    "DurationMs": 153230
   },
   {
     "SongID": 1274843845,
@@ -247,7 +251,9 @@
         "Artist": "Poizi",
         "SpotifyURL": "https://open.spotify.com/artist/250LLR8V4fFq1XFzAB1ZN5"
       }
-    ]
+    ],
+    "ISRC": "FRX202644896",
+    "DurationMs": 240782
   },
   {
     "SongID": 1277604,
@@ -309,7 +315,9 @@
         "Artist": "BLOK3",
         "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
       }
-    ]
+    ],
+    "ISRC": "FRX202644893",
+    "DurationMs": 155024
   },
   {
     "SongID": 1231766,
@@ -440,7 +448,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274861930,
@@ -487,7 +497,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274861780,
@@ -577,10 +589,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": 1274846258,
@@ -926,28 +946,38 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871889,
     "Position": 30,
     "Title": "red flag",
     "Artist": "MACAN",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738caabecb73727f3513d06a23",
+    "Album": "red flag",
+    "Duration": "1:55",
+    "Popularity": 59,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5Vr11ldeH30RbTBK7ecpTq",
     "Platform": "apple_music",
     "CountryName": "Azerbaijan",
     "CountryCode": "az",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "RUAGV2643825",
+    "DurationMs": 115200,
+    "SpotifyTrackID": "5Vr11ldeH30RbTBK7ecpTq",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU",
+        "ArtistID": 3994
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1129,7 +1159,9 @@
         "Artist": "madk1d",
         "SpotifyURL": "https://open.spotify.com/artist/1Q5COYHgA7ch0y3HqCNgwt"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2626371",
+    "DurationMs": 150425
   },
   {
     "SongID": 1274858049,
@@ -1586,7 +1618,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1278665,
@@ -1611,7 +1653,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -1642,7 +1694,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1730,
@@ -1714,7 +1768,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0435168f57bf38333c1575f",
     "Album": "Synthétique",
     "Duration": "2:08",
-    "Popularity": 0,
+    "Popularity": 61,
     "ReleaseDate": "2025-05-16",
     "Genre": "russian gangster rap, russian hip hop",
     "Spotify_URL": "https://open.spotify.com/track/7tyeKiJXWjezjj0ZClJayq",
@@ -1729,7 +1783,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "FE!NGOD",
+        "SpotifyURL": "https://open.spotify.com/artist/61J9tJo9Z7gRD2bRsaaZK0"
+      }
+    ]
   },
   {
     "SongID": 1274799211,
@@ -2007,7 +2067,9 @@
         "Artist": "Eypio",
         "SpotifyURL": "https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ"
       }
-    ]
+    ],
+    "ISRC": "FRX872638473",
+    "DurationMs": 182218
   },
   {
     "SongID": 1274834460,
@@ -2287,7 +2349,9 @@
         "Artist": "Candan Erçetin",
         "SpotifyURL": "https://open.spotify.com/artist/51YBtWvwOP37hIGmnxf4yC"
       }
-    ]
+    ],
+    "ISRC": "TR0020502203",
+    "DurationMs": 231800
   },
   {
     "SongID": 1274804088,
@@ -2561,7 +2625,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b7a4bb0781040d7f3e85546",
     "Album": "Дорога в аэропорт",
     "Duration": "3:50",
-    "Popularity": 0,
+    "Popularity": 54,
     "ReleaseDate": "0000",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/6xcgIWnIOncz4qCuyEhuz8",
@@ -2737,7 +2801,9 @@
         "Artist": "Zeki Arkun",
         "SpotifyURL": "https://open.spotify.com/artist/0o370GMjPTWUz6gv8lasfs"
       }
-    ]
+    ],
+    "ISRC": "TRAUR2600046",
+    "DurationMs": 233910
   },
   {
     "SongID": 236255,
@@ -2799,7 +2865,9 @@
         "Artist": "manifest",
         "SpotifyURL": "https://open.spotify.com/artist/2WjzL05RyqIk5n53sZc9nf"
       }
-    ]
+    ],
+    "ISRC": "TRAUR2600055",
+    "DurationMs": 195869
   },
   {
     "SongID": 1274864796,
@@ -2861,7 +2929,9 @@
         "Artist": "Aygün Kazımova",
         "SpotifyURL": "https://open.spotify.com/artist/0Q5G51DPqr8QsmAotlTOGP"
       }
-    ]
+    ],
+    "ISRC": "QM7282648943",
+    "DurationMs": 161280
   },
   {
     "SongID": 730076,
@@ -3174,7 +3244,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 12959,
@@ -3559,7 +3643,9 @@
         "Artist": "Daft Punk",
         "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
-    ]
+    ],
+    "ISRC": "USUG11600976",
+    "DurationMs": 230453
   },
   {
     "SongID": 544541,
@@ -3652,7 +3738,9 @@
         "Artist": "Sezen Aksu",
         "SpotifyURL": "https://open.spotify.com/artist/64d1rUxfizSAOE9UbMnUZd"
       }
-    ]
+    ],
+    "ISRC": "TR0310600055",
+    "DurationMs": 314146
   },
   {
     "SongID": 1274851136,
@@ -3677,7 +3765,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "урал гайсин",
+        "SpotifyURL": "https://open.spotify.com/artist/6CGetCSvhKrqmeKnsaI4Bm"
+      }
+    ]
   },
   {
     "SongID": 1274849801,
@@ -3798,7 +3892,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Лакмус",
+        "SpotifyURL": "https://open.spotify.com/artist/2zI2d2jnB9wWH50rCJjHMR"
+      }
+    ]
   },
   {
     "SongID": 777969,
@@ -4152,7 +4252,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27393f3c236a4e93864bc858738",
     "Album": "Прятки",
     "Duration": "3:13",
-    "Popularity": 0,
+    "Popularity": 51,
     "ReleaseDate": "2019-07-03",
     "Genre": "russian hip hop, russian pop",
     "Spotify_URL": "https://open.spotify.com/track/5a7OCEcoQQ57l2xhWChk1T",
@@ -4371,25 +4471,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 141,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Azerbaijan",
     "CountryCode": "az",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-16",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4398,7 +4498,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1276386,
@@ -4408,7 +4511,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5cafa55ac19881bfe213b4c",
     "Album": "Inhlanhla Izanebhadi",
     "Duration": "2:37",
-    "Popularity": 0,
+    "Popularity": 31,
     "ReleaseDate": "2025-11-21",
     "Genre": "maskandi, traditional music",
     "Spotify_URL": "https://open.spotify.com/track/3D91NWzYeT3iQ4c5WoNpJZ",
@@ -4454,7 +4557,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+      }
+    ]
   },
   {
     "SongID": 1274848747,
@@ -4711,7 +4820,9 @@
         "Artist": "MATRANG",
         "SpotifyURL": "https://open.spotify.com/artist/7MVKH9fm8zwRycJpRU1UGc"
       }
-    ]
+    ],
+    "ISRC": "DGA052691947",
+    "DurationMs": 166875
   },
   {
     "SongID": 1274799209,
@@ -5250,7 +5361,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Bianka",
+        "SpotifyURL": "https://open.spotify.com/artist/76ZDdIwxzIsdzCAgf8gXaJ"
+      },
+      {
+        "Artist": "Max Lorens",
+        "SpotifyURL": "https://open.spotify.com/artist/4IfdQGA5US8C2UNlJRK01m"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5367,7 +5488,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "MACAN",
+        "SpotifyURL": "https://open.spotify.com/artist/5VKufGMVAZ6fs111xYNKnU"
+      }
+    ]
   },
   {
     "SongID": 1277608,
@@ -5457,7 +5584,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Röya",
+        "SpotifyURL": "https://open.spotify.com/artist/2lZxGnL1H9vb8oBlCYr3uP"
+      },
+      {
+        "Artist": "Elçin Cəfərov",
+        "SpotifyURL": "https://open.spotify.com/artist/7aFOAWW0fZTHPnheeTo71m"
+      }
+    ]
   },
   {
     "SongID": 2233,
@@ -5560,7 +5697,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 1274848770,
@@ -5591,7 +5730,9 @@
         "Artist": "manifest",
         "SpotifyURL": "https://open.spotify.com/artist/2WjzL05RyqIk5n53sZc9nf"
       }
-    ]
+    ],
+    "ISRC": "TRAUR2600032",
+    "DurationMs": 160998
   },
   {
     "SongID": 802525,
@@ -5709,7 +5850,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 266106,
@@ -5943,7 +6093,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc6d0ba2f42abe3caa785c8d",
     "Album": "Immigrant",
     "Duration": "2:28",
-    "Popularity": 0,
+    "Popularity": 59,
     "ReleaseDate": "2022-05-20",
     "Genre": "russian hip hop",
     "Spotify_URL": "https://open.spotify.com/track/75C98tVaHUtjYZTIcy9U7U",
@@ -6073,11 +6223,11 @@
     "Title": "Радость",
     "Artist": "Sadraddin & ANDRO",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1c7aeb8b779b38a111b8fe5",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Радость",
+    "Duration": "3:13",
+    "Popularity": 58,
+    "ReleaseDate": "2026-10-09",
+    "Genre": "ballad, oriental ballad, q-pop, singer-songwriter",
     "Spotify_URL": "https://open.spotify.com/track/0qVwR29eBDi8eyZgplDmNb",
     "Platform": "apple_music",
     "CountryName": "Azerbaijan",
@@ -6101,7 +6251,8 @@
         "Artist": "ANDRO",
         "SpotifyURL": "https://open.spotify.com/artist/4J6A7DGmVEA4CXhTnCxxEd"
       }
-    ]
+    ],
+    "DurationMs": 193548
   },
   {
     "SongID": 1274804197,
@@ -6227,6 +6378,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },

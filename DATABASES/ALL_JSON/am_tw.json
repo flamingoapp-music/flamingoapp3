@@ -87,7 +87,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KRMIM2655904",
+    "DurationMs": 208000
   },
   {
     "SongID": null,
@@ -142,7 +144,9 @@
         "Artist": "HWASA",
         "SpotifyURL": "https://open.spotify.com/artist/7bmYpVgQub656uNTu6qGNQ"
       }
-    ]
+    ],
+    "ISRC": "KRA382506038",
+    "DurationMs": 223000
   },
   {
     "SongID": null,
@@ -221,7 +225,9 @@
         "Artist": "ATEEZ",
         "SpotifyURL": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
       }
-    ]
+    ],
+    "ISRC": "KRD442600010",
+    "DurationMs": 156034
   },
   {
     "SongID": null,
@@ -300,7 +306,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
       }
     ],
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USA2P2661210",
+    "DurationMs": 181911
   },
   {
     "SongID": null,
@@ -492,7 +500,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   },
   {
     "SongID": 1292860,
@@ -517,7 +527,15 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "HKG732264813",
+    "DurationMs": 295940,
+    "ArtistLinks": [
+      {
+        "Artist": "马也_Crabbit",
+        "SpotifyURL": "https://open.spotify.com/artist/1V6Bl7Ny5loHozQUalAd6M"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -590,7 +608,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "奇人異事",
+        "SpotifyURL": "https://open.spotify.com/artist/0EB9TeLg4iuJIxqrEZeS5c"
+      }
+    ]
   },
   {
     "SongID": 1274859416,
@@ -669,6 +693,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -842,7 +870,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 1292764,
@@ -931,25 +961,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274872035,
     "Position": 35,
     "Title": "Unspecial",
     "Artist": "TAEYEON",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea746da090d254c3e524cc37",
+    "Album": "Unspecial - The 4th Album",
+    "Duration": "3:18",
+    "Popularity": 67,
+    "ReleaseDate": "2026-11-30",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b",
     "Platform": "apple_music",
     "CountryName": "Taiwan",
     "CountryCode": "tw",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -958,7 +988,10 @@
         "Artist": "TAEYEON",
         "SpotifyURL": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
       }
-    ]
+    ],
+    "ISRC": "KRA302600482",
+    "DurationMs": 198000,
+    "SpotifyTrackID": "7dvxFnqujilfkzyHkfht5b"
   },
   {
     "SongID": 1274871258,
@@ -989,7 +1022,9 @@
         "Artist": "The Weeknd",
         "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
       }
-    ]
+    ],
+    "ISRC": "USUG12611250",
+    "DurationMs": 216993
   },
   {
     "SongID": null,
@@ -1100,7 +1135,9 @@
         "Artist": "BIGBANG",
         "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
       }
-    ]
+    ],
+    "ISRC": "KRA402600062",
+    "DurationMs": 164145
   },
   {
     "SongID": null,
@@ -1197,7 +1234,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22409172",
+    "DurationMs": 169917,
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1270,7 +1319,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "纯手动洗衣机",
+        "SpotifyURL": "https://open.spotify.com/artist/2bvMOyIHm3loZc0j3X23vB"
+      }
+    ]
   },
   {
     "SongID": 13630,
@@ -1404,7 +1459,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "阿涵",
+        "SpotifyURL": "https://open.spotify.com/artist/0Nu7uGMynoaIdKnfLRgxJ8"
+      }
+    ]
   },
   {
     "SongID": 600277,
@@ -1731,7 +1792,9 @@
         "Artist": "JENNIE",
         "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
       }
-    ]
+    ],
+    "ISRC": "USQX92604129",
+    "DurationMs": 145680
   },
   {
     "SongID": null,
@@ -1828,7 +1891,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Patrick Brasca",
+        "SpotifyURL": "https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM"
+      },
+      {
+        "Artist": "mac ova seas",
+        "SpotifyURL": "https://open.spotify.com/artist/1a3bTQmBNmgiY3U7sMh9pf"
+      }
+    ]
   },
   {
     "SongID": 1274864495,
@@ -1890,7 +1963,9 @@
         "Artist": "理想混蛋",
         "SpotifyURL": "https://open.spotify.com/artist/0Awqm7GXGiBp8fJNGvywra"
       }
-    ]
+    ],
+    "ISRC": "TWHE52300005",
+    "DurationMs": 254961
   },
   {
     "SongID": null,
@@ -1946,7 +2021,9 @@
         "Artist": "RESCENE",
         "SpotifyURL": "https://open.spotify.com/artist/5deOsjuFTKrNMJW3rKuL8S"
       }
-    ]
+    ],
+    "ISRC": "KRMIM2658263",
+    "DurationMs": 191000
   },
   {
     "SongID": 14985,
@@ -2088,7 +2165,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "懒芽芽",
+        "SpotifyURL": "https://open.spotify.com/artist/4uPXsj4tZ2R3KLTeThURRL"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2404,7 +2487,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": null,
@@ -2501,7 +2586,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "邰肇玫",
+        "SpotifyURL": "https://open.spotify.com/artist/0fAO8VKFP0xH8qfS9VBvlG"
+      }
+    ]
   },
   {
     "SongID": 223399,
@@ -2832,7 +2923,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "KSA002652375",
+    "DurationMs": 172978,
+    "ArtistLinks": [
+      {
+        "Artist": "ALLDAY PROJECT",
+        "SpotifyURL": "https://open.spotify.com/artist/4gEMn0YPOdotLOygnk0Ng2",
+        "ArtistID": 48834
+      }
+    ]
   },
   {
     "SongID": 544587,
@@ -2929,7 +3029,9 @@
         "Artist": "Gareth.T",
         "SpotifyURL": "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
       }
-    ]
+    ],
+    "ISRC": "HKI492650225",
+    "DurationMs": 233374
   },
   {
     "SongID": null,
@@ -2978,7 +3080,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "楊格",
+        "SpotifyURL": "https://open.spotify.com/artist/0ju3BclHgNoe1Q6vgr0lQS"
+      }
+    ]
   },
   {
     "SongID": 1274864330,
@@ -3198,7 +3306,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3429,7 +3551,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "艾薇 Ivy",
+        "SpotifyURL": "https://open.spotify.com/artist/0RaC2hXyniYsju0mCSNz90"
+      }
+    ]
   },
   {
     "SongID": 1274840463,
@@ -3463,25 +3591,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872313,
     "Position": 129,
     "Title": "花見",
     "Artist": "A-Lin",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af47a55ba188d22c1e2b8e0d",
+    "Album": "花見",
+    "Duration": "3:34",
+    "Popularity": 49,
+    "ReleaseDate": "2026-11-30",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/57pEAvwHwnEABN9HduIgEr",
     "Platform": "apple_music",
     "CountryName": "Taiwan",
     "CountryCode": "tw",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3490,7 +3618,10 @@
         "Artist": "A-Lin",
         "SpotifyURL": "https://open.spotify.com/artist/28gf2piFx6cAKOMIwcky5a"
       }
-    ]
+    ],
+    "ISRC": "TWNA72600001",
+    "DurationMs": 214592,
+    "SpotifyTrackID": "57pEAvwHwnEABN9HduIgEr"
   },
   {
     "SongID": null,
@@ -3541,28 +3672,35 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274271,
     "Position": 132,
     "Title": "IRIS OUT",
     "Artist": "米津玄師",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d1d4e875e2424cdd07f3232",
+    "Album": "IRIS OUT",
+    "Duration": "02:31",
+    "Popularity": 89,
+    "ReleaseDate": "2025-09-15",
+    "Genre": "j-pop, anime, j-rock",
+    "Spotify_URL": "https://open.spotify.com/track/59hVbgr8rfYkDbHfr8RcGI",
     "Platform": "apple_music",
     "CountryName": "Taiwan",
     "CountryCode": "tw",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "-4",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "SpotifyTrackID": "59hVbgr8rfYkDbHfr8RcGI",
+    "ArtistLinks": [
+      {
+        "Artist": "Kenshi Yonezu",
+        "SpotifyURL": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4152,7 +4290,9 @@
         "Artist": "icyball 冰球樂團",
         "SpotifyURL": "https://open.spotify.com/artist/4GsjZQZJ3viOq4Uw8wZDbW"
       }
-    ]
+    ],
+    "ISRC": "TWEX52501004",
+    "DurationMs": 207301
   },
   {
     "SongID": null,
@@ -4217,7 +4357,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b314703330d32200594c8e38",
     "Album": "A",
     "Duration": "3:40",
-    "Popularity": 0,
+    "Popularity": 69,
     "ReleaseDate": "2015-06-01",
     "Genre": "k-pop, k-pop boy group",
     "Spotify_URL": "https://open.spotify.com/track/0BU2OFDU7NvV7zza77F2YN",
@@ -4773,7 +4913,9 @@
         "Artist": "TOMORROW X TOGETHER",
         "SpotifyURL": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
       }
-    ]
+    ],
+    "ISRC": "USA2P2660707",
+    "DurationMs": 153000
   },
   {
     "SongID": null,
@@ -4868,7 +5010,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": null,
@@ -5002,7 +5146,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506438",
+    "DurationMs": 235355
   },
   {
     "SongID": null,
@@ -5451,6 +5597,8 @@
         "Artist": "CHAERYEONG",
         "SpotifyURL": "https://open.spotify.com/artist/73nPXEFs9tGCNmSOcqFHPs"
       }
-    ]
+    ],
+    "ISRC": "US5TA2600289",
+    "DurationMs": 184000
   }
 ]

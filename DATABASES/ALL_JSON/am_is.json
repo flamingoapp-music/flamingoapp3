@@ -430,7 +430,9 @@
         "Artist": "Hafdís Huld",
         "SpotifyURL": "https://open.spotify.com/artist/1tNJibl39hvCIVSnGaiwx5"
       }
-    ]
+    ],
+    "ISRC": "GB5ZF1200109",
+    "DurationMs": 132446
   },
   {
     "SongID": 36788,
@@ -957,7 +959,9 @@
         "Artist": "Laddi",
         "SpotifyURL": "https://open.spotify.com/artist/0PpNdAPMwg8OJTiNDYBDFp"
       }
-    ]
+    ],
+    "ISRC": "ISA110708402",
+    "DurationMs": 201688
   },
   {
     "SongID": 1274850315,
@@ -1035,7 +1039,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274849078,
@@ -1469,7 +1475,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1271,
@@ -1531,7 +1539,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": null,
@@ -1654,7 +1664,9 @@
         "Artist": "Birgitta Haukdal",
         "SpotifyURL": "https://open.spotify.com/artist/1O3sO8IS9U6jkX4AdEza4A"
       }
-    ]
+    ],
+    "ISRC": "ISA110306205",
+    "DurationMs": 124273
   },
   {
     "SongID": 1274850334,
@@ -1710,7 +1722,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900,
+    "ArtistLinks": [
+      {
+        "Artist": "Sia",
+        "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+        "ArtistID": 104454
+      }
+    ]
   },
   {
     "SongID": 1274862033,
@@ -1803,9 +1824,21 @@
     "ArtistLinks": [
       {
         "Artist": "Baggalútur",
-        "SpotifyURL": "https://open.spotify.com/artist/0zGt5wXkvlORfIk5tnFxAD"
+        "SpotifyURL": "https://open.spotify.com/artist/0zGt5wXkvlORfIk5tnFxAD",
+        "ArtistID": 18167
+      },
+      {
+        "Artist": "Valdimar Guðmundsson",
+        "SpotifyURL": "https://open.spotify.com/artist/28FtvCIh12VQL6ggWDS1ps",
+        "ArtistID": 38497
+      },
+      {
+        "Artist": "BRÍET",
+        "SpotifyURL": "https://open.spotify.com/artist/6opz1Ax3VqCmeQBGax1erx",
+        "ArtistID": 16012
       }
-    ]
+    ],
+    "DurationMs": 244089
   },
   {
     "SongID": 1274870881,
@@ -1836,7 +1869,9 @@
         "Artist": "Í svörtum fötum",
         "SpotifyURL": "https://open.spotify.com/artist/68F8J8hIEdL7evUNDqIH2N"
       }
-    ]
+    ],
+    "ISRC": "ISA110306204",
+    "DurationMs": 172245
   },
   {
     "SongID": 1274871786,
@@ -1873,7 +1908,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -2061,25 +2098,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871803,
     "Position": 67,
     "Title": "Let's Get Back",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:06",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+85",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2088,7 +2125,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608982",
+    "DurationMs": 126378,
+    "SpotifyTrackID": "0nYZvrBhLzMN4PC6VMOM1K"
   },
   {
     "SongID": null,
@@ -2148,6 +2188,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -2243,25 +2287,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 73,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2270,7 +2314,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1274859099,
@@ -2301,7 +2348,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12602391",
+    "DurationMs": 225868
   },
   {
     "SongID": null,
@@ -2328,25 +2377,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274872004,
     "Position": 76,
     "Title": "The End Of The World (From “Avengers: Doomsday”)",
     "Artist": "SIENNA SPIRO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+    "Album": "The End Of The World (From “Avengers: Doomsday”)",
+    "Duration": "2:50",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+37",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2355,7 +2404,10 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12611684",
+    "DurationMs": 170718,
+    "SpotifyTrackID": "5TD9DWILo3k2FG7GmxyXML"
   },
   {
     "SongID": 1274865069,
@@ -2420,25 +2472,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 79,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2447,7 +2499,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": 1274870880,
@@ -2478,7 +2533,9 @@
         "Artist": "Björgvin Halldórsson",
         "SpotifyURL": "https://open.spotify.com/artist/0bPOOMpOPbgBrsOrt1Sfvi"
       }
-    ]
+    ],
+    "ISRC": "ISA109903612",
+    "DurationMs": 125341
   },
   {
     "SongID": null,
@@ -2659,7 +2716,9 @@
         "Artist": "Ruth Reginalds",
         "SpotifyURL": "https://open.spotify.com/artist/32NO7A47yiL6am7Dc8Z8AK"
       }
-    ]
+    ],
+    "ISRC": "ISA110306214",
+    "DurationMs": 203824
   },
   {
     "SongID": null,
@@ -2750,28 +2809,30 @@
         "Artist": "Eyjólfur Kristjánsson",
         "SpotifyURL": "https://open.spotify.com/artist/0GXv8V3wQr3qE2PCGJfQCL"
       }
-    ]
+    ],
+    "ISRC": "ISA110306211",
+    "DurationMs": 206100
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 90,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-12",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2780,7 +2841,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 1274870893,
@@ -2811,7 +2875,9 @@
         "Artist": "Erna Gunnarsdóttir",
         "SpotifyURL": "https://open.spotify.com/artist/6pDJ3aqasd6r4D9ofV4XMG"
       }
-    ]
+    ],
+    "ISRC": "ISA110306206",
+    "DurationMs": 272184
   },
   {
     "SongID": 1274848083,
@@ -2850,7 +2916,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 9713,
@@ -3086,25 +3154,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 101,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3113,7 +3181,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274848093,
@@ -3201,25 +3272,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 105,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-21",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3228,7 +3299,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": null,
@@ -3344,7 +3418,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ISA110306305",
+    "DurationMs": 213948
   },
   {
     "SongID": 1261361,
@@ -3375,31 +3451,43 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
-    "SongID": null,
+    "SongID": 1274872105,
     "Position": 111,
     "Title": "Jólasynir",
     "Artist": "Land og synir",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6ae6e6f7ecffdaae687fc88",
+    "Album": "100 íslensk jólalög",
+    "Duration": "3:11",
     "Popularity": "",
-    "ReleaseDate": "",
+    "ReleaseDate": "2006-01-01",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4NI7HN93zFEhmT9Rv11hdt",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+13",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ISA110306212",
+    "DurationMs": 191332,
+    "SpotifyTrackID": "4NI7HN93zFEhmT9Rv11hdt",
+    "ArtistLinks": [
+      {
+        "Artist": "Land og synir",
+        "SpotifyURL": "https://open.spotify.com/artist/5iEFWLCNEw5GP6DCTLtdPc",
+        "ArtistID": 43660
+      }
+    ]
   },
   {
     "SongID": 1274870062,
@@ -3424,7 +3512,19 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUG12608043",
+    "DurationMs": 255984,
+    "ArtistLinks": [
+      {
+        "Artist": "Noah Kahan",
+        "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+      },
+      {
+        "Artist": "The Hunger Games",
+        "SpotifyURL": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -3485,7 +3585,9 @@
         "Artist": "Egill Olafsson",
         "SpotifyURL": "https://open.spotify.com/artist/4EYftd8N7pujRjEkIxAZbE"
       }
-    ]
+    ],
+    "ISRC": "ISA110306202",
+    "DurationMs": 123205
   },
   {
     "SongID": null,
@@ -3543,8 +3645,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Morgan Wallen",
-        "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+        "Artist": "Wallen Walker",
+        "SpotifyURL": "https://open.spotify.com/artist/6oguSI6MGQRz4A2YEEIzyF"
+      },
+      {
+        "Artist": "Chase Morgan",
+        "SpotifyURL": "https://open.spotify.com/artist/1JuBxvHTXcjAWhKg6omR15"
       }
     ]
   },
@@ -3595,7 +3701,15 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ISA110306207",
+    "DurationMs": 221066,
+    "ArtistLinks": [
+      {
+        "Artist": "Þú og ég",
+        "SpotifyURL": "https://open.spotify.com/artist/6dHnoL2eDy2jdtEPmDf8w5"
+      }
+    ]
   },
   {
     "SongID": 1274865092,
@@ -3741,7 +3855,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506438",
+    "DurationMs": 235355
   },
   {
     "SongID": null,
@@ -3820,7 +3936,9 @@
         "Artist": "Gunnar Ólason",
         "SpotifyURL": "https://open.spotify.com/artist/1TwnyOTSWJl910xTFZwJUk"
       }
-    ]
+    ],
+    "ISRC": "ISA110306311",
+    "DurationMs": 235589
   },
   {
     "SongID": null,
@@ -4020,7 +4138,9 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1274815205,
@@ -4093,7 +4213,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   },
   {
     "SongID": 1593,
@@ -4238,7 +4360,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Flore Benguigui",
+        "SpotifyURL": "https://open.spotify.com/artist/4taAxKHZ4ODt4MwWVPDmbw"
+      }
+    ]
   },
   {
     "SongID": 1272678,
@@ -4324,7 +4452,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ISA110402104",
+    "DurationMs": 162446,
+    "ArtistLinks": [
+      {
+        "Artist": "Elly Vilhjálms",
+        "SpotifyURL": "https://open.spotify.com/artist/77uegHgrSqU3H84aK4H8lU",
+        "ArtistID": 38559
+      },
+      {
+        "Artist": "Vilhjálmur Vilhjálmsson",
+        "SpotifyURL": "https://open.spotify.com/artist/4ljaFYAgLBet2a5qtgGrsG",
+        "ArtistID": 38529
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4958,7 +5100,15 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUG12601733",
+    "DurationMs": 221958,
+    "ArtistLinks": [
+      {
+        "Artist": "Olivia Rodrigo",
+        "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -5013,7 +5163,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 1274870891,
@@ -5044,7 +5208,9 @@
         "Artist": "Pálmi Gunnarsson",
         "SpotifyURL": "https://open.spotify.com/artist/2tGETO39QXKpmeQMSzr5I6"
       }
-    ]
+    ],
+    "ISRC": "ISA110306301",
+    "DurationMs": 190589
   },
   {
     "SongID": 723406,
@@ -5078,28 +5244,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872092,
     "Position": 172,
     "Title": "Myrra",
     "Artist": "Baggalútur & GDRN",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273049440587b59697c4082bb24",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Jólasjór",
+    "Duration": "3:35",
+    "Popularity": 39,
+    "ReleaseDate": "2023-11-17",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0rVADdR1TKeSZ5g50U5Jzx",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "ISB112208401",
+    "DurationMs": 215578,
+    "SpotifyTrackID": "0rVADdR1TKeSZ5g50U5Jzx",
+    "ArtistLinks": [
+      {
+        "Artist": "Baggalútur",
+        "SpotifyURL": "https://open.spotify.com/artist/0zGt5wXkvlORfIk5tnFxAD",
+        "ArtistID": 18167
+      },
+      {
+        "Artist": "GDRN",
+        "SpotifyURL": "https://open.spotify.com/artist/1FvIWbYLm8dBezbdjucrZb",
+        "ArtistID": 38491
+      }
+    ]
   },
   {
     "SongID": 1274870883,
@@ -5130,7 +5311,9 @@
         "Artist": "Sniglabandið",
         "SpotifyURL": "https://open.spotify.com/artist/4Uz0pHuaABFuqkkErrSMha"
       }
-    ]
+    ],
+    "ISRC": "ISZ109500724",
+    "DurationMs": 265868
   },
   {
     "SongID": 118690,
@@ -5336,7 +5519,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
     "SongID": 1274862069,
@@ -5571,25 +5756,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871963,
     "Position": 189,
     "Title": "nekromantik!",
     "Artist": "Slayyyter",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
+    "Album": "WOR$T GIRL IN AMERICA / wor$t man in america",
+    "Duration": "3:12",
+    "Popularity": 70,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW",
     "Platform": "apple_music",
     "CountryName": "Iceland",
     "CountryCode": "is",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5598,7 +5783,10 @@
         "Artist": "Slayyyter",
         "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
       }
-    ]
+    ],
+    "ISRC": "USQX92605571",
+    "DurationMs": 192881,
+    "SpotifyTrackID": "0k3ApX3VF03NJgxN0K5JfW"
   },
   {
     "SongID": 1274845596,

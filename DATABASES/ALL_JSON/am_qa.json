@@ -67,7 +67,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": null,
@@ -144,7 +146,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": null,
@@ -337,7 +341,9 @@
         "Artist": "HatemBas",
         "SpotifyURL": "https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU"
       }
-    ]
+    ],
+    "ISRC": "QMDA62633812",
+    "DurationMs": 209491
   },
   {
     "SongID": 1261361,
@@ -368,7 +374,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1274861091,
@@ -467,7 +475,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": 1249892,
@@ -492,7 +502,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 108662,
@@ -557,25 +577,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 18,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-6",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -584,7 +604,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 12959,
@@ -724,7 +747,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZ8BZ2513510",
+    "DurationMs": 194607
   },
   {
     "SongID": 1274871453,
@@ -756,7 +781,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 1274839364,
@@ -787,7 +814,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 108652,
@@ -817,6 +846,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -946,7 +979,9 @@
         "Artist": "SHEAN",
         "SpotifyURL": "https://open.spotify.com/artist/254t4pEFzwyr6bnd1GCSKz"
       }
-    ]
+    ],
+    "ISRC": "QZWDD2648970",
+    "DurationMs": 273214
   },
   {
     "SongID": 113593,
@@ -1140,7 +1175,9 @@
         "Artist": "Halsey",
         "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
       }
-    ]
+    ],
+    "ISRC": "USQX91601347",
+    "DurationMs": 244960
   },
   {
     "SongID": 1272684,
@@ -1196,7 +1233,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667,
+    "ArtistLinks": [
+      {
+        "Artist": "Lady Gaga",
+        "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+        "ArtistID": 3168
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+        "ArtistID": 113
+      }
+    ]
   },
   {
     "SongID": 1281434,
@@ -1252,7 +1303,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZTLA2694864",
+    "DurationMs": 125357,
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Goja",
+        "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg",
+        "ArtistID": 69291
+      },
+      {
+        "Artist": "Jason Derulo",
+        "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y",
+        "ArtistID": 88966
+      },
+      {
+        "Artist": "Melody",
+        "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
+        "ArtistID": 106041
+      }
+    ]
   },
   {
     "SongID": 1274845596,
@@ -1348,25 +1418,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 43,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1375,7 +1445,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 174,
@@ -1435,9 +1508,17 @@
     "ArtistLinks": [
       {
         "Artist": "Tate McRae",
-        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym",
+        "ArtistID": 115
+      },
+      {
+        "Artist": "F1 The Album",
+        "SpotifyURL": "https://open.spotify.com/artist/3aly4xJOy3LVznzvRIvFYC",
+        "ArtistID": 65752
       }
-    ]
+    ],
+    "ISRC": "USAT22503497",
+    "DurationMs": 142550
   },
   {
     "SongID": 1274800351,
@@ -1503,7 +1584,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
     "SongID": null,
@@ -1622,7 +1705,35 @@
     "IsRemix": 0,
     "ISRC": "INS182604270",
     "CoverSourceURL": "https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "DurationMs": 315000,
+    "ArtistLinks": [
+      {
+        "Artist": "Sachin-Jigar",
+        "SpotifyURL": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO",
+        "ArtistID": 785
+      },
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Arijit Singh",
+        "SpotifyURL": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+        "ArtistID": 786
+      },
+      {
+        "Artist": "Kumaar",
+        "SpotifyURL": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk",
+        "ArtistID": 12697
+      },
+      {
+        "Artist": "Madhubanti Bagchi",
+        "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h",
+        "ArtistID": 9269
+      }
+    ]
   },
   {
     "SongID": 22054,
@@ -1657,7 +1768,9 @@
         "Artist": "Daft Punk",
         "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
-    ]
+    ],
+    "ISRC": "USUG11600976",
+    "DurationMs": 230453
   },
   {
     "SongID": 1274808634,
@@ -1744,7 +1857,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292514769",
+    "DurationMs": 176220,
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc",
+        "ArtistID": 3571
+      },
+      {
+        "Artist": "Thamizh Aadhavan",
+        "SpotifyURL": "https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb",
+        "ArtistID": 87323
+      }
+    ]
   },
   {
     "SongID": 1274848527,
@@ -1779,7 +1906,9 @@
         "Artist": "Zain Zohaib",
         "SpotifyURL": "https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP"
       }
-    ]
+    ],
+    "ISRC": "QT8JC2687797",
+    "DurationMs": 184373
   },
   {
     "SongID": null,
@@ -1890,28 +2019,44 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292513785",
+    "DurationMs": 236081,
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Tippu",
+        "SpotifyURL": "https://open.spotify.com/artist/0PykiHCcDsMPRV7s67qZ1B"
+      },
+      {
+        "Artist": "Arun Srinivasan",
+        "SpotifyURL": "https://open.spotify.com/artist/6zk7r7UylV6GHjWmhCDw9K"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 61,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-15",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -1920,7 +2065,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": 1274800683,
@@ -2016,25 +2164,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 65,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-24",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2043,7 +2191,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
     "SongID": 1274848576,
@@ -2110,7 +2261,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USUG12604795",
+    "DurationMs": 218388
   },
   {
     "SongID": 1274799088,
@@ -2176,7 +2329,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "DEXC82600064",
+    "DurationMs": 158502
   },
   {
     "SongID": 205,
@@ -2269,7 +2424,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506438",
+    "DurationMs": 235355
   },
   {
     "SongID": null,
@@ -2362,8 +2519,12 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Drake",
-        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        "Artist": "Bizarrap",
+        "SpotifyURL": "https://open.spotify.com/artist/716NhGYqD1jl2wI1Qkgq36"
+      },
+      {
+        "Artist": "Quevedo",
+        "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
       }
     ]
   },
@@ -2426,29 +2587,33 @@
       {
         "Artist": "Drake",
         "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "Artist": "Majid Jordan",
+        "SpotifyURL": "https://open.spotify.com/artist/4HzKw8XcD0piJmDrrPRCYk"
       }
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872004,
     "Position": 78,
     "Title": "The End Of The World (From “Avengers: Doomsday”)",
     "Artist": "SIENNA SPIRO",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
+    "Album": "The End Of The World (From “Avengers: Doomsday”)",
+    "Duration": "2:50",
+    "Popularity": 73,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+86",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2457,7 +2622,10 @@
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12611684",
+    "DurationMs": 170718,
+    "SpotifyTrackID": "5TD9DWILo3k2FG7GmxyXML"
   },
   {
     "SongID": 106,
@@ -2738,7 +2906,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 2479,
@@ -2897,7 +3079,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1247154,
@@ -3046,7 +3230,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "EGA012502323",
+    "DurationMs": 142258,
+    "ArtistLinks": [
+      {
+        "Artist": "Zaid Khaled",
+        "SpotifyURL": "https://open.spotify.com/artist/5z3HM8XrdwIb4AcyMMHj4r",
+        "ArtistID": 91770
+      },
+      {
+        "Artist": "Ahmed Diaa",
+        "SpotifyURL": "https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy",
+        "ArtistID": 97598
+      }
+    ]
   },
   {
     "SongID": 1274871330,
@@ -3077,7 +3275,9 @@
         "Artist": "Paal Dabba",
         "SpotifyURL": "https://open.spotify.com/artist/0cQJg3qKYiogK9Qj1H0Qpx"
       }
-    ]
+    ],
+    "ISRC": "INT202607447",
+    "DurationMs": 168188
   },
   {
     "SongID": 12451,
@@ -3139,7 +3339,9 @@
         "Artist": "Elyanna",
         "SpotifyURL": "https://open.spotify.com/artist/0jIWKlfmD4Ew7HeVVrq03g"
       }
-    ]
+    ],
+    "ISRC": "USA2P2682524",
+    "DurationMs": 191219
   },
   {
     "SongID": 1603,
@@ -3583,7 +3785,9 @@
         "Artist": "Lily-Rose Depp",
         "SpotifyURL": "https://open.spotify.com/artist/1pBLC0qVRTB5zVMuteQ9jJ"
       }
-    ]
+    ],
+    "ISRC": "USUG12303881",
+    "DurationMs": 244684
   },
   {
     "SongID": 147211,
@@ -3706,8 +3910,14 @@
       {
         "Artist": "Jennifer Lopez",
         "SpotifyURL": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
+      },
+      {
+        "Artist": "Pitbull",
+        "SpotifyURL": "https://open.spotify.com/artist/0TnOYISbd1XYRBk9myaseg"
       }
-    ]
+    ],
+    "ISRC": "USUM71104034",
+    "DurationMs": 284866
   },
   {
     "SongID": 1272663,
@@ -3768,6 +3978,14 @@
       {
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+      },
+      {
+        "Artist": "Doja Cat",
+        "SpotifyURL": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
+      },
+      {
+        "Artist": "F1 The Album",
+        "SpotifyURL": "https://open.spotify.com/artist/3aly4xJOy3LVznzvRIvFYC"
       }
     ]
   },
@@ -3952,7 +4170,27 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "INUM72600833",
+    "DurationMs": 269387,
+    "ArtistLinks": [
+      {
+        "Artist": "ARJN",
+        "SpotifyURL": "https://open.spotify.com/artist/5j2JTk8JqepIgv1zxYOuIi"
+      },
+      {
+        "Artist": "KDS",
+        "SpotifyURL": "https://open.spotify.com/artist/41opZo9bHh8CZoIdR3IgP7"
+      },
+      {
+        "Artist": "FIFTY4",
+        "SpotifyURL": "https://open.spotify.com/artist/1NApv6DzDP19uLuxJ0CuuP"
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+      }
+    ]
   },
   {
     "SongID": 1274856045,
@@ -4083,25 +4321,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 131,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-63",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4110,7 +4348,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 1274861092,
@@ -4145,7 +4386,9 @@
         "Artist": "Super Subu",
         "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
       }
-    ]
+    ],
+    "ISRC": "QMFME2664386",
+    "DurationMs": 204130
   },
   {
     "SongID": 1257681,
@@ -4269,7 +4512,9 @@
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12601724",
+    "DurationMs": 223013
   },
   {
     "SongID": 211,
@@ -4498,11 +4743,11 @@
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
     "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Grateful",
+    "Duration": "03:24",
+    "Popularity": 79,
+    "ReleaseDate": "2017-06-22",
+    "Genre": "hip hop, miami hip hop, pop rap, rap",
     "Spotify_URL": "https://open.spotify.com/track/1OAh8uOEOvTDqkKFsKksCi",
     "Platform": "apple_music",
     "CountryName": "Qatar",
@@ -4820,7 +5065,9 @@
         "Artist": "Drake",
         "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
       }
-    ]
+    ],
+    "ISRC": "USUG12604801",
+    "DurationMs": 130329
   },
   {
     "SongID": 150,
@@ -4882,7 +5129,9 @@
         "Artist": "GEHLEE",
         "SpotifyURL": "https://open.spotify.com/artist/1OfZxFJgP1iSUivDRJRzr7"
       }
-    ]
+    ],
+    "ISRC": "USA2P2677917",
+    "DurationMs": 162244
   },
   {
     "SongID": 527,
@@ -4917,7 +5166,9 @@
         "Artist": "Calvin Harris",
         "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
       }
-    ]
+    ],
+    "ISRC": "USUM71115507",
+    "DurationMs": 215226
   },
   {
     "SongID": 1274871224,
@@ -4952,7 +5203,9 @@
         "Artist": "Siddhant Kaushal",
         "SpotifyURL": "https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ"
       }
-    ]
+    ],
+    "ISRC": "USA2P2673547",
+    "DurationMs": 173138
   },
   {
     "SongID": null,
@@ -5017,7 +5270,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USUM71814888",
+    "DurationMs": 157560
   },
   {
     "SongID": 1253396,
@@ -5078,6 +5333,10 @@
       {
         "Artist": "Charlie Puth",
         "SpotifyURL": "https://open.spotify.com/artist/6VuMaDnrHyPL1p4EHjYLi7"
+      },
+      {
+        "Artist": "Selena Gomez",
+        "SpotifyURL": "https://open.spotify.com/artist/0C8ZW7ezQVs4URX5aX7Kqx"
       }
     ]
   },
@@ -5139,7 +5398,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274835978,
@@ -5225,7 +5494,9 @@
         "Artist": "TUL8TE",
         "SpotifyURL": "https://open.spotify.com/artist/5QKGejJMncXUNUb9pUFbEf"
       }
-    ]
+    ],
+    "ISRC": "DGA052673218",
+    "DurationMs": 265600
   },
   {
     "SongID": 174719,
@@ -5570,7 +5841,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12602391",
+    "DurationMs": 225868
   },
   {
     "SongID": 371,
@@ -5883,6 +6156,10 @@
       {
         "Artist": "Travis Scott",
         "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+      },
+      {
+        "Artist": "Drake",
+        "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
       }
     ]
   },
@@ -5892,10 +6169,10 @@
     "Title": "Wonderwall (Remastered)",
     "Artist": "Oasis",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+    "Duration": "258773",
+    "Popularity": 85,
+    "ReleaseDate": "1995",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/7ygpwy2qP3NbrxVkHvUhXY",
     "Platform": "apple_music",
@@ -5915,7 +6192,8 @@
         "Artist": "Oasis",
         "SpotifyURL": "https://open.spotify.com/artist/2DaxqgrOhkeH0fpeiQq2f4"
       }
-    ]
+    ],
+    "ISRC": "GBQCP1400109"
   },
   {
     "SongID": 925,
@@ -5993,7 +6271,9 @@
         "Artist": "Sai Smriti",
         "SpotifyURL": "https://open.spotify.com/artist/139FRgoVcJ82jogPttiWcc"
       }
-    ]
+    ],
+    "ISRC": "INT202607381",
+    "DurationMs": 259852
   },
   {
     "SongID": 867,
@@ -6049,7 +6329,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22409172",
+    "DurationMs": 169917,
+    "ArtistLinks": [
+      {
+        "Artist": "ROSÉ",
+        "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+      },
+      {
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+      }
+    ]
   },
   {
     "SongID": 1274818441,
@@ -6077,25 +6369,25 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274871803,
     "Position": 194,
     "Title": "Let's Get Back",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:06",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
     "Platform": "apple_music",
     "CountryName": "Qatar",
     "CountryCode": "qa",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-127",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6104,7 +6396,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608982",
+    "DurationMs": 126378,
+    "SpotifyTrackID": "0nYZvrBhLzMN4PC6VMOM1K"
   },
   {
     "SongID": 923,

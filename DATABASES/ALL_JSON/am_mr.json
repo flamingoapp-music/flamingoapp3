@@ -98,7 +98,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274840626,
@@ -158,7 +160,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -283,28 +295,38 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalifa Ould Eide",
+        "SpotifyURL": "https://open.spotify.com/artist/6vMQDgtvFwEhEqQABQLgJ0"
+      },
+      {
+        "Artist": "Dimi Mint Abba",
+        "SpotifyURL": "https://open.spotify.com/artist/5frDUQyh7BmrnGLFhnoXqb"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274872000,
     "Position": 10,
     "Title": "Tout est bon",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:43",
+    "Popularity": 55,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3eRsErh9LMxJX3K1JBsJd9",
     "Platform": "apple_music",
     "CountryName": "Mauritania",
     "CountryCode": "mr",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+32",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -313,7 +335,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680848",
+    "DurationMs": 163133,
+    "SpotifyTrackID": "3eRsErh9LMxJX3K1JBsJd9"
   },
   {
     "SongID": 1274802824,
@@ -369,7 +394,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalifa Ould Eide",
+        "SpotifyURL": "https://open.spotify.com/artist/6vMQDgtvFwEhEqQABQLgJ0"
+      },
+      {
+        "Artist": "Dimi Mint Abba",
+        "SpotifyURL": "https://open.spotify.com/artist/5frDUQyh7BmrnGLFhnoXqb"
+      }
+    ]
   },
   {
     "SongID": 1274870658,
@@ -401,7 +436,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FR9W12651215",
+    "DurationMs": 173800
   },
   {
     "SongID": 1274809763,
@@ -461,7 +498,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalifa Ould Eide",
+        "SpotifyURL": "https://open.spotify.com/artist/6vMQDgtvFwEhEqQABQLgJ0"
+      },
+      {
+        "Artist": "Dimi Mint Abba",
+        "SpotifyURL": "https://open.spotify.com/artist/5frDUQyh7BmrnGLFhnoXqb"
+      }
+    ]
   },
   {
     "SongID": 1274802005,
@@ -521,7 +568,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalifa Ould Eide",
+        "SpotifyURL": "https://open.spotify.com/artist/6vMQDgtvFwEhEqQABQLgJ0"
+      },
+      {
+        "Artist": "Dimi Mint Abba",
+        "SpotifyURL": "https://open.spotify.com/artist/5frDUQyh7BmrnGLFhnoXqb"
+      }
+    ]
   },
   {
     "SongID": 1274851682,
@@ -546,7 +603,17 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalifa Ould Eide",
+        "SpotifyURL": "https://open.spotify.com/artist/6vMQDgtvFwEhEqQABQLgJ0"
+      },
+      {
+        "Artist": "Dimi Mint Abba",
+        "SpotifyURL": "https://open.spotify.com/artist/5frDUQyh7BmrnGLFhnoXqb"
+      }
+    ]
   },
   {
     "SongID": 1274820147,
@@ -571,7 +638,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Khalifa Ould Eide",
+        "SpotifyURL": "https://open.spotify.com/artist/6vMQDgtvFwEhEqQABQLgJ0"
+      },
+      {
+        "Artist": "Dimi Mint Abba",
+        "SpotifyURL": "https://open.spotify.com/artist/5frDUQyh7BmrnGLFhnoXqb"
+      }
+    ]
   },
   {
     "SongID": 1274829453,
@@ -609,25 +686,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871984,
     "Position": 21,
     "Title": "Maniac",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "2:40",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/65yAGPxPEzzfxRVJfCqvcQ",
     "Platform": "apple_music",
     "CountryName": "Mauritania",
     "CountryCode": "mr",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -636,7 +713,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680847",
+    "DurationMs": 160440,
+    "SpotifyTrackID": "65yAGPxPEzzfxRVJfCqvcQ"
   },
   {
     "SongID": null,
@@ -777,28 +857,30 @@
         "Artist": "Ninho",
         "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
       }
-    ]
+    ],
+    "ISRC": "FR9W12644244",
+    "DurationMs": 202860
   },
   {
-    "SongID": null,
+    "SongID": 1274871985,
     "Position": 27,
     "Title": "J'peux pas reculer",
     "Artist": "Bouss",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+    "Album": "J'peux pas reculer",
+    "Duration": "3:18",
+    "Popularity": 57,
+    "ReleaseDate": "2026-12-04",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6Y2HBhxUf9xAzkstrlnDty",
     "Platform": "apple_music",
     "CountryName": "Mauritania",
     "CountryCode": "mr",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+38",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -807,7 +889,10 @@
         "Artist": "Bouss",
         "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
       }
-    ]
+    ],
+    "ISRC": "FRX452680845",
+    "DurationMs": 198813,
+    "SpotifyTrackID": "6Y2HBhxUf9xAzkstrlnDty"
   },
   {
     "SongID": 34661,
@@ -881,10 +966,10 @@
     "Title": "Cinderella",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Make Me Feel - Throwback R&B",
+    "Duration": "8:00",
+    "Popularity": 48,
+    "ReleaseDate": "2023-08-16",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/15aQnzJcKnKuHPmF3hIdGB",
     "Platform": "apple_music",
@@ -1033,7 +1118,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      },
+      {
+        "Artist": "KeBlack",
+        "SpotifyURL": "https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86"
+      },
+      {
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
   },
   {
     "SongID": 1274870177,
@@ -1064,7 +1163,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "LBA081104686",
+    "DurationMs": 245002
   },
   {
     "SongID": 1274857696,
@@ -1089,7 +1190,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FR9W12630649",
+    "DurationMs": 181000,
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
+      },
+      {
+        "Artist": "Jorja Smith",
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+        "ArtistID": 724
+      }
+    ]
   },
   {
     "SongID": 1284388,
@@ -1217,7 +1332,9 @@
         "Artist": "Shaw",
         "SpotifyURL": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
       }
-    ]
+    ],
+    "ISRC": "FRIDO2617478",
+    "DurationMs": 169218
   },
   {
     "SongID": 1274835981,
@@ -1343,7 +1460,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Eljoee",
+        "SpotifyURL": "https://open.spotify.com/artist/0Lgc9epqyn4wYEGm8fiaS7"
+      }
+    ]
   },
   {
     "SongID": 145566,
@@ -1353,7 +1476,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c17aca6de35be36509718f82",
     "Album": "MHD",
     "Duration": "3:23",
-    "Popularity": 0,
+    "Popularity": 45,
     "ReleaseDate": "2016-04-15",
     "Genre": "french hip hop, pop urbaine, r&b francais",
     "Spotify_URL": "https://open.spotify.com/track/6eB0OjBglqL9KmouIfJ9hn",
@@ -1631,7 +1754,9 @@
         "Artist": "Tiakola",
         "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
       }
-    ]
+    ],
+    "ISRC": "FR9W12700093",
+    "DurationMs": 156066
   },
   {
     "SongID": 1274835951,
@@ -1810,7 +1935,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -1910,7 +2045,9 @@
         "Artist": "Lily-Rose Depp",
         "SpotifyURL": "https://open.spotify.com/artist/1pBLC0qVRTB5zVMuteQ9jJ"
       }
-    ]
+    ],
+    "ISRC": "USUG12303881",
+    "DurationMs": 244684
   },
   {
     "SongID": null,
@@ -2154,7 +2291,23 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZWFJ2645912",
+    "DurationMs": 240483,
+    "ArtistLinks": [
+      {
+        "Artist": "Dj Dhaker",
+        "SpotifyURL": "https://open.spotify.com/artist/1ax0bpZCDJJUtboJscmVlT"
+      },
+      {
+        "Artist": "Nisrine Bouguida",
+        "SpotifyURL": "https://open.spotify.com/artist/0yD6Nr99lMejCz7Jj4afIn"
+      },
+      {
+        "Artist": "Sidi Eleya",
+        "SpotifyURL": "https://open.spotify.com/artist/3AVq9vLaNMyTPsJJbrOO2F"
+      }
+    ]
   },
   {
     "SongID": 1274871245,
@@ -2180,7 +2333,21 @@
     "VersionType": "original",
     "IsRemix": 0,
     "CoverSourceURL": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "FRX452678285",
+    "DurationMs": 190960,
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
+      }
+    ]
   },
   {
     "SongID": 1274808325,
@@ -2211,6 +2378,14 @@
       {
         "Artist": "Aaron Smith",
         "SpotifyURL": "https://open.spotify.com/artist/77qukKzmdI5BeMBR7WGUrN"
+      },
+      {
+        "Artist": "Krono",
+        "SpotifyURL": "https://open.spotify.com/artist/17TFSnqADESRM8BPSaM5aB"
+      },
+      {
+        "Artist": "Luvli",
+        "SpotifyURL": "https://open.spotify.com/artist/6dqohi36avY0M9urnyhITr"
       }
     ]
   },
@@ -2274,7 +2449,9 @@
         "Artist": "Abdul Majeed Abdullah",
         "SpotifyURL": "https://open.spotify.com/artist/2RxCv6j8Wu2rYbmtOBvg6F"
       }
-    ]
+    ],
+    "ISRC": "LBA082200125",
+    "DurationMs": 282937
   },
   {
     "SongID": 923,
@@ -2344,7 +2521,9 @@
         "Artist": "Future",
         "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
       }
-    ]
+    ],
+    "ISRC": "USCM51300001",
+    "DurationMs": 255053
   },
   {
     "SongID": 1288582,
@@ -2560,6 +2739,10 @@
       {
         "Artist": "Pop Smoke",
         "SpotifyURL": "https://open.spotify.com/artist/0eDvMgVFoNV3TpwtrVCoTj"
+      },
+      {
+        "Artist": "Lil Tjay",
+        "SpotifyURL": "https://open.spotify.com/artist/6jGMq4yGs7aQzuGsMgVgZR"
       }
     ]
   },
@@ -2748,7 +2931,9 @@
         "Artist": "Mauvais djo",
         "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
       }
-    ]
+    ],
+    "ISRC": "FRX282661554",
+    "DurationMs": 184186
   },
   {
     "SongID": 1272932,
@@ -2835,7 +3020,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "kulturr",
+        "SpotifyURL": "https://open.spotify.com/artist/2yTwZyGRSRDUjZNsLvIOW4"
+      },
+      {
+        "Artist": "Franglish",
+        "SpotifyURL": "https://open.spotify.com/artist/4uJNQGa3L2frXDxwgouTIw"
+      }
+    ]
   },
   {
     "SongID": 168987,
@@ -2941,7 +3136,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e81bf206d9ec5bbcab4d39d",
     "Album": "Ipséité",
     "Duration": "5:05",
-    "Popularity": 0,
+    "Popularity": 61,
     "ReleaseDate": "2017-04-28",
     "Genre": "belgian hip hop, french hip hop, pop urbaine, r&b francais, rap belge, rap conscient",
     "Spotify_URL": "https://open.spotify.com/track/1E3zyoTHtJzsu5CjwIFIhY",
@@ -3148,6 +3343,10 @@
       {
         "Artist": "Gazo",
         "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
+      },
+      {
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
       }
     ]
   },
@@ -3174,7 +3373,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tiakola",
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+      }
+    ]
   },
   {
     "SongID": 1619,
@@ -3184,7 +3393,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dcaa0db093e411c5c088107a",
     "Album": "No Idea",
     "Duration": "2:34",
-    "Popularity": 0,
+    "Popularity": 81,
     "ReleaseDate": "2019-05-29",
     "Genre": "pop rap, rap, trap",
     "Spotify_URL": "https://open.spotify.com/track/3VyjsVV24RmBIbWJAeUJNu",
@@ -3240,7 +3449,9 @@
         "Artist": "Orange",
         "SpotifyURL": "https://open.spotify.com/artist/2xlHEDzOINtGVm6XQ9pn3W"
       }
-    ]
+    ],
+    "ISRC": "AEA182600077",
+    "DurationMs": 212692
   },
   {
     "SongID": 2092,
@@ -3248,11 +3459,11 @@
     "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
     "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
+    "Album": "Grateful",
+    "Duration": "03:24",
+    "Popularity": 79,
+    "ReleaseDate": "2017-06-22",
+    "Genre": "hip hop, miami hip hop, pop rap, rap",
     "Spotify_URL": "https://open.spotify.com/track/1OAh8uOEOvTDqkKFsKksCi",
     "Platform": "apple_music",
     "CountryName": "Mauritania",
@@ -3335,7 +3546,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Chris Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+      }
+    ]
   },
   {
     "SongID": 136827,
@@ -3345,7 +3562,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e046b64c2498064f2f60d423",
     "Album": "Omroh Ma Yeghib",
     "Duration": "4:08",
-    "Popularity": 0,
+    "Popularity": 52,
     "ReleaseDate": "2015-08-12",
     "Genre": "arab pop, egyptian pop",
     "Spotify_URL": "https://open.spotify.com/track/40BMID1JwcJZYeTS1t6stp",
@@ -3391,7 +3608,9 @@
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606565",
+    "DurationMs": 195840
   },
   {
     "SongID": 17290,
@@ -3416,7 +3635,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+      }
+    ]
   },
   {
     "SongID": 1233485,
@@ -3451,7 +3676,9 @@
         "Artist": "L2B",
         "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FRPZ92531040",
+    "DurationMs": 171489
   },
   {
     "SongID": 250837,
@@ -3461,7 +3688,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eda085c0d74177461fd95ee",
     "Album": "البعد موتي",
     "Duration": "4:06",
-    "Popularity": 0,
+    "Popularity": 42,
     "ReleaseDate": "2020-11-10",
     "Genre": "khaliji, sheilat",
     "Spotify_URL": "https://open.spotify.com/track/3rHrXOocY0wrgqLjpZITJv",
@@ -3532,7 +3759,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "CAQ8S1618937",
+    "DurationMs": 235368,
+    "ArtistLinks": [
+      {
+        "Artist": "Fadel Chaker",
+        "SpotifyURL": "https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs",
+        "ArtistID": 36792
+      }
+    ]
   },
   {
     "SongID": 1274800322,
@@ -3855,6 +4091,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -3922,7 +4162,9 @@
         "Artist": "Manal",
         "SpotifyURL": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F"
       }
-    ]
+    ],
+    "ISRC": "FRIDO2613482",
+    "DurationMs": 213750
   },
   {
     "SongID": 4709,
@@ -4013,7 +4255,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Chris Brown",
+        "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+      },
+      {
+        "Artist": "Tyga",
+        "SpotifyURL": "https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4129,6 +4381,10 @@
       {
         "Artist": "Gucci Mane",
         "SpotifyURL": "https://open.spotify.com/artist/13y7CgLHjMVRMDqxdx0Xdo"
+      },
+      {
+        "Artist": "Migos",
+        "SpotifyURL": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
       }
     ]
   },
@@ -4156,7 +4412,21 @@
     "VersionType": "radio_edit",
     "VersionText": "radio_edit",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT20615165",
+    "DurationMs": 243880,
+    "ArtistLinks": [
+      {
+        "Artist": "Sean Paul",
+        "SpotifyURL": "https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9",
+        "ArtistID": 98995
+      },
+      {
+        "Artist": "Keyshia Cole",
+        "SpotifyURL": "https://open.spotify.com/artist/1vfezMIyCr4XUdYRaKIKi3",
+        "ArtistID": 89964
+      }
+    ]
   },
   {
     "SongID": 1274848448,
@@ -4191,7 +4461,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "DEXC82600064",
+    "DurationMs": 158502
   },
   {
     "SongID": 5220,
@@ -4232,7 +4504,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d1160a58c39031fc9ffb3ccc",
     "Album": "Nero nemesis",
     "Duration": "3:37",
-    "Popularity": 0,
+    "Popularity": 66,
     "ReleaseDate": "2015-12-04",
     "Genre": "french hip hop, old school rap francais, pop urbaine, rap conscient",
     "Spotify_URL": "https://open.spotify.com/track/31J8vqtOHXRJ8rtWwQKLw3",
@@ -4378,7 +4650,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Akhras",
+        "SpotifyURL": "https://open.spotify.com/artist/5xnWZW2Jslqu07aO3gTZA4"
+      },
+      {
+        "Artist": "Inez",
+        "SpotifyURL": "https://open.spotify.com/artist/2sGGaKKex7GgNlH1DRXZSa"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4955,7 +5237,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678282",
+    "DurationMs": 187880
   },
   {
     "SongID": 605357,
@@ -5046,7 +5330,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "TitoM",
+        "SpotifyURL": "https://open.spotify.com/artist/5eYSqn4LCXLgIFYR4qOZ1k"
+      }
+    ]
   },
   {
     "SongID": 1274857590,
@@ -5153,7 +5443,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27364f51cd4fc25ce5ef55fdbe9",
     "Album": "Bakit di Totohanin",
     "Duration": "3:36",
-    "Popularity": 0,
+    "Popularity": 60,
     "ReleaseDate": "2025-11-16",
     "Genre": "opm, pinoy rock",
     "Spotify_URL": "https://open.spotify.com/track/1I3f0a6Djf1K37RyqgRXoo",
@@ -5199,7 +5489,9 @@
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "DGA052603813",
+    "DurationMs": 245934
   },
   {
     "SongID": null,
@@ -5328,7 +5620,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734233bad5a0f220465c02815f",
     "Album": "Papaoutai",
     "Duration": "3:51",
-    "Popularity": 0,
+    "Popularity": 77,
     "ReleaseDate": "2013-01-01",
     "Genre": "belgian pop, g-house",
     "Spotify_URL": "https://open.spotify.com/track/6MvTH94jL3GxlVFO5Ssk1L",
@@ -5519,7 +5811,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 536106,
@@ -5529,7 +5823,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735610cb26de1d4df67cca6ffc",
     "Album": "Skyrock Freestyles (Morocco Edition)",
     "Duration": "3:58",
-    "Popularity": 0,
+    "Popularity": 47,
     "ReleaseDate": "2024-08-31",
     "Genre": "arabic hip hop, rap maroc",
     "Spotify_URL": "https://open.spotify.com/track/5mY7KEG5gUYdXBu9ekZIMY",
@@ -5616,7 +5910,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USSM11703478",
+    "DurationMs": 233901
   },
   {
     "SongID": 600357,
@@ -5991,10 +6287,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Ninho",
-        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+        "Artist": "Lucho RK",
+        "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ",
+        "ArtistID": 12466
+      },
+      {
+        "Artist": "La Pantera",
+        "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL",
+        "ArtistID": 5720
       }
-    ]
+    ],
+    "ISRC": "BK4DA2561491",
+    "DurationMs": 175681
   },
   {
     "SongID": 1274015,
@@ -6029,7 +6333,9 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX282553152",
+    "DurationMs": 145512
   },
   {
     "SongID": null,

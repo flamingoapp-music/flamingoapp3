@@ -1,27 +1,42 @@
 [
   {
-    "SongID": null,
+    "SongID": 1274871846,
     "Position": 1,
     "Title": "Резил",
     "Artist": "Selina & Gabriella",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27338fc68e23311c1e94312588a",
+    "Album": "Резил",
+    "Duration": "2:23",
+    "Popularity": 43,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6EJKQu2Ipzv018MlHR3foG",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BGAEH2600008",
+    "DurationMs": 143132,
+    "SpotifyTrackID": "6EJKQu2Ipzv018MlHR3foG",
+    "ArtistLinks": [
+      {
+        "Artist": "Selina",
+        "SpotifyURL": "https://open.spotify.com/artist/583wxBpo6S1maGz1bqYekZ",
+        "ArtistID": 104162
+      },
+      {
+        "Artist": "Gabriella",
+        "SpotifyURL": "https://open.spotify.com/artist/5KHGNMZtf5BjebLwFGqYxT",
+        "ArtistID": 104312
+      }
+    ]
   },
   {
     "SongID": 1274871254,
@@ -56,31 +71,48 @@
         "Artist": "Emanuela",
         "SpotifyURL": "https://open.spotify.com/artist/1lxHE7dVKOVaIjGOIu8svG"
       }
-    ]
+    ],
+    "ISRC": "BGA262620001",
+    "DurationMs": 159374
   },
   {
-    "SongID": null,
+    "SongID": 1274871845,
     "Position": 3,
     "Title": "ЗВЪНЯ",
     "Artist": "KSIOR & SISS",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732bacaaf20c31a22f2cc1b77f",
+    "Album": "ЗВЪНЯ",
+    "Duration": "3:31",
+    "Popularity": 51,
+    "ReleaseDate": "2026-11-30",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/4dJ5DLJpct9VstxqVAkLcE",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "=",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BGAAX2600702",
+    "DurationMs": 211541,
+    "SpotifyTrackID": "4dJ5DLJpct9VstxqVAkLcE",
+    "ArtistLinks": [
+      {
+        "Artist": "KSIOR",
+        "SpotifyURL": "https://open.spotify.com/artist/2NuYz10D2u4pbBUb9zVCQ6",
+        "ArtistID": 86599
+      },
+      {
+        "Artist": "SISS",
+        "SpotifyURL": "https://open.spotify.com/artist/1URQKyDhNbxD42pNxdpctn",
+        "ArtistID": 101377
+      }
+    ]
   },
   {
     "SongID": 1274871223,
@@ -116,7 +148,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT9WL2696109",
+    "DurationMs": 164571
   },
   {
     "SongID": 1274861157,
@@ -151,7 +185,9 @@
         "Artist": "Monkey",
         "SpotifyURL": "https://open.spotify.com/artist/5wpjYEcmW8zMVbiiFidaGO"
       }
-    ]
+    ],
+    "ISRC": "QT47X2603017",
+    "DurationMs": 203863
   },
   {
     "SongID": 1274870550,
@@ -183,7 +219,8 @@
         "Artist": "Selina",
         "SpotifyURL": "https://open.spotify.com/artist/583wxBpo6S1maGz1bqYekZ"
       }
-    ]
+    ],
+    "DurationMs": 133333
   },
   {
     "SongID": 1274870543,
@@ -218,7 +255,9 @@
         "Artist": "SISS",
         "SpotifyURL": "https://open.spotify.com/artist/1URQKyDhNbxD42pNxdpctn"
       }
-    ]
+    ],
+    "ISRC": "BGAAX2600611",
+    "DurationMs": 173333
   },
   {
     "SongID": 1274861153,
@@ -253,7 +292,9 @@
         "Artist": "Silver",
         "SpotifyURL": "https://open.spotify.com/artist/4XrGMiPcnaZsT4GknLHDGS"
       }
-    ]
+    ],
+    "ISRC": "BGA262612801",
+    "DurationMs": 186014
   },
   {
     "SongID": 1274864327,
@@ -391,7 +432,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274864807,
@@ -432,7 +475,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3f34230149d9249d297feaf",
     "Album": "Летните хитове на Пайнер - 2020",
     "Duration": "4:13",
-    "Popularity": 0,
+    "Popularity": 8,
     "ReleaseDate": "2020-06-25",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/72gYv3tfUBDyl4PLllM787",
@@ -447,7 +490,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Galena",
+        "SpotifyURL": "https://open.spotify.com/artist/5M7RMcbgYy45XzC51HU355"
+      }
+    ]
   },
   {
     "SongID": 1274870665,
@@ -478,7 +527,9 @@
         "Artist": "Preslava",
         "SpotifyURL": "https://open.spotify.com/artist/2Dj0euYPa8eiI6Ee5VLBwg"
       }
-    ]
+    ],
+    "ISRC": "BGAGM2600003",
+    "DurationMs": 202941
   },
   {
     "SongID": 1274840555,
@@ -503,7 +554,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BGAEH2600004",
+    "DurationMs": 177931,
+    "ArtistLinks": [
+      {
+        "Artist": "Selina",
+        "SpotifyURL": "https://open.spotify.com/artist/583wxBpo6S1maGz1bqYekZ",
+        "ArtistID": 104162
+      }
+    ]
   },
   {
     "SongID": 45873,
@@ -513,7 +573,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737d258d890be9e95ccf72a17c",
     "Album": "Ustnite ti mrasni",
     "Duration": "3:07",
-    "Popularity": 0,
+    "Popularity": 46,
     "ReleaseDate": "2022-10-17",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/2z0cwGTvP2Dqx5p2Ia0c9U",
@@ -544,7 +604,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273288e73a28279c1c4736ddcc5",
     "Album": "Нотариално заверен",
     "Duration": "3:40",
-    "Popularity": 0,
+    "Popularity": 26,
     "ReleaseDate": "2018-02-26",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/1XCzi5oHEUMnHTnyJsvadI",
@@ -667,7 +727,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27368781770e6fd0c52bd83377d",
     "Album": "Payner Summer Hits 2021",
     "Duration": "3:18",
-    "Popularity": 0,
+    "Popularity": 6,
     "ReleaseDate": "2021-07-20",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/1TqJk2jIH9NB5093XIC1Gv",
@@ -691,25 +751,25 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871787,
     "Position": 23,
     "Title": "$100,000,000",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:27",
+    "Popularity": 69,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -718,7 +778,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608972",
+    "DurationMs": 147153,
+    "SpotifyTrackID": "0gWLY9naoQD8EHL1BWWGt6"
   },
   {
     "SongID": 1274845633,
@@ -749,7 +812,9 @@
         "Artist": "Emanuela",
         "SpotifyURL": "https://open.spotify.com/artist/1lxHE7dVKOVaIjGOIu8svG"
       }
-    ]
+    ],
+    "ISRC": "BGA261585513",
+    "DurationMs": 179600
   },
   {
     "SongID": 1274870544,
@@ -784,7 +849,9 @@
         "Artist": "MOMO RECORDS",
         "SpotifyURL": "https://open.spotify.com/artist/5f1C9EB4G4MrxxmWmZP5Wo"
       }
-    ]
+    ],
+    "ISRC": "FRX872694930",
+    "DurationMs": 167832
   },
   {
     "SongID": 49195,
@@ -794,7 +861,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d2f85d6e725dfbddbd420ae3",
     "Album": "Podvodnitsa",
     "Duration": "3:21",
-    "Popularity": 0,
+    "Popularity": 44,
     "ReleaseDate": "2021-12-22",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/4qkggtykkzl6qfuScsNmJk",
@@ -856,7 +923,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b7c1e70a54580aad1b9dbc2b",
     "Album": "И на всички като тебе",
     "Duration": "3:30",
-    "Popularity": 0,
+    "Popularity": 35,
     "ReleaseDate": "2016",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/638RnuAJLLe6OdSSL7kQsq",
@@ -968,7 +1035,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 1274861111,
@@ -999,7 +1080,9 @@
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": null,
@@ -1100,7 +1183,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf457f5970a9f35eea5be7c6",
     "Album": "Дивана",
     "Duration": "3:14",
-    "Popularity": 0,
+    "Popularity": 38,
     "ReleaseDate": "2020-07-26",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/5KhisjtC9RpYuwpGs8eG60",
@@ -1263,7 +1346,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Galin",
+        "SpotifyURL": "https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai"
+      },
+      {
+        "Artist": "Dzhena",
+        "SpotifyURL": "https://open.spotify.com/artist/6bqs6dEjDh3fkybEZeqj0k"
+      }
+    ]
   },
   {
     "SongID": 1274871786,
@@ -1300,7 +1393,9 @@
         "ArtistID": 107092
       }
     ],
-    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ"
+    "SpotifyTrackID": "4yOhulDn0d2BiIfm0sgZGQ",
+    "ISRC": "USAT22608970",
+    "DurationMs": 135384
   },
   {
     "SongID": null,
@@ -1365,7 +1460,9 @@
         "Artist": "KSIOR",
         "SpotifyURL": "https://open.spotify.com/artist/2NuYz10D2u4pbBUb9zVCQ6"
       }
-    ]
+    ],
+    "ISRC": "BGA262679002",
+    "DurationMs": 194418
   },
   {
     "SongID": null,
@@ -1430,7 +1527,9 @@
         "Artist": "SISS",
         "SpotifyURL": "https://open.spotify.com/artist/1URQKyDhNbxD42pNxdpctn"
       }
-    ]
+    ],
+    "ISRC": "BGAAX2600368",
+    "DurationMs": 166153
   },
   {
     "SongID": null,
@@ -1470,7 +1569,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739e3bbba4f02279c3afdb152e",
     "Album": "Рана",
     "Duration": "3:14",
-    "Popularity": 0,
+    "Popularity": 40,
     "ReleaseDate": "2021-06-15",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/32vRPT2jNoRZRg22GxtY0l",
@@ -1522,7 +1621,9 @@
         "Artist": "Galena",
         "SpotifyURL": "https://open.spotify.com/artist/5M7RMcbgYy45XzC51HU355"
       }
-    ]
+    ],
+    "ISRC": "BGAEM2600003",
+    "DurationMs": 171428
   },
   {
     "SongID": 603378,
@@ -1532,7 +1633,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273328ac07362fae31336ad950e",
     "Album": "Смени паролата си",
     "Duration": "3:25",
-    "Popularity": 0,
+    "Popularity": 30,
     "ReleaseDate": "2015",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/1VmtzskKiQeKJPJt5UagxZ",
@@ -1580,6 +1681,10 @@
     "IsRemix": 0,
     "PlatformCode": "apple_music",
     "ArtistLinks": [
+      {
+        "Artist": "Alisia",
+        "SpotifyURL": "https://open.spotify.com/artist/4fHtO3QsrdSUwFlr4VZoPN"
+      },
       {
         "Artist": "Alisia",
         "SpotifyURL": "https://open.spotify.com/artist/5mNFpEfI0KApCz2Y88LYW6"
@@ -1660,7 +1765,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e3c2ee99e7fe20e22be03e1",
     "Album": "365",
     "Duration": "4:09",
-    "Popularity": 0,
+    "Popularity": 52,
     "ReleaseDate": "2023-11-17",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/4h1koe32J3Sl7KPFZkKLtQ",
@@ -1771,7 +1876,16 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BGA261584973",
+    "DurationMs": 172800,
+    "ArtistLinks": [
+      {
+        "Artist": "SIMONA",
+        "SpotifyURL": "https://open.spotify.com/artist/6NtH0d4qlaU5FakRdrdNwq",
+        "ArtistID": 105067
+      }
+    ]
   },
   {
     "SongID": 1274848111,
@@ -1806,7 +1920,9 @@
         "Artist": "Emanuela",
         "SpotifyURL": "https://open.spotify.com/artist/1lxHE7dVKOVaIjGOIu8svG"
       }
-    ]
+    ],
+    "ISRC": "BGA262624501",
+    "DurationMs": 214482
   },
   {
     "SongID": null,
@@ -1928,7 +2044,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
     ],
-    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P"
+    "SpotifyTrackID": "1MH9aXI1L3NewjNZo9Um5P",
+    "ISRC": "USAT22608983",
+    "DurationMs": 157714
   },
   {
     "SongID": null,
@@ -1983,7 +2101,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SIMONA",
+        "SpotifyURL": "https://open.spotify.com/artist/6NtH0d4qlaU5FakRdrdNwq"
+      }
+    ]
   },
   {
     "SongID": 1274802347,
@@ -2084,28 +2208,30 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
-    "SongID": null,
+    "SongID": 1274871791,
     "Position": 68,
     "Title": "DONCHELLA",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:52",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-17",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2114,7 +2240,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608976",
+    "DurationMs": 172472,
+    "SpotifyTrackID": "6MyfAIsVkBoDHRmkPvNuW4"
   },
   {
     "SongID": 1278665,
@@ -2139,7 +2268,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274871256,
@@ -2174,28 +2313,30 @@
         "Artist": "Konstantin",
         "SpotifyURL": "https://open.spotify.com/artist/4v8n02xVhZK4CmdUAuipHn"
       }
-    ]
+    ],
+    "ISRC": "BGA332600192",
+    "DurationMs": 165000
   },
   {
-    "SongID": null,
+    "SongID": 1274871792,
     "Position": 71,
     "Title": "Are You In Love?",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "3:10",
+    "Popularity": 67,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-23",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2204,28 +2345,31 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608975",
+    "DurationMs": 190827,
+    "SpotifyTrackID": "1fwsVAkoCKuX7zFlC8qSuS"
   },
   {
-    "SongID": null,
+    "SongID": 1274871794,
     "Position": 72,
     "Title": "Party With The Boys",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+    "Album": "Party With The Boys",
+    "Duration": "2:35",
+    "Popularity": 84,
+    "ReleaseDate": "2026-11-13",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+1",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2234,7 +2378,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22607949",
+    "DurationMs": 155492,
+    "SpotifyTrackID": "5d2Sj3lMKJFefwU26GInQu"
   },
   {
     "SongID": 1274857699,
@@ -2300,7 +2447,9 @@
         "Artist": "SISS",
         "SpotifyURL": "https://open.spotify.com/artist/1URQKyDhNbxD42pNxdpctn"
       }
-    ]
+    ],
+    "ISRC": "BGAAX2600337",
+    "DurationMs": 161428
   },
   {
     "SongID": 1274827379,
@@ -2376,7 +2525,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335076de55a2f125d36f2ce0b",
     "Album": "Maria",
     "Duration": "3:36",
-    "Popularity": 0,
+    "Popularity": 35,
     "ReleaseDate": "2022-04-09",
     "Genre": "gregorian chant",
     "Spotify_URL": "https://open.spotify.com/track/0JK0UF0VcZTNRkx5HhmQOV",
@@ -2407,7 +2556,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273852004042489a0280cf83edb",
     "Album": "Летните Хитове на Пайнер 2016",
     "Duration": "4:08",
-    "Popularity": 0,
+    "Popularity": 5,
     "ReleaseDate": "2018-07-06",
     "Genre": "folk pop, retro pop",
     "Spotify_URL": "https://open.spotify.com/track/0gHu7EDKj3N2flty2MYske",
@@ -2422,7 +2571,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anelia",
+        "SpotifyURL": "https://open.spotify.com/artist/5tUV7pEJAFzJXWbJBtTkjt"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -2507,28 +2662,34 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Konstantin",
+        "SpotifyURL": "https://open.spotify.com/artist/4v8n02xVhZK4CmdUAuipHn"
+      }
+    ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871803,
     "Position": 82,
     "Title": "Let's Get Back",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:06",
+    "Popularity": 64,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "+5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2537,28 +2698,31 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608982",
+    "DurationMs": 126378,
+    "SpotifyTrackID": "0nYZvrBhLzMN4PC6VMOM1K"
   },
   {
-    "SongID": null,
+    "SongID": 1274871798,
     "Position": 83,
     "Title": "Headache",
     "Artist": "Don Toliver",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+    "Album": "NITROUS",
+    "Duration": "2:08",
+    "Popularity": 65,
+    "ReleaseDate": "2026-12-03",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
     "Platform": "apple_music",
     "CountryName": "Bulgaria",
     "CountryCode": "bg",
     "ChartDate": "2026-12-06",
     "WeekFolder": "2026-W49",
     "PositionChange": "-13",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2567,7 +2731,10 @@
         "Artist": "Don Toliver",
         "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
       }
-    ]
+    ],
+    "ISRC": "USAT22608977",
+    "DurationMs": 128979,
+    "SpotifyTrackID": "7oYHj3XKoacyejHzPVqMaj"
   },
   {
     "SongID": 1274804998,
@@ -2629,7 +2796,9 @@
         "Artist": "Dessita",
         "SpotifyURL": "https://open.spotify.com/artist/1WOWylyMYTYIkDJmKLeSpQ"
       }
-    ]
+    ],
+    "ISRC": "BGA262638401",
+    "DurationMs": 220800
   },
   {
     "SongID": 1274848762,
@@ -2685,7 +2854,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Alisia",
+        "SpotifyURL": "https://open.spotify.com/artist/5mNFpEfI0KApCz2Y88LYW6"
+      }
+    ]
   },
   {
     "SongID": 975097,
@@ -2741,7 +2916,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Veniamin",
+        "SpotifyURL": "https://open.spotify.com/artist/7p6LZlpYEUp8uUbBwJb6XN"
+      }
+    ]
   },
   {
     "SongID": 1274800875,
@@ -2817,7 +2998,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1ee69d2792c0d76e0b76a12",
     "Album": "Пайнер Хит Бикини 2016",
     "Duration": "3:35",
-    "Popularity": 0,
+    "Popularity": 2,
     "ReleaseDate": "2018-07-10",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/21U36Lj8TL5atPDppSOah6",
@@ -2913,7 +3094,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357c3fc8317d39c2d3e96c42e",
     "Album": "Da gori v lyubov",
     "Duration": "3:31",
-    "Popularity": 0,
+    "Popularity": 21,
     "ReleaseDate": "2018-10-10",
     "Genre": "folk pop, retro pop",
     "Spotify_URL": "https://open.spotify.com/track/5QiLwS9yJ6rUEUGVdsUJyx",
@@ -3003,7 +3184,9 @@
         "Artist": "Mirela",
         "SpotifyURL": "https://open.spotify.com/artist/4aPsL8sPDTXIR11gYfAb0i"
       }
-    ]
+    ],
+    "ISRC": "BGA261585523",
+    "DurationMs": 205440
   },
   {
     "SongID": null,
@@ -3089,7 +3272,9 @@
         "Artist": "Galin",
         "SpotifyURL": "https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai"
       }
-    ]
+    ],
+    "ISRC": "BGA262678002",
+    "DurationMs": 212727
   },
   {
     "SongID": 1274837630,
@@ -3159,7 +3344,9 @@
         "Artist": "Tedi Aleksandrova",
         "SpotifyURL": "https://open.spotify.com/artist/3CcA9m1Ivpp5XmLt8SxUpn"
       }
-    ]
+    ],
+    "ISRC": "BGA332600106",
+    "DurationMs": 245760
   },
   {
     "SongID": 1274871255,
@@ -3194,7 +3381,9 @@
         "Artist": "V:RGO",
         "SpotifyURL": "https://open.spotify.com/artist/556XyBuO17TCo0Bviw5nCW"
       }
-    ]
+    ],
+    "ISRC": "BGAAX2600698",
+    "DurationMs": 178252
   },
   {
     "SongID": 1274800876,
@@ -3272,7 +3461,9 @@
         "Artist": "Dim4ou",
         "SpotifyURL": "https://open.spotify.com/artist/6URykZzv72st8HDMcJNrsV"
       }
-    ]
+    ],
+    "ISRC": "FRX452600592",
+    "DurationMs": 231000
   },
   {
     "SongID": 1274804897,
@@ -3282,7 +3473,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c528bd7f0494d999b618c42",
     "Album": "Корабът-майка",
     "Duration": "4:24",
-    "Popularity": 0,
+    "Popularity": 35,
     "ReleaseDate": "2018-02-21",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/3vP5zfbgPjNIiaOxjZoAdV",
@@ -3299,6 +3490,10 @@
     "IsRemix": 0,
     "PlatformCode": "apple_music",
     "ArtistLinks": [
+      {
+        "Artist": "Rovalio",
+        "SpotifyURL": "https://open.spotify.com/artist/01pFDtbY3k5uOmy0Pbg93C"
+      },
       {
         "Artist": "Tedi Aleksandrova",
         "SpotifyURL": "https://open.spotify.com/artist/3CcA9m1Ivpp5XmLt8SxUpn"
@@ -3423,10 +3618,18 @@
     "PlatformCode": "apple_music",
     "ArtistLinks": [
       {
-        "Artist": "Miyagi & Эндшпиль",
-        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        "Artist": "MiyaGi & Endspiel",
+        "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4",
+        "ArtistID": 3147
+      },
+      {
+        "Artist": "Rem Digga",
+        "SpotifyURL": "https://open.spotify.com/artist/2R1OELuSJzXjRm8lc8FjPC",
+        "ArtistID": 23276
       }
-    ]
+    ],
+    "ISRC": "FR59R1738523",
+    "DurationMs": 276687
   },
   {
     "SongID": 1283311,
@@ -3638,7 +3841,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730ec4d1b2759da9baffc46780",
     "Album": "Хитовете на Планета Пайнер 16",
     "Duration": "3:23",
-    "Popularity": 0,
+    "Popularity": 18,
     "ReleaseDate": "2018-06-19",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/38rrMgFNRudoh5ENoTw2OO",
@@ -3748,7 +3951,9 @@
         "Artist": "DJ Ceci Ludata Glava",
         "SpotifyURL": "https://open.spotify.com/artist/74GzqKaHbbDCOEdJQuY6xo"
       }
-    ]
+    ],
+    "ISRC": "BGA261580388",
+    "DurationMs": 273082
   },
   {
     "SongID": 18847,
@@ -3758,7 +3963,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736704ee5f174c8fe0fe768ba1",
     "Album": "Обичам те, ти мене - не",
     "Duration": "2:48",
-    "Popularity": 0,
+    "Popularity": 48,
     "ReleaseDate": "2023-07-25",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/2R3jE3iK7C1Ok8eCuIFCmy",
@@ -4002,7 +4207,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Konstantin",
+        "SpotifyURL": "https://open.spotify.com/artist/4v8n02xVhZK4CmdUAuipHn"
+      }
+    ]
   },
   {
     "SongID": 1274800525,
@@ -4135,7 +4346,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739f1c5e689c9974ce5f6e0676",
     "Album": "Euphoria",
     "Duration": "3:43",
-    "Popularity": 0,
+    "Popularity": 43,
     "ReleaseDate": "2022-05-30",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/4sO11a54gXayms6GDyqKep",
@@ -4150,7 +4361,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Galena",
+        "SpotifyURL": "https://open.spotify.com/artist/5M7RMcbgYy45XzC51HU355"
+      }
+    ]
   },
   {
     "SongID": 1287538,
@@ -4180,6 +4397,10 @@
       {
         "Artist": "Galena",
         "SpotifyURL": "https://open.spotify.com/artist/5M7RMcbgYy45XzC51HU355"
+      },
+      {
+        "Artist": "Galena",
+        "SpotifyURL": "https://open.spotify.com/artist/4GAMegno5DQ6gPus0t890O"
       },
       {
         "Artist": "Tsvetelina Yaneva",
@@ -4234,7 +4455,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Galena",
+        "SpotifyURL": "https://open.spotify.com/artist/5M7RMcbgYy45XzC51HU355"
+      }
+    ]
   },
   {
     "SongID": 1164043,
@@ -4331,7 +4558,9 @@
         "Artist": "Daft Punk",
         "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
-    ]
+    ],
+    "ISRC": "USUG11600976",
+    "DurationMs": 230453
   },
   {
     "SongID": 1274844295,
@@ -4356,7 +4585,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anelia",
+        "SpotifyURL": "https://open.spotify.com/artist/5tUV7pEJAFzJXWbJBtTkjt"
+      }
+    ]
   },
   {
     "SongID": 1274800282,
@@ -4366,7 +4601,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de5b7ea44a495a013199c1a5",
     "Album": "Летните хитове на Пайнер 2018",
     "Duration": "3:40",
-    "Popularity": 0,
+    "Popularity": 3,
     "ReleaseDate": "2018-06-20",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/7kccnX0ffLAyPFbn45HKP9",
@@ -4523,7 +4758,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e638328b022f952262e133f",
     "Album": "Видимо изневерил",
     "Duration": "3:22",
-    "Popularity": 0,
+    "Popularity": 27,
     "ReleaseDate": "2015-12-18",
     "Genre": "folk pop, manele",
     "Spotify_URL": "https://open.spotify.com/track/1SIFRRmePEXKEQhNKtqN3s",
@@ -4693,7 +4928,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Galena",
+        "SpotifyURL": "https://open.spotify.com/artist/5M7RMcbgYy45XzC51HU355"
+      }
+    ]
   },
   {
     "SongID": 1281423,
@@ -4724,7 +4965,9 @@
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": null,
@@ -4814,7 +5057,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Konstantin",
+        "SpotifyURL": "https://open.spotify.com/artist/4v8n02xVhZK4CmdUAuipHn"
+      }
+    ]
   },
   {
     "SongID": 1274845631,
@@ -4845,7 +5094,9 @@
         "Artist": "Preslava",
         "SpotifyURL": "https://open.spotify.com/artist/2Dj0euYPa8eiI6Ee5VLBwg"
       }
-    ]
+    ],
+    "ISRC": "BGAGM2600001",
+    "DurationMs": 191666
   },
   {
     "SongID": null,
@@ -4885,7 +5136,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3f34230149d9249d297feaf",
     "Album": "Летните хитове на Пайнер - 2020",
     "Duration": "3:44",
-    "Popularity": 0,
+    "Popularity": 5,
     "ReleaseDate": "2020-06-25",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/7cP938J89xooS8ECtElt47",
@@ -4916,7 +5167,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c53f34c12218f0c6531d2843",
     "Album": "Няма драма",
     "Duration": "4:04",
-    "Popularity": 0,
+    "Popularity": 25,
     "ReleaseDate": "2022-07-20",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/12lvqPO77cMXAownBTw36L",
@@ -4931,7 +5182,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anelia",
+        "SpotifyURL": "https://open.spotify.com/artist/674QYGfif1srqox2MCzZtg"
+      }
+    ]
   },
   {
     "SongID": 18840,
@@ -4941,7 +5198,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330866fbdeceb3209f661ee28",
     "Album": "Хапи ме",
     "Duration": "3:26",
-    "Popularity": 0,
+    "Popularity": 46,
     "ReleaseDate": "2024-04-06",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/4CdCa2gcNtsqPTA9JELgqb",
@@ -4956,7 +5213,13 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "SIMONA",
+        "SpotifyURL": "https://open.spotify.com/artist/6NtH0d4qlaU5FakRdrdNwq"
+      }
+    ]
   },
   {
     "SongID": 1273020,
@@ -4966,7 +5229,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca91611ccedde2e10d76c172",
     "Album": "Kasay",
     "Duration": "3:19",
-    "Popularity": 0,
+    "Popularity": 55,
     "ReleaseDate": "2025-10-27",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/7qGwlBQIbgpv8Mj54sgFIk",
@@ -4997,7 +5260,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad4b1d963e9e998651506241",
     "Album": "Летните Хитове на Пайнер 2017",
     "Duration": "3:46",
-    "Popularity": 0,
+    "Popularity": 1,
     "ReleaseDate": "2018-07-06",
     "Genre": "folk pop",
     "Spotify_URL": "https://open.spotify.com/track/0xQavLCoiRDgVnZU0dmMlC",
@@ -5043,7 +5306,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BGA261585219",
+    "DurationMs": 230123,
+    "ArtistLinks": [
+      {
+        "Artist": "Ivayla",
+        "SpotifyURL": "https://open.spotify.com/artist/29Hsg37sCbjeeCdDA0HIgt",
+        "ArtistID": 40123
+      },
+      {
+        "Artist": "Galin",
+        "SpotifyURL": "https://open.spotify.com/artist/5amPFw5XVlNzP7uSKBXtai",
+        "ArtistID": 104513
+      }
+    ]
   },
   {
     "SongID": 1226494,
@@ -5053,7 +5330,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735fe3a9dc20a90ef0435a1ba2",
     "Album": "HIM",
     "Duration": "3:00",
-    "Popularity": 0,
+    "Popularity": 49,
     "ReleaseDate": "2025-06-13",
     "Genre": "bulgarian, drill, hip hop, hip-hop, pop, pop rap, trap",
     "Spotify_URL": "https://open.spotify.com/track/5vmToQDu62oaDQZTgNYLr6",
@@ -5164,6 +5441,10 @@
     "ArtistLinks": [
       {
         "Artist": "Emilia",
+        "SpotifyURL": "https://open.spotify.com/artist/0AqlFI0tz2DsEoJlKSIiT9"
+      },
+      {
+        "Artist": "Emilia",
         "SpotifyURL": "https://open.spotify.com/artist/0j6Z5YMSqBePHbPKLQwrcU"
       },
       {
@@ -5195,7 +5476,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "BX8WE2500032",
+    "DurationMs": 199379,
+    "ArtistLinks": [
+      {
+        "Artist": "Panda",
+        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz",
+        "ArtistID": 5398
+      },
+      {
+        "Artist": "Gusttavo Lima",
+        "SpotifyURL": "https://open.spotify.com/artist/7MiDcPa6UiV3In7lIM71IN",
+        "ArtistID": 194
+      },
+      {
+        "Artist": "MJ Records",
+        "SpotifyURL": "https://open.spotify.com/artist/0oAZhL6hFrM3YRr6QzjlOf",
+        "ArtistID": 65804
+      }
+    ]
   },
   {
     "SongID": 32606,
@@ -5300,7 +5600,9 @@
         "Artist": "Diona",
         "SpotifyURL": "https://open.spotify.com/artist/5OyVwBuWRLl5npoif9l5sJ"
       }
-    ]
+    ],
+    "ISRC": "BGA262612001",
+    "DurationMs": 199680
   },
   {
     "SongID": 38680,
@@ -5341,7 +5643,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cdf190c472566a4bd9cd963b",
     "Album": "Нещастник",
     "Duration": "2:56",
-    "Popularity": 0,
+    "Popularity": 33,
     "ReleaseDate": "2024-11-02",
     "Genre": "classic russian pop, moldovan pop, russian pop",
     "Spotify_URL": "https://open.spotify.com/track/16MOgw3H3gn0CWXq70QWjb",
@@ -5356,7 +5658,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Selina",
+        "SpotifyURL": "https://open.spotify.com/artist/583wxBpo6S1maGz1bqYekZ"
+      },
+      {
+        "Artist": "Sofi Marinova",
+        "SpotifyURL": "https://open.spotify.com/artist/0uQufSOI58CZsze92brlhq"
+      }
+    ]
   },
   {
     "SongID": 1274848806,
@@ -5447,7 +5759,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Emilia",
+        "SpotifyURL": "https://open.spotify.com/artist/0j6Z5YMSqBePHbPKLQwrcU"
+      }
+    ]
   },
   {
     "SongID": 1274800530,
@@ -5474,6 +5792,10 @@
     "IsRemix": 0,
     "PlatformCode": "apple_music",
     "ArtistLinks": [
+      {
+        "Artist": "Emilia",
+        "SpotifyURL": "https://open.spotify.com/artist/0AqlFI0tz2DsEoJlKSIiT9"
+      },
       {
         "Artist": "Emilia",
         "SpotifyURL": "https://open.spotify.com/artist/0j6Z5YMSqBePHbPKLQwrcU"
@@ -5688,7 +6010,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d0d9d7868e55e06a584650d",
     "Album": "Живей, мило мое",
     "Duration": "3:09",
-    "Popularity": 0,
+    "Popularity": 49,
     "ReleaseDate": "2023-04-29",
     "Genre": "bulgarian pop, chalga",
     "Spotify_URL": "https://open.spotify.com/track/2LMdXVxVRKM5Ls7IVBjqb9",
@@ -5796,7 +6118,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Anelia",
+        "SpotifyURL": "https://open.spotify.com/artist/5tUV7pEJAFzJXWbJBtTkjt"
+      },
+      {
+        "Artist": "VANE$$A",
+        "SpotifyURL": "https://open.spotify.com/artist/12a4KgFut39rBB8WjeN2oL"
+      }
+    ]
   },
   {
     "SongID": 501474,
@@ -6117,7 +6449,9 @@
         "Artist": "Emanuela",
         "SpotifyURL": "https://open.spotify.com/artist/1lxHE7dVKOVaIjGOIu8svG"
       }
-    ]
+    ],
+    "ISRC": "BGA261585513",
+    "DurationMs": 179600
   },
   {
     "SongID": 1274855185,
@@ -6142,7 +6476,13 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Konstantin",
+        "SpotifyURL": "https://open.spotify.com/artist/4v8n02xVhZK4CmdUAuipHn"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -6203,6 +6543,8 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   }
 ]

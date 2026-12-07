@@ -22,7 +22,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292514769",
+    "DurationMs": 176220,
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc",
+        "ArtistID": 3571
+      },
+      {
+        "Artist": "Thamizh Aadhavan",
+        "SpotifyURL": "https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb",
+        "ArtistID": 87323
+      }
+    ]
   },
   {
     "SongID": 1274848705,
@@ -69,7 +83,9 @@
         "Artist": "Sai Smriti",
         "SpotifyURL": "https://open.spotify.com/artist/139FRgoVcJ82jogPttiWcc"
       }
-    ]
+    ],
+    "ISRC": "INT202607381",
+    "DurationMs": 259852
   },
   {
     "SongID": null,
@@ -292,7 +308,9 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
-    ]
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
   },
   {
     "SongID": 1274849158,
@@ -348,7 +366,23 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292513785",
+    "DurationMs": 236081,
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Tippu",
+        "SpotifyURL": "https://open.spotify.com/artist/0PykiHCcDsMPRV7s67qZ1B"
+      },
+      {
+        "Artist": "Arun Srinivasan",
+        "SpotifyURL": "https://open.spotify.com/artist/6zk7r7UylV6GHjWmhCDw9K"
+      }
+    ]
   },
   {
     "SongID": 1274851556,
@@ -449,7 +483,9 @@
         "Artist": "Paal Dabba",
         "SpotifyURL": "https://open.spotify.com/artist/0cQJg3qKYiogK9Qj1H0Qpx"
       }
-    ]
+    ],
+    "ISRC": "INT202607447",
+    "DurationMs": 168188
   },
   {
     "SongID": 1274861092,
@@ -484,7 +520,9 @@
         "Artist": "Super Subu",
         "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
       }
-    ]
+    ],
+    "ISRC": "QMFME2664386",
+    "DurationMs": 204130
   },
   {
     "SongID": 1274805210,
@@ -569,7 +607,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT6FF2667466",
+    "DurationMs": 177390,
+    "ArtistLinks": [
+      {
+        "Artist": "Saurav Srisan",
+        "SpotifyURL": "https://open.spotify.com/artist/0MHTfH9CyrPzeUlvtd9lup",
+        "ArtistID": 100580
+      },
+      {
+        "Artist": "Tanisha Gnanavel",
+        "SpotifyURL": "https://open.spotify.com/artist/0wGXc8RUsfIm6xBTfrRBtt",
+        "ArtistID": 100990
+      }
+    ]
   },
   {
     "SongID": 1274803005,
@@ -603,28 +655,43 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274819113,
     "Position": 20,
     "Title": "Seven",
     "Artist": "Jung Kook & Latto",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273741fd4807f442af3f7359316",
+    "Album": "GOLDEN",
+    "Duration": "3:03",
+    "Popularity": 83,
+    "ReleaseDate": "2023-11-03",
+    "Genre": "k-pop",
+    "Spotify_URL": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
     "Platform": "apple_music",
     "CountryName": "Sri Lanka",
     "CountryCode": "lk",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USA2P2330093",
+    "DurationMs": 183550,
+    "SpotifyTrackID": "2HRgqmZQC0MC7GeNuDIXHN",
+    "ArtistLinks": [
+      {
+        "Artist": "Jung Kook",
+        "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
+        "ArtistID": 4
+      },
+      {
+        "Artist": "Latto",
+        "SpotifyURL": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ",
+        "ArtistID": 5
+      }
+    ]
   },
   {
     "SongID": 1274865136,
@@ -793,7 +860,19 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292511137",
+    "DurationMs": 210197,
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Rokesh",
+        "SpotifyURL": "https://open.spotify.com/artist/6R33h8YbB5fFg8RdJdQ6bL"
+      }
+    ]
   },
   {
     "SongID": 1274861930,
@@ -840,7 +919,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274804779,
@@ -914,7 +995,9 @@
         "Artist": "Vivek",
         "SpotifyURL": "https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx"
       }
-    ]
+    ],
+    "ISRC": "INT202606774",
+    "DurationMs": 252569
   },
   {
     "SongID": 1274799404,
@@ -1070,7 +1153,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292514769",
+    "DurationMs": 176220,
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc",
+        "ArtistID": 3571
+      },
+      {
+        "Artist": "Thamizh Aadhavan",
+        "SpotifyURL": "https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb",
+        "ArtistID": 87323
+      }
+    ]
   },
   {
     "SongID": 1274861099,
@@ -1109,7 +1206,9 @@
         "Artist": "Super Subu",
         "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
       }
-    ]
+    ],
+    "ISRC": "QMFME2668992",
+    "DurationMs": 254304
   },
   {
     "SongID": 22054,
@@ -1144,7 +1243,9 @@
         "Artist": "Daft Punk",
         "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
-    ]
+    ],
+    "ISRC": "USUG11600976",
+    "DurationMs": 230453
   },
   {
     "SongID": 1274803198,
@@ -1290,7 +1391,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QT4K42627327",
+    "DurationMs": 142200,
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
+        "ArtistID": 3874
+      },
+      {
+        "Artist": "Ultra Naté",
+        "SpotifyURL": "https://open.spotify.com/artist/1cK2Abwkni7m51wJCSGllN",
+        "ArtistID": 4722
+      }
+    ]
   },
   {
     "SongID": 13005,
@@ -1426,7 +1541,9 @@
         "Artist": "Thamizh Aadhavan",
         "SpotifyURL": "https://open.spotify.com/artist/2naoxh21roEyvOd7NWwDUb"
       }
-    ]
+    ],
+    "ISRC": "QMFME2668993",
+    "DurationMs": 160645
   },
   {
     "SongID": 1278665,
@@ -1451,7 +1568,17 @@
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "HUGEL",
+        "SpotifyURL": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+      },
+      {
+        "Artist": "SOLTO (FR)",
+        "SpotifyURL": "https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt"
+      }
+    ]
   },
   {
     "SongID": 1274800210,
@@ -1555,7 +1682,9 @@
         "Artist": "Heisenberg",
         "SpotifyURL": "https://open.spotify.com/artist/3bsrlEbnX8sWwXlTe80RSr"
       }
-    ]
+    ],
+    "ISRC": "QMFME2640111",
+    "DurationMs": 217142
   },
   {
     "SongID": 1274803007,
@@ -1642,7 +1771,26 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "INS172607836",
+    "DurationMs": 147317,
+    "ArtistLinks": [
+      {
+        "Artist": "Sushin Shyam",
+        "SpotifyURL": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S",
+        "ArtistID": 5592
+      },
+      {
+        "Artist": "Gana Bala",
+        "SpotifyURL": "https://open.spotify.com/artist/6HtEIJH43LAZGQx6iNCqhg",
+        "ArtistID": 66900
+      },
+      {
+        "Artist": "Rajpriyan",
+        "SpotifyURL": "https://open.spotify.com/artist/3aV1xXHRwgdlbPE8bAEmOJ",
+        "ArtistID": 107046
+      }
+    ]
   },
   {
     "SongID": 1274836131,
@@ -1667,7 +1815,29 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Harris Jayaraj",
+        "SpotifyURL": "https://open.spotify.com/artist/29aw5YCdIw2FEXYyAJZI8l"
+      },
+      {
+        "Artist": "Krishh",
+        "SpotifyURL": "https://open.spotify.com/artist/52gcMUmJNB3Q6NG0jPWj0b"
+      },
+      {
+        "Artist": "Benny Dayal",
+        "SpotifyURL": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
+      },
+      {
+        "Artist": "Shruti Haasan",
+        "SpotifyURL": "https://open.spotify.com/artist/06vOoTzj6cIac9FMbNXz9h"
+      },
+      {
+        "Artist": "Thamarai",
+        "SpotifyURL": "https://open.spotify.com/artist/6z3KmBBSYseegqLrRZXZxe"
+      }
+    ]
   },
   {
     "SongID": 1274799739,
@@ -1893,7 +2063,9 @@
         "Artist": "Arra Aria Khayal",
         "SpotifyURL": "https://open.spotify.com/artist/3ktOCDucYtvRTm3UZosG93"
       }
-    ]
+    ],
+    "ISRC": "INS172606161",
+    "DurationMs": 178124
   },
   {
     "SongID": 1274861094,
@@ -1928,7 +2100,9 @@
         "Artist": "Arunraja Kamaraj",
         "SpotifyURL": "https://open.spotify.com/artist/3jw6WnDlhrKkNjgcp8JGQe"
       }
-    ]
+    ],
+    "ISRC": "QMDA72634486",
+    "DurationMs": 240012
   },
   {
     "SongID": 1272627,
@@ -1998,7 +2172,9 @@
         "Artist": "Vignesh Shivan",
         "SpotifyURL": "https://open.spotify.com/artist/1yzwPGlvrRLlhYkCRYde5z"
       }
-    ]
+    ],
+    "ISRC": "QMFME2668947",
+    "DurationMs": 264444
   },
   {
     "SongID": 1274810225,
@@ -2395,7 +2571,9 @@
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 106,
@@ -2729,6 +2907,10 @@
       {
         "Artist": "Justin Bieber",
         "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+      },
+      {
+        "Artist": "Nicki Minaj",
+        "SpotifyURL": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
       }
     ]
   },
@@ -2949,7 +3131,26 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "QZTLA2694864",
+    "DurationMs": 125357,
+    "ArtistLinks": [
+      {
+        "Artist": "DJ Goja",
+        "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg",
+        "ArtistID": 69291
+      },
+      {
+        "Artist": "Jason Derulo",
+        "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y",
+        "ArtistID": 88966
+      },
+      {
+        "Artist": "Melody",
+        "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
+        "ArtistID": 106041
+      }
+    ]
   },
   {
     "SongID": 1274810226,
@@ -3112,7 +3313,9 @@
         "Artist": "Halsey",
         "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
       }
-    ]
+    ],
+    "ISRC": "USQX91601347",
+    "DurationMs": 244960
   },
   {
     "SongID": 975097,
@@ -3212,28 +3415,48 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274871782,
     "Position": 99,
     "Title": "Veezha Veera (From \"O.M: Operation Mole\")",
     "Artist": "Sai Abhyankkar, Tippu & Arun Srinivasan",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27345fb81a71a4d14daf94751d4",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "O.M: Operation Mole (Original Motion Picture Soundtrack)",
+    "Duration": "3:56",
+    "Popularity": 69,
+    "ReleaseDate": "2026-11-23",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0cTtcAijZMezfKNEAM2Wr6",
     "Platform": "apple_music",
     "CountryName": "Sri Lanka",
     "CountryCode": "lk",
     "ChartDate": "2026-12-07",
     "WeekFolder": "2026-W49",
     "PositionChange": "+21",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "manual_cross_platform_verified",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "IND292513785",
+    "DurationMs": 236081,
+    "SpotifyTrackID": "0cTtcAijZMezfKNEAM2Wr6",
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc",
+        "ArtistID": 3571
+      },
+      {
+        "Artist": "Tippu",
+        "SpotifyURL": "https://open.spotify.com/artist/0PykiHCcDsMPRV7s67qZ1B",
+        "ArtistID": 65829
+      },
+      {
+        "Artist": "Arun Srinivasan",
+        "SpotifyURL": "https://open.spotify.com/artist/6zk7r7UylV6GHjWmhCDw9K",
+        "ArtistID": 97621
+      }
+    ]
   },
   {
     "SongID": 1249892,
@@ -3258,7 +3481,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Tems",
+        "SpotifyURL": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq"
+      },
+      {
+        "Artist": "Dave",
+        "SpotifyURL": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+      }
+    ]
   },
   {
     "SongID": 1274850404,
@@ -3999,7 +4232,27 @@
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "INUM72600833",
+    "DurationMs": 269387,
+    "ArtistLinks": [
+      {
+        "Artist": "ARJN",
+        "SpotifyURL": "https://open.spotify.com/artist/5j2JTk8JqepIgv1zxYOuIi"
+      },
+      {
+        "Artist": "KDS",
+        "SpotifyURL": "https://open.spotify.com/artist/41opZo9bHh8CZoIdR3IgP7"
+      },
+      {
+        "Artist": "FIFTY4",
+        "SpotifyURL": "https://open.spotify.com/artist/1NApv6DzDP19uLuxJ0CuuP"
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+      }
+    ]
   },
   {
     "SongID": 1274801330,
@@ -4125,7 +4378,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Yuvan Shankar Raja",
+        "SpotifyURL": "https://open.spotify.com/artist/6AiX12wXdXFoGJ2vk8zBjy"
+      },
+      {
+        "Artist": "Ajesh",
+        "SpotifyURL": "https://open.spotify.com/artist/7zneCNzf0wfXcjCOvirRlX"
+      },
+      {
+        "Artist": "Andrea Jeremiah",
+        "SpotifyURL": "https://open.spotify.com/artist/5yoqPvofOHrBc3Z6VZyTsj"
+      },
+      {
+        "Artist": "Gangai Amaran",
+        "SpotifyURL": "https://open.spotify.com/artist/0wAdPB0vUICwqg1U5iGUJV"
+      }
+    ]
   },
   {
     "SongID": 1274836725,
@@ -4231,7 +4502,9 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "USAT22606567",
+    "DurationMs": 191500
   },
   {
     "SongID": 1274802000,
@@ -4711,7 +4984,25 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Sai Abhyankkar",
+        "SpotifyURL": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+      },
+      {
+        "Artist": "Paal Dabba",
+        "SpotifyURL": "https://open.spotify.com/artist/0cQJg3qKYiogK9Qj1H0Qpx"
+      },
+      {
+        "Artist": "Bhumi",
+        "SpotifyURL": "https://open.spotify.com/artist/6ze415xN4HqPmAhj1P4pRl"
+      },
+      {
+        "Artist": "Deepthi Suresh",
+        "SpotifyURL": "https://open.spotify.com/artist/4PY2xnTu90K0hvkgcljRJl"
+      }
+    ]
   },
   {
     "SongID": null,
@@ -4867,7 +5158,9 @@
         "Artist": "Super Subu",
         "SpotifyURL": "https://open.spotify.com/artist/6sXT8Cggm4tmoxhVjaUVs0"
       }
-    ]
+    ],
+    "ISRC": "QMFME2668963",
+    "DurationMs": 107556
   },
   {
     "SongID": 1274812023,
@@ -5114,7 +5407,21 @@
     "MatchConfidence": 80,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546,
+    "ArtistLinks": [
+      {
+        "Artist": "Ed Sheeran",
+        "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+        "ArtistID": 92
+      },
+      {
+        "Artist": "Elton John",
+        "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+        "ArtistID": 298
+      }
+    ]
   },
   {
     "SongID": 1274827469,
@@ -5273,7 +5580,21 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "A.R. Rahman",
+        "SpotifyURL": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+      },
+      {
+        "Artist": "Shreya Ghoshal",
+        "SpotifyURL": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+      },
+      {
+        "Artist": "Naresh Iyer",
+        "SpotifyURL": "https://open.spotify.com/artist/7FaGCZiP3s6X7jQTB8EhfI"
+      }
+    ]
   },
   {
     "SongID": 1274800206,
@@ -5620,6 +5941,10 @@
       {
         "Artist": "Kasun Kalhara",
         "SpotifyURL": "https://open.spotify.com/artist/33Y7dADrRWpD5ZVrVm8tw9"
+      },
+      {
+        "Artist": "Raj Thillaiyampalam",
+        "SpotifyURL": "https://open.spotify.com/artist/0j0eGN0Ujo81Qm1z1Yc7ak"
       }
     ]
   },
@@ -5937,7 +6262,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b404cb3c585d837a8b486ff",
     "Album": "Backstreet's Back",
     "Duration": "3:41",
-    "Popularity": 0,
+    "Popularity": 79,
     "ReleaseDate": "1997-10-09",
     "Genre": "boy band, dance pop, pop",
     "Spotify_URL": "https://open.spotify.com/track/6bH2owMgMDNW6zygbotS49",
@@ -6299,7 +6624,9 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 1274804796,
@@ -6324,7 +6651,17 @@
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "apple_music"
+    "PlatformCode": "apple_music",
+    "ArtistLinks": [
+      {
+        "Artist": "Swedish House Mafia",
+        "SpotifyURL": "https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs"
+      },
+      {
+        "Artist": "The Weeknd",
+        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
   },
   {
     "SongID": 318,
@@ -6385,6 +6722,10 @@
       {
         "Artist": "Maroon 5",
         "SpotifyURL": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+      },
+      {
+        "Artist": "Wiz Khalifa",
+        "SpotifyURL": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
       }
     ]
   },
