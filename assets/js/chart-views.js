@@ -27,6 +27,8 @@ function createChartViews(platform, select, reload) {
     viewGroup.setAttribute("aria-label", "Chart view");
 
     let mode = "general";
+    let newView = "recent";
+    let newViews;
     let version = 0;
     let manifestRequest;
     let marketsAdded = false;
@@ -40,6 +42,7 @@ function createChartViews(platform, select, reload) {
         button.addEventListener("click", () => {
             if (mode === view) return;
             mode = view;
+            if (newViews) newViews.hidden = mode !== "new";
             for (const [key, control] of buttons) {
                 control.setAttribute("aria-pressed", String(key === mode));
             }
@@ -49,18 +52,43 @@ function createChartViews(platform, select, reload) {
         viewGroup.appendChild(button);
     }
 
+    if (platform === "flamingo") {
+        newViews = document.createElement("div");
+        newViews.setAttribute("role", "group");
+        newViews.setAttribute("aria-label", "Flamingo NEW view");
+        newViews.hidden = true;
+        const controls = document.createElement("div");
+        controls.className = "chart-view-toggle";
+        for (const [key, label] of [["recent", "Recent releases"], ["entries", "Edition entries"]]) {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = label;
+            button.setAttribute("aria-pressed", String(key === newView));
+            button.addEventListener("click", () => {
+                if (key === newView) return;
+                newView = key;
+                for (const control of controls.children) {
+                    control.setAttribute("aria-pressed", String(control === button));
+                }
+                reload(select.value);
+            });
+            controls.appendChild(button);
+        }
+        newViews.appendChild(controls);
+    }
+
     const details = document.createElement("p");
     details.setAttribute("role", "status");
     details.className = "chart-view-details";
     details.hidden = true;
-    select.closest(".dropdown-container").after(viewGroup, details);
+    select.closest(".dropdown-container").after(viewGroup, ...(newViews ? [newViews] : []), details);
     select.addEventListener("change", () => reload(select.value));
 
-    async function read(file) {
+    async function read(file, folder = base) {
         if (typeof file !== "string" || !/^[a-z0-9_]+\.json$/i.test(file)) {
             throw new Error("Archivo de chart no disponible.");
         }
-        const response = await fetch(base + file, { cache: "no-cache" });
+        const response = await fetch(folder + file, { cache: "no-cache" });
         if (!response.ok) throw new Error("No se pudo cargar " + file + ".");
         return response.json();
     }
@@ -70,10 +98,18 @@ function createChartViews(platform, select, reload) {
         const isNew = mode === "new";
         details.hidden = true;
         details.textContent = "";
-        function describe(week) {
+        function describe(week, label) {
             if (request !== version) return;
-            details.textContent = formatChartWeekRange(week);
+            details.textContent = [label, formatChartWeekRange(week)].filter(Boolean).join(" · ");
             details.hidden = !details.textContent;
+        }
+
+        if (platform === "flamingo" && isNew && newView === "recent") {
+            describe(null, "Recent releases");
+            const tracks = await read("top_15_new_songs.json", "DATABASES/TOP_SONGS/");
+            if (!Array.isArray(tracks) || !tracks.length) throw new Error("Recent releases are not available.");
+            describe(tracks.find(track => track.CurrentWeek)?.CurrentWeek, "Recent releases");
+            return tracks;
         }
 
         manifestRequest ??= read("chart_views_manifest.json").catch(error => {
@@ -86,11 +122,12 @@ function createChartViews(platform, select, reload) {
             const chart = manifest.Flamingo;
             if (!chart) throw new Error("Chart de Flamingo no disponible.");
             if (isNew) {
-                describe(chart.Week);
+                describe(chart.Week, "Edition entries");
                 if (chart.NewStatus !== "AVAILABLE" || !chart.NewFile) {
                     throw new Error("Todavía no hay ranking NEW de Flamingo.");
                 }
                 const edition = await read(chart.NewFile);
+                describe(edition.Week || chart.Week, "Edition entries");
                 if (!Array.isArray(edition.Tracks)) throw new Error("Ranking NEW de Flamingo no válido.");
                 if (!edition.Tracks.length) throw new Error("No hubo entradas en esta edición.");
                 return edition.Tracks;
