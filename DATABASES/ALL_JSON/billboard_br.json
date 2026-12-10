@@ -14,7 +14,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
@@ -43,7 +44,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
@@ -55,7 +57,7 @@
     "SongID": 1274848128,
     "Position": 3,
     "Title": "Postinho de Gasolina",
-    "Artist": "João Gustavo e Murilo, Grelo",
+    "Artist": "João Gustavo e Murilo & Grelo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735a5ab94b38aec77383bde6ff",
     "Album": "Postinho de Gasolina",
     "Duration": "2:23",
@@ -67,7 +69,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 95,
@@ -77,34 +80,37 @@
     "ArtistLinks": [
       {
         "Artist": "João Gustavo e Murilo",
-        "CreditName": "Joao Gustavo & Murilo",
         "SpotifyURL": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
       },
       {
         "Artist": "Grelo",
         "SpotifyURL": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
       }
-    ]
+    ],
+    "ISRC": "BKGNR2600051",
+    "DurationMs": 143371
   },
   {
-    "SongID": null,
+    "SongID": 1274871851,
     "Position": 4,
-    "Title": "Eu Me Rendo (Em Brasilia)",
-    "Artist": "Felipe & Rodrigo",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Title": "Resenha 011",
+    "Artist": "MC Livinho, MC Davi, Iguzin, MC Don Juan, MC Lele JP, MC Mari, DLIMA7, DG, Batidao Stronda, MC Dricka, Davi Motta, Gaab & MC Jvila",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc6b14d9324a7df51da7440d",
+    "Album": "Resenha 011",
+    "Duration": "8:09",
+    "Popularity": 60,
+    "ReleaseDate": "2026-11-26",
+    "Genre": "piseiro, arrocha, brazilian funk, forró, brega funk, funk carioca, trap funk, funk consciente, sertanejo, brega, pagode, funk de bh, pagode baiano",
+    "Spotify_URL": "https://open.spotify.com/track/5pgi3SjJBTZWKBZ7wj0ZCc",
+    "SpotifyTrackID": "5pgi3SjJBTZWKBZ7wj0ZCc",
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 98,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard"
@@ -113,7 +119,7 @@
     "SongID": 1274861165,
     "Position": 5,
     "Title": "Geme Baixo",
-    "Artist": "MC Jvila, Menor MC, DJ Dael, G.A, DJ JOAO PEREIRA & Galdino & Honaiser",
+    "Artist": "MC Jvila, Menor MC, DJ Dael, G.A, DJ JOÃO PEREIRA, Galdino, Honaiser",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c942f2d212484ee53db9b73",
     "Album": "Geme Baixo",
     "Duration": "4:03",
@@ -125,7 +131,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -142,30 +149,81 @@
         "SpotifyURL": "https://open.spotify.com/artist/78Y1NpgD0yMKoBetaYlUzS"
       },
       {
-        "Artist": "DJ Dael",
-        "SpotifyURL": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp"
+        "Artist": "Honaiser",
+        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
       },
       {
-        "Artist": "G.A",
-        "SpotifyURL": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
+        "Artist": "DJ Dael",
+        "SpotifyURL": "https://open.spotify.com/artist/2A3i7OnSUdZB3FXX5Qv3Wp"
       },
       {
         "Artist": "DJ JOÃO PEREIRA",
         "SpotifyURL": "https://open.spotify.com/artist/1tPQcKxMrvf09Ry8zk68gt"
       },
       {
-        "Artist": "Galdino",
-        "SpotifyURL": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
+        "Artist": "G.A",
+        "SpotifyURL": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
       },
       {
-        "Artist": "Honaiser",
-        "SpotifyURL": "https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT"
+        "Artist": "Galdino",
+        "SpotifyURL": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
       }
-    ]
+    ],
+    "ISRC": "BRWMB2601388",
+    "DurationMs": 243692
   },
   {
     "SongID": null,
     "Position": 6,
+    "Title": "Eu Me Rendo (Em Brasilia)",
+    "Artist": "Felipe & Rodrigo",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "not_found",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard"
+  },
+  {
+    "SongID": 1274826918,
+    "Position": 7,
+    "Title": "Aproveita Que Eu To Brigado (Ao Vivo)",
+    "Artist": "Nattan E Ze Vaqueiro",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d53f514696d38a297e195eda",
+    "Album": "Aproveita Que Eu Tô Brigado (Ao Vivo)",
+    "Duration": "2:36",
+    "Popularity": 75,
+    "ReleaseDate": "2026-04-10",
+    "Genre": "piseiro, forró, sertanejo, arrocha, brega, pagode, seresta",
+    "Spotify_URL": "https://open.spotify.com/track/1eJkYhVgo49gndzoCVAwaR",
+    "SpotifyTrackID": "1eJkYhVgo49gndzoCVAwaR",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "billboard_verified_market_alias",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard"
+  },
+  {
+    "SongID": null,
+    "Position": 8,
     "Title": "Mega Hair",
     "Artist": "Netto Brito, Luan Pereira",
     "CoverImage": "https://charts-static.billboard.com/img/2026/10/mega-hair-ao-vivo---single47i-180x180.jpg",
@@ -178,7 +236,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
@@ -197,90 +256,8 @@
     ]
   },
   {
-    "SongID": 1274826918,
-    "Position": 7,
-    "Title": "Aproveita Que Eu To Brigado (Ao Vivo)",
-    "Artist": "Nattan E Ze Vaqueiro",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d53f514696d38a297e195eda",
-    "Album": "Aproveita Que Eu Tô Brigado (Ao Vivo)",
-    "Duration": "2:36",
-    "Popularity": 75,
-    "ReleaseDate": "2026-04-10",
-    "Genre": "piseiro, forró, sertanejo, arrocha, brega, pagode, seresta",
-    "Spotify_URL": "https://open.spotify.com/track/1eJkYhVgo49gndzoCVAwaR",
-    "SpotifyTrackID": "1eJkYhVgo49gndzoCVAwaR",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "billboard_verified_market_alias",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard"
-  },
-  {
-    "SongID": null,
-    "Position": 8,
-    "Title": "Eu Nao Sou Terapia",
-    "Artist": "Danilo e Davi",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Danilo e Davi",
-        "SpotifyURL": "https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u"
-      }
-    ]
-  },
-  {
-    "SongID": null,
-    "Position": 9,
-    "Title": "Cadeira Cativa (Ao Vivo No Rio de Janeiro)",
-    "Artist": "Zé Neto & Cristiano",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Zé Neto & Cristiano",
-        "SpotifyURL": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
-      }
-    ]
-  },
-  {
     "SongID": 1274860230,
-    "Position": 10,
+    "Position": 9,
     "Title": "Puxa O Lanca",
     "Artist": "MC Jvila, KayBlack, Veigh, Vulgo FK",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27300bcf40dada2cd4407f327e9",
@@ -294,7 +271,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "spotify_api_title_artist",
     "MatchConfidence": 100,
@@ -321,40 +299,99 @@
     ]
   },
   {
-    "SongID": 1274871262,
-    "Position": 11,
-    "Title": "Desfile Belico",
-    "Artist": "TOKIODK",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736ceceddd7d35d246007bb4c8",
-    "Album": "ESTILHAÇOS DE UM ANJO REBELDE (COMPLETO)",
-    "Duration": "3:12",
-    "Popularity": 71,
-    "ReleaseDate": "2026-11-03",
-    "Genre": "brazilian trap, boom bap, brazilian hip hop, trap, trap funk",
-    "Spotify_URL": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5",
-    "SpotifyTrackID": "5zghRet0cSO1q8HW5KOrr5",
+    "SongID": 1274872368,
+    "Position": 10,
+    "Title": "Resenha Dos Amigos 2.0",
+    "Artist": "DG e Batidão Stronda, Iguzin, DLIMA7, Bernardo Gomes, Ana Liz, Sofia Reis, Davi Motta, Camila Miranda",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c81abd77b77bb5e9cc2ed17f",
+    "Album": "Resenha dos Amigos 4.0",
+    "Duration": "7:25",
+    "Popularity": 66,
+    "ReleaseDate": "2026-12-04",
+    "Genre": "piseiro, arrocha, brazilian funk, forró, brega funk, agronejo, sertanejo, sertanejo universitário, brega, seresta",
+    "Spotify_URL": "https://open.spotify.com/track/7xLy44zC4Ox0nCn4Orlwgu",
+    "SpotifyTrackID": "7xLy44zC4Ox0nCn4Orlwgu",
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "DG e Batidão Stronda",
+        "SpotifyURL": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+      },
+      {
+        "Artist": "Iguzin",
+        "SpotifyURL": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
+      },
+      {
+        "Artist": "DLIMA7",
+        "SpotifyURL": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+      },
+      {
+        "Artist": "Bernardo Gomes",
+        "SpotifyURL": "https://open.spotify.com/artist/1kq4buzqp7pWWozhbc1vOg"
+      },
+      {
+        "Artist": "Ana Liz",
+        "SpotifyURL": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
+      },
+      {
+        "Artist": "Sofia Reis",
+        "SpotifyURL": "https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX"
+      },
+      {
+        "Artist": "Davi Motta",
+        "SpotifyURL": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+      },
+      {
+        "Artist": "Camila Miranda",
+        "SpotifyURL": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
+      }
+    ]
+  },
+  {
+    "SongID": null,
+    "Position": 11,
+    "Title": "Eu Nao Sou Terapia",
+    "Artist": "Danilo e Davi",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "TOKIODK",
-        "SpotifyURL": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
+        "Artist": "Danilo e Davi",
+        "SpotifyURL": "https://open.spotify.com/artist/5DaqVKaxeqDbJuxaIP9m4u"
       }
     ]
   },
   {
     "SongID": null,
     "Position": 12,
-    "Title": "Fala Pra Sua Saudade (Em Brasilia)",
-    "Artist": "Felipe & Rodrigo",
+    "Title": "Cadeira Cativa (Ao Vivo No Rio de Janeiro)",
+    "Artist": "Zé Neto & Cristiano",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -365,40 +402,24 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
-  },
-  {
-    "SongID": null,
-    "Position": 13,
-    "Title": "Ignora",
-    "Artist": "Felipe & Rodrigo",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Zé Neto & Cristiano",
+        "SpotifyURL": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
+      }
+    ]
   },
   {
     "SongID": 1274860539,
-    "Position": 14,
+    "Position": 13,
     "Title": "Ta Pedindo Toma",
     "Artist": "DJ JHOW BEATS, MC Leozinho ZS, MC Murilo MT, MC DR, MC RN do Capão, Mc Pelourinho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358cd2ec75d9e36240cad9dce",
@@ -412,7 +433,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "spotify_api_title_artist",
     "MatchConfidence": 100,
@@ -447,25 +469,56 @@
     ]
   },
   {
-    "SongID": 1274871443,
-    "Position": 15,
-    "Title": "Eu Te Seguro",
-    "Artist": "Helton Lima",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273feb2fd4497fcd7a5895124c5",
-    "Album": "Só Lapadas Vol. 1",
-    "Duration": "2:22",
-    "Popularity": 9,
-    "ReleaseDate": "2026-06-02",
-    "Genre": "piseiro, forró",
-    "Spotify_URL": "https://open.spotify.com/track/3djxURBJJnyR1GKhp0ZBA4",
-    "SpotifyTrackID": "3djxURBJJnyR1GKhp0ZBA4",
+    "SongID": 1274871262,
+    "Position": 14,
+    "Title": "Desfile Belico",
+    "Artist": "TOKIODK",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736ceceddd7d35d246007bb4c8",
+    "Album": "ESTILHAÇOS DE UM ANJO REBELDE (COMPLETO)",
+    "Duration": "3:12",
+    "Popularity": 71,
+    "ReleaseDate": "2026-11-03",
+    "Genre": "brazilian trap, boom bap, brazilian hip hop, trap, trap funk",
+    "Spotify_URL": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5",
+    "SpotifyTrackID": "5zghRet0cSO1q8HW5KOrr5",
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "spotify_api_title_artist",
-    "MatchConfidence": 100,
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "TOKIODK",
+        "SpotifyURL": "https://open.spotify.com/artist/3l3kTDXnvYNA4u1kLLvLn2"
+      }
+    ]
+  },
+  {
+    "SongID": null,
+    "Position": 15,
+    "Title": "Ignora",
+    "Artist": "Felipe & Rodrigo",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "not_found",
+    "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard"
@@ -473,6 +526,36 @@
   {
     "SongID": null,
     "Position": 16,
+    "Title": "Oi, Tudo Bem? (Ao Vivo Rio de Janeiro)",
+    "Artist": "Zé Neto & Cristiano",
+    "CoverImage": "",
+    "Album": "",
+    "Duration": "",
+    "Popularity": "",
+    "ReleaseDate": "",
+    "Genre": "",
+    "Spotify_URL": "",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "not_found",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Zé Neto & Cristiano",
+        "SpotifyURL": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
+      }
+    ]
+  },
+  {
+    "SongID": null,
+    "Position": 17,
     "Title": "Peao Todo Tatuado",
     "Artist": "Jeninho E Mariana Fagundes",
     "CoverImage": "",
@@ -485,7 +568,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
@@ -495,9 +579,9 @@
   },
   {
     "SongID": null,
-    "Position": 17,
-    "Title": "Eu Duvido",
-    "Artist": "Guilherme & Benuto, Panda",
+    "Position": 18,
+    "Title": "Fala Pra Sua Saudade (Em Brasilia)",
+    "Artist": "Felipe & Rodrigo",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -508,28 +592,54 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard"
+  },
+  {
+    "SongID": 1274871718,
+    "Position": 19,
+    "Title": "Ai Bebe",
+    "Artist": "Zé Felipe, Felipe Amorim",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736602f8217f5831111ead3680",
+    "Album": "Ai Bebê",
+    "Duration": "2:13",
+    "Popularity": 75,
+    "ReleaseDate": "2026-11-11",
+    "Genre": "piseiro, sertanejo, agronejo, arrocha, sertanejo universitário, forró, brega, latin afrobeats, champeta",
+    "Spotify_URL": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz",
+    "SpotifyTrackID": "1tBccUSs900N2FRmoYXchz",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Guilherme & Benuto",
-        "SpotifyURL": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
+        "Artist": "Zé Felipe",
+        "SpotifyURL": "https://open.spotify.com/artist/7cmuxPnXRJxwuYDHfbD8Eu"
       },
       {
-        "Artist": "Panda",
-        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
+        "Artist": "Felipe Amorim",
+        "SpotifyURL": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
       }
     ]
   },
   {
     "SongID": 1274848129,
-    "Position": 18,
-    "Title": "Um Peao Desse",
+    "Position": 20,
+    "Title": "Um Peão Desse",
     "Artist": "CountryBeat & Mari Fernandez",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738e81e4e067ee4858ad3f79d1",
     "Album": "Um Peão Desse",
@@ -542,7 +652,8 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -558,126 +669,15 @@
         "Artist": "Mari Fernandez",
         "SpotifyURL": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
       }
-    ]
-  },
-  {
-    "SongID": null,
-    "Position": 19,
-    "Title": "Oi, Tudo Bem? (Ao Vivo Rio de Janeiro)",
-    "Artist": "Zé Neto & Cristiano",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Zé Neto & Cristiano",
-        "SpotifyURL": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
-      }
-    ]
-  },
-  {
-    "SongID": 1274871447,
-    "Position": 20,
-    "Title": "Ultima Saudade",
-    "Artist": "Henrique & Juliano",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27311f3e374c3fe137932c77f37",
-    "Album": "Ultima Saudade",
-    "Duration": "3:02",
-    "Popularity": 2,
-    "ReleaseDate": "2025-07-18",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/4DcvGDHIC2siW4Cw0Yko2H",
-    "SpotifyTrackID": "4DcvGDHIC2siW4Cw0Yko2H",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "spotify_api_title_artist",
-    "MatchConfidence": 97,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Henrique & Juliano",
-        "SpotifyURL": "https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT"
-      }
-    ]
-  },
-  {
-    "SongID": 1274842415,
-    "Position": 21,
-    "Title": "Cuida do Pet",
-    "Artist": "Aaron Modesto, DU'L, MC Willian, Oldilla, Mc Negão Original, Dj Aladin GDB, Mc Iguinho Ct",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273abee4fe3c7900628e21a07d5",
-    "Album": "Cuida do Pet",
-    "Duration": "7:39",
-    "Popularity": 85,
-    "ReleaseDate": "2026-05-29",
-    "Genre": "brazilian funk, funk consciente, trap funk",
-    "Spotify_URL": "https://open.spotify.com/track/2gbEvM5IwVIwJFpTVPUXV5",
-    "SpotifyTrackID": "2gbEvM5IwVIwJFpTVPUXV5",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "billboard_verified_market_alias",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Aaron Modesto",
-        "SpotifyURL": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
-      },
-      {
-        "Artist": "DU'L",
-        "SpotifyURL": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
-      },
-      {
-        "Artist": "MC Willian",
-        "SpotifyURL": "https://open.spotify.com/artist/5eJi7nckPalxu8R7AAyfuO"
-      },
-      {
-        "Artist": "Oldilla",
-        "SpotifyURL": "https://open.spotify.com/artist/6sW5k31iA8sTy0i2goUKF9"
-      },
-      {
-        "Artist": "Mc Negão Original",
-        "SpotifyURL": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
-      },
-      {
-        "Artist": "Dj Aladin GDB",
-        "SpotifyURL": "https://open.spotify.com/artist/1IVneWn4g15GupVFKwNdGJ"
-      },
-      {
-        "Artist": "Mc Iguinho Ct",
-        "SpotifyURL": "https://open.spotify.com/artist/3oAVbOfRvgOoCAEKnpohSo"
-      }
-    ]
+    ],
+    "ISRC": "BKU2Y2600061",
+    "DurationMs": 127161
   },
   {
     "SongID": 1274845655,
-    "Position": 22,
+    "Position": 21,
     "Title": "EXAGERADO",
-    "Artist": "MC Jvila, MC Meno K, Mc Rodrigo do CN, DJ Glenner",
+    "Artist": "MC Jvila, MC Meno K, Mc Rodrigo do CN & DJ Glenner",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315d9dd558b261f4aaa826c67",
     "Album": "EXAGERADO",
     "Duration": "3:50",
@@ -689,13 +689,16 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "spotify_api_title_artist",
     "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "BK4DA2637309",
+    "DurationMs": 230625,
     "ArtistLinks": [
       {
         "Artist": "MC Jvila",
@@ -717,9 +720,9 @@
   },
   {
     "SongID": null,
-    "Position": 23,
-    "Title": "So Com Ela",
-    "Artist": "Murilo Huff E Matheus Fernandes",
+    "Position": 22,
+    "Title": "Eu Duvido",
+    "Artist": "Guilherme & Benuto, Panda",
     "CoverImage": "",
     "Album": "",
     "Duration": "",
@@ -730,17 +733,90 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
-    "PlatformCode": "billboard"
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Guilherme & Benuto",
+        "SpotifyURL": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
+      },
+      {
+        "Artist": "Panda",
+        "SpotifyURL": "https://open.spotify.com/artist/5qIpstBGrGteJZg1xIvbiz"
+      }
+    ]
+  },
+  {
+    "SongID": 1274871443,
+    "Position": 23,
+    "Title": "Eu Te Seguro",
+    "Artist": "Helton Lima",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273feb2fd4497fcd7a5895124c5",
+    "Album": "Só Lapadas Vol. 1",
+    "Duration": "2:22",
+    "Popularity": 9,
+    "ReleaseDate": "2026-06-02",
+    "Genre": "piseiro, forró",
+    "Spotify_URL": "https://open.spotify.com/track/3djxURBJJnyR1GKhp0ZBA4",
+    "SpotifyTrackID": "3djxURBJJnyR1GKhp0ZBA4",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Helton Lima",
+        "SpotifyURL": "https://open.spotify.com/artist/1wsrKBlb8YCahddP5xPSvt"
+      }
+    ]
+  },
+  {
+    "SongID": 1274871447,
+    "Position": 24,
+    "Title": "Ultima Saudade",
+    "Artist": "Henrique & Juliano",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27311f3e374c3fe137932c77f37",
+    "Album": "Ultima Saudade",
+    "Duration": "3:02",
+    "Popularity": 2,
+    "ReleaseDate": "2025-07-18",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/4DcvGDHIC2siW4Cw0Yko2H",
+    "SpotifyTrackID": "4DcvGDHIC2siW4Cw0Yko2H",
+    "Platform": "billboard",
+    "CountryName": "Billboard Brasil Hot 100",
+    "CountryCode": "br",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Henrique & Juliano",
+        "SpotifyURL": "https://open.spotify.com/artist/3p7PcrEHaaKLJnPUGOtRlT"
+      }
+    ]
   },
   {
     "SongID": null,
-    "Position": 24,
+    "Position": 25,
     "Title": "Nada Pra Fazer",
     "Artist": "DJ Glenner, Daltin No Beat, DJ Menor PR, Aaron Modesto, MC GP, MC Rayn SP, MC Dena, MC Meno K, Brenninho VJ, MC J Vila, MC Negao Original, Vulgo FK & MC IG",
     "CoverImage": "",
@@ -753,54 +829,13 @@
     "Platform": "billboard",
     "CountryName": "Billboard Brasil Hot 100",
     "CountryCode": "br",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:47:02",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard"
-  },
-  {
-    "SongID": 1274845644,
-    "Position": 25,
-    "Title": "Pau Pra Toda Obra",
-    "Artist": "Mc Jacaré, MC Ryan SP, Mc IG, Mc Lele JP",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2e1ee4b54f545c7835d820e",
-    "Album": "Pau Pra Toda Obra",
-    "Duration": "3:48",
-    "Popularity": 85,
-    "ReleaseDate": "2026-06-19",
-    "Genre": "brazilian funk, trap funk, funk carioca, funk consciente",
-    "Spotify_URL": "https://open.spotify.com/track/2zUC2BnjdVkB0OWvFQkKHa",
-    "SpotifyTrackID": "2zUC2BnjdVkB0OWvFQkKHa",
-    "Platform": "billboard",
-    "CountryName": "Billboard Brasil Hot 100",
-    "CountryCode": "br",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Mc Jacaré",
-        "SpotifyURL": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
-      },
-      {
-        "Artist": "MC Ryan SP",
-        "SpotifyURL": "https://open.spotify.com/artist/75i9GaW2MJUgt4BkdUnuUY"
-      },
-      {
-        "Artist": "Mc IG",
-        "SpotifyURL": "https://open.spotify.com/artist/2q9wk5fkeU2C9CgCKdh4AN"
-      },
-      {
-        "Artist": "Mc Lele JP",
-        "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-      }
-    ]
   }
 ]

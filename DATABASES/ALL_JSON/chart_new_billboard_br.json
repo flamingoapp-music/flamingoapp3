@@ -2,11 +2,87 @@
   "Platform": "billboard",
   "Market": "BR",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_br.json",
   "NewFile": "chart_new_billboard_br.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 4,
+      "SongID": 1274871851,
+      "Title": "Resenha 011",
+      "Artist": "MC Livinho, MC Davi, Iguzin, MC Don Juan, MC Lele JP, MC Mari, DLIMA7, DG, Batidao Stronda, MC Dricka, Davi Motta, Gaab & MC Jvila",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc6b14d9324a7df51da7440d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 10,
+      "SongID": 1274872368,
+      "Title": "Resenha Dos Amigos 2.0",
+      "Artist": "DG e Batidão Stronda, Iguzin, DLIMA7, Bernardo Gomes, Ana Liz, Sofia Reis, Davi Motta, Camila Miranda",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c81abd77b77bb5e9cc2ed17f",
+      "ArtistLinks": [
+        {
+          "Artist": "DG e Batidão Stronda",
+          "SpotifyURL": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
+        },
+        {
+          "Artist": "Iguzin",
+          "SpotifyURL": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
+        },
+        {
+          "Artist": "DLIMA7",
+          "SpotifyURL": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
+        },
+        {
+          "Artist": "Bernardo Gomes",
+          "SpotifyURL": "https://open.spotify.com/artist/1kq4buzqp7pWWozhbc1vOg"
+        },
+        {
+          "Artist": "Ana Liz",
+          "SpotifyURL": "https://open.spotify.com/artist/3IGD9W9i4JwkWkGSRH6tND"
+        },
+        {
+          "Artist": "Sofia Reis",
+          "SpotifyURL": "https://open.spotify.com/artist/1LkRepfjV4zoEgl8IopZtX"
+        },
+        {
+          "Artist": "Davi Motta",
+          "SpotifyURL": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
+        },
+        {
+          "Artist": "Camila Miranda",
+          "SpotifyURL": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 19,
+      "SongID": 1274871718,
+      "Title": "Ai Bebe",
+      "Artist": "Zé Felipe, Felipe Amorim",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736602f8217f5831111ead3680",
+      "ArtistLinks": [
+        {
+          "Artist": "Zé Felipe",
+          "SpotifyURL": "https://open.spotify.com/artist/7cmuxPnXRJxwuYDHfbD8Eu"
+        },
+        {
+          "Artist": "Felipe Amorim",
+          "SpotifyURL": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

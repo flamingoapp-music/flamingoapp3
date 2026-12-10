@@ -2,11 +2,87 @@
   "Platform": "billboard",
   "Market": "DK",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_dk.json",
   "NewFile": "chart_new_billboard_dk.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 19,
+      "SongID": 1282823,
+      "Title": "It's Beginning To Look A Lot Like Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 1271,
+      "Title": "Underneath The Tree",
+      "Artist": "Kelly Clarkson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 1284939,
+      "Title": "Nar Sneen Falder...",
+      "Artist": "Thomas Helmig & Sos Fenger",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aaefaf4c4283465a585e83d3",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 24,
+      "SongID": 29947,
+      "Title": "Do They Know It's Christmas?",
+      "Artist": "Band Aid",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf134bf242caec9e75705ad7",
+      "ArtistLinks": [
+        {
+          "Artist": "Band Aid",
+          "SpotifyURL": "https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 1277459,
+      "Title": "It's The Most Wonderful Time Of The Year",
+      "Artist": "Andy Williams",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273585897779cf3591ba0f07650",
+      "ArtistLinks": [
+        {
+          "Artist": "Andy Williams",
+          "SpotifyURL": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

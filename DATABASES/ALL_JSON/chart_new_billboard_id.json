@@ -2,11 +2,44 @@
   "Platform": "billboard",
   "Market": "ID",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_id.json",
   "NewFile": "chart_new_billboard_id.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 23,
+      "SongID": 613677,
+      "Title": "Merry Christmas, Please Don't Call",
+      "Artist": "Bleachers",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fbed05d7226834da74c652b",
+      "ArtistLinks": [
+        {
+          "Artist": "Bleachers",
+          "SpotifyURL": "https://open.spotify.com/artist/2eam0iDomRHGBypaDQLwWI"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 24,
+      "SongID": 1274843539,
+      "Title": "Menari-nari",
+      "Artist": "Raim Laode",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9d1f9b5d3275b0625e13e79",
+      "ArtistLinks": [
+        {
+          "Artist": "Raim Laode",
+          "SpotifyURL": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

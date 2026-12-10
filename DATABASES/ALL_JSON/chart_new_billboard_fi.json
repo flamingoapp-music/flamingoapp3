@@ -2,11 +2,87 @@
   "Platform": "billboard",
   "Market": "FI",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_fi.json",
   "NewFile": "chart_new_billboard_fi.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 6,
+      "SongID": 1274871304,
+      "Title": "Romeo ja Julia",
+      "Artist": "helmi marleena & Jaakko Kulta",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bfd515b62de275239230e0e",
+      "ArtistLinks": [
+        {
+          "Artist": "helmi marleena",
+          "SpotifyURL": "https://open.spotify.com/artist/7J1WgHwoB353m2teuaxwgK",
+          "ArtistID": 48424
+        },
+        {
+          "Artist": "Jaakko Kulta",
+          "SpotifyURL": "https://open.spotify.com/artist/3yKaJcys5vfZv2nE2IURyO",
+          "ArtistID": 3805
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 14,
+      "SongID": 1281434,
+      "Title": "All I Want For Christmas Is You",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+      "ArtistLinks": [
+        {
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 1274804551,
+      "Title": "Snowman",
+      "Artist": "Sia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "ArtistLinks": [
+        {
+          "Artist": "Sia",
+          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+          "ArtistID": 104454
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 611959,
+      "Title": "Joulun kanssas jaan (feat. Cantores Minores)",
+      "Artist": "Haloo Helsinki!, Cantores Minores",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c91366a61819ab13dfbd37b",
+      "ArtistLinks": [
+        {
+          "Artist": "Haloo Helsinki!",
+          "SpotifyURL": "https://open.spotify.com/artist/0JTMRuiDzOCjWuYtWMgv2s"
+        },
+        {
+          "Artist": "Cantores Minores",
+          "SpotifyURL": "https://open.spotify.com/artist/6ibKc7zCn0f7pIVEXvhIJB"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

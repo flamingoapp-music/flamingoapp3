@@ -2,11 +2,44 @@
   "Platform": "billboard",
   "Market": "SG",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_sg.json",
   "NewFile": "chart_new_billboard_sg.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 21,
+      "SongID": 1274849432,
+      "Title": "Babydoll",
+      "Artist": "Jamie Miller",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
+      "ArtistLinks": [
+        {
+          "Artist": "Jamie Miller",
+          "SpotifyURL": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 1277608,
+      "Title": "Last Christmas",
+      "Artist": "Wham!",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+      "ArtistLinks": [
+        {
+          "Artist": "Wham!",
+          "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

@@ -15,7 +15,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 95,
@@ -43,7 +44,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 1274857103,
@@ -61,7 +64,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -82,7 +86,7 @@
   {
     "SongID": 1274845628,
     "Position": 3,
-    "Title": "Melo Decale",
+    "Title": "Mélo Décalé",
     "Artist": "Tiakola",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273673fbaf5267f522690e3760a",
     "Album": "Mélo Décalé",
@@ -95,7 +99,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -107,41 +112,42 @@
         "Artist": "Tiakola",
         "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
       }
-    ]
+    ],
+    "ISRC": "FR9W12700093",
+    "DurationMs": 156066
   },
   {
-    "SongID": 1274871245,
+    "SongID": 1274870658,
     "Position": 4,
-    "Title": "BANTU MENTALITE",
-    "Artist": "SDM, Ninho",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273454bcfab37d763eb077bf03d",
-    "Album": "IN INFINITUM",
-    "Duration": "3:10",
-    "Popularity": 76,
-    "ReleaseDate": "2026-11-13",
-    "Genre": "french rap, french r&b, pop urbaine",
-    "Spotify_URL": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx",
-    "SpotifyTrackID": "0Acl8fJa73xQ1nmEdIuKGx",
+    "Title": "Dedans",
+    "Artist": "L2B",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397c0edcaf6d3feabe7ffe69f",
+    "Album": "FAST LIFE",
+    "Duration": "2:53",
+    "Popularity": 75,
+    "ReleaseDate": "2026-11-05",
+    "Genre": "french rap, french r&b",
+    "Spotify_URL": "https://open.spotify.com/track/76afFB8dlUYFhW1INRfi01",
+    "SpotifyTrackID": "76afFB8dlUYFhW1INRfi01",
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "SDM",
-        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
-      },
-      {
-        "Artist": "Ninho",
-        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+        "Artist": "L2B",
+        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
       }
-    ]
+    ],
+    "ISRC": "FR9W12651215",
+    "DurationMs": 173800
   },
   {
     "SongID": 1274863190,
@@ -159,13 +165,16 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "FR8FB2610030",
+    "DurationMs": 154460,
     "ArtistLinks": [
       {
         "Artist": "Le Crime",
@@ -181,7 +190,7 @@
     "SongID": 1274857696,
     "Position": 6,
     "Title": "Jet Lag",
-    "Artist": "Tiakola, Jorja Smith",
+    "Artist": "Tiakola & Jorja Smith",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342a127c7580690efc4adf97e",
     "Album": "Jet Lag",
     "Duration": "3:01",
@@ -193,21 +202,26 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "FR9W12630649",
+    "DurationMs": 181000,
     "ArtistLinks": [
       {
         "Artist": "Tiakola",
-        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+        "ArtistID": 1201
       },
       {
         "Artist": "Jorja Smith",
-        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+        "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+        "ArtistID": 724
       }
     ]
   },
@@ -227,7 +241,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -257,7 +272,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -272,22 +288,23 @@
     ]
   },
   {
-    "SongID": 1274870658,
+    "SongID": 1274848799,
     "Position": 9,
-    "Title": "Dedans",
-    "Artist": "L2B",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397c0edcaf6d3feabe7ffe69f",
-    "Album": "FAST LIFE",
-    "Duration": "2:53",
-    "Popularity": 75,
-    "ReleaseDate": "2026-11-05",
-    "Genre": "french rap, french r&b",
-    "Spotify_URL": "https://open.spotify.com/track/76afFB8dlUYFhW1INRfi01",
-    "SpotifyTrackID": "76afFB8dlUYFhW1INRfi01",
+    "Title": "12",
+    "Artist": "Mauvais djo",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
+    "Album": "L'undertaker, Pt.2",
+    "Duration": "2:48",
+    "Popularity": 78,
+    "ReleaseDate": "2026-09-03",
+    "Genre": "shatta",
+    "Spotify_URL": "https://open.spotify.com/track/7C6qjGYDI7h28Nh4lQWYDo",
+    "SpotifyTrackID": "7C6qjGYDI7h28Nh4lQWYDo",
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -296,14 +313,53 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "L2B",
-        "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+        "Artist": "Mauvais djo",
+        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+      }
+    ]
+  },
+  {
+    "SongID": 1274871245,
+    "Position": 10,
+    "Title": "BANTU MENTALITÉ",
+    "Artist": "SDM & Ninho",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273454bcfab37d763eb077bf03d",
+    "Album": "IN INFINITUM",
+    "Duration": "3:10",
+    "Popularity": 76,
+    "ReleaseDate": "2026-11-13",
+    "Genre": "french rap, french r&b, pop urbaine",
+    "Spotify_URL": "https://open.spotify.com/track/0Acl8fJa73xQ1nmEdIuKGx",
+    "SpotifyTrackID": "0Acl8fJa73xQ1nmEdIuKGx",
+    "Platform": "billboard",
+    "CountryName": "France Songs",
+    "CountryCode": "fr",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "FRX452678285",
+    "DurationMs": 190960,
+    "ArtistLinks": [
+      {
+        "Artist": "SDM",
+        "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB",
+        "ArtistID": 100564
+      },
+      {
+        "Artist": "Ninho",
+        "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH",
+        "ArtistID": 1571
       }
     ]
   },
   {
     "SongID": 1290394,
-    "Position": 10,
+    "Position": 11,
     "Title": "Pile",
     "Artist": "Mauvais djo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733100e1ee90b3190b95a08047",
@@ -317,7 +373,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -333,8 +390,8 @@
   },
   {
     "SongID": 1274870660,
-    "Position": 11,
-    "Title": "CA CHAUFFE",
+    "Position": 12,
+    "Title": "ÇA CHAUFFE",
     "Artist": "SDM",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273454bcfab37d763eb077bf03d",
     "Album": "IN INFINITUM",
@@ -347,7 +404,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -359,73 +417,42 @@
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678282",
+    "DurationMs": 187880
   },
   {
-    "SongID": 1274840896,
-    "Position": 12,
-    "Title": "Ete Avec Toi",
-    "Artist": "Adèle Castillon",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343db3f10cf8ceb525ef193ac",
-    "Album": "Été avec toi",
-    "Duration": "3:07",
-    "Popularity": 75,
-    "ReleaseDate": "2026-05-29",
-    "Genre": "french pop, french indie pop",
-    "Spotify_URL": "https://open.spotify.com/track/4cSHMHSTRhetAtT1iDP2zO",
-    "SpotifyTrackID": "4cSHMHSTRhetAtT1iDP2zO",
-    "Platform": "billboard",
-    "CountryName": "France Songs",
-    "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Adèle Castillon",
-        "SpotifyURL": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848083,
+    "SongID": 1274859289,
     "Position": 13,
-    "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline, rusowsky",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
-    "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
-    "Duration": "3:45",
-    "Popularity": 100,
-    "ReleaseDate": "2026-08-07",
-    "Genre": "reggaeton, latin, urbano latino",
-    "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-    "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
+    "Title": "Noumea",
+    "Artist": "Jok'air & Linema",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bac38bd1e9607cae4434f996",
+    "Album": "Nouméa",
+    "Duration": "3:48",
+    "Popularity": 76,
+    "ReleaseDate": "2026-09-23",
+    "Genre": "french rap, french r&b",
+    "Spotify_URL": "https://open.spotify.com/track/6bTiBd9SYQxF4MbELTekG7",
+    "SpotifyTrackID": "6bTiBd9SYQxF4MbELTekG7",
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "KAROL G",
-        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+        "Artist": "Jok'air",
+        "SpotifyURL": "https://open.spotify.com/artist/2kIs76sEGiulKeqetZq6ua"
       },
       {
-        "Artist": "Judeline",
-        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
-      },
-      {
-        "Artist": "rusowsky",
-        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+        "Artist": "Linema",
+        "SpotifyURL": "https://open.spotify.com/artist/1JLLmatqNVWI9Ta5bIEvbl"
       }
     ]
   },
@@ -445,7 +472,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "needs_review",
     "MatchConfidence": 0,
@@ -460,56 +488,23 @@
     ]
   },
   {
-    "SongID": 1274859289,
+    "SongID": 1281434,
     "Position": 15,
-    "Title": "Noumea",
-    "Artist": "Jok'air & Linema",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bac38bd1e9607cae4434f996",
-    "Album": "Nouméa",
-    "Duration": "3:48",
-    "Popularity": 76,
-    "ReleaseDate": "2026-09-23",
-    "Genre": "french rap, french r&b",
-    "Spotify_URL": "https://open.spotify.com/track/6bTiBd9SYQxF4MbELTekG7",
-    "SpotifyTrackID": "6bTiBd9SYQxF4MbELTekG7",
+    "Title": "All I Want For Christmas Is You",
+    "Artist": "Mariah Carey",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+    "Album": "Merry Christmas",
+    "Duration": "4:01",
+    "Popularity": 95,
+    "ReleaseDate": "1994-10-28",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+    "SpotifyTrackID": "0bYg9bo50gSsH3LtXe2SQn",
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Jok'air",
-        "SpotifyURL": "https://open.spotify.com/artist/2kIs76sEGiulKeqetZq6ua"
-      },
-      {
-        "Artist": "Linema",
-        "SpotifyURL": "https://open.spotify.com/artist/1JLLmatqNVWI9Ta5bIEvbl"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848799,
-    "Position": 16,
-    "Title": "12",
-    "Artist": "Mauvais djo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d33718d1150939186d262d8",
-    "Album": "L'undertaker, Pt.2",
-    "Duration": "2:48",
-    "Popularity": 78,
-    "ReleaseDate": "2026-09-03",
-    "Genre": "shatta",
-    "Spotify_URL": "https://open.spotify.com/track/7C6qjGYDI7h28Nh4lQWYDo",
-    "SpotifyTrackID": "7C6qjGYDI7h28Nh4lQWYDo",
-    "Platform": "billboard",
-    "CountryName": "France Songs",
-    "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -518,8 +513,47 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Mauvais djo",
-        "SpotifyURL": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        "Artist": "Mariah Carey",
+        "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+      }
+    ]
+  },
+  {
+    "SongID": 1272920,
+    "Position": 16,
+    "Title": "melodrama",
+    "Artist": "disiz & Theodora",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee5f01b81fd02d6b2dbd70c5",
+    "Album": "melodrama",
+    "Duration": "2:56",
+    "Popularity": 75,
+    "ReleaseDate": "2025-09-26",
+    "Genre": "french rap, french r&b",
+    "Spotify_URL": "https://open.spotify.com/track/5Y8C6KjzBRKvcT3Aln1Bc4",
+    "SpotifyTrackID": "5Y8C6KjzBRKvcT3Aln1Bc4",
+    "Platform": "billboard",
+    "CountryName": "France Songs",
+    "CountryCode": "fr",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "FR9W12550711",
+    "DurationMs": 176213,
+    "ArtistLinks": [
+      {
+        "Artist": "disiz",
+        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
+        "ArtistID": 3889
+      },
+      {
+        "Artist": "Theodora",
+        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+        "ArtistID": 12284
       }
     ]
   },
@@ -539,7 +573,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -554,42 +589,115 @@
     ]
   },
   {
-    "SongID": 1272920,
+    "SongID": 1274870661,
     "Position": 18,
-    "Title": "melodrama",
-    "Artist": "disiz, Theodora",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee5f01b81fd02d6b2dbd70c5",
-    "Album": "melodrama",
-    "Duration": "2:56",
-    "Popularity": 75,
-    "ReleaseDate": "2025-09-26",
-    "Genre": "french rap, french r&b",
-    "Spotify_URL": "https://open.spotify.com/track/5Y8C6KjzBRKvcT3Aln1Bc4",
-    "SpotifyTrackID": "5Y8C6KjzBRKvcT3Aln1Bc4",
+    "Title": "Roulette Russe",
+    "Artist": "Lagui",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737085f93985c97f99b1134efc",
+    "Album": "Roulette Russe",
+    "Duration": "2:31",
+    "Popularity": 61,
+    "ReleaseDate": "2026-11-26",
+    "Genre": "french rap",
+    "Spotify_URL": "https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl",
+    "SpotifyTrackID": "3RgVZ2FbE42vJvpXWsdHFl",
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "FR8FB2620500",
+    "DurationMs": 151384,
+    "ArtistLinks": [
+      {
+        "Artist": "Lagui",
+        "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
+      }
+    ]
+  },
+  {
+    "SongID": 1274848083,
+    "Position": 19,
+    "Title": "BbY WOW",
+    "Artist": "KAROL G, Judeline & rusowsky",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
+    "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
+    "Duration": "3:45",
+    "Popularity": 100,
+    "ReleaseDate": "2026-08-07",
+    "Genre": "reggaeton, latin, urbano latino",
+    "Spotify_URL": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+    "SpotifyTrackID": "3h5T5JypYU7huFiVYhv1dr",
+    "Platform": "billboard",
+    "CountryName": "France Songs",
+    "CountryCode": "fr",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "disiz",
-        "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g"
+        "Artist": "KAROL G",
+        "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
       },
       {
-        "Artist": "Theodora",
-        "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
+        "Artist": "Judeline",
+        "SpotifyURL": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+      },
+      {
+        "Artist": "rusowsky",
+        "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
+      }
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
+  },
+  {
+    "SongID": 1277608,
+    "Position": 20,
+    "Title": "Last Christmas",
+    "Artist": "Wham!",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+    "Album": "LAST CHRISTMAS",
+    "Duration": "4:22",
+    "Popularity": 94,
+    "ReleaseDate": "1984-11-29",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
+    "Platform": "billboard",
+    "CountryName": "France Songs",
+    "CountryCode": "fr",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "GBBBM8400019",
+    "DurationMs": 262960,
+    "ArtistLinks": [
+      {
+        "Artist": "Wham!",
+        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
       }
     ]
   },
   {
     "SongID": 1274857815,
-    "Position": 19,
+    "Position": 21,
     "Title": "Te Rencontrer Encore",
     "Artist": "Estl",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273923bd42b69d51dff8de8c78e",
@@ -603,7 +711,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -618,48 +727,111 @@
     ]
   },
   {
-    "SongID": 1274861786,
-    "Position": 20,
-    "Title": "Cuenta (feat. Meryl & Shay)",
-    "Artist": "Ronisia, Meryl, Shay",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730f5adf9acb90b76b59df7ba5",
-    "Album": "Cuenta (feat. Meryl & Shay)",
-    "Duration": "3:03",
-    "Popularity": 76,
-    "ReleaseDate": "2026-10-02",
-    "Genre": "french r&b, pop urbaine, zouk, shatta, kompa, dancehall, french rap",
-    "Spotify_URL": "https://open.spotify.com/track/1JAigfQReciQ8yK8XikLEr",
-    "SpotifyTrackID": "1JAigfQReciQ8yK8XikLEr",
+    "SongID": 1274840896,
+    "Position": 22,
+    "Title": "Ete Avec Toi",
+    "Artist": "Adèle Castillon",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343db3f10cf8ceb525ef193ac",
+    "Album": "Été avec toi",
+    "Duration": "3:07",
+    "Popularity": 75,
+    "ReleaseDate": "2026-05-29",
+    "Genre": "french pop, french indie pop",
+    "Spotify_URL": "https://open.spotify.com/track/4cSHMHSTRhetAtT1iDP2zO",
+    "SpotifyTrackID": "4cSHMHSTRhetAtT1iDP2zO",
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "billboard_verified_market_alias",
-    "MatchConfidence": 95,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Ronisia",
-        "SpotifyURL": "https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV"
+        "Artist": "Adèle Castillon",
+        "SpotifyURL": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
+      }
+    ]
+  },
+  {
+    "SongID": 1274842005,
+    "Position": 23,
+    "Title": "Tchiki",
+    "Artist": "Aya Nakamura",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f694bf86d4a7975d6c2bdc4",
+    "Album": "Destinée Supremacy",
+    "Duration": "2:19",
+    "Popularity": 61,
+    "ReleaseDate": "2026-05-30",
+    "Genre": "french r&b, pop urbaine",
+    "Spotify_URL": "https://open.spotify.com/track/4aWNY7a5Zi25pZ18Nm1R30",
+    "SpotifyTrackID": "4aWNY7a5Zi25pZ18Nm1R30",
+    "Platform": "billboard",
+    "CountryName": "France Songs",
+    "CountryCode": "fr",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+      }
+    ]
+  },
+  {
+    "SongID": 1274834371,
+    "Position": 24,
+    "Title": "Sexy Nana",
+    "Artist": "Aya Nakamura & La Rvfleuze",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27367ea317da6907b58922c7549",
+    "Album": "Sexy Nana",
+    "Duration": "2:36",
+    "Popularity": 77,
+    "ReleaseDate": "2026-05-07",
+    "Genre": "french r&b, pop urbaine, french rap",
+    "Spotify_URL": "https://open.spotify.com/track/0at2jRhqZ9lhzEILevQxkZ",
+    "SpotifyTrackID": "0at2jRhqZ9lhzEILevQxkZ",
+    "Platform": "billboard",
+    "CountryName": "France Songs",
+    "CountryCode": "fr",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "FXR792600001",
+    "DurationMs": 156254,
+    "ArtistLinks": [
+      {
+        "Artist": "Aya Nakamura",
+        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg",
+        "ArtistID": 1872
       },
       {
-        "Artist": "Meryl",
-        "SpotifyURL": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
-      },
-      {
-        "Artist": "Shay",
-        "SpotifyURL": "https://open.spotify.com/artist/3MNnSV5hDd2UzZzgqD8xlU"
+        "Artist": "La Rvfleuze",
+        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN",
+        "ArtistID": 12537
       }
     ]
   },
   {
     "SongID": 1274857693,
-    "Position": 21,
+    "Position": 25,
     "Title": "La Nocturne",
-    "Artist": "Tiakola, Theodora",
+    "Artist": "Tiakola & Theodora",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308dd0f71651c386f32d3e2d7",
     "Album": "La Nocturne",
     "Duration": "3:41",
@@ -671,7 +843,8 @@
     "Platform": "billboard",
     "CountryName": "France Songs",
     "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:49:56",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -686,138 +859,6 @@
       {
         "Artist": "Theodora",
         "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
-      }
-    ]
-  },
-  {
-    "SongID": 1274834371,
-    "Position": 22,
-    "Title": "Sexy Nana",
-    "Artist": "Aya Nakamura, La Rvfleuze",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27367ea317da6907b58922c7549",
-    "Album": "Sexy Nana",
-    "Duration": "2:36",
-    "Popularity": 77,
-    "ReleaseDate": "2026-05-07",
-    "Genre": "french r&b, pop urbaine, french rap",
-    "Spotify_URL": "https://open.spotify.com/track/0at2jRhqZ9lhzEILevQxkZ",
-    "SpotifyTrackID": "0at2jRhqZ9lhzEILevQxkZ",
-    "Platform": "billboard",
-    "CountryName": "France Songs",
-    "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Aya Nakamura",
-        "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
-      },
-      {
-        "Artist": "La Rvfleuze",
-        "SpotifyURL": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
-      }
-    ]
-  },
-  {
-    "SongID": 1274861091,
-    "Position": 23,
-    "Title": "Housewife",
-    "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
-    "Album": "Housewife",
-    "Duration": "3:28",
-    "Popularity": 99,
-    "ReleaseDate": "2026-10-15",
-    "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
-    "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-    "SpotifyTrackID": "2sFepQNyl1WjpROruP8bJ0",
-    "Platform": "billboard",
-    "CountryName": "France Songs",
-    "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Tate McRae",
-        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-      }
-    ]
-  },
-  {
-    "SongID": 1274836725,
-    "Position": 24,
-    "Title": "Dai Dai",
-    "Artist": "Shakira, Burna Boy",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
-    "Album": "Dai Dai",
-    "Duration": "3:43",
-    "Popularity": 93,
-    "ReleaseDate": "2026-05-14",
-    "Genre": "latin pop, afrobeats, afrobeat, afropop, dancehall, afroswing, afropiano",
-    "Spotify_URL": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
-    "SpotifyTrackID": "0kosUz0jePvjiz4ctmR6wL",
-    "Platform": "billboard",
-    "CountryName": "France Songs",
-    "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "verified_billboard_recording",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Shakira",
-        "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
-      },
-      {
-        "Artist": "Burna Boy",
-        "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
-      }
-    ]
-  },
-  {
-    "SongID": 1291143,
-    "Position": 25,
-    "Title": "Dracula - JENNIE Remix",
-    "Artist": "Tame Impala, JENNIE",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7c031ce9d06b131f8563676",
-    "Album": "Dracula (with JENNIE)",
-    "Duration": "3:29",
-    "Popularity": 92,
-    "ReleaseDate": "2026-02-06",
-    "Genre": "neo-psychedelic, indie, k-pop",
-    "Spotify_URL": "https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM",
-    "SpotifyTrackID": "5yvVYFDUpbnjcnRBgjwTzM",
-    "Platform": "billboard",
-    "CountryName": "France Songs",
-    "CountryCode": "fr",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "verified_billboard_recording",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "Artist": "JENNIE",
-        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
       }
     ]
   }

@@ -1,7 +1,40 @@
 [
   {
-    "SongID": null,
+    "SongID": 1274848079,
     "Position": 1,
+    "Title": "Great Expectation",
+    "Artist": "SIENNA SPIRO",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+    "Album": "Visitor",
+    "Duration": "2:53",
+    "Popularity": 94,
+    "ReleaseDate": "2026-07-02",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+    "SpotifyTrackID": "7ujApz6iFP3PmKIDGcaGbe",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "SIENNA SPIRO",
+        "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+      }
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
+  },
+  {
+    "SongID": null,
+    "Position": 2,
     "Title": "Hong Kong",
     "Artist": "The Weeknd, Faye Wong",
     "CoverImage": "",
@@ -14,7 +47,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
@@ -29,36 +63,6 @@
       {
         "Artist": "Faye Wong",
         "SpotifyURL": "https://open.spotify.com/artist/3df3XLKuqTQ6iOSmi0K3Wp"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848079,
-    "Position": 2,
-    "Title": "Great Expectation",
-    "Artist": "Sienna Spiro",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
-    "Album": "Visitor",
-    "Duration": "2:53",
-    "Popularity": 94,
-    "ReleaseDate": "2026-07-02",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-    "SpotifyTrackID": "7ujApz6iFP3PmKIDGcaGbe",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "SIENNA SPIRO",
-        "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
     ]
   },
@@ -78,7 +82,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -93,38 +98,8 @@
     ]
   },
   {
-    "SongID": 604091,
-    "Position": 4,
-    "Title": "I Don't Love You",
-    "Artist": "My Chemical Romance",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273663b6ce496144fa5c3670ac0",
-    "Album": "The Black Parade",
-    "Duration": "3:58",
-    "Popularity": 80,
-    "ReleaseDate": "2006-10-20",
-    "Genre": "emo, pop punk",
-    "Spotify_URL": "https://open.spotify.com/track/4RAOI1etsgbh5NP3T5R8rN",
-    "SpotifyTrackID": "4RAOI1etsgbh5NP3T5R8rN",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "My Chemical Romance",
-        "SpotifyURL": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
-      }
-    ]
-  },
-  {
     "SongID": 1274848093,
-    "Position": 5,
+    "Position": 4,
     "Title": "Ain't In LA",
     "Artist": "ADÉLA",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
@@ -138,7 +113,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 95,
@@ -149,6 +125,37 @@
       {
         "Artist": "ADÉLA",
         "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+      }
+    ]
+  },
+  {
+    "SongID": 1274801100,
+    "Position": 5,
+    "Title": "Coming Up Roses",
+    "Artist": "Harry Styles",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+    "Album": "Kiss All The Time. Disco, Occasionally.",
+    "Duration": "4:08",
+    "Popularity": 92,
+    "ReleaseDate": "2026-03-06",
+    "Genre": "death metal, black metal",
+    "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+    "SpotifyTrackID": "0QPdjsMOUhwouq1NS3HwfQ",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Harry Styles",
+        "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
       }
     ]
   },
@@ -168,7 +175,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -183,32 +191,33 @@
     ]
   },
   {
-    "SongID": 1274801100,
+    "SongID": 803471,
     "Position": 7,
-    "Title": "Coming Up Roses",
-    "Artist": "Harry Styles",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
-    "Album": "Kiss All The Time. Disco, Occasionally.",
-    "Duration": "4:08",
-    "Popularity": 92,
-    "ReleaseDate": "2026-03-06",
-    "Genre": "death metal, black metal",
-    "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
-    "SpotifyTrackID": "0QPdjsMOUhwouq1NS3HwfQ",
+    "Title": "Iqro'",
+    "Artist": "Raim Laode",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c11c7c210f5b9579c927814",
+    "Album": "Iqro'",
+    "Duration": "3:54",
+    "Popularity": 22,
+    "ReleaseDate": "2026-02-06",
+    "Genre": "indonesian pop, indonesian indie",
+    "Spotify_URL": "https://open.spotify.com/track/1w0tQpNChqgM7oBWsV3erJ",
+    "SpotifyTrackID": "1w0tQpNChqgM7oBWsV3erJ",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Harry Styles",
-        "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+        "Artist": "Raim Laode",
+        "SpotifyURL": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
       }
     ]
   },
@@ -228,7 +237,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -247,52 +257,56 @@
     ]
   },
   {
-    "SongID": 108650,
+    "SongID": 1274870985,
     "Position": 9,
-    "Title": "The One That Got Away",
-    "Artist": "Katy Perry",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273937af329667311f4b2831616",
-    "Album": "Teenage Dream: The Complete Confection",
-    "Duration": "3:47",
-    "Popularity": 85,
-    "ReleaseDate": "2012-03-12",
-    "Genre": "pop",
-    "Spotify_URL": "https://open.spotify.com/track/3oL3XRtkP1WVbMxf7dtTdu",
-    "SpotifyTrackID": "3oL3XRtkP1WVbMxf7dtTdu",
+    "Title": "Selesa",
+    "Artist": "Hael Husaini",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27348a0a8ed8357f1cb1ce9f4e8",
+    "Album": "Selesa",
+    "Duration": "3:22",
+    "Popularity": 61,
+    "ReleaseDate": "2026-10-30",
+    "Genre": "malay, malay pop, malaysian pop",
+    "Spotify_URL": "https://open.spotify.com/track/1P3Eyb3d119wA5AH4BhQrj",
+    "SpotifyTrackID": "1P3Eyb3d119wA5AH4BhQrj",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "MYMA12600077",
+    "DurationMs": 202353,
     "ArtistLinks": [
       {
-        "Artist": "Katy Perry",
-        "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        "Artist": "Hael Husaini",
+        "SpotifyURL": "https://open.spotify.com/artist/1FIUUafdGtfqLIP8pmPymL"
       }
     ]
   },
   {
-    "SongID": 1274848762,
+    "SongID": 1274800639,
     "Position": 10,
-    "Title": "Nicole Kidman",
-    "Artist": "ADELA",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-    "Album": "PRIMA",
-    "Duration": "3:01",
-    "Popularity": 98,
-    "ReleaseDate": "2026-09-04",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
-    "SpotifyTrackID": "70cHKK8bHAfJrOGVnfRG9J",
+    "Title": "Sesi Potret",
+    "Artist": "eńau & Ari Lesmana",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273172768978c7f929803ad7e8b",
+    "Album": "Sesi Potret",
+    "Duration": "4:03",
+    "Popularity": 89,
+    "ReleaseDate": "2026-01-29",
+    "Genre": "indonesian indie, indonesian pop",
+    "Spotify_URL": "https://open.spotify.com/track/4xoY4lZNoTjEuHsSmhgF1G",
+    "SpotifyTrackID": "4xoY4lZNoTjEuHsSmhgF1G",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -301,10 +315,16 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "ADÉLA",
-        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        "Artist": "eńau",
+        "SpotifyURL": "https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u"
+      },
+      {
+        "Artist": "Ari Lesmana",
+        "SpotifyURL": "https://open.spotify.com/artist/3MMDw11m6HJrXlGOE3honc"
       }
-    ]
+    ],
+    "ISRC": "IDB902600001",
+    "DurationMs": 243000
   },
   {
     "SongID": 1274845907,
@@ -322,7 +342,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -334,55 +355,59 @@
         "Artist": "Tulus",
         "SpotifyURL": "https://open.spotify.com/artist/2iDVt6mFbtbDEZG5ax0dTi"
       }
-    ]
+    ],
+    "ISRC": "FRX282637095",
+    "DurationMs": 212879
   },
   {
-    "SongID": 803471,
+    "SongID": 108650,
     "Position": 12,
-    "Title": "Iqro'",
-    "Artist": "Raim Laode",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c11c7c210f5b9579c927814",
-    "Album": "Iqro'",
-    "Duration": "3:54",
-    "Popularity": 22,
-    "ReleaseDate": "2026-02-06",
-    "Genre": "indonesian pop, indonesian indie",
-    "Spotify_URL": "https://open.spotify.com/track/1w0tQpNChqgM7oBWsV3erJ",
-    "SpotifyTrackID": "1w0tQpNChqgM7oBWsV3erJ",
+    "Title": "The One That Got Away",
+    "Artist": "Katy Perry",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273937af329667311f4b2831616",
+    "Album": "Teenage Dream: The Complete Confection",
+    "Duration": "3:47",
+    "Popularity": 85,
+    "ReleaseDate": "2012-03-12",
+    "Genre": "pop",
+    "Spotify_URL": "https://open.spotify.com/track/3oL3XRtkP1WVbMxf7dtTdu",
+    "SpotifyTrackID": "3oL3XRtkP1WVbMxf7dtTdu",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Raim Laode",
-        "SpotifyURL": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
+        "Artist": "Katy Perry",
+        "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
     ]
   },
   {
-    "SongID": 1274800639,
+    "SongID": 1274848762,
     "Position": 13,
-    "Title": "Sesi Potret.",
-    "Artist": "eńau, Ari Lesmana",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273172768978c7f929803ad7e8b",
-    "Album": "Sesi Potret",
-    "Duration": "4:03",
-    "Popularity": 89,
-    "ReleaseDate": "2026-01-29",
-    "Genre": "indonesian indie, indonesian pop",
-    "Spotify_URL": "https://open.spotify.com/track/4xoY4lZNoTjEuHsSmhgF1G",
-    "SpotifyTrackID": "4xoY4lZNoTjEuHsSmhgF1G",
+    "Title": "Nicole Kidman",
+    "Artist": "ADELA",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+    "Album": "PRIMA",
+    "Duration": "3:01",
+    "Popularity": 98,
+    "ReleaseDate": "2026-09-04",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+    "SpotifyTrackID": "70cHKK8bHAfJrOGVnfRG9J",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -391,49 +416,15 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "eńau",
-        "SpotifyURL": "https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u"
-      },
-      {
-        "Artist": "Ari Lesmana",
-        "SpotifyURL": "https://open.spotify.com/artist/3MMDw11m6HJrXlGOE3honc"
-      }
-    ]
-  },
-  {
-    "SongID": 229267,
-    "Position": 14,
-    "Title": "HELENA",
-    "Artist": "My Chemical Romance",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cab7ae4868e9f9ce6bdfdf43",
-    "Album": "Three Cheers for Sweet Revenge",
-    "Duration": "3:24",
-    "Popularity": 81,
-    "ReleaseDate": "2004-06-08",
-    "Genre": "emo, pop punk",
-    "Spotify_URL": "https://open.spotify.com/track/5dTHtzHFPyi8TlTtzoz1J9",
-    "SpotifyTrackID": "5dTHtzHFPyi8TlTtzoz1J9",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "My Chemical Romance",
-        "SpotifyURL": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+        "Artist": "ADÉLA",
+        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
       }
     ]
   },
   {
     "SongID": 1274839364,
-    "Position": 15,
-    "Title": "Hate That I Made You Love Me",
+    "Position": 14,
+    "Title": "hate that i made you love me",
     "Artist": "Ariana Grande",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b622d42c30697e1e1414343c",
     "Album": "hate that i made you love me",
@@ -446,7 +437,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -458,139 +450,106 @@
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
-    "SongID": 1287702,
-    "Position": 16,
-    "Title": "One Of The Girls",
-    "Artist": "The Weeknd, JENNIE, Lily-Rose Depp",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0dd6a5cd1dec96c4119c262",
-    "Album": "The Idol Episode 4 (Music from the HBO Original Series)",
-    "Duration": "4:04",
-    "Popularity": 93,
-    "ReleaseDate": "2023-06-23",
-    "Genre": "k-pop",
-    "Spotify_URL": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
-    "SpotifyTrackID": "7CyPwkp0oE8Ro9Dd5CUDjW",
+    "SongID": 1274800683,
+    "Position": 15,
+    "Title": "Unethical",
+    "Artist": "Faouzia",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
+    "Album": "UNETHICAL",
+    "Duration": "3:39",
+    "Popularity": 88,
+    "ReleaseDate": "2025-08-01",
+    "Genre": "ballad, dance-pop, downtempo, electronic, oriental, oriental ballad, pop",
+    "Spotify_URL": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs",
+    "SpotifyTrackID": "6QKpHmO41jkd9pTp0FfmHs",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "verified_billboard_recording",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Faouzia",
+        "SpotifyURL": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
+      }
+    ]
+  },
+  {
+    "SongID": 800002,
+    "Position": 16,
+    "Title": "Risk It All",
+    "Artist": "Bruno Mars",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eb8dc748f7efb1470f74395",
+    "Album": "The Romantic",
+    "Duration": "3:24",
+    "Popularity": 92,
+    "ReleaseDate": "2026-02-27",
+    "Genre": "2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
+    "Spotify_URL": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
+    "SpotifyTrackID": "5y2ijHECwFYWqcAHKTZgzD",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "The Weeknd",
-        "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-      },
-      {
-        "Artist": "JENNIE",
-        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
-      },
-      {
-        "Artist": "Lily-Rose Depp",
-        "SpotifyURL": "https://open.spotify.com/artist/1pBLC0qVRTB5zVMuteQ9jJ"
+        "Artist": "Bruno Mars",
+        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
       }
     ]
   },
   {
-    "SongID": 2355,
+    "SongID": 1272927,
     "Position": 17,
-    "Title": "Welcome To The Black Parade",
-    "Artist": "My Chemical Romance",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273663b6ce496144fa5c3670ac0",
-    "Album": "The Black Parade",
-    "Duration": "5:11",
-    "Popularity": 84,
-    "ReleaseDate": "2006-10-20",
-    "Genre": "emo, pop punk",
-    "Spotify_URL": "https://open.spotify.com/track/5wQnmLuC1W7ATsArWACrgW",
-    "SpotifyTrackID": "5wQnmLuC1W7ATsArWACrgW",
+    "Title": "Die On This Hill",
+    "Artist": "SIENNA SPIRO",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f20b14e6ef58c5153e62cd48",
+    "Album": "Die On This Hill",
+    "Duration": "3:37",
+    "Popularity": 1,
+    "ReleaseDate": "2025-10-10",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/0l72HGRQkAR0imHxvpLi8a",
+    "SpotifyTrackID": "0l72HGRQkAR0imHxvpLi8a",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "My Chemical Romance",
-        "SpotifyURL": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
-      }
-    ]
-  },
-  {
-    "SongID": 1274870835,
-    "Position": 18,
-    "Title": "GiiiRIP",
-    "Artist": "Bigbang",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a511ec1def1b2fa7b9681a92",
-    "Album": "GiiiRIP",
-    "Duration": "2:44",
-    "Popularity": 78,
-    "ReleaseDate": "2026-11-20",
-    "Genre": "k-pop",
-    "Spotify_URL": "https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq",
-    "SpotifyTrackID": "4i115Ijs5MbfNBYpNsM0Sq",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "BIGBANG",
-        "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
-      }
-    ]
-  },
-  {
-    "SongID": 158956,
-    "Position": 19,
-    "Title": "Disenchanted",
-    "Artist": "My Chemical Romance",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273663b6ce496144fa5c3670ac0",
-    "Album": "The Black Parade",
-    "Duration": "4:55",
-    "Popularity": 77,
-    "ReleaseDate": "2006-10-20",
-    "Genre": "emo, pop punk",
-    "Spotify_URL": "https://open.spotify.com/track/6T7MAQCekVb3UnCykjX3BP",
-    "SpotifyTrackID": "6T7MAQCekVb3UnCykjX3BP",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "My Chemical Romance",
-        "SpotifyURL": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+        "Artist": "SIENNA SPIRO",
+        "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
     ]
   },
   {
     "SongID": 1274820272,
-    "Position": 20,
+    "Position": 18,
     "Title": "Cinderella",
     "Artist": "Mac Miller, Ty Dolla $ign",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334ce1667ea9ac802ae0574e2",
@@ -604,7 +563,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -623,132 +583,86 @@
     ]
   },
   {
-    "SongID": 972,
-    "Position": 21,
-    "Title": "Moth To A Flame",
-    "Artist": "Swedish House Mafia, The Weeknd",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732751f15ff6c8174e540b6fb4",
-    "Album": "Moth To A Flame",
-    "Duration": "3:54",
-    "Popularity": 5,
-    "ReleaseDate": "2021-10-22",
-    "Genre": "edm, pop dance, progressive electro house",
-    "Spotify_URL": "https://open.spotify.com/track/2gpWyfu7eZ01zzncHpxOtA",
-    "SpotifyTrackID": "2gpWyfu7eZ01zzncHpxOtA",
+    "SongID": 1287702,
+    "Position": 19,
+    "Title": "One Of The Girls",
+    "Artist": "The Weeknd, JENNIE, Lily-Rose Depp",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0dd6a5cd1dec96c4119c262",
+    "Album": "The Idol Episode 4 (Music from the HBO Original Series)",
+    "Duration": "4:04",
+    "Popularity": 93,
+    "ReleaseDate": "2023-06-23",
+    "Genre": "k-pop",
+    "Spotify_URL": "https://open.spotify.com/track/7CyPwkp0oE8Ro9Dd5CUDjW",
+    "SpotifyTrackID": "7CyPwkp0oE8Ro9Dd5CUDjW",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
+    "SongIDSource": "verified_billboard_recording",
+    "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "USUG12303881",
+    "DurationMs": 244684,
     "ArtistLinks": [
-      {
-        "Artist": "Swedish House Mafia",
-        "SpotifyURL": "https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs"
-      },
       {
         "Artist": "The Weeknd",
         "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      },
+      {
+        "Artist": "JENNIE",
+        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+      },
+      {
+        "Artist": "Lily-Rose Depp",
+        "SpotifyURL": "https://open.spotify.com/artist/1pBLC0qVRTB5zVMuteQ9jJ"
       }
     ]
   },
   {
-    "SongID": 1272927,
-    "Position": 22,
-    "Title": "Die On This Hill",
-    "Artist": "SIENNA SPIRO",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f20b14e6ef58c5153e62cd48",
-    "Album": "Die On This Hill",
-    "Duration": "3:37",
-    "Popularity": 1,
-    "ReleaseDate": "2025-10-10",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/0l72HGRQkAR0imHxvpLi8a",
-    "SpotifyTrackID": "0l72HGRQkAR0imHxvpLi8a",
+    "SongID": 1274848337,
+    "Position": 20,
+    "Title": "Terbelah Jadi Dua",
+    "Artist": "Gloria Jessica & Ade Govinda",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739e1a03b05439a32c53cc04a1",
+    "Album": "Terbelah Jadi Dua",
+    "Duration": "4:15",
+    "Popularity": 82,
+    "ReleaseDate": "2026-04-17",
+    "Genre": "indonesian pop, indonesian r&b, malay, malay pop",
+    "Spotify_URL": "https://open.spotify.com/track/3aM3bFzA2dCtej0U3h4WKH",
+    "SpotifyTrackID": "3aM3bFzA2dCtej0U3h4WKH",
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "IDA622600820",
+    "DurationMs": 255000,
     "ArtistLinks": [
       {
-        "Artist": "SIENNA SPIRO",
-        "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-      }
-    ]
-  },
-  {
-    "SongID": 1274800683,
-    "Position": 23,
-    "Title": "Unethical",
-    "Artist": "Faouzia",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
-    "Album": "UNETHICAL",
-    "Duration": "3:39",
-    "Popularity": 88,
-    "ReleaseDate": "2025-08-01",
-    "Genre": "ballad, dance-pop, downtempo, electronic, oriental, oriental ballad, pop",
-    "Spotify_URL": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs",
-    "SpotifyTrackID": "6QKpHmO41jkd9pTp0FfmHs",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
+        "Artist": "Gloria Jessica",
+        "SpotifyURL": "https://open.spotify.com/artist/0W1RLAMxDfMFW5w5pUsJpS"
+      },
       {
-        "Artist": "Faouzia",
-        "SpotifyURL": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
-      }
-    ]
-  },
-  {
-    "SongID": 800002,
-    "Position": 24,
-    "Title": "Risk It All",
-    "Artist": "Bruno Mars",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eb8dc748f7efb1470f74395",
-    "Album": "The Romantic",
-    "Duration": "3:24",
-    "Popularity": 92,
-    "ReleaseDate": "2026-02-27",
-    "Genre": "2010s, a filk artist, contemporary r&b, funk, music for soccer moms, new wave, pop, pop rock, pop soul, r&b, relic inn, rock, soul, synth funk",
-    "Spotify_URL": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
-    "SpotifyTrackID": "5y2ijHECwFYWqcAHKTZgzD",
-    "Platform": "billboard",
-    "CountryName": "Malaysia Songs",
-    "CountryCode": "my",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Bruno Mars",
-        "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+        "Artist": "Ade Govinda",
+        "SpotifyURL": "https://open.spotify.com/artist/1lg1jqQMMJQQFFMnkxn0zV"
       }
     ]
   },
   {
     "SongID": 1473,
-    "Position": 25,
+    "Position": 21,
     "Title": "Save Your Tears",
     "Artist": "The Weeknd",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
@@ -762,7 +676,8 @@
     "Platform": "billboard",
     "CountryName": "Malaysia Songs",
     "CountryCode": "my",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -773,6 +688,132 @@
       {
         "Artist": "The Weeknd",
         "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      }
+    ]
+  },
+  {
+    "SongID": 1274849061,
+    "Position": 22,
+    "Title": "Percuma",
+    "Artist": "Mahalini",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c4552bc9cd32db1e366d1071",
+    "Album": "Percuma",
+    "Duration": "4:26",
+    "Popularity": 79,
+    "ReleaseDate": "2026-08-28",
+    "Genre": "indonesian pop, malay",
+    "Spotify_URL": "https://open.spotify.com/track/5DvWURTD6NDpr1xT9PA2jk",
+    "SpotifyTrackID": "5DvWURTD6NDpr1xT9PA2jk",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Mahalini",
+        "SpotifyURL": "https://open.spotify.com/artist/3wOsYKZM0zcKNasi3I7fP4"
+      }
+    ]
+  },
+  {
+    "SongID": 1274845598,
+    "Position": 23,
+    "Title": "honeybee",
+    "Artist": "Olivia Rodrigo",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
+    "Album": "you seem pretty sad for a girl so in love",
+    "Duration": "3:43",
+    "Popularity": 87,
+    "ReleaseDate": "2026-06-12",
+    "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
+    "Spotify_URL": "https://open.spotify.com/track/407LgLkk1uM3wMO6jVRe0a",
+    "SpotifyTrackID": "407LgLkk1uM3wMO6jVRe0a",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "USUG12601724",
+    "DurationMs": 223013,
+    "ArtistLinks": [
+      {
+        "Artist": "Olivia Rodrigo",
+        "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+      }
+    ]
+  },
+  {
+    "SongID": 168010,
+    "Position": 24,
+    "Title": "Lelaki Teragung",
+    "Artist": "Dayang Nurfaizah",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273352a7e06d02e8cd4d417acec",
+    "Album": "Lelaki Teragung",
+    "Duration": "3:54",
+    "Popularity": 57,
+    "ReleaseDate": "2016-05-19",
+    "Genre": "malaysian pop",
+    "Spotify_URL": "https://open.spotify.com/track/0bRe89hpGtzy6hlYjpqENa",
+    "SpotifyTrackID": "0bRe89hpGtzy6hlYjpqENa",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Dayang Nurfaizah",
+        "SpotifyURL": "https://open.spotify.com/artist/1E5aZPein8p4Jf9zkPpBsV"
+      }
+    ]
+  },
+  {
+    "SongID": 1274838078,
+    "Position": 25,
+    "Title": "Dunia Yang Nanti",
+    "Artist": "Raim Laode",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9d1f9b5d3275b0625e13e79",
+    "Album": "iqro'",
+    "Duration": "3:22",
+    "Popularity": 89,
+    "ReleaseDate": "2026-04-24",
+    "Genre": "indonesian pop, malay, indonesian indie",
+    "Spotify_URL": "https://open.spotify.com/track/1sVQuuvFDKu6vklPVeiUXT",
+    "SpotifyTrackID": "1sVQuuvFDKu6vklPVeiUXT",
+    "Platform": "billboard",
+    "CountryName": "Malaysia Songs",
+    "CountryCode": "my",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:45",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Raim Laode",
+        "SpotifyURL": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
       }
     ]
   }

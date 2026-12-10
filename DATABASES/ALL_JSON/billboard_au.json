@@ -1,37 +1,7 @@
 [
   {
-    "SongID": 1274861091,
-    "Position": 1,
-    "Title": "Housewife",
-    "Artist": "Tate McRae",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
-    "Album": "Housewife",
-    "Duration": "3:28",
-    "Popularity": 99,
-    "ReleaseDate": "2026-10-15",
-    "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
-    "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-    "SpotifyTrackID": "2sFepQNyl1WjpROruP8bJ0",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Tate McRae",
-        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-      }
-    ]
-  },
-  {
     "SongID": 1274849432,
-    "Position": 2,
+    "Position": 1,
     "Title": "Babydoll",
     "Artist": "Jamie Miller",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
@@ -45,7 +15,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -56,6 +27,37 @@
       {
         "Artist": "Jamie Miller",
         "SpotifyURL": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
+      }
+    ]
+  },
+  {
+    "SongID": 1273311,
+    "Position": 2,
+    "Title": "Choosin' Texas",
+    "Artist": "Ella Langley",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
+    "Album": "Choosin' Texas",
+    "Duration": "3:52",
+    "Popularity": 89,
+    "ReleaseDate": "2025-10-17",
+    "Genre": "country",
+    "Spotify_URL": "https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc",
+    "SpotifyTrackID": "65DbTqJKhbwqYbZ1Okr0rc",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Ella Langley",
+        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
       }
     ]
   },
@@ -75,7 +77,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 95,
@@ -103,11 +106,75 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
+  },
+  {
+    "SongID": 1272666,
+    "Position": 4,
+    "Title": "Man I Need",
+    "Artist": "Olivia Dean",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
+    "Album": "Man I Need",
+    "Duration": "3:04",
+    "Popularity": 95,
+    "ReleaseDate": "2025-08-15",
+    "Genre": "pop soul",
+    "Spotify_URL": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+    "SpotifyTrackID": "1qbmS6ep2hbBRaEZFpn7BX",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Olivia Dean",
+        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+      }
+    ]
+  },
+  {
+    "SongID": 1274861091,
+    "Position": 5,
+    "Title": "Housewife",
+    "Artist": "Tate McRae",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
+    "Album": "Housewife",
+    "Duration": "3:28",
+    "Popularity": 99,
+    "ReleaseDate": "2026-10-15",
+    "Genre": "2020s, dance-pop, female vocals, pop, pop rock",
+    "Spotify_URL": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+    "SpotifyTrackID": "2sFepQNyl1WjpROruP8bJ0",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Tate McRae",
+        "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+      }
     ]
   },
   {
     "SongID": 1274848095,
-    "Position": 4,
+    "Position": 6,
     "Title": "Stop The Wedding!",
     "Artist": "Ashe",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
@@ -121,7 +188,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -136,70 +204,10 @@
     ]
   },
   {
-    "SongID": 1272666,
-    "Position": 5,
-    "Title": "Man I Need",
-    "Artist": "Olivia Dean",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
-    "Album": "Man I Need",
-    "Duration": "3:04",
-    "Popularity": 95,
-    "ReleaseDate": "2025-08-15",
-    "Genre": "pop soul",
-    "Spotify_URL": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
-    "SpotifyTrackID": "1qbmS6ep2hbBRaEZFpn7BX",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Olivia Dean",
-        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
-      }
-    ]
-  },
-  {
-    "SongID": 1273311,
-    "Position": 6,
-    "Title": "Choosin' Texas",
-    "Artist": "Ella Langley",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
-    "Album": "Choosin' Texas",
-    "Duration": "3:52",
-    "Popularity": 89,
-    "ReleaseDate": "2025-10-17",
-    "Genre": "country",
-    "Spotify_URL": "https://open.spotify.com/track/65DbTqJKhbwqYbZ1Okr0rc",
-    "SpotifyTrackID": "65DbTqJKhbwqYbZ1Okr0rc",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Ella Langley",
-        "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
-      }
-    ]
-  },
-  {
     "SongID": 1272853,
     "Position": 7,
     "Title": "Rein Me In",
-    "Artist": "Sam Fender, Olivia Dean",
+    "Artist": "Sam Fender & Olivia Dean",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ae318205b51b71541a2df121",
     "Album": "Rein Me In (with Olivia Dean)",
     "Duration": "5:39",
@@ -211,71 +219,47 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "GBUM72503308",
+    "DurationMs": 339893,
     "ArtistLinks": [
       {
         "Artist": "Sam Fender",
-        "SpotifyURL": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
+        "SpotifyURL": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc",
+        "ArtistID": 2037
       },
       {
         "Artist": "Olivia Dean",
-        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+        "ArtistID": 9883
       }
     ]
   },
   {
-    "SongID": 1274813184,
+    "SongID": 1281434,
     "Position": 8,
-    "Title": "Boston",
-    "Artist": "Stella Lefty",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6cb19b02e38d18246ac334f",
-    "Album": "Boston",
-    "Duration": "2:50",
-    "Popularity": 86,
-    "ReleaseDate": "2026-03-27",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/36idurZmYRjJ56KQ8JD9bN",
-    "SpotifyTrackID": "36idurZmYRjJ56KQ8JD9bN",
+    "Title": "All I Want For Christmas Is You",
+    "Artist": "Mariah Carey",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+    "Album": "Merry Christmas",
+    "Duration": "4:01",
+    "Popularity": 95,
+    "ReleaseDate": "1994-10-28",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+    "SpotifyTrackID": "0bYg9bo50gSsH3LtXe2SQn",
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "STELLA LEFTY",
-        "SpotifyURL": "https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848762,
-    "Position": 9,
-    "Title": "Nicole Kidman",
-    "Artist": "ADELA",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
-    "Album": "PRIMA",
-    "Duration": "3:01",
-    "Popularity": 98,
-    "ReleaseDate": "2026-09-04",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
-    "SpotifyTrackID": "70cHKK8bHAfJrOGVnfRG9J",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -284,14 +268,14 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "ADÉLA",
-        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        "Artist": "Mariah Carey",
+        "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
       }
     ]
   },
   {
     "SongID": 1274845604,
-    "Position": 10,
+    "Position": 9,
     "Title": "My Body Isn't Ready",
     "Artist": "sombr",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355615e9242bd96706c68a743",
@@ -305,7 +289,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -320,8 +305,105 @@
     ]
   },
   {
-    "SongID": 1272627,
+    "SongID": 1277608,
+    "Position": 10,
+    "Title": "Last Christmas",
+    "Artist": "Wham!",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+    "Album": "LAST CHRISTMAS",
+    "Duration": "4:22",
+    "Popularity": 94,
+    "ReleaseDate": "1984-11-29",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "SpotifyTrackID": "2FRnf9qhLbvw8fu4IBXx78",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "GBBBM8400019",
+    "DurationMs": 262960,
+    "ArtistLinks": [
+      {
+        "Artist": "Wham!",
+        "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+      }
+    ]
+  },
+  {
+    "SongID": 1274813184,
     "Position": 11,
+    "Title": "Boston",
+    "Artist": "Stella Lefty",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6cb19b02e38d18246ac334f",
+    "Album": "Boston",
+    "Duration": "2:50",
+    "Popularity": 86,
+    "ReleaseDate": "2026-03-27",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/36idurZmYRjJ56KQ8JD9bN",
+    "SpotifyTrackID": "36idurZmYRjJ56KQ8JD9bN",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "STELLA LEFTY",
+        "SpotifyURL": "https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2"
+      }
+    ]
+  },
+  {
+    "SongID": 1281423,
+    "Position": 12,
+    "Title": "Rockin' Around the Christmas Tree (Single Version)",
+    "Artist": "Brenda Lee",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+    "Album": "Merry Christmas From Brenda Lee",
+    "Duration": "2:06",
+    "Popularity": 92,
+    "ReleaseDate": "1964-10-19",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+    "SpotifyTrackID": "2EjXfH91m7f8HiJN1yQg97",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "verified_billboard_recording",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Brenda Lee",
+        "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+      }
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
+  },
+  {
+    "SongID": 1272627,
+    "Position": 13,
     "Title": "Ordinary",
     "Artist": "Alex Warren",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273457cfd5a54720ab3b0820064",
@@ -335,7 +417,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -350,8 +433,39 @@
     ]
   },
   {
+    "SongID": 1274848762,
+    "Position": 14,
+    "Title": "Nicole Kidman",
+    "Artist": "ADELA",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+    "Album": "PRIMA",
+    "Duration": "3:01",
+    "Popularity": 98,
+    "ReleaseDate": "2026-09-04",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+    "SpotifyTrackID": "70cHKK8bHAfJrOGVnfRG9J",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "ADÉLA",
+        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+      }
+    ]
+  },
+  {
     "SongID": 276,
-    "Position": 12,
+    "Position": 15,
     "Title": "Mr. Brightside",
     "Artist": "The Killers",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ccdddd46119a4ff53eaf1f5d",
@@ -365,7 +479,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -381,7 +496,7 @@
   },
   {
     "SongID": 1274845596,
-    "Position": 13,
+    "Position": 16,
     "Title": "Stupid Song",
     "Artist": "Olivia Rodrigo",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
@@ -395,7 +510,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -410,68 +526,134 @@
     ]
   },
   {
-    "SongID": 1274840323,
-    "Position": 14,
-    "Title": "The Cure",
-    "Artist": "Olivia Rodrigo",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a",
-    "Album": "the cure",
-    "Duration": "4:57",
-    "Popularity": 88,
-    "ReleaseDate": "2026-05-22",
-    "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
-    "Spotify_URL": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96",
-    "SpotifyTrackID": "4EoJ151oQ5jY48z4RhSE96",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Olivia Rodrigo",
-        "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848093,
-    "Position": 15,
-    "Title": "Ain't In LA",
-    "Artist": "ADÉLA",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b176fc721e1faba78b1ef35b",
-    "Album": "Ain't In LA",
-    "Duration": "3:04",
+    "SongID": 9713,
+    "Position": 17,
+    "Title": "Santa Tell Me",
+    "Artist": "Ariana Grande",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+    "Album": "Santa Tell Me",
+    "Duration": "3:24",
     "Popularity": 91,
-    "ReleaseDate": "2026-07-23",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/02HyFYmpzt02VJ8k0CqxKj",
-    "SpotifyTrackID": "02HyFYmpzt02VJ8k0CqxKj",
+    "ReleaseDate": "2014-11-24",
+    "Genre": "pop",
+    "Spotify_URL": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+    "SpotifyTrackID": "0lizgQ7Qw35od7CYaoMBZb",
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "verified_billboard_recording",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Ariana Grande",
+        "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+      }
+    ]
+  },
+  {
+    "SongID": 13005,
+    "Position": 18,
+    "Title": "Jingle Bell Rock",
+    "Artist": "Bobby Helms",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+    "Album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+    "Duration": "2:10",
+    "Popularity": 90,
+    "ReleaseDate": "1957-12-02",
+    "Genre": "christmas, villancicos",
+    "Spotify_URL": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+    "SpotifyTrackID": "7vQbuQcyTflfCIOu3Uzzya",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Bobby Helms",
+        "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+      }
+    ]
+  },
+  {
+    "SongID": 1274801100,
+    "Position": 19,
+    "Title": "Coming Up Roses",
+    "Artist": "Harry Styles",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+    "Album": "Kiss All The Time. Disco, Occasionally.",
+    "Duration": "4:08",
+    "Popularity": 92,
+    "ReleaseDate": "2026-03-06",
+    "Genre": "death metal, black metal",
+    "Spotify_URL": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+    "SpotifyTrackID": "0QPdjsMOUhwouq1NS3HwfQ",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "ADÉLA",
-        "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        "Artist": "Harry Styles",
+        "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
       }
     ]
+  },
+  {
+    "SongID": 1274848079,
+    "Position": 20,
+    "Title": "Great Expectation",
+    "Artist": "SIENNA SPIRO",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+    "Album": "Visitor",
+    "Duration": "2:53",
+    "Popularity": 94,
+    "ReleaseDate": "2026-07-02",
+    "Genre": "",
+    "Spotify_URL": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+    "SpotifyTrackID": "7ujApz6iFP3PmKIDGcaGbe",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "SIENNA SPIRO",
+        "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+      }
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 332,
-    "Position": 16,
+    "Position": 21,
     "Title": "Dreams",
     "Artist": "Fleetwood Mac",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e66bc0df2bd18e746dbb823",
@@ -485,7 +667,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -500,8 +683,70 @@
     ]
   },
   {
+    "SongID": 1274840323,
+    "Position": 22,
+    "Title": "The Cure",
+    "Artist": "Olivia Rodrigo",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a",
+    "Album": "the cure",
+    "Duration": "4:57",
+    "Popularity": 88,
+    "ReleaseDate": "2026-05-22",
+    "Genre": "2010s, 2020s, alternative rock, bubblegum pop, dance-pop, dance-punk, dance-rock, emo pop, folk pop, folktronica, indie pop, indietronica, musical, pop, pop punk, pop rock, power pop, punk rock, singer-songwriter, synth-pop",
+    "Spotify_URL": "https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96",
+    "SpotifyTrackID": "4EoJ151oQ5jY48z4RhSE96",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Olivia Rodrigo",
+        "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+      }
+    ]
+  },
+  {
+    "SongID": 1274801097,
+    "Position": 23,
+    "Title": "American Girls",
+    "Artist": "Harry Styles",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+    "Album": "Kiss All The Time. Disco, Occasionally.",
+    "Duration": "3:33",
+    "Popularity": 86,
+    "ReleaseDate": "2026-03-06",
+    "Genre": "death metal, black metal",
+    "Spotify_URL": "https://open.spotify.com/track/7gtG45ieyQzKtNKobfLd49",
+    "SpotifyTrackID": "7gtG45ieyQzKtNKobfLd49",
+    "Platform": "billboard",
+    "CountryName": "Australia Songs",
+    "CountryCode": "au",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Harry Styles",
+        "SpotifyURL": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3"
+      }
+    ]
+  },
+  {
     "SongID": 473,
-    "Position": 17,
+    "Position": 24,
     "Title": "Iris",
     "Artist": "The Goo Goo Dolls",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
@@ -515,7 +760,8 @@
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -530,254 +776,33 @@
     ]
   },
   {
-    "SongID": 123842,
-    "Position": 18,
-    "Title": "Just Give Me a Reason (feat. Nate Ruess)",
-    "Artist": "P!nk, Nate Ruess",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
-    "Album": "The Truth About Love",
-    "Duration": "4:02",
-    "Popularity": 94,
-    "ReleaseDate": "2012-09-18",
-    "Genre": "dance pop, pop",
-    "Spotify_URL": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
-    "SpotifyTrackID": "1mKXFLRA179hdOWQBwUk9e",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "P!nk",
-        "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
-      },
-      {
-        "Artist": "Nate Ruess",
-        "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
-      }
-    ]
-  },
-  {
-    "SongID": 1272662,
-    "Position": 19,
-    "Title": "12 To 12",
-    "Artist": "sombr",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
-    "Album": "I Barely Know Her",
-    "Duration": "4:02",
-    "Popularity": 90,
-    "ReleaseDate": "2025-08-22",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
-    "SpotifyTrackID": "05od2qm2MTSKCHxy1GBp5W",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "sombr",
-        "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-      }
-    ]
-  },
-  {
-    "SongID": 1226469,
-    "Position": 20,
-    "Title": "No Broke Boys",
-    "Artist": "Disco Lines & Tinashe",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273699b0363dda94e1f1e32eef5",
-    "Album": "No Broke Boys",
-    "Duration": "2:43",
-    "Popularity": 90,
-    "ReleaseDate": "2025-06-06",
-    "Genre": "stutter house",
-    "Spotify_URL": "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj",
-    "SpotifyTrackID": "3cZajhyr8LmtPfHZ9296tj",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Disco Lines",
-        "SpotifyURL": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z"
-      },
-      {
-        "Artist": "Tinashe",
-        "SpotifyURL": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
-      }
-    ]
-  },
-  {
-    "SongID": 672,
-    "Position": 21,
-    "Title": "Sex On Fire",
-    "Artist": "Kings of Leon",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732519d01c0cca06f134eeadd8",
-    "Album": "Only By The Night",
-    "Duration": "3:23",
-    "Popularity": 89,
-    "ReleaseDate": "2008-09-23",
-    "Genre": "modern rock, rock",
-    "Spotify_URL": "https://open.spotify.com/track/0ntQJM78wzOLVeCUAW7Y45",
-    "SpotifyTrackID": "0ntQJM78wzOLVeCUAW7Y45",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Kings of Leon",
-        "SpotifyURL": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
-      }
-    ]
-  },
-  {
-    "SongID": 1272684,
-    "Position": 22,
-    "Title": "So Easy (To Fall In Love)",
-    "Artist": "Olivia Dean",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
-    "Album": "The Art of Loving",
-    "Duration": "2:49",
-    "Popularity": 93,
-    "ReleaseDate": "2025-09-26",
-    "Genre": "pop soul",
-    "Spotify_URL": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-    "SpotifyTrackID": "6sGIMrtIzQjdzNndVxe397",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Olivia Dean",
-        "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848079,
-    "Position": 23,
-    "Title": "Great Expectation",
-    "Artist": "Sienna Spiro",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
-    "Album": "Visitor",
-    "Duration": "2:53",
-    "Popularity": 94,
-    "ReleaseDate": "2026-07-02",
-    "Genre": "",
-    "Spotify_URL": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-    "SpotifyTrackID": "7ujApz6iFP3PmKIDGcaGbe",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "SIENNA SPIRO",
-        "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-      }
-    ]
-  },
-  {
-    "SongID": 772,
-    "Position": 24,
-    "Title": "No Scrubs",
-    "Artist": "TLC",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361ffafd5e31a37336531cf95",
-    "Album": "Fanmail",
-    "Duration": "3:34",
-    "Popularity": 91,
-    "ReleaseDate": "1999-02-23",
-    "Genre": "atl hip hop, contemporary r&b, dance pop, girl group, hip pop, r&b, urban contemporary",
-    "Spotify_URL": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
-    "SpotifyTrackID": "1KGi9sZVMeszgZOWivFpxs",
-    "Platform": "billboard",
-    "CountryName": "Australia Songs",
-    "CountryCode": "au",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "TLC",
-        "SpotifyURL": "https://open.spotify.com/artist/0TImkz4nPqjegtVSMZnMRq"
-      }
-    ]
-  },
-  {
-    "SongID": 1291143,
+    "SongID": 1271,
     "Position": 25,
-    "Title": "Dracula - JENNIE Remix",
-    "Artist": "Tame Impala, JENNIE",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7c031ce9d06b131f8563676",
-    "Album": "Dracula (with JENNIE)",
-    "Duration": "3:29",
-    "Popularity": 92,
-    "ReleaseDate": "2026-02-06",
-    "Genre": "neo-psychedelic, indie, k-pop",
-    "Spotify_URL": "https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM",
-    "SpotifyTrackID": "5yvVYFDUpbnjcnRBgjwTzM",
+    "Title": "Underneath The Tree",
+    "Artist": "Kelly Clarkson",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+    "Album": "Wrapped In Red (Deluxe Version)",
+    "Duration": "3:49",
+    "Popularity": 56,
+    "ReleaseDate": "2013-10-29",
+    "Genre": "dance pop, pop, talent show",
+    "Spotify_URL": "https://open.spotify.com/track/2mQeI6pqrBgBvBvqyOgXcN",
+    "SpotifyTrackID": "2mQeI6pqrBgBvBvqyOgXcN",
     "Platform": "billboard",
     "CountryName": "Australia Songs",
     "CountryCode": "au",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:48:21",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "verified_billboard_recording",
-    "MatchConfidence": 95,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Tame Impala",
-        "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "Artist": "JENNIE",
-        "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+        "Artist": "Kelly Clarkson",
+        "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
       }
     ]
   }

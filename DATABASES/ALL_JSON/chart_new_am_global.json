@@ -1,16 +1,48 @@
 {
   "Platform": "am",
   "Market": "GLOBAL",
-  "Week": "2026-W49",
-  "ChartDate": "2026-12-06",
-  "PreviousWeek": "2026-W48",
-  "PreviousChartDate": "2026-11-28",
+  "Week": "2026-W50",
+  "ChartDate": "2026-12-09",
+  "PreviousWeek": "2026-W49",
+  "PreviousChartDate": "2026-12-06",
   "Status": "AVAILABLE",
   "GeneralFile": "am_global.json",
   "NewFile": "chart_new_am_global.json",
   "Tracks": [
     {
-      "Position": 11,
+      "Position": 2,
+      "SongID": 1274861930,
+      "Title": "Flower In A Hurricane",
+      "Artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+      "ArtistLinks": [
+        {
+          "Artist": "Justice",
+          "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "Artist": "SZA",
+          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+        },
+        {
+          "Artist": "Grand Theft Auto VI",
+          "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        },
+        {
+          "Artist": "King Gizzard & The Lizard Wizard",
+          "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 4,
       "SongID": 1274871783,
       "Title": "VOGUE",
       "Artist": "Don Toliver, Tame Impala, FKA twigs",
@@ -32,44 +64,12 @@
           "ArtistID": 9693
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 12,
-      "SongID": 1281423,
-      "Title": "Rockin' Around the Christmas Tree (Single Version)",
-      "Artist": "Brenda Lee",
-      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/6a/20/5b6a2081-5029-a5af-625d-e22e4a41dea0/06UMGIM16678.rgb.jpg/600x600bb.jpg",
-      "ArtistLinks": [
-        {
-          "Artist": "Brenda Lee",
-          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 27,
-      "SongID": 1274871787,
-      "Title": "$100,000,000",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 31,
+      "Position": 28,
       "SongID": 1274871786,
       "Title": "CENTERSTAGE",
       "Artist": "Don Toliver, Roy Blair",
@@ -86,12 +86,12 @@
           "ArtistID": 107092
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 33,
+      "Position": 42,
       "SongID": 1274871789,
       "Title": "NEW LIFE",
       "Artist": "Don Toliver, Ye",
@@ -108,277 +108,304 @@
           "ArtistID": 150
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 42,
-      "SongID": 1274871788,
-      "Title": "MSG",
-      "Artist": "Don Toliver, SZA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Position": 48,
+      "SongID": 1274861387,
+      "Title": "NEON",
+      "Artist": "A2O LITE, A2O",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
       "ArtistLinks": [
         {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
-          "ArtistID": 132
+          "Artist": "A2O LITE",
+          "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
         },
         {
-          "Artist": "SZA",
-          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP",
-          "ArtistID": 41
+          "Artist": "A2O",
+          "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 56,
-      "SongID": 1274833143,
-      "Title": "Here Comes Santa Claus",
-      "Artist": "Doris Day",
-      "CoverImage": "",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 57,
-      "SongID": 605245,
-      "Title": "White Christmas",
-      "Artist": "Bing Crosby",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e8ed9b5848e7139dc087c48",
+      "Position": 61,
+      "SongID": 1274862445,
+      "Title": "Lies (feat. Lana Del Rey)",
+      "Artist": "Zach Bryan & Lana Del Rey",
+      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/e0/36/7ae03609-5f83-a8b2-c34f-fd9a2706f615/054391207142.jpg/1200x630wp-60.jpg",
       "ArtistLinks": [
         {
-          "Artist": "Bing Crosby",
-          "SpotifyURL": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 64,
-      "SongID": 1274871791,
-      "Title": "DONCHELLA",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 65,
-      "SongID": 7945,
-      "Title": "What Christmas Means to Me",
-      "Artist": "Stevie Wonder",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eebf685888d59949f405b0d8",
-      "ArtistLinks": [
-        {
-          "Artist": "Stevie Wonder",
-          "SpotifyURL": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 66,
-      "SongID": 1274833156,
-      "Title": "Cozy Little Christmas",
-      "Artist": "Katy Perry",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
-      "ArtistLinks": [
-        {
-          "Artist": "Katy Perry",
-          "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 67,
-      "SongID": 1274871796,
-      "Title": "Crème Brûlée",
-      "Artist": "Don Toliver, YoungBoy Never Broke Again",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
-          "ArtistID": 132
+          "Artist": "Zach Bryan",
+          "SpotifyURL": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
         },
         {
-          "Artist": "YoungBoy Never Broke Again",
-          "SpotifyURL": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b",
-          "ArtistID": 1529
+          "Artist": "Lana Del Rey",
+          "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 71,
-      "SongID": 1273577,
-      "Title": "Santa Claus Is Coming To Town",
-      "Artist": "Michael Bublé",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "Position": 103,
+      "SongID": 1274826981,
+      "Title": "Willing and Able",
+      "Artist": "Noah Kahan",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d879855b819250d3d00a1a38",
       "ArtistLinks": [
         {
-          "Artist": "Michael Bublé",
-          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+          "Artist": "Noah Kahan",
+          "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 72,
-      "SongID": 1274871792,
-      "Title": "Are You In Love?",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Position": 104,
+      "SongID": 618689,
+      "Title": "Rudolph the Red-Nosed Reindeer (feat. The Pinafores)",
+      "Artist": "Gene Autry",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6132fb338146dcd82b2bb5c",
       "ArtistLinks": [
         {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+          "Artist": "Gene Autry",
+          "SpotifyURL": "https://open.spotify.com/artist/5ixB75BQR3ADoWQkcHQJTs"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 74,
-      "SongID": 1274871795,
-      "Title": "2 MUCH $",
-      "Artist": "Don Toliver, THE-DREAM",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Position": 108,
+      "SongID": 802525,
+      "Title": "Self Aware",
+      "Artist": "Temper City",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d6c26d2ae723f7ab553d64cc",
       "ArtistLinks": [
         {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
-          "ArtistID": 132
+          "Artist": "Temper City",
+          "SpotifyURL": "https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 119,
+      "SongID": 1291145,
+      "Title": "Homewrecker",
+      "Artist": "sombr",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a8d41dca4c7d0ef23d76dd7",
+      "ArtistLinks": [
+        {
+          "Artist": "sombr",
+          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 120,
+      "SongID": 15674,
+      "Title": "Run Away With Me",
+      "Artist": "Carly Rae Jepsen",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aaa999f62cd7309e30fdad4",
+      "ArtistLinks": [
+        {
+          "Artist": "Carly Rae Jepsen",
+          "SpotifyURL": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 1274865116,
+      "Title": "musubi",
+      "Artist": "Ayumu Imazu",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ab50746908a4af34581aacf4",
+      "ArtistLinks": [
+        {
+          "Artist": "Ayumu Imazu",
+          "SpotifyURL": "https://open.spotify.com/artist/51fH9mmZDwz1mSgUmgQIjM"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 124,
+      "SongID": 1274800683,
+      "Title": "UNETHICAL",
+      "Artist": "Faouzia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
+      "ArtistLinks": [
+        {
+          "Artist": "Faouzia",
+          "SpotifyURL": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 129,
+      "SongID": 1227620,
+      "Title": "back to friends",
+      "Artist": "sombr",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fd4049ad3b037358cf809ef",
+      "ArtistLinks": [
+        {
+          "Artist": "sombr",
+          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 139,
+      "SongID": 1272927,
+      "Title": "Die On This Hill",
+      "Artist": "SIENNA SPIRO",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f20b14e6ef58c5153e62cd48",
+      "ArtistLinks": [
+        {
+          "Artist": "SIENNA SPIRO",
+          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 147,
+      "SongID": 1228578,
+      "Title": "Die With A Smile",
+      "Artist": "Lady Gaga & Bruno Mars",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
+      "ArtistLinks": [
+        {
+          "Artist": "Lady Gaga",
+          "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+          "ArtistID": 3168
         },
         {
-          "Artist": "THE-DREAM",
-          "SpotifyURL": "https://open.spotify.com/artist/1W3FSF1BLpY3hlVIgvenLz",
-          "ArtistID": 96482
+          "Artist": "Bruno Mars",
+          "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+          "ArtistID": 113
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 77,
-      "SongID": 1672,
-      "Title": "Let It Snow Let It Snow Let It Snow",
-      "Artist": "Frank Sinatra",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b173071a3fbc4a39e5d4fcc5",
+      "Position": 148,
+      "SongID": 1272662,
+      "Title": "12 to 12",
+      "Artist": "sombr",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
       "ArtistLinks": [
         {
-          "Artist": "Frank Sinatra",
-          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+          "Artist": "sombr",
+          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 154,
+      "SongID": 2015,
+      "Title": "Into You",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e651648db439a9b5995e065",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 162,
+      "SongID": 1274872679,
+      "Title": "Babydoll",
+      "Artist": "Jamie Miller & Antonio Cipriano",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738880d138abfcc7b930144305",
+      "ArtistLinks": [
+        {
+          "Artist": "Jamie Miller",
+          "SpotifyURL": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
         },
         {
-          "Artist": "B. Swanson Quartet",
-          "SpotifyURL": "https://open.spotify.com/artist/0JXiS2FrAg3wQYJHcmZdrc"
+          "Artist": "Antonio Cipriano",
+          "SpotifyURL": "https://open.spotify.com/artist/0C3GEN7zQmGd5NDw9JTrI4"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 78,
-      "SongID": 3569,
-      "Title": "Santa Claus Is Coming to Town",
-      "Artist": "Jackson 5",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dd221971daf25e034de40f8",
+      "Position": 167,
+      "SongID": 1274870710,
+      "Title": "Music All Over Her Body",
+      "Artist": "Finn Askew",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c548437152c8caf875ffec6b",
       "ArtistLinks": [
         {
-          "Artist": "Jackson 5",
-          "SpotifyURL": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW"
+          "Artist": "Finn Askew",
+          "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 80,
-      "SongID": 1274871793,
-      "Title": "War Hero",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Position": 169,
+      "SongID": 1243660,
+      "Title": "Loser",
+      "Artist": "Tame Impala",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
       "ArtistLinks": [
         {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 82,
-      "SongID": 22657,
-      "Title": "A Holly Jolly Christmas",
-      "Artist": "Burl Ives",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273efe2a536761d4f8e8401ae62",
-      "ArtistLinks": [
-        {
-          "Artist": "Burl Ives",
-          "SpotifyURL": "https://open.spotify.com/artist/0MHgLfmQdutffmvWe5XBTN"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 86,
-      "SongID": 4221,
-      "Title": "Santa Baby",
-      "Artist": "Eartha Kitt",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cfbcba7cc35a40e08e5aff67",
-      "ArtistLinks": [
-        {
-          "Artist": "Eartha Kitt",
-          "SpotifyURL": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC",
-          "ArtistID": 1645
-        },
-        {
-          "Artist": "Henri René and His Orchestra",
-          "SpotifyURL": "https://open.spotify.com/artist/0oK8UXKZbQezeRhE0KeBAV",
-          "ArtistID": 89619
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 88,
+      "Position": 171,
       "SongID": 16830,
-      "Title": "Happy Xmas",
+      "Title": "Happy Xmas (War Is Over)",
       "Artist": "John Lennon, Yoko Ono",
       "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366142e29f8b982a466879b0d",
       "ArtistLinks": [
@@ -391,483 +418,46 @@
           "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 92,
-      "SongID": 1281449,
-      "Title": "Christmas Lights",
-      "Artist": "Coldplay",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f30d36db3dd22681531d1da",
+      "Position": 175,
+      "SongID": 1274826976,
+      "Title": "Orbiter",
+      "Artist": "Noah Kahan",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342045f14bfed607393b91735",
       "ArtistLinks": [
         {
-          "Artist": "Coldplay",
-          "SpotifyURL": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
+          "Artist": "Noah Kahan",
+          "SpotifyURL": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 93,
-      "SongID": 618689,
-      "Title": "Rudolph the Red-Nosed Reindeer",
-      "Artist": "Gene Autry",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6132fb338146dcd82b2bb5c",
+      "Position": 176,
+      "SongID": 1274871984,
+      "Title": "Maniac",
+      "Artist": "Bouss",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
       "ArtistLinks": [
         {
-          "Artist": "Gene Autry",
-          "SpotifyURL": "https://open.spotify.com/artist/5ixB75BQR3ADoWQkcHQJTs"
+          "Artist": "Bouss",
+          "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 94,
-      "SongID": 804366,
-      "Title": "This Christmas",
-      "Artist": "Donny Hathaway",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315b4801ea97bec74170e35b0",
-      "ArtistLinks": [
-        {
-          "Artist": "Donny Hathaway",
-          "SpotifyURL": "https://open.spotify.com/artist/0HU0U9kdXEHZVxUNbuQe8S"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 97,
-      "SongID": 5518,
-      "Title": "You Make It Feel Like Christmas",
-      "Artist": "Gwen Stefani",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1ead165a7504b97e66ea7c4",
-      "ArtistLinks": [
-        {
-          "Artist": "Gwen Stefani",
-          "SpotifyURL": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
-        },
-        {
-          "Artist": "Blake Shelton",
-          "SpotifyURL": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 98,
-      "SongID": 1274832671,
-      "Title": "Run Rudolph Run",
-      "Artist": "Chuck Berry",
-      "CoverImage": "",
-      "ArtistLinks": [
-        {
-          "Artist": "Chuck Berry",
-          "SpotifyURL": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 100,
-      "SongID": 1274832179,
-      "Title": "Santa Claus Is Comin' to Town",
-      "Artist": "Bruce Springsteen",
-      "CoverImage": "",
-      "ArtistLinks": [
-        {
-          "Artist": "Bruce Springsteen",
-          "SpotifyURL": "https://open.spotify.com/artist/3eqjTLE0HfPfh78zjh6TqT"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 102,
-      "SongID": 1274871798,
-      "Title": "Headache",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 106,
-      "SongID": 1274871799,
-      "Title": "Company Pt. 4",
-      "Artist": "Don Toliver, USHER",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
-          "ArtistID": 132
-        },
-        {
-          "Artist": "USHER",
-          "SpotifyURL": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj",
-          "ArtistID": 65394
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 109,
-      "SongID": 1274871794,
-      "Title": "Party With The Boys",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 111,
-      "SongID": 1274871800,
-      "Title": "SURREAL",
-      "Artist": "Don Toliver, SAILORR",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
-          "ArtistID": 132
-        },
-        {
-          "Artist": "SAILORR",
-          "SpotifyURL": "https://open.spotify.com/artist/6ucHomyCWjxmvbyqAAbSci",
-          "ArtistID": 23595
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 113,
-      "SongID": 1284699,
-      "Title": "Blue Christmas",
-      "Artist": "Elvis Presley",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2a6d54759001ebdfe9a37a1",
-      "ArtistLinks": [
-        {
-          "Artist": "Elvis Presley",
-          "SpotifyURL": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 124,
-      "SongID": 1274861455,
-      "Title": "結び",
-      "Artist": "Ayumu Imazu",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27395133adae7e60650f2b6b4b9",
-      "ArtistLinks": [
-        {
-          "Artist": "Ayumu Imazu",
-          "SpotifyURL": "https://open.spotify.com/artist/51fH9mmZDwz1mSgUmgQIjM"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 129,
-      "SongID": 5535,
-      "Title": "Christmas Without You",
-      "Artist": "Ava Max",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731c9957793d7f7c2417e123eb",
-      "ArtistLinks": [
-        {
-          "Artist": "Ava Max",
-          "SpotifyURL": "https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 130,
-      "SongID": 1081,
-      "Title": "Amanece",
-      "Artist": "Anuel AA & Haze",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e276f2d395bedd121a03685",
-      "ArtistLinks": [
-        {
-          "Artist": "Anuel AA",
-          "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-        },
-        {
-          "Artist": "Haze",
-          "SpotifyURL": "https://open.spotify.com/artist/77iZVjeYoYSl5P0K9mIiUE"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 133,
-      "SongID": 6247,
-      "Title": "Santa Claus Is Comin' to Town",
-      "Artist": "Frank Sinatra",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739457e3a848ca8bc8270f6057",
-      "ArtistLinks": [
-        {
-          "Artist": "Frank Sinatra",
-          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 135,
-      "SongID": 1274808634,
-      "Title": "SWIM",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-      "ArtistLinks": [
-        {
-          "Artist": "BTS",
-          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 138,
-      "SongID": 1274871844,
-      "Title": "Gandhi",
-      "Artist": "Mous-K & Lagui",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b644fd9dd22de0d627711c68",
-      "ArtistLinks": [
-        {
-          "Artist": "Mous-K",
-          "SpotifyURL": "https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO",
-          "ArtistID": 102753
-        },
-        {
-          "Artist": "Lagui",
-          "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4",
-          "ArtistID": 102920
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 145,
-      "SongID": 1274832174,
-      "Title": "Little Saint Nick",
-      "Artist": "The Beach Boys",
-      "CoverImage": "",
-      "ArtistLinks": [
-        {
-          "Artist": "The Beach Boys",
-          "SpotifyURL": "https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 146,
-      "SongID": 1274849971,
-      "Title": "brand new chanel$",
-      "Artist": "Slayyyter",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733103722365f06b955e03d7a8",
-      "ArtistLinks": [
-        {
-          "Artist": "Slayyyter",
-          "SpotifyURL": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 148,
-      "SongID": 1274872137,
-      "Title": "kokuhaku",
-      "Artist": "Ayumu Imazu",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fdda3465bc28aca473de058a",
-      "ArtistLinks": [
-        {
-          "Artist": "Ayumu Imazu",
-          "SpotifyURL": "https://open.spotify.com/artist/51fH9mmZDwz1mSgUmgQIjM"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 149,
-      "SongID": 12059,
-      "Title": "Stop the Cavalry",
-      "Artist": "Jona Lewie",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273323201d90d2cfe54ad0ffe87",
-      "ArtistLinks": [
-        {
-          "Artist": "Jona Lewie",
-          "SpotifyURL": "https://open.spotify.com/artist/3nohf4qILMr5aUSOsolwxB"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 159,
-      "SongID": 1274871803,
-      "Title": "Let's Get Back",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 162,
-      "SongID": 1274833124,
-      "Title": "Winter Wonderland",
-      "Artist": "Aretha Franklin",
-      "CoverImage": "",
-      "ArtistLinks": [
-        {
-          "Artist": "Aretha Franklin",
-          "SpotifyURL": "https://open.spotify.com/artist/7nwUJBm0HE4ZxD3f5cy5ok"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 163,
-      "SongID": 1295712,
-      "Title": "RUDE",
-      "Artist": "Hearts2Hearts",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27394d81f369ca76342b6b89a52",
-      "ArtistLinks": [
-        {
-          "Artist": "Hearts2Hearts",
-          "SpotifyURL": "https://open.spotify.com/artist/1ZLU77nRzQIaP23mVSYpCQ"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 166,
-      "SongID": 1274845607,
-      "Title": "Las mas bonitas son p#tas",
-      "Artist": "Anuel AA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c2c4ebb82fba77deba3d6f02",
-      "ArtistLinks": [
-        {
-          "Artist": "Anuel AA",
-          "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 170,
-      "SongID": 3043,
-      "Title": "Deck the Hall",
-      "Artist": "Nat \"King\" Cole",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
-      "ArtistLinks": [
-        {
-          "Artist": "Nat \"King\" Cole",
-          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 181,
-      "SongID": 1274833144,
-      "Title": "It's Beginning to Look a Lot Like Christmas",
-      "Artist": "Perry Como & The Fontane Sisters",
-      "CoverImage": "",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 182,
-      "SongID": 804389,
-      "Title": "Santa's Coming For Us",
-      "Artist": "Sia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
-      "ArtistLinks": [
-        {
-          "Artist": "Sia",
-          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 184,
-      "SongID": 1272713,
-      "Title": "BAILE INoLVIDABLE",
+      "Position": 185,
+      "SongID": 1257681,
+      "Title": "DtMF",
       "Artist": "Bad Bunny",
       "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
       "ArtistLinks": [
@@ -876,100 +466,92 @@
           "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 190,
-      "SongID": 1272920,
-      "Title": "melodrama",
-      "Artist": "disiz & Theodora",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee5f01b81fd02d6b2dbd70c5",
+      "SongID": 123842,
+      "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+      "Artist": "P!nk, Nate Ruess",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
       "ArtistLinks": [
         {
-          "Artist": "disiz",
-          "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
-          "ArtistID": 3889
+          "Artist": "P!nk",
+          "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
         },
         {
-          "Artist": "Theodora",
-          "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
-          "ArtistID": 12284
+          "Artist": "Nate Ruess",
+          "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 191,
-      "SongID": 7957,
-      "Title": "I Wish It Could Be Christmas Everyday",
-      "Artist": "Wizzard",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739109e03c3af357db6c39c085",
+      "Position": 192,
+      "SongID": 1272382,
+      "Title": "A Couple Minutes",
+      "Artist": "Olivia Dean",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
       "ArtistLinks": [
         {
-          "Artist": "Wizzard",
-          "SpotifyURL": "https://open.spotify.com/artist/7823Dim2TzjiQQ9wRQxyi9"
+          "Artist": "Olivia Dean",
+          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 194,
-      "SongID": 1274842005,
-      "Title": "Tchiki",
-      "Artist": "Aya Nakamura",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f694bf86d4a7975d6c2bdc4",
+      "SongID": 1274828900,
+      "Title": "Christmas Song",
+      "Artist": "back number",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358fadbd1251c21cada4895e4",
       "ArtistLinks": [
         {
-          "Artist": "Aya Nakamura",
-          "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+          "Artist": "back number",
+          "SpotifyURL": "https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 195,
-      "SongID": 1274871801,
-      "Title": "Leave This Moment",
-      "Artist": "Don Toliver, Malcolm Todd",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "Position": 196,
+      "SongID": 199,
+      "Title": "In the End",
+      "Artist": "LINKIN PARK",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366e2ae8f422bddd8eda5b93f",
       "ArtistLinks": [
         {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
-          "ArtistID": 132
-        },
-        {
-          "Artist": "Malcolm Todd",
-          "SpotifyURL": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz",
-          "ArtistID": 54358
+          "Artist": "LINKIN PARK",
+          "SpotifyURL": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 200,
-      "SongID": 1274871833,
-      "Title": "EGLISE & GRILLZ",
-      "Artist": "Laylow",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+      "SongID": 1274836528,
+      "Title": "Heavy Serenade",
+      "Artist": "NMIXX",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbecb95942f283598af3bc40",
       "ArtistLinks": [
         {
-          "Artist": "Laylow",
-          "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
+          "Artist": "NMIXX",
+          "SpotifyURL": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

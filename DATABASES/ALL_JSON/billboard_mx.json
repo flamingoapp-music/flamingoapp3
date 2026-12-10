@@ -15,7 +15,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "verified_billboard_recording",
     "MatchConfidence": 95,
@@ -31,7 +32,9 @@
         "Artist": "Grand Theft Auto VI",
         "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
       }
-    ]
+    ],
+    "ISRC": "USAT22607218",
+    "DurationMs": 111655
   },
   {
     "SongID": 1274864595,
@@ -49,7 +52,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -65,13 +69,15 @@
         "Artist": "Fuerza Regida",
         "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
-    ]
+    ],
+    "ISRC": "USANG2633552",
+    "DurationMs": 149729
   },
   {
     "SongID": 1274848083,
     "Position": 3,
     "Title": "BbY WOW",
-    "Artist": "KAROL G, Judeline, rusowsky",
+    "Artist": "KAROL G, Judeline & rusowsky",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
     "Album": "NO ME ARREPIENTO DE SENTIR TANTO",
     "Duration": "3:45",
@@ -83,7 +89,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -103,11 +110,52 @@
         "Artist": "rusowsky",
         "SpotifyURL": "https://open.spotify.com/artist/1XEVu7gdRFfzEFqsPrancH"
       }
+    ],
+    "ISRC": "USUG12607940",
+    "DurationMs": 225834
+  },
+  {
+    "SongID": 1274871319,
+    "Position": 4,
+    "Title": "ATRAVESAO",
+    "Artist": "Rey Quinto & Peso Pluma",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b70237f762198c2ae219fa9",
+    "Album": "ATRAVESAO",
+    "Duration": "3:00",
+    "Popularity": 76,
+    "ReleaseDate": "2026-11-19",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, música mexicana, sad sierreño, banda",
+    "Spotify_URL": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
+    "SpotifyTrackID": "6U7pLc5fR5ksO2Ljl7Bgjo",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ISRC": "USWL12605493",
+    "DurationMs": 180000,
+    "ArtistLinks": [
+      {
+        "Artist": "Rey Quinto",
+        "SpotifyURL": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0",
+        "ArtistID": 68715
+      },
+      {
+        "Artist": "Peso Pluma",
+        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
+        "ArtistID": 1010
+      }
     ]
   },
   {
     "SongID": 1274863156,
-    "Position": 4,
+    "Position": 5,
     "Title": "Cuando No Era Cantante RMX - Remix",
     "Artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27320f47eb78dce77f0464dd13c",
@@ -121,7 +169,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
@@ -149,8 +198,39 @@
     ]
   },
   {
+    "SongID": 1274840326,
+    "Position": 6,
+    "Title": "King Of Watches",
+    "Artist": "Omar Camacho",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27338ccaf860a6c35e2e3f8a0a7",
+    "Album": "Nunca Voy a Morir",
+    "Duration": "2:27",
+    "Popularity": 87,
+    "ReleaseDate": "2026-05-28",
+    "Genre": "electro corridos, corrido, corridos tumbados, dembow belico, corridos bélicos",
+    "Spotify_URL": "https://open.spotify.com/track/47ovAtI7DPTKTPbyRsqHmc",
+    "SpotifyTrackID": "47ovAtI7DPTKTPbyRsqHmc",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Omar Camacho",
+        "SpotifyURL": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
+      }
+    ]
+  },
+  {
     "SongID": 1274857817,
-    "Position": 5,
+    "Position": 7,
     "Title": "Olivia La Flaka",
     "Artist": "Natanael Cano , Tito Double P , Victor Mendivil & Ovi",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273340356d2fc73f7acae0174bb",
@@ -164,7 +244,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -192,7 +273,7 @@
   },
   {
     "SongID": 1274848309,
-    "Position": 6,
+    "Position": 8,
     "Title": "RIKI",
     "Artist": "Neton Vega",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273476b0e8446a0724a7adcd02b",
@@ -206,7 +287,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -221,22 +303,23 @@
     ]
   },
   {
-    "SongID": 1274840326,
-    "Position": 7,
-    "Title": "King Of Watches",
-    "Artist": "Omar Camacho",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27338ccaf860a6c35e2e3f8a0a7",
-    "Album": "Nunca Voy a Morir",
-    "Duration": "2:27",
-    "Popularity": 87,
-    "ReleaseDate": "2026-05-28",
-    "Genre": "electro corridos, corrido, corridos tumbados, dembow belico, corridos bélicos",
-    "Spotify_URL": "https://open.spotify.com/track/47ovAtI7DPTKTPbyRsqHmc",
-    "SpotifyTrackID": "47ovAtI7DPTKTPbyRsqHmc",
+    "SongID": 1274809866,
+    "Position": 9,
+    "Title": "Ayudame",
+    "Artist": "LOS DOS DE TAMAULIPAS",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734736816bc27baed54e097a48",
+    "Album": "Ayúdame",
+    "Duration": "2:41",
+    "Popularity": 80,
+    "ReleaseDate": "2026-03-27",
+    "Genre": "corrido, corridos bélicos, corridos tumbados",
+    "Spotify_URL": "https://open.spotify.com/track/5CnyWDjFwt7g0yPD2zdA4W",
+    "SpotifyTrackID": "5CnyWDjFwt7g0yPD2zdA4W",
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -245,14 +328,14 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Omar Camacho",
-        "SpotifyURL": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
+        "Artist": "LOS DOS DE TAMAULIPAS",
+        "SpotifyURL": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
       }
     ]
   },
   {
     "SongID": 1294855,
-    "Position": 8,
+    "Position": 10,
     "Title": "Demencia",
     "Artist": "Junior H & Gael Valenzuela",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1b7ee109bd8626cad94f478",
@@ -266,7 +349,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -285,8 +369,39 @@
     ]
   },
   {
+    "SongID": 1292795,
+    "Position": 11,
+    "Title": "Todo Lo Fue",
+    "Artist": "Lenin Ramirez",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334fc9cf3365e3e9d5f86ffe3",
+    "Album": "Reinicio",
+    "Duration": "3:12",
+    "Popularity": 87,
+    "ReleaseDate": "2024-05-24",
+    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, sad sierreño, corridos tumbados",
+    "Spotify_URL": "https://open.spotify.com/track/0Sa8aRfGckW0qUGLrBwoBG",
+    "SpotifyTrackID": "0Sa8aRfGckW0qUGLrBwoBG",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Lenin Ramírez",
+        "SpotifyURL": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
+      }
+    ]
+  },
+  {
     "SongID": 1274813659,
-    "Position": 9,
+    "Position": 12,
     "Title": "Nalguita & Teta",
     "Artist": "Neton Vega",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b0c57d574fae5bbb4f3c8de",
@@ -300,7 +415,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -315,22 +431,54 @@
     ]
   },
   {
-    "SongID": 1274809866,
-    "Position": 10,
-    "Title": "Ayudame",
-    "Artist": "LOS DOS DE TAMAULIPAS",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734736816bc27baed54e097a48",
-    "Album": "Ayúdame",
-    "Duration": "2:41",
-    "Popularity": 80,
-    "ReleaseDate": "2026-03-27",
-    "Genre": "corrido, corridos bélicos, corridos tumbados",
-    "Spotify_URL": "https://open.spotify.com/track/5CnyWDjFwt7g0yPD2zdA4W",
-    "SpotifyTrackID": "5CnyWDjFwt7g0yPD2zdA4W",
+    "SongID": 1274095,
+    "Position": 13,
+    "Title": "Pvta Luna",
+    "Artist": "Neton Vega",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c3ba1d7cd1468c7e5a2ddda",
+    "Album": "Pvta Luna",
+    "Duration": "3:18",
+    "Popularity": 86,
+    "ReleaseDate": "2025-09-26",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico",
+    "Spotify_URL": "https://open.spotify.com/track/33MeEaRCeIQMSRyFTr5ZJU",
+    "SpotifyTrackID": "33MeEaRCeIQMSRyFTr5ZJU",
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Neton Vega",
+        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
+      }
+    ]
+  },
+  {
+    "SongID": 1274222,
+    "Position": 14,
+    "Title": "Caperuza",
+    "Artist": "Fuerza Regida",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
+    "Album": "111XPANTIA",
+    "Duration": "2:59",
+    "Popularity": 87,
+    "ReleaseDate": "2025-05-02",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
+    "Spotify_URL": "https://open.spotify.com/track/6272S5nkbOvQDazRYq6muV",
+    "SpotifyTrackID": "6272S5nkbOvQDazRYq6muV",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -339,14 +487,14 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "LOS DOS DE TAMAULIPAS",
-        "SpotifyURL": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
       }
     ]
   },
   {
     "SongID": 1274833525,
-    "Position": 11,
+    "Position": 15,
     "Title": "Tiroteo",
     "Artist": "Marc Seguí, Pol Granch, Rauw Alejandro",
     "CoverImage": "https://charts-static.billboard.com/img/2021/07/marcsegui-000-tiroteo-0im-180x180.jpg",
@@ -359,7 +507,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
@@ -382,222 +531,8 @@
     ]
   },
   {
-    "SongID": 1274095,
-    "Position": 12,
-    "Title": "Pvta Luna",
-    "Artist": "Neton Vega",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c3ba1d7cd1468c7e5a2ddda",
-    "Album": "Pvta Luna",
-    "Duration": "3:18",
-    "Popularity": 86,
-    "ReleaseDate": "2025-09-26",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico",
-    "Spotify_URL": "https://open.spotify.com/track/33MeEaRCeIQMSRyFTr5ZJU",
-    "SpotifyTrackID": "33MeEaRCeIQMSRyFTr5ZJU",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Neton Vega",
-        "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
-      }
-    ]
-  },
-  {
-    "SongID": 1274870830,
-    "Position": 13,
-    "Title": "MANA",
-    "Artist": "Clave Especial",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b50d7cfbaaf354fad05cb40",
-    "Album": "MAÑA",
-    "Duration": "2:01",
-    "Popularity": 82,
-    "ReleaseDate": "2026-11-05",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana",
-    "Spotify_URL": "https://open.spotify.com/track/1Cu21QoqwsiM1l8Z8cvFVA",
-    "SpotifyTrackID": "1Cu21QoqwsiM1l8Z8cvFVA",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Clave Especial",
-        "SpotifyURL": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
-      }
-    ]
-  },
-  {
-    "SongID": 1292795,
-    "Position": 14,
-    "Title": "Todo Lo Fue",
-    "Artist": "Lenin Ramirez",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334fc9cf3365e3e9d5f86ffe3",
-    "Album": "Reinicio",
-    "Duration": "3:12",
-    "Popularity": 87,
-    "ReleaseDate": "2024-05-24",
-    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, sad sierreño, corridos tumbados",
-    "Spotify_URL": "https://open.spotify.com/track/0Sa8aRfGckW0qUGLrBwoBG",
-    "SpotifyTrackID": "0Sa8aRfGckW0qUGLrBwoBG",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Lenin Ramírez",
-        "SpotifyURL": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
-      }
-    ]
-  },
-  {
-    "SongID": 1274222,
-    "Position": 15,
-    "Title": "Caperuza",
-    "Artist": "Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
-    "Album": "111XPANTIA",
-    "Duration": "2:59",
-    "Popularity": 87,
-    "ReleaseDate": "2025-05-02",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, sad sierreño, electro corridos",
-    "Spotify_URL": "https://open.spotify.com/track/6272S5nkbOvQDazRYq6muV",
-    "SpotifyTrackID": "6272S5nkbOvQDazRYq6muV",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      }
-    ]
-  },
-  {
-    "SongID": 1274848310,
-    "Position": 16,
-    "Title": "Dandy Hats",
-    "Artist": "El Rabbanito",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4c7dd8f43cd372861c8eb75",
-    "Album": "Dandy Hats",
-    "Duration": "2:50",
-    "Popularity": 81,
-    "ReleaseDate": "2026-07-17",
-    "Genre": "corrido, corridos bélicos, corridos tumbados",
-    "Spotify_URL": "https://open.spotify.com/track/0e3T2reBHLVK9ENgEg0WmH",
-    "SpotifyTrackID": "0e3T2reBHLVK9ENgEg0WmH",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "El Rabbanito",
-        "SpotifyURL": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
-      }
-    ]
-  },
-  {
-    "SongID": 1274813555,
-    "Position": 17,
-    "Title": "Tu Boda",
-    "Artist": "Oscar Maydon & Fuerza Regida",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731841b15585341c98f761d252",
-    "Album": "Tu Boda",
-    "Duration": "3:45",
-    "Popularity": 85,
-    "ReleaseDate": "2024-09-26",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, sad sierreño, música mexicana, sierreño, banda",
-    "Spotify_URL": "https://open.spotify.com/track/1cOboCuWYI2osTOfolMRS6",
-    "SpotifyTrackID": "1cOboCuWYI2osTOfolMRS6",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Oscar Maydon",
-        "SpotifyURL": "https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5"
-      },
-      {
-        "Artist": "Fuerza Regida",
-        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-      }
-    ]
-  },
-  {
-    "SongID": 1289960,
-    "Position": 18,
-    "Title": "Polvo Rosita",
-    "Artist": "Lenin Ramirez",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334fc9cf3365e3e9d5f86ffe3",
-    "Album": "Reinicio",
-    "Duration": "2:39",
-    "Popularity": 84,
-    "ReleaseDate": "2024-05-24",
-    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, sad sierreño, corridos tumbados",
-    "Spotify_URL": "https://open.spotify.com/track/5ahJTs5f6GAAFOYhK3ojP8",
-    "SpotifyTrackID": "5ahJTs5f6GAAFOYhK3ojP8",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_artist",
-    "MatchConfidence": 90,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Lenin Ramírez",
-        "SpotifyURL": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
-      }
-    ]
-  },
-  {
     "SongID": 1227664,
-    "Position": 19,
+    "Position": 16,
     "Title": "Tu Sancho",
     "Artist": "Fuerza Regida",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
@@ -611,7 +546,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -626,8 +562,70 @@
     ]
   },
   {
+    "SongID": 1227666,
+    "Position": 17,
+    "Title": "Marlboro Rojo",
+    "Artist": "Fuerza Regida",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e90fbdec84b25e46573469",
+    "Album": "111XPANTIA",
+    "Duration": "3:04",
+    "Popularity": 88,
+    "ReleaseDate": "2025-05-02",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, música mexicana, sierreño, banda, electro corridos, sad sierreño, dembow belico",
+    "Spotify_URL": "https://open.spotify.com/track/3hpm0fTeSqlhJbnqAgaLZs",
+    "SpotifyTrackID": "3hpm0fTeSqlhJbnqAgaLZs",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      }
+    ]
+  },
+  {
+    "SongID": 1274870829,
+    "Position": 18,
+    "Title": "Volvere A Amar",
+    "Artist": "Valentin Elizalde",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370048b13fbea2747c60acedd",
+    "Album": "Volveré a Amar",
+    "Duration": "3:51",
+    "Popularity": 76,
+    "ReleaseDate": "2004-01-01",
+    "Genre": "banda, norteño, corrido, grupera, ranchera",
+    "Spotify_URL": "https://open.spotify.com/track/5QFuPzUEkWsTszwYyswsbB",
+    "SpotifyTrackID": "5QFuPzUEkWsTszwYyswsbB",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Valentín Elizalde",
+        "SpotifyURL": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+      }
+    ]
+  },
+  {
     "SongID": 1292181,
-    "Position": 20,
+    "Position": 19,
     "Title": "Dano",
     "Artist": "Peso Pluma & Tito Double P",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9e6a250ea86a8f387873ef9",
@@ -641,7 +639,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -660,86 +659,23 @@
     ]
   },
   {
-    "SongID": 1274871319,
-    "Position": 21,
-    "Title": "ATRAVESAO",
-    "Artist": "Rey Quinto, Peso Pluma",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b70237f762198c2ae219fa9",
-    "Album": "ATRAVESAO",
-    "Duration": "3:00",
-    "Popularity": 76,
-    "ReleaseDate": "2026-11-19",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, música mexicana, sad sierreño, banda",
-    "Spotify_URL": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
-    "SpotifyTrackID": "6U7pLc5fR5ksO2Ljl7Bgjo",
+    "SongID": 1274848310,
+    "Position": 20,
+    "Title": "Dandy Hats",
+    "Artist": "El Rabbanito",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4c7dd8f43cd372861c8eb75",
+    "Album": "Dandy Hats",
+    "Duration": "2:50",
+    "Popularity": 81,
+    "ReleaseDate": "2026-07-17",
+    "Genre": "corrido, corridos bélicos, corridos tumbados",
+    "Spotify_URL": "https://open.spotify.com/track/0e3T2reBHLVK9ENgEg0WmH",
+    "SpotifyTrackID": "0e3T2reBHLVK9ENgEg0WmH",
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_unique_title_primary_artist",
-    "MatchConfidence": 0,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Rey Quinto",
-        "SpotifyURL": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0"
-      },
-      {
-        "Artist": "Peso Pluma",
-        "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
-      }
-    ]
-  },
-  {
-    "SongID": 1273839,
-    "Position": 22,
-    "Title": "Superestrella",
-    "Artist": "Aitana",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9c382b5b9b3221428da47c2",
-    "Album": "CUARTO AZUL",
-    "Duration": "3:03",
-    "Popularity": 89,
-    "ReleaseDate": "2025-05-29",
-    "Genre": "2020s, electropop, latin, latin pop",
-    "Spotify_URL": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
-    "SpotifyTrackID": "6hpuesKPNa3WhV48O7Fa47",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
-    "WeekFolder": "2026-W50",
-    "SongIDSource": "master_canonical_raw_billboard",
-    "MatchConfidence": 95,
-    "VersionType": "original",
-    "IsRemix": 0,
-    "PlatformCode": "billboard",
-    "ArtistLinks": [
-      {
-        "Artist": "Aitana",
-        "SpotifyURL": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
-      }
-    ]
-  },
-  {
-    "SongID": 1274849239,
-    "Position": 23,
-    "Title": "Mar Azul",
-    "Artist": "Natanael Cano",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273edb4c6059fc3b6619817cbf6",
-    "Album": "Mar Azul",
-    "Duration": "3:41",
-    "Popularity": 72,
-    "ReleaseDate": "2026-08-27",
-    "Genre": "corridos tumbados, corrido, corridos bélicos, sad sierreño, sierreño, electro corridos, música mexicana, banda",
-    "Spotify_URL": "https://open.spotify.com/track/23SET9hn8zMfkhH43SqNCE",
-    "SpotifyTrackID": "23SET9hn8zMfkhH43SqNCE",
-    "Platform": "billboard",
-    "CountryName": "Mexico Songs",
-    "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -748,14 +684,45 @@
     "PlatformCode": "billboard",
     "ArtistLinks": [
       {
-        "Artist": "Natanael Cano",
-        "SpotifyURL": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P"
+        "Artist": "El Rabbanito",
+        "SpotifyURL": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
+      }
+    ]
+  },
+  {
+    "SongID": 1289960,
+    "Position": 21,
+    "Title": "Polvo Rosita",
+    "Artist": "Lenin Ramirez",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27334fc9cf3365e3e9d5f86ffe3",
+    "Album": "Reinicio",
+    "Duration": "2:39",
+    "Popularity": 84,
+    "ReleaseDate": "2024-05-24",
+    "Genre": "corrido, banda, sierreño, corridos bélicos, norteño, sad sierreño, corridos tumbados",
+    "Spotify_URL": "https://open.spotify.com/track/5ahJTs5f6GAAFOYhK3ojP8",
+    "SpotifyTrackID": "5ahJTs5f6GAAFOYhK3ojP8",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Lenin Ramírez",
+        "SpotifyURL": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
       }
     ]
   },
   {
     "SongID": 1274871521,
-    "Position": 24,
+    "Position": 22,
     "Title": "Al Final De Nuestra Historia",
     "Artist": "La Arrolladora Banda El Limón De Rene Camacho",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273600136f85b15adb5e4655be2",
@@ -769,10 +736,11 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "spotify_api_title_artist",
-    "MatchConfidence": 100,
+    "SongIDSource": "master_unique_title_artist",
+    "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
@@ -784,8 +752,45 @@
     ]
   },
   {
+    "SongID": 1274813555,
+    "Position": 23,
+    "Title": "Tu Boda",
+    "Artist": "Oscar Maydon & Fuerza Regida",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731841b15585341c98f761d252",
+    "Album": "Tu Boda",
+    "Duration": "3:45",
+    "Popularity": 85,
+    "ReleaseDate": "2024-09-26",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico, sad sierreño, música mexicana, sierreño, banda",
+    "Spotify_URL": "https://open.spotify.com/track/1cOboCuWYI2osTOfolMRS6",
+    "SpotifyTrackID": "1cOboCuWYI2osTOfolMRS6",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_unique_title_primary_artist",
+    "MatchConfidence": 0,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Oscar Maydon",
+        "SpotifyURL": "https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5"
+      },
+      {
+        "Artist": "Fuerza Regida",
+        "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+      }
+    ],
+    "ISRC": "QZ9QQ2400535",
+    "DurationMs": 225880
+  },
+  {
     "SongID": 1251208,
-    "Position": 25,
+    "Position": 24,
     "Title": "Tus Mentiras - En Vivo",
     "Artist": "Moy Bobadilla",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730872396fdbc4e8121a6bbb6f",
@@ -799,7 +804,8 @@
     "Platform": "billboard",
     "CountryName": "Mexico Songs",
     "CountryCode": "mx",
-    "ChartDate": "2026-12-05",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
@@ -810,6 +816,37 @@
       {
         "Artist": "Moy Bobadilla",
         "SpotifyURL": "https://open.spotify.com/artist/6H8yLg2ml8H94LRjriezMR"
+      }
+    ]
+  },
+  {
+    "SongID": 1273839,
+    "Position": 25,
+    "Title": "Superestrella",
+    "Artist": "Aitana",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9c382b5b9b3221428da47c2",
+    "Album": "CUARTO AZUL",
+    "Duration": "3:03",
+    "Popularity": 89,
+    "ReleaseDate": "2025-05-29",
+    "Genre": "2020s, electropop, latin, latin pop",
+    "Spotify_URL": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
+    "SpotifyTrackID": "6hpuesKPNa3WhV48O7Fa47",
+    "Platform": "billboard",
+    "CountryName": "Mexico Songs",
+    "CountryCode": "mx",
+    "ChartDate": "2026-12-12",
+    "ExtractedAt": "2026-12-09 20:51:55",
+    "WeekFolder": "2026-W50",
+    "SongIDSource": "master_canonical_raw_billboard",
+    "MatchConfidence": 95,
+    "VersionType": "original",
+    "IsRemix": 0,
+    "PlatformCode": "billboard",
+    "ArtistLinks": [
+      {
+        "Artist": "Aitana",
+        "SpotifyURL": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
       }
     ]
   }

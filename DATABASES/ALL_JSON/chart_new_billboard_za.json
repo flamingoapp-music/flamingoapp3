@@ -2,11 +2,78 @@
   "Platform": "billboard",
   "Market": "ZA",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_za.json",
   "NewFile": "chart_new_billboard_za.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 13,
+      "SongID": 1274871264,
+      "Title": "Vukani",
+      "Artist": "Kabza De Small & Msaki",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd0c66e614f3e8906aa02fc1",
+      "ArtistLinks": [
+        {
+          "Artist": "Kabza De Small",
+          "SpotifyURL": "https://open.spotify.com/artist/1bNjWBFWsAAzZSR59lRdpR",
+          "ArtistID": 2191
+        },
+        {
+          "Artist": "Msaki",
+          "SpotifyURL": "https://open.spotify.com/artist/5Oj5jQ98vsoHeIGqCS9Dfq",
+          "ArtistID": 39530
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 16,
+      "SongID": 1274872341,
+      "Title": "Xigubu",
+      "Artist": "ShakaMan YKTV, Lowbass Djy & Royal MusiQ Featuring Ag'zo & Djy Mash SA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c02d0f19ea4e669683a071f",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 18,
+      "SongID": 1274801845,
+      "Title": "Khanya Njalo",
+      "Artist": "Kabza De Small & Zawadi Yamungu",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c891a3d7239b93542493ec47",
+      "ArtistLinks": [
+        {
+          "Artist": "Kabza De Small",
+          "SpotifyURL": "https://open.spotify.com/artist/1bNjWBFWsAAzZSR59lRdpR",
+          "ArtistID": 2191
+        },
+        {
+          "Artist": "Zawadi Yamungu",
+          "SpotifyURL": "https://open.spotify.com/artist/1cfkRhGxegzAt8KlgVF0vl",
+          "ArtistID": 87015
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 21,
+      "SongID": 1162734,
+      "Title": "Abantwana Bakho",
+      "Artist": "DJ Maphorisa, Xduppy & Kabza De Small Featuring Young Stunna, Thatohatsi & Nkosazana Daughter",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fcb9128344b2424f8f8e5db",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

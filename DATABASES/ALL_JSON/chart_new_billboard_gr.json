@@ -2,11 +2,103 @@
   "Platform": "billboard",
   "Market": "GR",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_gr.json",
   "NewFile": "chart_new_billboard_gr.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 3,
+      "SongID": 1274872015,
+      "Title": "Connect",
+      "Artist": "Bres, Light, Ivan Greko",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6224f0e73bf31ff310620ea",
+      "ArtistLinks": [
+        {
+          "Artist": "Bres",
+          "SpotifyURL": "https://open.spotify.com/artist/3KqadO00DMt4lSqyEE5CTr"
+        },
+        {
+          "Artist": "Light",
+          "SpotifyURL": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        },
+        {
+          "Artist": "Ivan Greko",
+          "SpotifyURL": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 12,
+      "SongID": 1274871309,
+      "Title": "TO XEIS ME TA LOGIA",
+      "Artist": "Kidd & Evangelia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273817b98a3a468f211c20f11d1",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 15,
+      "SongID": 1277608,
+      "Title": "Last Christmas",
+      "Artist": "Wham!",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d2adaa21ad616df6241e7d",
+      "ArtistLinks": [
+        {
+          "Artist": "Wham!",
+          "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 20,
+      "SongID": 802613,
+      "Title": "Poios Na Sou To Pei",
+      "Artist": "TOQUEL, LILA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273858513e3fb054391e6a331ee",
+      "ArtistLinks": [
+        {
+          "Artist": "TOQUEL",
+          "SpotifyURL": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "Artist": "LILA",
+          "SpotifyURL": "https://open.spotify.com/artist/69EosSfMcqIxCMw7VeVPVC"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 1274871313,
+      "Title": "Kompina",
+      "Artist": "Arab & Lami",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4037766d0b6d74afdaf14f3",
+      "ArtistLinks": [
+        {
+          "Artist": "Arab",
+          "SpotifyURL": "https://open.spotify.com/artist/3h3WR8UDyRk15U74xAXE7a"
+        },
+        {
+          "Artist": "Lami",
+          "SpotifyURL": "https://open.spotify.com/artist/5V9DCSxcVep57RMyCfL2TP"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

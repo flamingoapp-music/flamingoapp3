@@ -1,16 +1,128 @@
 {
   "Platform": "am",
   "Market": "KE",
-  "Week": "2026-W49",
-  "ChartDate": "2026-12-06",
-  "PreviousWeek": "2026-W48",
-  "PreviousChartDate": "2026-11-28",
+  "Week": "2026-W50",
+  "ChartDate": "2026-12-09",
+  "PreviousWeek": "2026-W49",
+  "PreviousChartDate": "2026-12-06",
   "Status": "AVAILABLE",
   "GeneralFile": "am_ke.json",
   "NewFile": "chart_new_am_ke.json",
   "Tracks": [
     {
-      "Position": 29,
+      "Position": 21,
+      "SongID": 11071,
+      "Title": "Ginger (feat. Burna Boy)",
+      "Artist": "Wizkid, Burna Boy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5b1023769a6bf19b14d66ab",
+      "ArtistLinks": [
+        {
+          "Artist": "Wizkid",
+          "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        },
+        {
+          "Artist": "Burna Boy",
+          "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 46,
+      "SongID": 2092,
+      "Title": "Wild Thoughts (feat. Rihanna & Bryson Tiller)",
+      "Artist": "DJ Khaled, Rihanna, Bryson Tiller",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
+      "ArtistLinks": [
+        {
+          "Artist": "DJ Khaled",
+          "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+        },
+        {
+          "Artist": "Rihanna",
+          "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+        },
+        {
+          "Artist": "Bryson Tiller",
+          "SpotifyURL": "https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 57,
+      "SongID": 1274871783,
+      "Title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 60,
+      "SongID": 1274864765,
+      "Title": "Askies I'm Sorry",
+      "Artist": "House Of ESAMA, Nevrr49, Jay Music, Loony Q, Ndade Smash",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735eff55c974ba85f8fc0ac232",
+      "ArtistLinks": [
+        {
+          "Artist": "House Of ESAMA",
+          "SpotifyURL": "https://open.spotify.com/artist/1nml1m6E2S513qiBWhgsZQ"
+        },
+        {
+          "Artist": "Nevrr49",
+          "SpotifyURL": "https://open.spotify.com/artist/36h0zByMWDwoORD0klYp3S"
+        },
+        {
+          "Artist": "Jay Music",
+          "SpotifyURL": "https://open.spotify.com/artist/7AE6YSdoxlOzzW4kaYcNdi"
+        },
+        {
+          "Artist": "Loony Q",
+          "SpotifyURL": "https://open.spotify.com/artist/63k6MOZctLy9IFJqdYgKDv"
+        },
+        {
+          "Artist": "Ndade Smash",
+          "SpotifyURL": "https://open.spotify.com/artist/4jg57kP6oMyuQ5vKSMZJVp"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 64,
+      "SongID": 1274863093,
+      "Title": "Shing",
+      "Artist": "Kapitani, Toxic Lyrikali",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c1fb80cbf50d1de2616bb2e",
+      "ArtistLinks": [
+        {
+          "Artist": "Kapitani",
+          "SpotifyURL": "https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy"
+        },
+        {
+          "Artist": "Toxic Lyrikali",
+          "SpotifyURL": "https://open.spotify.com/artist/53nMUZwbwGd2cdY8P8EsHD"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 69,
       "SongID": 1274871786,
       "Title": "CENTERSTAGE",
       "Artist": "Don Toliver, Roy Blair",
@@ -27,411 +139,312 @@
           "ArtistID": 107092
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 43,
-      "SongID": 1274871787,
-      "Title": "$100,000,000",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 79,
-      "SongID": 1274871791,
-      "Title": "DONCHELLA",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 89,
-      "SongID": 779138,
-      "Title": "The Rapture Pt.III",
-      "Artist": "&ME, Black Coffee, Keinemusik",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27363f925125a5848c42a5fdf6b",
-      "ArtistLinks": [
-        {
-          "Artist": "&ME",
-          "SpotifyURL": "https://open.spotify.com/artist/5mIowAJMp7RKNheelruV5z"
-        },
-        {
-          "Artist": "Black Coffee",
-          "SpotifyURL": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc"
-        },
-        {
-          "Artist": "Keinemusik",
-          "SpotifyURL": "https://open.spotify.com/artist/26WKgv73kRHD0gEDKD1i8j"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 98,
-      "SongID": 1274871792,
-      "Title": "Are You In Love?",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 126,
-      "SongID": 1274808573,
-      "Title": "Inauma",
-      "Artist": "Bien",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273712b997e209a412618bf7d63",
+      "SongID": 1289508,
+      "Title": "Ungenzani",
+      "Artist": "Dlala Thukzin, MK Productions & Blaq Seed",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273753bd171a42d4c9e8ef2530e",
       "ArtistLinks": [
         {
-          "Artist": "Bien",
-          "SpotifyURL": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
+          "Artist": "Dlala Thukzin",
+          "SpotifyURL": "https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD"
+        },
+        {
+          "Artist": "MK Productions",
+          "SpotifyURL": "https://open.spotify.com/artist/6jUYsFkr46ErYnMV82HgQ8"
+        },
+        {
+          "Artist": "Blaq Seed",
+          "SpotifyURL": "https://open.spotify.com/artist/1BQ05DaaqFSpBdBs6gw81v"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 133,
-      "SongID": 1274871794,
-      "Title": "Party With The Boys",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738bbb613d6a46052d9fc719ff",
+      "Position": 144,
+      "SongID": 1274803155,
+      "Title": "Lengoma (feat. Sami'Kay & Misokuhle)",
+      "Artist": "MSA, Sami'Kay, Misokuhle",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335bb4adf78af29614fb40d11",
       "ArtistLinks": [
         {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+          "Artist": "MSA",
+          "SpotifyURL": "https://open.spotify.com/artist/4BH1zvz8ZEu7RqwaY5ygkI"
+        },
+        {
+          "Artist": "Sami'Kay",
+          "SpotifyURL": "https://open.spotify.com/artist/7zlPsI1JA3iBmLOZIlLRQ7"
+        },
+        {
+          "Artist": "Misokuhle",
+          "SpotifyURL": "https://open.spotify.com/artist/7ch05S0MB1zfGB50F7PRCL"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 147,
-      "SongID": 1274803791,
-      "Title": "TWIST & TURN (feat. Drake & PARTYNEXTDOOR)",
-      "Artist": "Popcaan, Drake, PARTYNEXTDOOR",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e0891fd9b9c83a974645c467",
+      "SongID": 1274872203,
+      "Title": "Bigger (from GTAVI: The Album)",
+      "Artist": "Burna Boy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f3cf972223d5fd0f60a4a53",
       "ArtistLinks": [
         {
-          "Artist": "Popcaan",
-          "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
-        },
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "Artist": "PARTYNEXTDOOR",
-          "SpotifyURL": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
+          "Artist": "Burna Boy",
+          "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 148,
-      "SongID": 1274803175,
-      "Title": "Beta",
-      "Artist": "Mutoriah",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733eaf9097b851f9a6fcfed147",
+      "SongID": 113593,
+      "Title": "Blinding Lights",
+      "Artist": "The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
       "ArtistLinks": [
         {
-          "Artist": "Mutoriah",
-          "SpotifyURL": "https://open.spotify.com/artist/23fYD3tClohzF1Afng7tPJ"
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 151,
-      "SongID": 1274835981,
-      "Title": "B's On The Table (feat. 21 Savage)",
-      "Artist": "Drake, 21 Savage",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c00b5d46b1450f427207e44",
+      "SongID": 611491,
+      "Title": "Jam (feat. Wizkid)",
+      "Artist": "StarBoy, Chronixx, Wizkid",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b591226670a8cb4a4cecc3cb",
       "ArtistLinks": [
         {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "Artist": "21 Savage",
-          "SpotifyURL": "https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft"
+          "Artist": "Starboy X",
+          "SpotifyURL": "https://open.spotify.com/artist/0Fvud1OrUvlMHqxbEGmtnj"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 153,
-      "SongID": 1274800844,
-      "Title": "March Madness",
-      "Artist": "Future",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dc014d6cf51f0ff8bdd76764",
+      "SongID": 1292234,
+      "Title": "Turbulence",
+      "Artist": "Wizkid & Asake",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732d9d222a08cb2e589cf4288e",
       "ArtistLinks": [
         {
-          "Artist": "Future",
-          "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 156,
-      "SongID": 1274871798,
-      "Title": "Headache",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 164,
-      "SongID": 1274871793,
-      "Title": "War Hero",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 167,
-      "SongID": 1274835974,
-      "Title": "Shabang",
-      "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c00b5d46b1450f427207e44",
-      "ArtistLinks": [
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 171,
-      "SongID": 1274801017,
-      "Title": "how you did that (feat. Kodak Black)",
-      "Artist": "Gunna, Kodak Black",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273095bca744b48a058767a8f48",
-      "ArtistLinks": [
-        {
-          "Artist": "Gunna",
-          "SpotifyURL": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+          "Artist": "Wizkid",
+          "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
         },
         {
-          "Artist": "Kodak Black",
-          "SpotifyURL": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
+          "Artist": "Asake",
+          "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 175,
-      "SongID": 1274802707,
-      "Title": "Nairobi",
-      "Artist": "Marioo & Bien",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7059e02abaf33c587ac1d99",
+      "Position": 155,
+      "SongID": 1274844231,
+      "Title": "the feeling",
+      "Artist": "Steve Lacy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c2051e257fca29adecca19ee",
       "ArtistLinks": [
         {
-          "Artist": "Marioo",
-          "SpotifyURL": "https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe"
-        },
-        {
-          "Artist": "Bien",
-          "SpotifyURL": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
+          "Artist": "Steve Lacy",
+          "SpotifyURL": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 178,
-      "SongID": 4218,
-      "Title": "pushin P (feat. Young Thug)",
-      "Artist": "Gunna, Future, Young Thug",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273095bca744b48a058767a8f48",
+      "Position": 163,
+      "SongID": 555073,
+      "Title": "Get You (feat. Kali Uchis)",
+      "Artist": "Daniel Caesar, Kali Uchis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733138f891f3075c9c5d944037",
       "ArtistLinks": [
         {
-          "Artist": "Gunna",
-          "SpotifyURL": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+          "Artist": "Daniel Caesar",
+          "SpotifyURL": "https://open.spotify.com/artist/20wkVLutqVOYrc0kxFs7rA"
         },
         {
-          "Artist": "Future",
-          "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+          "Artist": "Kali Uchis",
+          "SpotifyURL": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 166,
+      "SongID": 1274823700,
+      "Title": "Fever",
+      "Artist": "Wizkid",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e74362b470526cda9f124eb",
+      "ArtistLinks": [
+        {
+          "Artist": "Wizkid",
+          "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 179,
+      "SongID": 541108,
+      "Title": "Go Crazy",
+      "Artist": "Chris Brown & Young Thug",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bff2af834c576eaab5bc4d0f",
+      "ArtistLinks": [
+        {
+          "Artist": "Chris Brown",
+          "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
         },
         {
           "Artist": "Young Thug",
           "SpotifyURL": "https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 180,
-      "SongID": 1605,
-      "Title": "Broken Clocks",
-      "Artist": "SZA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27306d56b057cce5797538a16d5",
-      "ArtistLinks": [
-        {
-          "Artist": "SZA",
-          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 181,
-      "SongID": 1274835978,
-      "Title": "Whisper My Name",
+      "SongID": 1274849102,
+      "Title": "Kitemeo",
+      "Artist": "Kapitani",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2e7e636fb9c7116a12195d3",
+      "ArtistLinks": [
+        {
+          "Artist": "Kapitani",
+          "SpotifyURL": "https://open.spotify.com/artist/0zEKVcCCknQwijBu3JIfSy"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 182,
+      "SongID": 1272666,
+      "Title": "Man I Need",
+      "Artist": "Olivia Dean",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3d69e17dde129037a1f09e2",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Dean",
+          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 185,
+      "SongID": 1274804072,
+      "Title": "Loveeeeeee Song",
+      "Artist": "Rihanna, Future",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e6cedee56e37a9a65f2164d",
+      "ArtistLinks": [
+        {
+          "Artist": "Rihanna",
+          "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+        },
+        {
+          "Artist": "Future",
+          "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 194,
+      "SongID": 405,
+      "Title": "SICKO MODE",
+      "Artist": "Travis Scott",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daec894c14c0ca42d76eeb32",
+      "ArtistLinks": [
+        {
+          "Artist": "Travis Scott",
+          "SpotifyURL": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 197,
+      "SongID": 1221,
+      "Title": "Nice For What",
       "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe9d3ab9adb1d3b59835b81c",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f907de96b9a4fbc04accc0d5",
       "ArtistLinks": [
         {
           "Artist": "Drake",
           "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 190,
-      "SongID": 1192,
-      "Title": "Thinkin Bout You",
-      "Artist": "Frank Ocean",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737aede4855f6d0d738012e2e5",
+      "Position": 199,
+      "SongID": 1274828890,
+      "Title": "Wa",
+      "Artist": "Asake",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d9cd09fb89c473c2e6ce70b1",
       "ArtistLinks": [
         {
-          "Artist": "Frank Ocean",
-          "SpotifyURL": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM"
+          "Artist": "Asake",
+          "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 191,
-      "SongID": 1274862521,
-      "Title": "My Baby (feat. Ayra Starr)",
-      "Artist": "Bien",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b6808d9ba46506c8deb6793",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 194,
-      "SongID": 1274804801,
-      "Title": "30 For 30 (with Kendrick Lamar)",
-      "Artist": "SZA, Kendrick Lamar",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27316fdde9f6b5606419ca9b7ca",
+      "Position": 200,
+      "SongID": 6081,
+      "Title": "Deja Vu",
+      "Artist": "J. Cole",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4ca75192df162f78a24023e",
       "ArtistLinks": [
         {
-          "Artist": "SZA",
-          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
-        },
-        {
-          "Artist": "Kendrick Lamar",
-          "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+          "Artist": "J. Cole",
+          "SpotifyURL": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
         }
       ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 174511,
-      "Title": "Pidgin & English",
-      "Artist": "BNXN",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d64dca6255d4258809205b49",
-      "ArtistLinks": [
-        {
-          "Artist": "BNXN",
-          "SpotifyURL": "https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 198,
-      "SongID": 1574,
-      "Title": "Swimming Pools (Drank)",
-      "Artist": "Kendrick Lamar",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5ef185d28724c5573c2ac9c",
-      "ArtistLinks": [
-        {
-          "Artist": "Kendrick Lamar",
-          "SpotifyURL": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
-        }
-      ],
-      "WeekFolder": "2026-W49",
-      "ChartDate": "2026-12-06",
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-09",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

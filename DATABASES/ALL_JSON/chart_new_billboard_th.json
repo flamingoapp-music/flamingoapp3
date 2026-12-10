@@ -2,11 +2,48 @@
   "Platform": "billboard",
   "Market": "TH",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_th.json",
   "NewFile": "chart_new_billboard_th.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 14,
+      "SongID": 1274855105,
+      "Title": "Temple Dogs",
+      "Artist": "NONT TANONT, Singto Numchok",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347bf680c8d07fbd0c8125a39",
+      "ArtistLinks": [
+        {
+          "Artist": "NONT TANONT",
+          "SpotifyURL": "https://open.spotify.com/artist/6chmC6o0wvACYVGTITw3Pz"
+        },
+        {
+          "Artist": "Singto Numchok",
+          "SpotifyURL": "https://open.spotify.com/artist/780z5aP7EUHfDT6Q5YERKL"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 19,
+      "SongID": 1274871153,
+      "Title": "HPNY",
+      "Artist": "PUN",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fdc5aa2a28b8f66a821b501c",
+      "ArtistLinks": [
+        {
+          "Artist": "PUN",
+          "SpotifyURL": "https://open.spotify.com/artist/6HEMZkIMQAPnd36iLsUlTx"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

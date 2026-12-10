@@ -2,11 +2,116 @@
   "Platform": "billboard",
   "Market": "DE",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_de.json",
   "NewFile": "chart_new_billboard_de.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 14,
+      "SongID": 16830,
+      "Title": "Happy Xmas (War Is Over)",
+      "Artist": "John Lennon, Yoko Ono",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366142e29f8b982a466879b0d",
+      "ArtistLinks": [
+        {
+          "Artist": "John Lennon",
+          "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H"
+        },
+        {
+          "Artist": "Yoko Ono",
+          "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 15,
+      "SongID": 118758,
+      "Title": "Santa, Can't You Hear Me",
+      "Artist": "Kelly Clarkson & Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357f2f787970d13c57dfc7f4b",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        },
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 19,
+      "SongID": 1274832151,
+      "Title": "Wonderful Christmastime",
+      "Artist": "Paul McCartney",
+      "CoverImage": "https://charts-static.billboard.com/img/2007/12/paul-mccartney-grq-wonderfulchristmastime-w34-180x180.jpg",
+      "ArtistLinks": [
+        {
+          "Artist": "Paul McCartney",
+          "SpotifyURL": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 20,
+      "SongID": 14672,
+      "Title": "Thank God It's Christmas",
+      "Artist": "Queen",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a12daf02bea0c11ac2be610a",
+      "ArtistLinks": [
+        {
+          "Artist": "Queen",
+          "SpotifyURL": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 21,
+      "SongID": 29947,
+      "Title": "Do They Know It's Christmas?",
+      "Artist": "Band Aid",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf134bf242caec9e75705ad7",
+      "ArtistLinks": [
+        {
+          "Artist": "Band Aid",
+          "SpotifyURL": "https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 1274872374,
+      "Title": "Weihnachten Mit Dir",
+      "Artist": "Wincent Weiss",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730618583698a666d807c6a513",
+      "ArtistLinks": [
+        {
+          "Artist": "Wincent Weiss",
+          "SpotifyURL": "https://open.spotify.com/artist/12xme1fwd3iGEW7rF9b6tp"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }
