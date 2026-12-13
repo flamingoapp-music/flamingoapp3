@@ -2,11 +2,923 @@
   "Platform": "am",
   "Market": "TJ",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-09",
+  "ChartDate": "2026-12-13",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-07",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "am_tj.json",
   "NewFile": "chart_new_am_tj.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 12,
+      "SongID": 1274861930,
+      "Title": "Flower In A Hurricane",
+      "Artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+      "ArtistLinks": [
+        {
+          "Artist": "Justice",
+          "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "Artist": "SZA",
+          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+        },
+        {
+          "Artist": "Grand Theft Auto VI",
+          "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        },
+        {
+          "Artist": "King Gizzard & The Lizard Wizard",
+          "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 68,
+      "SongID": 1274841900,
+      "Title": "Омут",
+      "Artist": "Полка & YASMI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737cc3a945d0ad84dbc0872fc5",
+      "ArtistLinks": [
+        {
+          "Artist": "Полка",
+          "SpotifyURL": "https://open.spotify.com/artist/5VxeSwDCDsUT35ggejgYo2"
+        },
+        {
+          "Artist": "YASMI",
+          "SpotifyURL": "https://open.spotify.com/artist/0ltb3ImYKP1qewcChFzM1x"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 74,
+      "SongID": 13914,
+      "Title": "Царица",
+      "Artist": "ANNA ASTI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6f1ade459affcb42a10077e",
+      "ArtistLinks": [
+        {
+          "Artist": "ANNA ASTI",
+          "SpotifyURL": "https://open.spotify.com/artist/40YXr3tdSqFv0kfmgjj8vP"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 85,
+      "SongID": 1274871268,
+      "Title": "Весь этот мир",
+      "Artist": "NEMIGA & Дорогой Дневник",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dd3851f3c776634a5beb5265",
+      "ArtistLinks": [
+        {
+          "Artist": "NEMIGA",
+          "SpotifyURL": "https://open.spotify.com/artist/3oTemNYpdpL6suMDbWdZkd"
+        },
+        {
+          "Artist": "Дорогой Дневник",
+          "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 86,
+      "SongID": 1274801314,
+      "Title": "Мать императрица",
+      "Artist": "Icegergert",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736043ac0adc4cb050cd91c66d",
+      "ArtistLinks": [
+        {
+          "Artist": "Icegergert",
+          "SpotifyURL": "https://open.spotify.com/artist/4z3TiM4dsnvWDRcnqf3l0r"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 88,
+      "SongID": 19452,
+      "Title": "По барам",
+      "Artist": "ANNA ASTI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27394bb7eb0a0acbbe54b1d7048",
+      "ArtistLinks": [
+        {
+          "Artist": "ANNA ASTI",
+          "SpotifyURL": "https://open.spotify.com/artist/40YXr3tdSqFv0kfmgjj8vP"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 90,
+      "SongID": 1274827614,
+      "Title": "GAZ",
+      "Artist": "Zivert",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27337c82d2f9b6d9d23c86cb52d",
+      "ArtistLinks": [
+        {
+          "Artist": "Zivert",
+          "SpotifyURL": "https://open.spotify.com/artist/1pvmXh50KezixmCHnp9XvV"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 95,
+      "SongID": 249814,
+      "Title": "Прятки",
+      "Artist": "HammAli & Navai",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27393f3c236a4e93864bc858738",
+      "ArtistLinks": [
+        {
+          "Artist": "HammAli & Navai",
+          "SpotifyURL": "https://open.spotify.com/artist/6o7TsOGOEF5Mqpiz2KCyWE"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 98,
+      "SongID": 1227592,
+      "Title": "Timeless (feat Playboi Carti)",
+      "Artist": "The Weeknd, Playboi Carti",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de79f330bc297af3fae736da",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "Artist": "Playboi Carti",
+          "SpotifyURL": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 103,
+      "SongID": 1274864555,
+      "Title": "Maphupho (Dreams Come True)",
+      "Artist": "Justin Vibes, Onset Music Group, Zandimaz",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273494e5f05304f01ce78089ce6",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Vibes",
+          "SpotifyURL": "https://open.spotify.com/artist/6dGVYMuz6faSSurZ7uOyl4"
+        },
+        {
+          "Artist": "Onset Music Group",
+          "SpotifyURL": "https://open.spotify.com/artist/191W2veGxkx4OXrhyN89RI"
+        },
+        {
+          "Artist": "Zandimaz",
+          "SpotifyURL": "https://open.spotify.com/artist/3VAR7yz7PjAVF2ApyufhdG"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 108,
+      "SongID": 1274873549,
+      "Title": "DOOMSDAY HOLIDAY",
+      "Artist": "NOT A TOY",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732136d681fa98e445233de7c6",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 109,
+      "SongID": 540082,
+      "Title": "Gata Only",
+      "Artist": "FloyyMenor & Cris MJ",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c4583f3ad76630879a75450a",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 111,
+      "SongID": 1274816975,
+      "Title": "Мальборо",
+      "Artist": "SAYAN",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f1db73652a998fad59d047f",
+      "ArtistLinks": [
+        {
+          "Artist": "SAYAN",
+          "SpotifyURL": "https://open.spotify.com/artist/2YsmO7ux7Vmi4kwQYnsQrQ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 113,
+      "SongID": 202735,
+      "Title": "Заманчивая",
+      "Artist": "MATRANG",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273906c3421a90f34146b01357e",
+      "ArtistLinks": [
+        {
+          "Artist": "MATRANG",
+          "SpotifyURL": "https://open.spotify.com/artist/7MVKH9fm8zwRycJpRU1UGc"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 117,
+      "SongID": 1274848762,
+      "Title": "Nicole Kidman",
+      "Artist": "ADÉLA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c",
+      "ArtistLinks": [
+        {
+          "Artist": "ADÉLA",
+          "SpotifyURL": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 119,
+      "SongID": 1291857,
+      "Title": "Тону",
+      "Artist": "HOLLYFLAME",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27378596d3d2c18df54adb62d06",
+      "ArtistLinks": [
+        {
+          "Artist": "HOLLYFLAME",
+          "SpotifyURL": "https://open.spotify.com/artist/4WSx41vaWVKu4rdK3VpTDX"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 120,
+      "SongID": 1274803270,
+      "Title": "Зачем ты врёшь?",
+      "Artist": "NAVAI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738b07ffa001a2cc510aa469a7",
+      "ArtistLinks": [
+        {
+          "Artist": "NAVAI",
+          "SpotifyURL": "https://open.spotify.com/artist/73VKEgMtKpysM3ITNxkXDa"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 121,
+      "SongID": 1253396,
+      "Title": "After Hours",
+      "Artist": "The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 1140,
+      "Title": "Can't Tell Me Nothing",
+      "Artist": "Kanye West",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+      "ArtistLinks": [
+        {
+          "Artist": "Kanye West",
+          "SpotifyURL": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 129,
+      "SongID": 1274849176,
+      "Title": "Была, не была",
+      "Artist": "Jakone & Kiliana",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d8ab76da2085a933eaf13e50",
+      "ArtistLinks": [
+        {
+          "Artist": "Jakone",
+          "SpotifyURL": "https://open.spotify.com/artist/0Kwx9LPnkelacgHzRI8vxl"
+        },
+        {
+          "Artist": "Kiliana",
+          "SpotifyURL": "https://open.spotify.com/artist/1EDrjPOlEjmbzjbet1DxTN"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 131,
+      "SongID": 1274804998,
+      "Title": "Heartless",
+      "Artist": "The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 132,
+      "SongID": 202526,
+      "Title": "Ты и Я",
+      "Artist": "Xcho",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc6d0ba2f42abe3caa785c8d",
+      "ArtistLinks": [
+        {
+          "Artist": "Xcho",
+          "SpotifyURL": "https://open.spotify.com/artist/774od4b04zDMQMGxrJDeuB"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 140,
+      "SongID": 1274867836,
+      "Title": "Papaoutai (Afro Soul)",
+      "Artist": "mikeeysmind, Chill77 & Unjaps",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390fa9bde9e533701feaf1dc6",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 141,
+      "SongID": 1250405,
+      "Title": "Жиганская",
+      "Artist": "Jakone & Kiliana",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27381611b153105dc8e4f3aa429",
+      "ArtistLinks": [
+        {
+          "Artist": "Jakone",
+          "SpotifyURL": "https://open.spotify.com/artist/0Kwx9LPnkelacgHzRI8vxl"
+        },
+        {
+          "Artist": "Kiliana",
+          "SpotifyURL": "https://open.spotify.com/artist/1EDrjPOlEjmbzjbet1DxTN"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 142,
+      "SongID": 1274848769,
+      "Title": "спектакль",
+      "Artist": "By Индия",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739ae5d98bbb229606d1925070",
+      "ArtistLinks": [
+        {
+          "Artist": "By Индия",
+          "SpotifyURL": "https://open.spotify.com/artist/0BPOpRKw4vLwPFp4LsFRpO"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 143,
+      "SongID": 1274871783,
+      "Title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 145,
+      "SongID": 99,
+      "Title": "Mockingbird",
+      "Artist": "Eminem",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bec21e57fff76db49e15a70",
+      "ArtistLinks": [
+        {
+          "Artist": "Eminem",
+          "SpotifyURL": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 148,
+      "SongID": 130666,
+      "Title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "Artist": "Nat King Cole",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273270024bedd3d700bf371665f",
+      "ArtistLinks": [
+        {
+          "Artist": "Nat King Cole",
+          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 151,
+      "SongID": 1274804302,
+      "Title": "Shabnami didai man",
+      "Artist": "Sangali Mirzoev",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738e952e03a0b8dc6b63f1ad04",
+      "ArtistLinks": [
+        {
+          "Artist": "Sangali Mirzoev",
+          "SpotifyURL": "https://open.spotify.com/artist/2rXL7wRIueuKDlRgBD0WQu"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 153,
+      "SongID": 110814,
+      "Title": "Physical",
+      "Artist": "Dua Lipa",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4e2fef5e8eb6796e3f5ef7f",
+      "ArtistLinks": [
+        {
+          "Artist": "Dua Lipa",
+          "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 158,
+      "SongID": 1274858742,
+      "Title": "Франсе",
+      "Artist": "Voskresenskii",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b317be2617ca0a299b288325",
+      "ArtistLinks": [
+        {
+          "Artist": "Voskresenskii",
+          "SpotifyURL": "https://open.spotify.com/artist/4x79BOihyDga7T7R1ULYC3"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 159,
+      "SongID": 1274873228,
+      "Title": "Rockin' Around the Christmas Tree (Single)",
+      "Artist": "Brenda Lee",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736572bbf47aea0e38c50646d9",
+      "ArtistLinks": [
+        {
+          "Artist": "Brenda Lee",
+          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 160,
+      "SongID": 3717,
+      "Title": "Love Again",
+      "Artist": "Dua Lipa",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c88bae7846e62a8ba59ee0bd",
+      "ArtistLinks": [
+        {
+          "Artist": "Dua Lipa",
+          "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 161,
+      "SongID": 1274864346,
+      "Title": "Ветром Снегом Зноем",
+      "Artist": "Husky",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c34b0dced928b9629a9cda0",
+      "ArtistLinks": [
+        {
+          "Artist": "Husky",
+          "SpotifyURL": "https://open.spotify.com/artist/2nAUHbKI7TZShUwFpk6G08"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 162,
+      "SongID": 236317,
+      "Title": "Половина моя",
+      "Artist": "Miyagi & Эндшпиль",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273578eea0a098f6da62ab21229",
+      "ArtistLinks": [
+        {
+          "Artist": "Miyagi & Эндшпиль",
+          "SpotifyURL": "https://open.spotify.com/artist/6L5bLEtpxwd0KOdOr3gtW4"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 168,
+      "SongID": 202238,
+      "Title": "Патрон",
+      "Artist": "Miyagi & Andy Panda",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27363a80ea4743f95b2806127af",
+      "ArtistLinks": [
+        {
+          "Artist": "Miyagi & Andy Panda",
+          "SpotifyURL": "https://open.spotify.com/artist/0hmUwzWBrPHpGWGrYH05c3"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 171,
+      "SongID": 1277459,
+      "Title": "It's the Most Wonderful Time of the Year",
+      "Artist": "Andy Williams",
+      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
+      "ArtistLinks": [
+        {
+          "Artist": "Andy Williams",
+          "SpotifyURL": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 176,
+      "SongID": 236187,
+      "Title": "Эскизы",
+      "Artist": "Xcho",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc6d0ba2f42abe3caa785c8d",
+      "ArtistLinks": [
+        {
+          "Artist": "Xcho",
+          "SpotifyURL": "https://open.spotify.com/artist/774od4b04zDMQMGxrJDeuB"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 177,
+      "SongID": 26760,
+      "Title": "Lovesong",
+      "Artist": "Adele",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e63ac9f24aab9acc90f81960",
+      "ArtistLinks": [
+        {
+          "Artist": "Adele",
+          "SpotifyURL": "https://open.spotify.com/artist/4dpARuHxo51G3z768sgnrY"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 178,
+      "SongID": 12606,
+      "Title": "End of Beginning",
+      "Artist": "Djo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
+      "ArtistLinks": [
+        {
+          "Artist": "Djo",
+          "SpotifyURL": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 181,
+      "SongID": 1274804796,
+      "Title": "Moth To A Flame",
+      "Artist": "Swedish House Mafia & The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bd6f8ac82dc5fe1028c14f7d",
+      "ArtistLinks": [
+        {
+          "Artist": "Swedish House Mafia",
+          "SpotifyURL": "https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs"
+        },
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 182,
+      "SongID": 1274818397,
+      "Title": "(When You Gonna) Give It Up to Me [Radio Version] [feat. Keyshia Cole]",
+      "Artist": "Sean Paul featuring Keyshia Cole",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a539563b3d77bd3ba17d016e",
+      "ArtistLinks": [
+        {
+          "Artist": "Sean Paul",
+          "SpotifyURL": "https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9",
+          "ArtistID": 98995
+        },
+        {
+          "Artist": "Keyshia Cole",
+          "SpotifyURL": "https://open.spotify.com/artist/1vfezMIyCr4XUdYRaKIKi3",
+          "ArtistID": 89964
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 183,
+      "SongID": 19918,
+      "Title": "Go",
+      "Artist": "The Chemical Brothers, Q-Tip",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273befecaa2c30a3302c88cbe88",
+      "ArtistLinks": [
+        {
+          "Artist": "The Chemical Brothers",
+          "SpotifyURL": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+        },
+        {
+          "Artist": "Q-Tip",
+          "SpotifyURL": "https://open.spotify.com/artist/3ZotbHeyVQKxQCPDJuQ4SU"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 184,
+      "SongID": 1274804218,
+      "Title": "Na turo yobam",
+      "Artist": "Safarmuhammad",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f71ac54732cc5cffcbda695",
+      "ArtistLinks": [
+        {
+          "Artist": "Safarmuhammad",
+          "SpotifyURL": "https://open.spotify.com/artist/6iK2zpab9YjBZmZdNc2Egt"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 185,
+      "SongID": 1730,
+      "Title": "Don't Speak",
+      "Artist": "No Doubt",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343ce3d7c5b2b07ce264512ff",
+      "ArtistLinks": [
+        {
+          "Artist": "No Doubt",
+          "SpotifyURL": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 187,
+      "SongID": 1287702,
+      "Title": "One Of The Girls",
+      "Artist": "The Weeknd, JENNIE, Lily-Rose Depp",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b0dd6a5cd1dec96c4119c262",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "Artist": "JENNIE",
+          "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+        },
+        {
+          "Artist": "Lily-Rose Depp",
+          "SpotifyURL": "https://open.spotify.com/artist/1pBLC0qVRTB5zVMuteQ9jJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 188,
+      "SongID": 1274805001,
+      "Title": "Wicked Games",
+      "Artist": "The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273274b406a7e18acebcf743079",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 192,
+      "SongID": 1274804841,
+      "Title": "Dracula (with JENNIE)",
+      "Artist": "Tame Impala",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734806a1c10aa685b1b936158b",
+      "ArtistLinks": [
+        {
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 193,
+      "SongID": 1274844268,
+      "Title": "Абсолютно всё",
+      "Artist": "МОТ, Bianka",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370ef3134aaee332258532916",
+      "ArtistLinks": [
+        {
+          "Artist": "МОТ",
+          "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
+        },
+        {
+          "Artist": "Bianka",
+          "SpotifyURL": "https://open.spotify.com/artist/76ZDdIwxzIsdzCAgf8gXaJ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 197,
+      "SongID": 760,
+      "Title": "Careless Whisper",
+      "Artist": "George Michael",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27364c19b24ce947ffa363f8f96",
+      "ArtistLinks": [
+        {
+          "Artist": "George Michael",
+          "SpotifyURL": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 198,
+      "SongID": 1274831505,
+      "Title": "Эгоист",
+      "Artist": "NAVAI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273475dcf40059d411897dd9197",
+      "ArtistLinks": [
+        {
+          "Artist": "NAVAI",
+          "SpotifyURL": "https://open.spotify.com/artist/73VKEgMtKpysM3ITNxkXDa"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 199,
+      "SongID": 4940,
+      "Title": "Enjoy the Silence",
+      "Artist": "Depeche Mode, Daniel Miller, Phil Legg",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735952c4782caf4283105f2120",
+      "ArtistLinks": [
+        {
+          "Artist": "Depeche Mode",
+          "SpotifyURL": "https://open.spotify.com/artist/762310PdDnwsDxAQxzQkfX"
+        },
+        {
+          "Artist": "Daniel Miller",
+          "SpotifyURL": "https://open.spotify.com/artist/4zvLVP1siaenGVnUBDo2nt"
+        },
+        {
+          "Artist": "Phil Legg",
+          "SpotifyURL": "https://open.spotify.com/artist/7CXlqxbfckEDH2hQMjrGyZ"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 200,
+      "SongID": 1261680,
+      "Title": "Зачарованная",
+      "Artist": "Xcho",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273da16f798c8306919c3493913",
+      "ArtistLinks": [
+        {
+          "Artist": "Xcho",
+          "SpotifyURL": "https://open.spotify.com/artist/774od4b04zDMQMGxrJDeuB"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

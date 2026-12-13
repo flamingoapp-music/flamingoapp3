@@ -2,11 +2,44 @@
   "Platform": "billboard",
   "Market": "TR",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-05",
+  "ChartDate": "2026-12-12",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-05",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_tr.json",
   "NewFile": "chart_new_billboard_tr.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 21,
+      "SongID": 1277604,
+      "Title": "Kusura Bakma",
+      "Artist": "BLOK3",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305ec948a0ec692650462cb8f",
+      "ArtistLinks": [
+        {
+          "Artist": "BLOK3",
+          "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 1274848770,
+      "Title": "Toz Pembe",
+      "Artist": "manifest",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273872e8421fdd7c0e50c76060f",
+      "ArtistLinks": [
+        {
+          "Artist": "manifest",
+          "SpotifyURL": "https://open.spotify.com/artist/2WjzL05RyqIk5n53sZc9nf"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-12",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

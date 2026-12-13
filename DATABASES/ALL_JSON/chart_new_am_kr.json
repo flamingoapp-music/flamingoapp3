@@ -2,11 +2,80 @@
   "Platform": "am",
   "Market": "KR",
   "Week": "2026-W50",
-  "ChartDate": "2026-12-09",
+  "ChartDate": "2026-12-13",
   "PreviousWeek": "2026-W49",
   "PreviousChartDate": "2026-12-07",
-  "Status": "NO_COMPARABLE_EDITION",
+  "Status": "AVAILABLE",
   "GeneralFile": "am_kr.json",
   "NewFile": "chart_new_am_kr.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 4,
+      "SongID": 1274861387,
+      "Title": "NEON",
+      "Artist": "A2O LITE, A2O",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
+      "ArtistLinks": [
+        {
+          "Artist": "A2O LITE",
+          "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
+        },
+        {
+          "Artist": "A2O",
+          "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 61,
+      "SongID": 1274871783,
+      "Title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "Artist": "Don Toliver",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Toliver",
+          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 124,
+      "SongID": 1274285,
+      "Title": "Blue Valentine",
+      "Artist": "NMIXX",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee26bd5ae483fc54e6ef9e74",
+      "ArtistLinks": [
+        {
+          "Artist": "NMIXX",
+          "SpotifyURL": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 169,
+      "SongID": 1274873219,
+      "Title": "Beep Beep",
+      "Artist": "LNGSHOT",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313fe1cd187180b2fd1926bf5",
+      "ArtistLinks": [
+        {
+          "Artist": "LNGSHOT",
+          "SpotifyURL": "https://open.spotify.com/artist/2F4oTJOWkcD1JaTeKEa9h6"
+        }
+      ],
+      "WeekFolder": "2026-W50",
+      "ChartDate": "2026-12-13",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

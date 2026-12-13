@@ -7,1572 +7,1594 @@
     "yt"
   ],
   "ExcludedCharts": {
-    "am_be.json": "invalid_chart",
-    "am_fr.json": "invalid_chart",
-    "billboard_global.json": "after_cutoff",
-    "billboard_us.json": "after_cutoff",
-    "SP_fr.json": "invalid_chart"
+    "billboard_ar.json": "stale",
+    "billboard_global.json": "stale",
+    "billboard_us.json": "stale"
   },
   "Charts": [
     {
       "file": "am_ae.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:31:43",
-      "snapshotHash": "54ebd701b1f6626edd149d40da87df101c9f0836de6a196bcd34d30f11172902"
+      "extractedAt": "2026-12-13 07:17:43",
+      "snapshotHash": "168352b458109636fc06257f31469a9f44d161694e4d42f8764751f44a9dced9"
     },
     {
       "file": "am_ag.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:10:29",
-      "snapshotHash": "35967928409f863053e3823ce7d1532b10eb28f7855d932e3dc33e17cd9e976f"
+      "extractedAt": "2026-12-13 06:02:14",
+      "snapshotHash": "b7e5579aa0191670eae24b38cc13b0f4df4cd97771caf08022a1add0edf5951d"
     },
     {
       "file": "am_ai.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:09:41",
-      "snapshotHash": "12e9af7d6bfcd59cda7fe1760a42f16885091607d6744f61994d6d449840ea5b"
+      "extractedAt": "2026-12-13 06:01:38",
+      "snapshotHash": "908c123abd222e94c1c63d94e6f5feaa8f62726bec5ccf9e6d28dda3ac1533e6"
     },
     {
       "file": "am_am.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:11:41",
-      "snapshotHash": "366a29dfbcdfc88049997a2eb09b98c8bbf6f6a8cab6e6ef3008566a6c472f16"
+      "extractedAt": "2026-12-13 06:03:10",
+      "snapshotHash": "30094dadfad564e771a0e4e30d6fdea04373b5697b3406474b57fbc4373ba85a"
     },
     {
       "file": "am_ao.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:08:40",
-      "snapshotHash": "4ad199f520391609a13afafc6cef62e194f1e6b5880baf4ced1c3ccb8a6d54ac"
+      "extractedAt": "2026-12-13 06:00:54",
+      "snapshotHash": "6f0d53140d287c1dfe51e74125f1ef5f1bf421af2e2dc3a8f62709b29cd28ed9"
     },
     {
       "file": "am_ar.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:11:09",
-      "snapshotHash": "22e9a47971f19c1f6beb9c951ccb7d0b19c5b2fce5221e0a8ab2f1074e55b3ed"
+      "extractedAt": "2026-12-13 06:02:44",
+      "snapshotHash": "509ff306e350d2306ae165d94459213507dcc31dd11e711871e19b1fc247fde2"
     },
     {
       "file": "am_at.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:12:42",
-      "snapshotHash": "a58e66faf45a643cef790c67d2e9dd6b442401f13aa04acea3d3fec3e8f0449a"
+      "extractedAt": "2026-12-13 06:04:04",
+      "snapshotHash": "7389de115a12261624dd945986326eede414ff530a857bb869a62debe54d3d88"
     },
     {
       "file": "am_au.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:12:13",
-      "snapshotHash": "f1751996382908f6a15ceef4b73ec154db003b54c4b871e9c023f62422159073"
+      "extractedAt": "2026-12-13 06:03:43",
+      "snapshotHash": "d66a84a9243291203bf67b6b1d7121b799deb91c4722db5b99d61ae9e198acba"
     },
     {
       "file": "am_az.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:13:56",
-      "snapshotHash": "5db82a29806c2d6aff5602b93b2a8efd4f42cf42af2431b6dee95a9096b2f84c"
+      "extractedAt": "2026-12-13 06:04:56",
+      "snapshotHash": "535ef89c96e232bb94da8bdd4c8e8b690daa8fce3b5ca96cffe84379975a629e"
     },
     {
       "file": "am_bb.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:15:03",
-      "snapshotHash": "cbddaa066ef8438b85f68a6dfb4e5b0e30d8efe46d2e611d5582a383920eb4be"
+      "extractedAt": "2026-12-13 06:05:52",
+      "snapshotHash": "773238347d87b878396659c091192576768ab557018e8818887997b63096a922"
+    },
+    {
+      "file": "am_be.json",
+      "date": "2026-12-13",
+      "rows": 200,
+      "sourceWeek": "2026-W50",
+      "extractedAt": "2026-12-13 06:06:55",
+      "snapshotHash": "b77910b890908546d309b4dadf6e8a79ee488c6739963ae5570a2f819a0a10d0"
     },
     {
       "file": "am_bf.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 100,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:23:37",
-      "snapshotHash": "45e3882e0b7c6b89ad4d3c5ac2ead34f8f8ce5742652da704037b6f50834c513"
+      "extractedAt": "2026-12-13 06:12:36",
+      "snapshotHash": "65d8b81b22df78dede39d446df3aa39061b5030770797b2e05411abe79c421c3"
     },
     {
       "file": "am_bg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:23:06",
-      "snapshotHash": "17970d34463246a0865bc092ef4cae32ea324662d3a9c69c2d01b8c58430c3c3"
+      "extractedAt": "2026-12-13 06:12:13",
+      "snapshotHash": "64f84c46969805aba48312aefb06199f82098710da92058f1d20328b863ff2de"
     },
     {
       "file": "am_bh.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:14:29",
-      "snapshotHash": "1ec8699e28d6cd5d9e304ee8681c0da8e6301380b539a507874da7bdf0e76864"
+      "extractedAt": "2026-12-13 06:05:30",
+      "snapshotHash": "f840dd7213cd3498e304185cf6f0bdb5439916710153c8552576568865359b5a"
     },
     {
       "file": "am_bj.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:17:15",
-      "snapshotHash": "091efe20d0ad1cebc9c356b2b4fc293f82cfc17a5443a3ea2146da504a1d0647"
+      "extractedAt": "2026-12-13 06:07:48",
+      "snapshotHash": "08afee4f41bd9d808b684f2099f9495f666460ed247897898b09dcbbee4cb500"
     },
     {
       "file": "am_bm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:17:52",
-      "snapshotHash": "f8091a46ce00bd6d879414c769bb9314070b4f809d303bdea226299bbab63c2e"
+      "extractedAt": "2026-12-13 06:08:18",
+      "snapshotHash": "72e90710dfeb4c4d57b83ed17434ceb7c2de8ef20af7194af28b61aadd701f03"
     },
     {
       "file": "am_bn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 100,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:22:57",
-      "snapshotHash": "922c3c69de2d4664f44a0256fefa1b5678df34222b76b9b219b34c420ab339b8"
+      "extractedAt": "2026-12-13 06:11:57",
+      "snapshotHash": "35e50ec4b6f6ea7630025fe7f8b1815f40e4ed913d65267bab6f51103ae57631"
     },
     {
       "file": "am_bo.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:19:20",
-      "snapshotHash": "89717c76805c3949a8391e1479dc37900dd93b244440b6dc949c4ff7a57055ce"
+      "extractedAt": "2026-12-13 06:09:29",
+      "snapshotHash": "25b138e000593f4c74839607aac646d2a222339c2c6347650d30b8fb51ee6ea0"
     },
     {
       "file": "am_br.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:21:07",
-      "snapshotHash": "64394d46705bd1c0c551c796e48207c508738d77c6358cdd58ab94477f255a40"
+      "extractedAt": "2026-12-13 06:10:49",
+      "snapshotHash": "35fe26c7ffa0c16fa4324942f9837670b953a752fd15b58fe93c4e37d3c4c0e4"
     },
     {
       "file": "am_bs.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:28:07",
-      "snapshotHash": "457452593ff72a318e6815c6be84de9e14ccdfe1372c093fb33e54436f480d25"
+      "extractedAt": "2026-12-13 07:13:26",
+      "snapshotHash": "bd95300a01e00cf2ce51c3e6f5b60dbe21b9d46158445880404489b7af2037ad"
     },
     {
       "file": "am_bt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:18:46",
-      "snapshotHash": "2eed5325a37e806a6ddb85198b3cfbc56f7c1f1ebe696e1101304d49619f0254"
+      "extractedAt": "2026-12-13 06:08:59",
+      "snapshotHash": "11e3136cab5eaaf3b783c42f12c34f90fbd9db8753fe2cef3ef315713edabece"
     },
     {
       "file": "am_bw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:20:03",
-      "snapshotHash": "c8d044a42e6480e3743f9d381956ae560d28e4b8942577d971901e7f5c344063"
+      "extractedAt": "2026-12-13 06:09:55",
+      "snapshotHash": "82d9e715e4ca466166f16b7d87d5b22434b19dbbb04d20ee335b29ac542e83e9"
     },
     {
       "file": "am_by.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:15:47",
-      "snapshotHash": "1ec34ff1e784b66f44ab5073e3d9558ec8e6908e6c45e055d0c18827b375c4fe"
+      "extractedAt": "2026-12-13 06:06:20",
+      "snapshotHash": "d73799a2c54a358d43e86335b00f199a09f23594913a4926ce6b04a31a303eed"
     },
     {
       "file": "am_bz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:16:38",
-      "snapshotHash": "ae0086f115fafadf7a4d38c35fe67903e9646d96686ad173bf32811ba4f336e4"
+      "extractedAt": "2026-12-13 06:07:21",
+      "snapshotHash": "78dcecd004a523c3ba634e8eb7a2435defe3c3eb13dacc3d6a0e73b4f68f0cc3"
     },
     {
       "file": "am_ca.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:25:09",
-      "snapshotHash": "d6e0851c75fe97cf2b5babe4235ba6f3267e91ce821d4f3742b173429f2cb628"
+      "extractedAt": "2026-12-13 06:13:49",
+      "snapshotHash": "a0e3133285efe04ba465f0a4601ee402991bd4b68dc74fe836acc7c86a28ecfc"
     },
     {
       "file": "am_cg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:15:39",
-      "snapshotHash": "9d81ae0f08414ac6c5f37bad3bd738b177ba8af1f4ecd8d10e8706f016a8fd69"
+      "extractedAt": "2026-12-13 06:58:28",
+      "snapshotHash": "33137b03c0f1dd105c94b84cc6376226cef8e40ba22cdbd84fb22a9b156456db"
     },
     {
       "file": "am_ch.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:26:22",
-      "snapshotHash": "78d2000e3a6981f914f47b5f12d323b44b2f484f2b2184d472e9b5fb16bede3c"
+      "extractedAt": "2026-12-13 07:11:03",
+      "snapshotHash": "894dfd16758665ed3e94be69b28a830625e526ea1541b347b5da030a477b6c64"
     },
     {
       "file": "am_ci.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:33:14",
-      "snapshotHash": "2adae9b9503a0b0ab7c8496f126b4c362faf304d81d6f02ac030d5ac1f24632d"
+      "extractedAt": "2026-12-13 06:19:26",
+      "snapshotHash": "2fc928f8830fae44f022578f5add60ddf71fddf7bc39c27bb7edcae1882d6cd3"
     },
     {
       "file": "am_cl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:29:13",
-      "snapshotHash": "1768de00bc415aad197106a60da3211b0d496820a95095abc537a61e5665df56"
+      "extractedAt": "2026-12-13 06:16:23",
+      "snapshotHash": "0f8545af4d835f602f1e4f1b25cbdb05ed545628b0e2a86a04fe3dd9c284749c"
     },
     {
       "file": "am_cm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:24:30",
-      "snapshotHash": "3b3ea5078b40cf223a2d44a08577db10d21e9314e23e807696414a2a26f696a6"
+      "extractedAt": "2026-12-13 06:13:14",
+      "snapshotHash": "2c73a95d163df19e577dd77d3aa8330b6d2ae06e8bc8f7ce74fd1d0dca53c24e"
     },
     {
       "file": "am_cn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:29:50",
-      "snapshotHash": "a9c82c320a7491bc8b741c7ecba965aa36a3a95d07dfd315af781ff3d033dc71"
+      "extractedAt": "2026-12-13 06:16:49",
+      "snapshotHash": "6f72ce711bd291aee64ba2400caa5e5cd7c287d6107ad7bf34caeab88b2e8629"
     },
     {
       "file": "am_co.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:30:03",
-      "snapshotHash": "5d41a9840c7d0d78e93bc18e747430d9118d96b0e712966dd891c0a0183ab983"
+      "extractedAt": "2026-12-13 06:16:57",
+      "snapshotHash": "12ee0c67f53fc5fba454e48a0ebacc4ee1cff10531e56a55fe0f005c94595cd9"
     },
     {
       "file": "am_cr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:30:53",
-      "snapshotHash": "033c20194c9f6b669096d8a90f0d2e7a533dfef7f0b2700f2aac224a78e8598b"
+      "extractedAt": "2026-12-13 06:17:19",
+      "snapshotHash": "86d6588aed3fc4a62cfec6c78734cfb43ef529fcf2e9fff68a4fdd7d62aeafc9"
     },
     {
       "file": "am_cv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:25:52",
-      "snapshotHash": "852251196f5acba23ce5d9f98ca8fb46d74893ef15a5cd2bd3df6f1c174b8c8c"
+      "extractedAt": "2026-12-13 06:14:31",
+      "snapshotHash": "e5795a3f7ce7e474b4770abea0f6199103488ea6301bc1559cd0d9ea5b8f40fc"
     },
     {
       "file": "am_cy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:31:53",
-      "snapshotHash": "63634744a5523a3da027028a30c8e6cd22eec46bb4d8c22c3109b064e8f0365b"
+      "extractedAt": "2026-12-13 06:18:03",
+      "snapshotHash": "2c081011e30e46ca38418cdae31b49906709696bb6ab18cfee4b39ce59b620b7"
     },
     {
       "file": "am_cz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:32:30",
-      "snapshotHash": "1e3ca316563c830a00c17e752f97a7f3de4096f09769d50ce311c1b91d0dd278"
+      "extractedAt": "2026-12-13 06:18:39",
+      "snapshotHash": "a08d33b3bed48dadbb0a73458ac74aab8cb81025bdcd020e9eeb27503f7c118c"
     },
     {
       "file": "am_de.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:41:34",
-      "snapshotHash": "a3c64d18f9fae7f4b7f958bb7ceb074293bbadbeabb814443fb442189c73c9bc"
+      "extractedAt": "2026-12-13 06:26:07",
+      "snapshotHash": "9da0908f06909c3a4f6e71d044ca9269e5798f72ac4622d40cab23e137a42a0c"
     },
     {
       "file": "am_dk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:34:13",
-      "snapshotHash": "7e760f71742667daf47f86d30578ec95cb7d6424300f29b6de702b96acad74e7"
+      "extractedAt": "2026-12-13 06:20:09",
+      "snapshotHash": "9fb836291ff350bd1d8602fa98b1e55bb2f4fcb027fd3e32dc326e129dd25347"
     },
     {
       "file": "am_dm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:35:13",
-      "snapshotHash": "86bdf6e114a1d97e0cd2d6cd763490e530b06840cc4cc5db488103e7fa13a15c"
+      "extractedAt": "2026-12-13 06:20:58",
+      "snapshotHash": "a08807f822bbb758a015e65b24672ffb713117d568f38661909769f257637a0c"
     },
     {
       "file": "am_do.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:36:07",
-      "snapshotHash": "f6bd4978f9eca5051620455c8c59287cf87ee70edbad9aa7ca9e30e58d47bfe5"
+      "extractedAt": "2026-12-13 06:21:34",
+      "snapshotHash": "8ea22cbc449a1326129cc7486cb2f279a9c031fb9afb172f661f83a5763f25b3"
     },
     {
       "file": "am_dz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:07:57",
-      "snapshotHash": "c0bc66bca18997febeaf9ca6e217707625e641ea248b7df93ea00ccbb61853fd"
+      "extractedAt": "2026-12-13 06:00:23",
+      "snapshotHash": "accce3c9094f3c0f305c82f9611bfd78fcc6e1c5dcb187660d65b37e16a30579"
     },
     {
       "file": "am_ec.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:36:44",
-      "snapshotHash": "5c1e9ea1c3bb4a5c55b2f62fcb8b14180a971dc8abb2347daa25d67501cf8cf0"
+      "extractedAt": "2026-12-13 06:22:00",
+      "snapshotHash": "ac94f9d667327fa48d05d11876d9b5ce55cb3d622c64dffedcb493e82436b730"
     },
     {
       "file": "am_ee.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:38:20",
-      "snapshotHash": "5719299f69839b3394c4b35e6797c4095ca8a92abba8b645e5808f83ff8d8210"
+      "extractedAt": "2026-12-13 06:23:15",
+      "snapshotHash": "50606256a270926301bf8100cf83c1ec83c48f25704b4bc982803c3c1f30074c"
     },
     {
       "file": "am_eg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:37:09",
-      "snapshotHash": "813ab8ff593812c9b8eccc1d7bfbb2b60d1986f2acbff424a41173ad104671b9"
+      "extractedAt": "2026-12-13 06:22:19",
+      "snapshotHash": "e511b69f232c921936d30887910bf58935391f5a611c9361029b4234c24fbb26"
     },
     {
       "file": "am_es.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:23:19",
-      "snapshotHash": "1955a0d2cf0be7ae1f0e8a3a7dbb438f1df45cd0a8cf676fcec69abf2b36c7ac"
+      "extractedAt": "2026-12-13 07:06:42",
+      "snapshotHash": "0bbe6ac6d358d5619cc1b7d9d8f3c61a16d57b7631f160a50ae8701b437c5cd8"
     },
     {
       "file": "am_fi.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:39:25",
-      "snapshotHash": "f3ca96a5df60f7d614dba92b8e9cc057ccd318533cfb6f781edaba73a5af5bad"
+      "extractedAt": "2026-12-13 06:24:15",
+      "snapshotHash": "e856df63333752608fd12babb46d67687ad38bf9edc7c3e04b111b043e014089"
     },
     {
       "file": "am_fj.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:38:54",
-      "snapshotHash": "f86b7a41c58724d2360c6351cec2b71eefa2655b501776ec33070e95bb2bcaa9"
+      "extractedAt": "2026-12-13 06:23:54",
+      "snapshotHash": "950997e31b0d9bcc6f5303599d7f65bc8ae6aa5015f62ab45232f93837ee4254"
     },
     {
       "file": "am_fm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:04:20",
-      "snapshotHash": "8dd89bfeb5032b44f2ef401fd0b28f9c314acf76593982b43a284fa911291808"
+      "extractedAt": "2026-12-13 06:46:54",
+      "snapshotHash": "d6b9a1fea22b2d77a028e7a35453943e795c1fb89af8411f9fd32af0128ff17b"
+    },
+    {
+      "file": "am_fr.json",
+      "date": "2026-12-13",
+      "rows": 200,
+      "sourceWeek": "2026-W50",
+      "extractedAt": "2026-12-13 06:24:48",
+      "snapshotHash": "dd1f60cfc4ba3ce684379c80992a11d6b87b802c44d7c318d4b69a1a3ef8d5f1"
     },
     {
       "file": "am_gd.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:44:14",
-      "snapshotHash": "351c1b8176ac1dd876311d9222ff2badc67bfaf29db1789e4929896211ddc624"
+      "extractedAt": "2026-12-13 06:28:32",
+      "snapshotHash": "841262f2a0c44f2b94ce8e5f134305432fc74cebc5b2acd85c3bc97188ef3e61"
     },
     {
       "file": "am_gh.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:42:37",
-      "snapshotHash": "3de551f04af7ec9f7608bec4e36500c7401b55f8114fad5489c23bdaaff1cdb2"
+      "extractedAt": "2026-12-13 06:26:51",
+      "snapshotHash": "9d003741422ac80c75bdbeb40890dc6b6e3ad91afae58ec8e9903d190deb63ec"
     },
     {
       "file": "am_global.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:07:09",
-      "snapshotHash": "6e191aec18a8c0b49c55a1b30f81f367e51e36e70be4a973ad388baf048dba6a"
+      "extractedAt": "2026-12-13 05:59:50",
+      "snapshotHash": "caf96707fff778431bf21a70daf351148a55fcd254962d307e47ea86852ecefd"
     },
     {
       "file": "am_gm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:40:49",
-      "snapshotHash": "5d1b4d3c7fb492e44a580ac1386ee81ba2212bc85b97c8d6e6d4ffdc8e907c34"
+      "extractedAt": "2026-12-13 06:25:30",
+      "snapshotHash": "497f45c6058737591b86c981e6561cf302108d66bb5d63d25d3762d25c893296"
     },
     {
       "file": "am_gr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:43:25",
-      "snapshotHash": "6f6ba81f39715a6ed70fcc287acf5395eb9dc6bd6d2f4906a63c7d4490f80fee"
+      "extractedAt": "2026-12-13 06:27:32",
+      "snapshotHash": "f1fa7f0c8fcd350fb4f59daa806acf1084f5bdb6b3022c4c101be4d6cb46d190"
     },
     {
       "file": "am_gt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:44:55",
-      "snapshotHash": "734e6624bc3403a88211e4e4271a3e43bedb6073f474daf8ef6bd71587b2ec0b"
+      "extractedAt": "2026-12-13 06:28:57",
+      "snapshotHash": "6ab758f6673c23bbc0c724d4ddd79d590a6f372dc92a179ae530280f24e03c9e"
     },
     {
       "file": "am_gw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:45:26",
-      "snapshotHash": "562dcc725537590d10d6d50a30ea246fecfd44036aa96dfba271c0d86361a811"
+      "extractedAt": "2026-12-13 06:29:19",
+      "snapshotHash": "e9914dd2bad50bc4dc8055b5cb4b1249c84d775fa42ca41477b9f13ea50cd097"
     },
     {
       "file": "am_gy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:46:57",
-      "snapshotHash": "ac4a4d8ad50c281816f5fcadc64554085b330255356239388db3229f10bd1622"
+      "extractedAt": "2026-12-13 06:30:31",
+      "snapshotHash": "1eeec2439f0e378dd7453526b9d6c5a0ca0074b1b907676c35ffda9cced23f97"
     },
     {
       "file": "am_hk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:48:05",
-      "snapshotHash": "9983a7a563e35bcfd63b91fda1a50a06806398c4d23e6983f7581c9cae3bd719"
+      "extractedAt": "2026-12-13 06:31:12",
+      "snapshotHash": "6e9aac36f21aeaaf9640a8bd82f4631c6396a2aee9ddc56bf2e5d0748c0d3ed1"
     },
     {
       "file": "am_hn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:47:33",
-      "snapshotHash": "57e9b33712957ff8ebf088b0b6fa856c6f3ed4e141aaff73fc27868114204299"
+      "extractedAt": "2026-12-13 06:30:50",
+      "snapshotHash": "153f30d1067eadbed69f3d7a9ea2d4c2b590022c974abbee8b95cae3157510f9"
     },
     {
       "file": "am_hr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:31:21",
-      "snapshotHash": "4bf895168a0bed5ccbe642fbcd0852a2fe960e928b3f2d5470bfb609e936234c"
+      "extractedAt": "2026-12-13 06:17:41",
+      "snapshotHash": "99297eb9bf02219d5e185b57f4456be5506e4df137a269202fee8d320bfc7b4d"
     },
     {
       "file": "am_hu.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:48:20",
-      "snapshotHash": "95ef53f234c1b63fab5e9ab41c40482aa8bcd3eefaa93925e5eef911f14041b6"
+      "extractedAt": "2026-12-13 06:31:24",
+      "snapshotHash": "475f70c82fdab744582f19590555f9df4b9478a7aec6d7045e8f6e245270201a"
     },
     {
       "file": "am_id.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:51:28",
-      "snapshotHash": "4a6a5acc17353240d3d8147c9e30a733c5c9d56e4c8723f8d02f197a7605846e"
+      "extractedAt": "2026-12-13 06:33:32",
+      "snapshotHash": "48b81f4b83610d9e1d55dda86362286262fd0ca39859a5cd7aecf771ca9b4bbe"
     },
     {
       "file": "am_ie.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:51:40",
-      "snapshotHash": "490d9e681fef42be405b2c2680c303582b10e0291ab21765665d2b38f8e1205e"
+      "extractedAt": "2026-12-13 06:33:43",
+      "snapshotHash": "e09dfe193caeed18eb1e4c3050fc32154ff69846d798b02b7a18d0ed87b02156"
     },
     {
       "file": "am_il.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:52:09",
-      "snapshotHash": "baad41c7af473b5af72791dafc1b36fbd93de6d9b59320e4592652d0290fc8b1"
+      "extractedAt": "2026-12-13 06:34:12",
+      "snapshotHash": "fb7410fcb6edd75378b2977fc0857475494ec46663a4f0b357766f787f1a6394"
     },
     {
       "file": "am_in.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:50:32",
-      "snapshotHash": "a7e186b67a6baebca6e877880aba621e2ce49f08a222e7e3dc0964f60e86e81f"
+      "extractedAt": "2026-12-13 06:32:50",
+      "snapshotHash": "9f93bd4f68a44431469a72a98112978a5ebf812b58d95881c74cfc34fef06415"
     },
     {
       "file": "am_is.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:48:51",
-      "snapshotHash": "d662b206e07c1107c021ae56b555eb270876f5bef208c09a9a9dd13689596fbd"
+      "extractedAt": "2026-12-13 06:31:46",
+      "snapshotHash": "8fb1fde026dca05e8b5c6af8e2822d6e188c07a5a1caae859a77b41b647e2ec5"
     },
     {
       "file": "am_it.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:52:19",
-      "snapshotHash": "d1b5908e578bdc86ba98d8587d8c5cce424f7bb80a397ae9491acb1e7d2072ca"
+      "extractedAt": "2026-12-13 06:34:23",
+      "snapshotHash": "ab361233beb7c381d11c568d75c7a0198bb8f192b9be6ecac56798d63fb72381"
     },
     {
       "file": "am_jm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:52:51",
-      "snapshotHash": "484840acc83b02e56307d0d21099bdca5707905e83a3992c277f781c2d438191"
+      "extractedAt": "2026-12-13 06:35:11",
+      "snapshotHash": "9c8105f910121024261d261e1321188f7ee1a8d5ef10f1184239dc20ebe58a95"
     },
     {
       "file": "am_jo.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:54:26",
-      "snapshotHash": "1ffedcd01b02e16082d637c8618a0ec95cf27c6eba51ab4bdef048869a8d9868"
+      "extractedAt": "2026-12-13 06:36:46",
+      "snapshotHash": "a1e2ee6893069d017a7b41a2e3a34b1a05ccdf81cd88adea9ba5ba578dc1b2fd"
     },
     {
       "file": "am_jp.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:53:26",
-      "snapshotHash": "d9684eb8a15fe4c8a06e43e80e8efc3c44b11bf975493fb7c8e4036acdf4138b"
+      "extractedAt": "2026-12-13 06:35:48",
+      "snapshotHash": "a9049f5922763549bd913e4212da45d584eed7b9a50a1e993186f31afc48d1ab"
     },
     {
       "file": "am_ke.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:55:16",
-      "snapshotHash": "68ca0702f50ea97474bcd967cb90c1e277d3eabe90b44eecb03a46ec676ee1b3"
+      "extractedAt": "2026-12-13 06:37:35",
+      "snapshotHash": "a67f5dbdf4f3aee85c63c51cd81989a032662805f016e39ba6638de803d096bd"
     },
     {
       "file": "am_kg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:56:24",
-      "snapshotHash": "6c67c920813819e75209e34430b19847263181c33fa6134defd6176fb7d7c393"
+      "extractedAt": "2026-12-13 06:38:35",
+      "snapshotHash": "b9fad738c9521ac1d763f4052fa012718776b2ff77b73ae930f77d5e0d7d8d7e"
     },
     {
       "file": "am_kh.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:23:59",
-      "snapshotHash": "cb811626608d57516ae8400dda32fb4d6c630c46c202779f23f6d1a5a057dc69"
+      "extractedAt": "2026-12-13 06:12:54",
+      "snapshotHash": "403352003f9daffa2019f12298cbe213edbaf62bacda3d9251546a320678142b"
     },
     {
       "file": "am_kn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:17:10",
-      "snapshotHash": "fe4589cc3a065e3582fbf942ac77c292f9853143b717b26b4a5dd09e47fccd3c"
+      "extractedAt": "2026-12-13 07:00:13",
+      "snapshotHash": "6eaf10913392d1624a45de8ad06e45172fd9ae2d225eeeaa44d1bdec6b8a28ae"
     },
     {
       "file": "am_kr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:23:08",
-      "snapshotHash": "56aebe0e4a65987582d80f17b8bfa5cad580f5777911e708fd84a09c6b5b23a6"
+      "extractedAt": "2026-12-13 07:06:29",
+      "snapshotHash": "49894f089344dbf1be036f796a8ca2ebcfe198bec30d94628c0469119aee9d9c"
     },
     {
       "file": "am_kw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:55:56",
-      "snapshotHash": "3563ac2d8937f502a76b34a19754b99366413ce234350cb83315a29ed7c7fe5e"
+      "extractedAt": "2026-12-13 06:38:15",
+      "snapshotHash": "9537a0195a4d1f0934dbe51b4f24600a623038552bab7663d93647e574c07eb4"
     },
     {
       "file": "am_ky.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:26:51",
-      "snapshotHash": "3f893eb665b281bdef3761a6007e7df827b5945c870497e8badc1e7164f90e4f"
+      "extractedAt": "2026-12-13 06:15:14",
+      "snapshotHash": "1cee2cb888ca31928e02d45e60a17f9b67be7ae726a1385a8b91d636ee739c0a"
     },
     {
       "file": "am_kz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:54:59",
-      "snapshotHash": "de4c6ece8d23959aa661976414c006d9443f5ba89f8378e4d9f237efd4be9b08"
+      "extractedAt": "2026-12-13 06:37:12",
+      "snapshotHash": "61489a1b4d413aede226a4415f93dadd1460491b2f3ff66f5ab33b25b9d32086"
     },
     {
       "file": "am_la.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:56:38",
-      "snapshotHash": "b5ef855bf62c824a730b64f7a941d7b022de71bca87a3a81b4cb95636022d001"
+      "extractedAt": "2026-12-13 06:39:00",
+      "snapshotHash": "d6f37ab615d65a839045e8a9b681b9df8454226f3fa7ae2b15a568832152879f"
     },
     {
       "file": "am_lb.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:57:20",
-      "snapshotHash": "9e44717610b0affbf86fc48e0b97065d210a6b3999ddfa0dcd7df0d6f56831e2"
+      "extractedAt": "2026-12-13 06:39:49",
+      "snapshotHash": "f7bebefe16ca2874413a7fd6dbbfc22039b6550ec3401822ce0e2fb3f62556d2"
     },
     {
       "file": "am_lc.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:24:01",
-      "snapshotHash": "24587c931919050fa29b638a0369e798bb7e161d778e323c4727457d63ab99de"
+      "extractedAt": "2026-12-13 07:07:43",
+      "snapshotHash": "48cfcf6cb71249f318e2184fa19fe5717ffa080320830a892424d7cd7ba5e037"
     },
     {
       "file": "am_lk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:23:38",
-      "snapshotHash": "1de414d0503af8f66fa90c147a07babcf65c702e2c828b1402d97c40d0ada032"
+      "extractedAt": "2026-12-13 07:07:14",
+      "snapshotHash": "7954c71479c46731c7b6ccb2f304a7efb4a28bcdbedf8707c30f6af7ed527eb1"
     },
     {
       "file": "am_lr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:57:55",
-      "snapshotHash": "a63565cac95026f51029bfea8d2b9d7a1e8fbd7a1fb53b95b4fd1e2f11bf3d58"
+      "extractedAt": "2026-12-13 06:40:21",
+      "snapshotHash": "82335cb4cc4c5ddad1e1760aa8e623302715fee1b9f1cc063f868536ca3be59c"
     },
     {
       "file": "am_lt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:59:19",
-      "snapshotHash": "ac90f296767f494ed2f236afc8f0ec5d66adc196aaa53920b9b878f78970b560"
+      "extractedAt": "2026-12-13 06:41:49",
+      "snapshotHash": "639995dab280fcd7cacc86e9b67aeed38e915c548fc0e8f0175430a970cff655"
     },
     {
       "file": "am_lu.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:59:41",
-      "snapshotHash": "eee14b55d04f12f01e7872a554adcb218fabf03d5d0712394e79f260f8409e39"
+      "extractedAt": "2026-12-13 06:42:18",
+      "snapshotHash": "3a8a1f6b2abeba0813e55e6f16dc06622afbd578a8ca8e6eef67fed01426eccc"
     },
     {
       "file": "am_lv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:56:56",
-      "snapshotHash": "1f90776fc564ec32538f3b070952ff78dba95e018e6a72ddd5a4ffaae2c81a50"
+      "extractedAt": "2026-12-13 06:39:16",
+      "snapshotHash": "92f14211155fbb13efb9d351166448c3bc9cda62de86be5eee6601cf95c2df2d"
     },
     {
       "file": "am_ly.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:58:21",
-      "snapshotHash": "4d56fa1757ee98a8dfee9418a05e3b000d8f67d267179c3537af4534f6de2913"
+      "extractedAt": "2026-12-13 06:40:53",
+      "snapshotHash": "5bde175eeb28cba1fb02e61c1ed05a0ebbaad85d56ad73965c1b520361829b82"
     },
     {
       "file": "am_md.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:05:10",
-      "snapshotHash": "e3653187df085384cf21eabc30b13603361f126c6b056ff80e372b47390a7a9d"
+      "extractedAt": "2026-12-13 06:47:35",
+      "snapshotHash": "2077479f52dbc4d260418b4e3aaf1651cfede12fa28d831dc64747bea1e07bf6"
     },
     {
       "file": "am_mg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:00:22",
-      "snapshotHash": "ae2e702ca2b503333b98e7707f4ce43f3d9e36d83f38f179899f2c84cafdf531"
+      "extractedAt": "2026-12-13 06:42:59",
+      "snapshotHash": "dd86c973769240a5f259725ae744061c9ce00b6c2fc5811dc6016b8602b4ec98"
     },
     {
       "file": "am_mk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:11:00",
-      "snapshotHash": "5ba74fac25f0034e026a4c857849976d1089054d13d9905a6c73b93e65d3dd27"
+      "extractedAt": "2026-12-13 06:53:22",
+      "snapshotHash": "8957b569ddf26e2109beae7f3b396ec2aa08c7bc8f65e611d8b27c3d01efc8c1"
     },
     {
       "file": "am_ml.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:01:57",
-      "snapshotHash": "5f626bede84279426d888b402797990e7378f6cea65066199a2e633da026eac9"
+      "extractedAt": "2026-12-13 06:44:38",
+      "snapshotHash": "ea30e9d9bb488be09f9d5abb665ebac985000cd00d08003846c74ed5ae78c9e0"
     },
     {
       "file": "am_mm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:06:51",
-      "snapshotHash": "575b2b10c149b478740e5a59fab74ce366a68d6842172ec3e942353ac43e11db"
+      "extractedAt": "2026-12-13 06:49:15",
+      "snapshotHash": "79b30402f77f7e3a7e4e36456115b2ccbe66f24ddd008a189f7b46e6edea0a8e"
     },
     {
       "file": "am_mn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:05:30",
-      "snapshotHash": "e07089fe5919c19c191ab6a9bb4d4936708d6474aed2fa805b1c5eface8db90b"
+      "extractedAt": "2026-12-13 06:48:02",
+      "snapshotHash": "38274f6f984fd9d8301d72c35e7dfef47fc530feb181ef22e96725ef7be9230d"
     },
     {
       "file": "am_mo.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:00:12",
-      "snapshotHash": "2f46fd2db31a4daa6acc1c2af78afcb9f1d9ce36ec22a822fff46caf52aec5e7"
+      "extractedAt": "2026-12-13 06:42:48",
+      "snapshotHash": "859a7c1b9fd467ea0496d450ca7b5182b6b5ed646672f849fa118e096cacf017"
     },
     {
       "file": "am_mr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:03:05",
-      "snapshotHash": "333507de8469a7481898fa4ad8b2261b476b288d03ef494cffb09d5674a2bf91"
+      "extractedAt": "2026-12-13 06:45:51",
+      "snapshotHash": "a8b0d303507805fc11bc5dce1002e33fee8733c9e3f93d6c865f892ccffa2e26"
     },
     {
       "file": "am_ms.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:05:58",
-      "snapshotHash": "b6c02cdbf5b6634e1c22d42a859d9aced4714362d4f1b7737a3f43e80b0e0b75"
+      "extractedAt": "2026-12-13 06:48:28",
+      "snapshotHash": "8208d5f004136576f3b704d5c86a59dc94e6410703b25dd9c6e445832175c63f"
     },
     {
       "file": "am_mt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:02:34",
-      "snapshotHash": "673d63bc877a7d030d686f75f4c1c45e42af7f3b5619a09daa802c425a947259"
+      "extractedAt": "2026-12-13 06:45:18",
+      "snapshotHash": "f2c3d1dc63147fdcced56f3d10c6a9afea9d45074d3d542990a332ead5558fd9"
     },
     {
       "file": "am_mv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:01:30",
-      "snapshotHash": "10eddd95bf2d03649d8a471c0d9e15593244d887e21835bec60dab692db11fb3"
+      "extractedAt": "2026-12-13 06:44:07",
+      "snapshotHash": "d848a69db332e565d962b22663bccfb0e240dceef3f8df727cb1f6cf856c7385"
     },
     {
       "file": "am_mw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:00:44",
-      "snapshotHash": "81a6fa195f754e0c85a74414ef66da1efd6cf02f2aabc3495d3c89fa475d7dd7"
+      "extractedAt": "2026-12-13 06:43:21",
+      "snapshotHash": "2d8d3277b3e971fa63d99df814e2a4b4427fe90e0631929fdd57e6b51c87a370"
     },
     {
       "file": "am_mx.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:03:52",
-      "snapshotHash": "0a4c1543f022b7a1976c0cd8efced6ebef15bfb323e3938d1e4d88b311054669"
+      "extractedAt": "2026-12-13 06:46:25",
+      "snapshotHash": "34db683884236fae8cddfe45fac8a41892b7e7cda1085cec9fcde14af75e0554"
     },
     {
       "file": "am_my.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:01:18",
-      "snapshotHash": "4dd9a7449c9bbf7101b7cfc2a60635102d0738f0b494de9549c7b5b8634d0b3c"
+      "extractedAt": "2026-12-13 06:43:55",
+      "snapshotHash": "57245388a267692286dff26c876d4a96881de9f5f4987a86dcc531802623357f"
     },
     {
       "file": "am_mz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:06:11",
-      "snapshotHash": "f583a5ca1f600f8830d631136ba70d8f6e5f4694b63bfb05aeb5517db5c28b7d"
+      "extractedAt": "2026-12-13 06:48:41",
+      "snapshotHash": "84089799e38dcbcbae629b82e1519b6cbf7ba3a627798dece9d0ef7c632dceeb"
     },
     {
       "file": "am_na.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:07:13",
-      "snapshotHash": "a3696aab9d99a202e5ad76b49f72b089716e87662a242864ebb338cdd6da640a"
+      "extractedAt": "2026-12-13 06:49:36",
+      "snapshotHash": "b5139e76816854f584959cd1b28a37c0e8af1eafac7dc18dea662899b3f81993"
     },
     {
       "file": "am_ne.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:09:52",
-      "snapshotHash": "81c0bbf1b47080d8e575623112be2ba794266a1a946ee20aadba657b0b5ff9cb"
+      "extractedAt": "2026-12-13 06:52:14",
+      "snapshotHash": "7841832fb6a0da41477135a72192ed6b77c13b93f4b819c8511dabfad8179f94"
     },
     {
       "file": "am_ng.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:10:29",
-      "snapshotHash": "b65d0f3f0290503d586bb3f1fc2c76284f8818c7fa7428a878ed848e2fb63883"
+      "extractedAt": "2026-12-13 06:52:47",
+      "snapshotHash": "2c2b0b82e75adae5146741c47c9268381e9526249389f0f42d2bf8a690edc264"
     },
     {
       "file": "am_ni.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:09:26",
-      "snapshotHash": "bd545dc0fa5543a20465cef9dad8b30fc7c7203b89d50144a3fd2d943c369efc"
+      "extractedAt": "2026-12-13 06:51:51",
+      "snapshotHash": "45775073aed054e77daaa664967daa5cf6979063d216bd2b2b6dc65208439b38"
     },
     {
       "file": "am_nl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:08:28",
-      "snapshotHash": "112a8209e0358dd00a628e9e0d33c615a1c8d1fb481e379c144103c236aa4eb3"
+      "extractedAt": "2026-12-13 06:50:54",
+      "snapshotHash": "9fe40b905b2bce513a7ef4707b56056b10ad85f33309924aabc8974e2b86f178"
     },
     {
       "file": "am_no.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:11:20",
-      "snapshotHash": "4e1822be3e439437eec96235c3c00739c2807864dcdccfc715df4f19c4c4c7ba"
+      "extractedAt": "2026-12-13 06:53:44",
+      "snapshotHash": "e0d7b0b76b7b71decca8825ab251c4c58b5bb00662389a20f6eb857c5fb11568"
     },
     {
       "file": "am_np.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:08:05",
-      "snapshotHash": "83f3949a8e938a39f88f96d1d0ac4b237c1496e812792137021805e00f5078dc"
+      "extractedAt": "2026-12-13 06:50:26",
+      "snapshotHash": "4245e926f94d884f05df31d14d10f047eff9fc756ba10932c9a8ea6e69a46d8b"
     },
     {
       "file": "am_nz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:09:00",
-      "snapshotHash": "760a2ac2bab1ccf115dac78c7423f88c99c927569abfb66185ab473db08a0195"
+      "extractedAt": "2026-12-13 06:51:27",
+      "snapshotHash": "ce71a343d82cc956127b375868accb837a722e4417d61220e5429207040fc33d"
     },
     {
       "file": "am_om.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:12:00",
-      "snapshotHash": "403629513cad93c28c3ce9724ab6ce68afa7449816c91b8ed283e58503dd70fe"
+      "extractedAt": "2026-12-13 06:54:32",
+      "snapshotHash": "17cc8d657946926a02eb6f361ad3c2a8cd700d61a33684f02a29f661e751367f"
     },
     {
       "file": "am_pa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:12:25",
-      "snapshotHash": "2a73df6eef4d18467634f2c1bd4ca6155f941cb8f7a492d7eba60cd3cdcdff23"
+      "extractedAt": "2026-12-13 06:55:02",
+      "snapshotHash": "83635732b4afe6f0fad8a974266dc10f5cf6ce587b7d4d1f38d5e7067ce4e6d4"
     },
     {
       "file": "am_pe.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:13:38",
-      "snapshotHash": "2d2478607745c1585e8a0ff686134fda37ee6e1133572b4f6f87082ede3fd67f"
+      "extractedAt": "2026-12-13 06:56:15",
+      "snapshotHash": "3f6c141a9c51f5de3b252be5be1c39b289b2311bd9838f148ce4de17a3bdafd3"
     },
     {
       "file": "am_pg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:12:45",
-      "snapshotHash": "a644b6976dec075867a36f5befb7df62ff5fd0c345b4ddfc8edd5124427ae73e"
+      "extractedAt": "2026-12-13 06:55:25",
+      "snapshotHash": "8133283f9f45499be63ce0b58a28ddd7e84189f04971d11d3a732908517c1d1d"
     },
     {
       "file": "am_ph.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:13:55",
-      "snapshotHash": "8b6fa2bc2afa922928e9f687cadbbb0815eb6235f7694f7a1f639209a58194dc"
+      "extractedAt": "2026-12-13 06:56:33",
+      "snapshotHash": "b213e8f7d66cf83c8618034d70c0cff3bb1b8a4a7659e641ff61ebb09c83af3c"
     },
     {
       "file": "am_pl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:14:09",
-      "snapshotHash": "d325357358305cf573f4a5e9d478b02858a7ed3a82ed625e4a0945b92550f4af"
+      "extractedAt": "2026-12-13 06:56:47",
+      "snapshotHash": "54548fc3e244c0416bd2086bfa548bed2f49ae02686e54643b215879600dffa7"
     },
     {
       "file": "am_pt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:14:46",
-      "snapshotHash": "6556dd8921a5d107bf6cdbca110789319d6c7f74b4303b03233ca84f6edbc7fc"
+      "extractedAt": "2026-12-13 06:57:37",
+      "snapshotHash": "3f1642f0b5c98443da61905c836b22cfa2ecbe21f3be48a9df1ed79397239809"
     },
     {
       "file": "am_py.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:13:21",
-      "snapshotHash": "1dded30735df619777ea375bba718db03a6a27db441905b74c1edb151fd146b1"
+      "extractedAt": "2026-12-13 06:55:56",
+      "snapshotHash": "5f97fc272de7f63f91ca14cc6f2dd8b6d307d5256c210a33704e1d39ed960fa9"
     },
     {
       "file": "am_qa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:15:20",
-      "snapshotHash": "6257c9740a0fe8a2873812ede87c3ba5fa9522a5bb3a2661cdf8bacc07a6a9ce"
+      "extractedAt": "2026-12-13 06:58:07",
+      "snapshotHash": "4b507da5ed64880b4951d4f0221a92f087eca24d6b349ca9c27bf0850568b1bb"
     },
     {
       "file": "am_ro.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:16:27",
-      "snapshotHash": "d7f8003256e874c6468f36422f7590e8f764ea4e81beb964e8d9bc250862f1fb"
+      "extractedAt": "2026-12-13 06:59:21",
+      "snapshotHash": "84ec1defb66412f949fbc673da9fe44f88c1498981fa6eb5932703d16c1dbf5f"
     },
     {
       "file": "am_rs.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:18:39",
-      "snapshotHash": "82d78b53ad93f724152ce8f53a75bb31b24ad1ad19d75a0108b546dfd36bd8fc"
+      "extractedAt": "2026-12-13 07:01:34",
+      "snapshotHash": "062d575312309cec41e822e6f8cc76eba9fdd034cd20f0ae0b3a989e17fd556a"
     },
     {
       "file": "am_ru.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:16:56",
-      "snapshotHash": "07c86035766f472ea93c1c1800a536a2793cd457121ae0d479df08501a14e6c9"
+      "extractedAt": "2026-12-13 06:59:48",
+      "snapshotHash": "4f0fef64e196a8dfd056f7a8b33d38ce1208e9a4904de738fed8f72b5f703114"
     },
     {
       "file": "am_sa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:17:45",
-      "snapshotHash": "a61a31c867d638212ab9be84690713a709d4d61c19b1451349d5f717b184071c"
+      "extractedAt": "2026-12-13 07:00:44",
+      "snapshotHash": "c1b9fb57a712cd9d00322db1ef363000da814e35da82511ce157c214edcf46b5"
     },
     {
       "file": "am_sb.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:21:25",
-      "snapshotHash": "317402a62726a538147be6a982cbd96fcea3340420f72de8738e5fab0209ba85"
+      "extractedAt": "2026-12-13 07:04:30",
+      "snapshotHash": "9df201c3043749e79e7b64c1f6b1893898309f9481902e373ced6f619e7e360a"
     },
     {
       "file": "am_sc.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:18:58",
-      "snapshotHash": "4a37ba231525d0b9ac8c30c0bd6567158ce1388ac7739778373241d226ed6cec"
+      "extractedAt": "2026-12-13 07:01:54",
+      "snapshotHash": "6b5a9884c487dc09cc741b6f4acfe6fbc112bb1e6d9da05c858a91463f79856b"
     },
     {
       "file": "am_se.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:25:57",
-      "snapshotHash": "3dc1f4ba9c4dd118e95015690308140559d1c927a801b2cd85f953d02208cd07"
+      "extractedAt": "2026-12-13 07:10:22",
+      "snapshotHash": "dab22797e52b27848653d4ceccc366d55786736391847397af0e399659a01783"
     },
     {
       "file": "am_sg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:20:08",
-      "snapshotHash": "e8de32b9c2a7eab55f9f37f632b00ce973b9e1300caff705d4652f9d61ef6692"
+      "extractedAt": "2026-12-13 07:03:07",
+      "snapshotHash": "efe70bc851ca772b6f88ce2e689b89cc5753322df4f780b8f72a41ee1dd6dfbd"
     },
     {
       "file": "am_si.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:20:59",
-      "snapshotHash": "d56d9c21505d996648024e779e742b50ef0e1c9b52db29db0df3f85015876497"
+      "extractedAt": "2026-12-13 07:04:04",
+      "snapshotHash": "96aee341e33ed05076cc5fd2e868c76fb2e0e2068924bd12aeccc1adf9cc84eb"
     },
     {
       "file": "am_sk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:20:26",
-      "snapshotHash": "4dae4f96a98dc5c48ac8bd9f967356ca84c19987dbcdc9d70d5d914988d4fe29"
+      "extractedAt": "2026-12-13 07:03:27",
+      "snapshotHash": "dc2b4ba3d9198f11c8e1ca03c45c48af9c624746281059b0913860ebb57b19a2"
     },
     {
       "file": "am_sl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:19:30",
-      "snapshotHash": "c9f58a6f9aa7344b01496d2fa182359f953b3a1d78a493e9617f7cd6c0780162"
+      "extractedAt": "2026-12-13 07:02:27",
+      "snapshotHash": "26e2dca65ad10bdcc3248cba7a9cea4a73f35e78a3ba75e8782c7466b583dc44"
     },
     {
       "file": "am_sn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:18:09",
-      "snapshotHash": "41706491ac9fea4ca4b973491299c132883c382b18880796ecfab24fe730e086"
+      "extractedAt": "2026-12-13 07:01:09",
+      "snapshotHash": "deb8afdb1df7e487022a7bb270ef65a481ab6e2d5a37dcc5d1e0aff4d8d3fff5"
     },
     {
       "file": "am_sr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:24:37",
-      "snapshotHash": "eef98ff94f402c2af2527f8616b7697f55ff77060aca0260005edbc034aed59b"
+      "extractedAt": "2026-12-13 07:08:31",
+      "snapshotHash": "c65cd45c6ee2ee1176e25531d74e994aa291889ba01dcdfab954b46b2cf58c36"
     },
     {
       "file": "am_sv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:37:49",
-      "snapshotHash": "874c85274be49bcee0d65d69abaf5da7db2e878f5d6e5cf8aed9425539a6a31c"
+      "extractedAt": "2026-12-13 06:22:54",
+      "snapshotHash": "7b42b8bba9c14d7cba6d8dfe63fcc1f3aea79e74013d6ddc3477ef554f32160c"
     },
     {
       "file": "am_sz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:25:18",
-      "snapshotHash": "81d9069a9251c19108633cf440df9bc6e292fae1e4dd0c6ae7b0f5308f6eca74"
+      "extractedAt": "2026-12-13 07:09:21",
+      "snapshotHash": "3191a6f24596bf8760c66e2f4a6f3dba2457bef9151bc4cc6ee99931dd4a029f"
     },
     {
       "file": "am_tc.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:30:27",
-      "snapshotHash": "9ae4aa0b7064bf5d6c81b3ab3c73a0409c060ee8b6958db2686394d0ef5a275c"
+      "extractedAt": "2026-12-13 07:16:13",
+      "snapshotHash": "8cbf3cc451b553506f8107180e77fbd1745f41cc7c5dc8c8f1db9990894d9f23"
     },
     {
       "file": "am_td.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:28:06",
-      "snapshotHash": "ddf2f8f81e18ad2e5192969b95d55367729262c39696969ed3c06905c312ccf1"
+      "extractedAt": "2026-12-13 06:15:43",
+      "snapshotHash": "3fa2fc400d4db1c200569ec3fc914cba396cee6fe92eb3b4ad590967789afc23"
     },
     {
       "file": "am_th.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:27:49",
-      "snapshotHash": "848421fb2bc1ef5adba6b70e189216e4f23106dc6739474afa8a2508b8b002fc"
+      "extractedAt": "2026-12-13 07:13:02",
+      "snapshotHash": "b440561d1763106e16a186dd77b8f0d7ef4fc4a1741dbbcab66283b5d4437c82"
     },
     {
       "file": "am_tj.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:26:59",
-      "snapshotHash": "2172786f9a312f1c6b1881297dee90f534103ca246aabd4269edacf798e18391"
+      "extractedAt": "2026-12-13 07:11:48",
+      "snapshotHash": "902885b56800ba002823b2eb6464a983774d733947b0fe6eea18adb12f64f753"
     },
     {
       "file": "am_tm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:29:57",
-      "snapshotHash": "bd640efe1404ec5a4032947e63aec2394d1a19049ca5e8ffb2766fadf54fb40a"
+      "extractedAt": "2026-12-13 07:15:35",
+      "snapshotHash": "02e83c84a72073571707b88f7896bc692f6bb7fd2191294a47594d743ccab7ae"
     },
     {
       "file": "am_tn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:28:48",
-      "snapshotHash": "4ab4e2d676864ad6d7bc89a973c53542f1cfdda1589200020eec3a90afd0005a"
+      "extractedAt": "2026-12-13 07:14:13",
+      "snapshotHash": "9ba313e5eec173694531bebaf48232da14d64c85fb033bf9d3c99f609a5c74b7"
     },
     {
       "file": "am_tr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:29:41",
-      "snapshotHash": "9ddf2fbe5a5af28a1d89ddda7b1574dbac5d47449e086b4b1281ef49d1530053"
+      "extractedAt": "2026-12-13 07:15:15",
+      "snapshotHash": "01f6ce3a1cf761f7f35bd4308131837b4c152c425ae545d2128f851f2f80ad5d"
     },
     {
       "file": "am_tt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:28:20",
-      "snapshotHash": "90a005b7580351beb23ff6303e6af33bdf96d153d751d815bef4aad12d0cf217"
+      "extractedAt": "2026-12-13 07:13:42",
+      "snapshotHash": "34f258692d0e6b3298010a9719deb8b79203947cfa3868d2d5cb68bdde967c30"
     },
     {
       "file": "am_tw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:26:50",
-      "snapshotHash": "7b39d68b1a95fb870e4fea0a33a1d52c91bcd28784c56d729ee122b56c3da253"
+      "extractedAt": "2026-12-13 07:11:38",
+      "snapshotHash": "032cf9ae7a28e51f507a0ebd9ac5333cc0ee5370c5355ace0b0f4eafd08718e7"
     },
     {
       "file": "am_tz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:27:12",
-      "snapshotHash": "7e14a6b96277b6cd8573885c17c20730d2e10f1145af00e56d4f26833ecfce2a"
+      "extractedAt": "2026-12-13 07:12:18",
+      "snapshotHash": "d9f876298025551806687f420472d81de39aaeecf6549cc63069512c1c8ebfff"
     },
     {
       "file": "am_ua.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:31:29",
-      "snapshotHash": "5c6331e364170eb0def0abb984fa0d2a47d1bc72b7ad3a0ce806b6a98909b61d"
+      "extractedAt": "2026-12-13 07:17:20",
+      "snapshotHash": "c34ffa5eec2f58922dc8c597d55b485e592d18ada4e034b1dc867f79eb2792b4"
     },
     {
       "file": "am_ug.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:30:50",
-      "snapshotHash": "bb8bdd5b38ff23e08954352c9ffc9fa4e153ce8a0ef9e42fb154af4a3f25a1c6"
+      "extractedAt": "2026-12-13 07:16:36",
+      "snapshotHash": "b76a62c2f69d3864ce1a02491d01101350ea8d52207580fb34ac88ec7076c0c3"
     },
     {
       "file": "am_uk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:31:58",
-      "snapshotHash": "7fc10cbcdf221df5331aab96e0d0337b259f047cb6499a9fe84d13aeaed99cd3"
+      "extractedAt": "2026-12-13 07:18:03",
+      "snapshotHash": "d003d3da14ad5832cc35e9332435f365d5fc221009a59531fd75e18639cb6b6f"
     },
     {
       "file": "am_us.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:32:24",
-      "snapshotHash": "33bb37cba73df1e06581287dcb0bfe6c52d4ad24d5a78bd844454e93269f11e6"
+      "extractedAt": "2026-12-13 07:18:39",
+      "snapshotHash": "4dbe0f59ec5839620684c425b3e2897061bc34f623d0f252909809f0e2cd4790"
     },
     {
       "file": "am_uy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:32:48",
-      "snapshotHash": "55ab94b7dc7aea754e7561b47caef54c220759b2bf3d479f233837beb84f43c0"
+      "extractedAt": "2026-12-13 07:19:14",
+      "snapshotHash": "16c6bff20150ff9501245d5d447b774c03f5f97944149b53fdde33e54e2c1f2c"
     },
     {
       "file": "am_uz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:33:09",
-      "snapshotHash": "721d7eafeeda3662d85809ba2b9f519b1f744934488b16d4c6bf66fea408f0d7"
+      "extractedAt": "2026-12-13 07:19:43",
+      "snapshotHash": "2a60e8a0c2374611adabc46ddedebdfaca99fc181001670787ac2bbb077bfbe1"
     },
     {
       "file": "am_vc.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:24:18",
-      "snapshotHash": "9609cc4f6be5f3ef1d617e0cf3a8b9ac4ba23ab7b3de958b4b0ecbbbe7b93766"
+      "extractedAt": "2026-12-13 07:08:01",
+      "snapshotHash": "daa2ffc0fcb995cd2100d19b981daa39e2ba60e6b759e1606ae5745f57f9cfca"
     },
     {
       "file": "am_ve.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:33:23",
-      "snapshotHash": "1ee12d8b8f7c493fe51fab2b658ec942088c1eb6186a7e97930b2d4b630d7abb"
+      "extractedAt": "2026-12-13 07:20:06",
+      "snapshotHash": "6561b7d7b714fcc3f4dac5c42f03f2697f29375cb118d5f1646a9d14e191a68b"
     },
     {
       "file": "am_vg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:21:51",
-      "snapshotHash": "969cb24b9cfef7eccbcf36a52363492edfb86f9b010ef2f6be7815bebadee96b"
+      "extractedAt": "2026-12-13 06:11:28",
+      "snapshotHash": "16c88a53130d2c441fe72adff0d3b2ed4cc48fa5cef4985f215127b6ffce3386"
     },
     {
       "file": "am_vn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:33:43",
-      "snapshotHash": "096bc7170d993ecb758507c40d8ff3a6d55050c7d1e1dafe968521ee3b3ad3db"
+      "extractedAt": "2026-12-13 07:20:37",
+      "snapshotHash": "7d7bcd119762fc4752f8637787b5a63c9c974fb5e3e015b6746a1d170d60d877"
     },
     {
       "file": "am_ye.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:34:11",
-      "snapshotHash": "109cf040b912d3d3ee67e133c93b477dfdb9301ac4b873b43187066210ef049b"
+      "extractedAt": "2026-12-13 07:21:07",
+      "snapshotHash": "18470e296276057e8dec7f675fe23dba91adcfce852a4b49688be7ebccf6cdee"
     },
     {
       "file": "am_za.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:22:24",
-      "snapshotHash": "e8259013a68017c419ee7b9e52bc3241cc2c504a3538acb1a8afdf37d6139629"
+      "extractedAt": "2026-12-13 07:05:39",
+      "snapshotHash": "03874e1dd755b368a44546ee19042d2893bc3c396e8668d4d477c116a9869ec6"
     },
     {
       "file": "am_zw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:34:56",
-      "snapshotHash": "d3042fd3f28000a2793ce04d22fa062c7d3a66ae62e073361775d3648f089286"
+      "extractedAt": "2026-12-13 07:22:19",
+      "snapshotHash": "b24105c41d0a27cf98e6baa011c25c6b7fa393c42467c568c73f5789e523752e"
     },
     {
       "file": "SP_ae.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:02:20",
-      "snapshotHash": "57ca8c59a5b357cf7eeaa139d8a5632e34221c5b394f943a8e22d6f82d0ba319"
+      "extractedAt": "2026-12-13 05:55:34",
+      "snapshotHash": "ae32d4908f684654edca3002344aab346aa82fb46f3fb2b28a67e6a3248390ba"
     },
     {
       "file": "SP_ar.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:05:30",
-      "snapshotHash": "8b1b88094216e6dfbd455b9a922b5620193972f4ca0873562b118220943fb45f"
+      "extractedAt": "2026-12-13 04:54:49",
+      "snapshotHash": "e110a19d1cded5f345d900613fc085bcd668eee6b55884ccaee1ba50be35deb0"
     },
     {
       "file": "SP_at.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:06:50",
-      "snapshotHash": "6275118066942ba3534f192b046bdd1a2f8f14f7b37e3c8ac98e7b3fd3b01226"
+      "extractedAt": "2026-12-13 04:55:56",
+      "snapshotHash": "b09ca5ce94c786006ba9c109d4786bb59f6e6a95abd72203d1561b689599b4f3"
     },
     {
       "file": "SP_au.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:06:23",
-      "snapshotHash": "50c87e3ba27e1b0bd871294fe1a446b68ab2b11a59e5dac2ffd3b2af06fd64d5"
+      "extractedAt": "2026-12-13 04:55:33",
+      "snapshotHash": "832d85cfa293f4069da7d1b41c7177c29db3aec67eeb82018c432db0e967a48b"
     },
     {
       "file": "SP_be.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:07:54",
-      "snapshotHash": "0dad7ddd83c26656af15fc2a2cab0f3bbbe26465ce93298f9ec37b5165c5e206"
+      "extractedAt": "2026-12-13 04:56:49",
+      "snapshotHash": "78e98a4e8180150e669215bddab0699a5c2fc4279bb795c2b243be5946548e69"
     },
     {
       "file": "SP_bg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:10:47",
-      "snapshotHash": "ac1d23b6981474d26ab41635e6360803ef3bfc88b42f5baf846ef08aeea9f08f"
+      "extractedAt": "2026-12-13 05:00:02",
+      "snapshotHash": "d53227c9a6b2755ce517639cca1afb70132988ea16c37481e20c4349432ca13c"
     },
     {
       "file": "SP_bo.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:08:23",
-      "snapshotHash": "0c0fed751104a9a96d6e890b617e3e5e38044f35fee50805aea599936236ed3d"
+      "extractedAt": "2026-12-13 04:57:18",
+      "snapshotHash": "e66a309a77bd7b10d899037ea42f24806996635b5114894d29bba950cd3a35e4"
     },
     {
       "file": "SP_br.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:09:28",
-      "snapshotHash": "20770ba53d59a96225719d0b068828e02d7c9efde0da14320558122047ea305e"
+      "extractedAt": "2026-12-13 04:58:24",
+      "snapshotHash": "547918d8c61f22a8489625b52d1494e68cc8d6097147f7dc012baa97a493811c"
     },
     {
       "file": "SP_by.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:07:27",
-      "snapshotHash": "9c787aca40e701d413f9c072cd4d9284f4d3ea7ed3dc98e04d499c3411dee3a3"
+      "extractedAt": "2026-12-13 04:56:27",
+      "snapshotHash": "1cc620e41e3ef8e17c66f04c29c11c2e5275bb0ae5708e4b191b95c8405ce0e8"
     },
     {
       "file": "SP_ca.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:11:47",
-      "snapshotHash": "18830336193da80dc922dd6913861fb005dc067017e089f69098678f4e8e0612"
+      "extractedAt": "2026-12-13 05:01:03",
+      "snapshotHash": "6853b114946c673b96366bb317235d3da97d73a2eb2f5d683665a9c14253d87b"
     },
     {
       "file": "SP_ch.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:59:33",
-      "snapshotHash": "3a04dab8651c7f00d6f8c010646bdeb575ed6e9e1c9eab7634e616247679104d"
+      "extractedAt": "2026-12-13 05:53:02",
+      "snapshotHash": "c5f6ba01312e008bef30be3b25652072a834a04676a9958a0bcf84580cb12a67"
     },
     {
       "file": "SP_cl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:12:29",
-      "snapshotHash": "a3b899b7cfe155a84aeefd3588610eda2ef9fb04d4eefc3701c9a4f712dfb65f"
+      "extractedAt": "2026-12-13 05:01:45",
+      "snapshotHash": "6a82a010a770bde7bf601f41f1c2aa5776c4eb6b7dada8e45cf6de6e137280af"
     },
     {
       "file": "SP_co.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:13:50",
-      "snapshotHash": "37e3d37d9913f3d6ba6b015c2708402a3a95916b5871542892230111a80821f3"
+      "extractedAt": "2026-12-13 05:03:10",
+      "snapshotHash": "1c4d87219778890ac4725d20ac602beadfdf4b597cb21ed087349c54c2f7d383"
     },
     {
       "file": "SP_cr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:15:07",
-      "snapshotHash": "86fe8b124239a295f7bf070264e552d0d6327b41d4762f6b4e79871cc895548b"
+      "extractedAt": "2026-12-13 05:04:37",
+      "snapshotHash": "b957d1bb7186e1c6d3dbb5b16e9500200c8cb4183152564a01d7bafee8d43da0"
     },
     {
       "file": "SP_cz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:16:13",
-      "snapshotHash": "3c8ba404c42bf86cbf3b0f9638a26fd463a49aa3528df6b4ccb2483ab30f673a"
+      "extractedAt": "2026-12-13 05:06:08",
+      "snapshotHash": "49d17b704dc559a5eae6373660b296dfd386e3f505eeee3742727450573fad41"
     },
     {
       "file": "SP_de.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:23:49",
-      "snapshotHash": "76cf65e143fe99bda3934ab3c5ad24024dcde304ecee7b4518d35538929bc53e"
+      "extractedAt": "2026-12-13 05:16:52",
+      "snapshotHash": "a2ce45fee5ef78a897d31b9fd0ecbed83c978e338385d17d91f428f7527fd8e0"
     },
     {
       "file": "SP_dk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:17:03",
-      "snapshotHash": "bcfa22371ac77d302ea256e87f662a2355121feb7f419220d514f506beed749e"
+      "extractedAt": "2026-12-13 05:07:20",
+      "snapshotHash": "7bdbf4c1c3053b64daeb28e53f296beacb702231326747f135a26ca8241b434b"
     },
     {
       "file": "SP_do.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:17:47",
-      "snapshotHash": "ab3826b1b59d82c3c70ce809ce1eae76e97f3af84a2d611b00f3610f857f6f47"
+      "extractedAt": "2026-12-13 05:08:23",
+      "snapshotHash": "9225cee48baa81ec90268e7c98692c8b0bc3596a59bd18947002d47dada09d95"
     },
     {
       "file": "SP_ec.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:18:57",
-      "snapshotHash": "a4c2147a69d25dee252eb066f55df5526dc4e19012a9870dde773ad1f74963c6"
+      "extractedAt": "2026-12-13 05:09:56",
+      "snapshotHash": "b05af25de8863d99ead55aaefdf1f7e75dff487b8e928758dbfb87cc896c9fc6"
     },
     {
       "file": "SP_ee.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:21:28",
-      "snapshotHash": "92a0e1ef707c3a879de6c0bdb6c76b8fcf658c1fa3d60cf2eececa5ecf2a545a"
+      "extractedAt": "2026-12-13 05:13:16",
+      "snapshotHash": "35c8179290830bcd673f7dc91e40c133b460ac4c8c72e5da8d8100c65cdf43de"
     },
     {
       "file": "SP_eg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:19:57",
-      "snapshotHash": "b3283e579a3165140ecdc3b0b91e7c7f4b93cbc73a90c920d897e609d4817838"
+      "extractedAt": "2026-12-13 05:11:17",
+      "snapshotHash": "bd80a2df8bca683eb602195a401cba921e92d77d73fc69781104a69d119a617d"
     },
     {
       "file": "SP_es.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:57:49",
-      "snapshotHash": "98a3eca324cc71b31bdd80580bbb34fdbc55d7b183e04aa387576c688eb68105"
+      "extractedAt": "2026-12-13 05:51:08",
+      "snapshotHash": "0402b3d77aa7891be596db53b21481dde9cc51966c5d8e521c248b89b4d9915b"
     },
     {
       "file": "SP_fi.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:22:17",
-      "snapshotHash": "b75e6447651588f38bfb799f60158b42d278cf6301713b2b8c7b2071d11d3519"
+      "extractedAt": "2026-12-13 05:14:22",
+      "snapshotHash": "e5c2b903d60fd9604ce1df711fca2f556abe7c65a1b909bf546e629cb5e237c3"
+    },
+    {
+      "file": "SP_fr.json",
+      "date": "2026-12-13",
+      "rows": 200,
+      "sourceWeek": "2026-W50",
+      "extractedAt": "2026-12-13 05:15:36",
+      "snapshotHash": "9e5b56ffd81b955b4bb6dc895f57ccc0a6acae25f07f52445d6bd5f21d13c1b9"
     },
     {
       "file": "SP_gb.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:05:00",
-      "snapshotHash": "054b9f6564e2304ef064fd92ddfcc0310c025f393a0ded0fc250537f9297bfcd"
+      "extractedAt": "2026-12-13 04:54:20",
+      "snapshotHash": "33865a6dbce7c3c116f6d874ba53b0a22f890544126914018489c54c963ef7e9"
     },
     {
       "file": "SP_global.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:03:46",
-      "snapshotHash": "c2d5c7ea83ef7ca5113a04d18c5fbe4f5dedb40a6a675057a4f68026f26940be"
+      "extractedAt": "2026-12-13 04:53:10",
+      "snapshotHash": "65c5b4650f03402e9db1393ce8608c64f980a3b290fb598696beeffad19a4cdd"
     },
     {
       "file": "SP_gr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:24:34",
-      "snapshotHash": "80e40fcebf7e5691b4291bdd30983e9a4234b64b11ed7ec31e1383d9e27b329c"
+      "extractedAt": "2026-12-13 05:17:55",
+      "snapshotHash": "48b98c20b3fe777c0e94ae1aa08c17480dd2662775d544afd9cd62c0da586261"
     },
     {
       "file": "SP_gt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:25:58",
-      "snapshotHash": "d6c892090fc9202394c33a402852b51f5c02519d18be865866b6194c759bd1d1"
+      "extractedAt": "2026-12-13 05:19:58",
+      "snapshotHash": "43930842cd22375706e4a217f4025ef2eb01c6d1b982038859fbf5b5694a8f48"
     },
     {
       "file": "SP_hk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:28:12",
-      "snapshotHash": "4036b7da2ff77e1fab6ab228b9b8b08cd88e4f937daf1c47d5665728caa0a94c"
+      "extractedAt": "2026-12-13 05:22:33",
+      "snapshotHash": "7640ac0a3609c09cfef367003c7d8e42b1aa7eee7680c034a97e3a52666862ea"
     },
     {
       "file": "SP_hn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:27:02",
-      "snapshotHash": "16ca08a573005f085ec867087ffd7d52e97eb00856c92cffded70bc278c05c79"
+      "extractedAt": "2026-12-13 05:21:07",
+      "snapshotHash": "a08c8cad8f75421cf2c37dfb010a22d12fdfe2d6dd0c64ed474335d7e7bfd6a6"
     },
     {
       "file": "SP_hu.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:28:32",
-      "snapshotHash": "fe9a39f010114b2afe78fb4fe0a0339c623311c91bc2224554110c4e94f8672e"
+      "extractedAt": "2026-12-13 05:22:58",
+      "snapshotHash": "e9a807eecd1bc5e0340a8d2f9e5ca7397c91c713bc8232435361fded844020d0"
     },
     {
       "file": "SP_id.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:32:32",
-      "snapshotHash": "43c7f7f7cb7b6c6dc5b815047aea92bef4c19993922bfd98f7441c2182444e2a"
+      "extractedAt": "2026-12-13 05:27:36",
+      "snapshotHash": "92e4b580ee6e2ee6e69c19cf02f960c4d34854a19453da3294d586f8518f91e0"
     },
     {
       "file": "SP_ie.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:32:57",
-      "snapshotHash": "19b10e222c65784ebf81b4b0542b93ab2d5238c8daaa660f3605e592afda3313"
+      "extractedAt": "2026-12-13 05:28:03",
+      "snapshotHash": "2956150c7bde004a2e03e6ca05363f696c4bac0223c2830ebccb911b76bfe063"
     },
     {
       "file": "SP_il.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:33:35",
-      "snapshotHash": "ec29e4e22a8b5675f85d36667f8e353209be31be3e6682c7a45ec037e7130eb1"
+      "extractedAt": "2026-12-13 05:28:38",
+      "snapshotHash": "8fad6c20e1223f6630ca147cee7a71907b0375c11eb101c6cb8d40915a26221e"
     },
     {
       "file": "SP_in.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:30:44",
-      "snapshotHash": "9e380f979ba7c732418720f0e04f630e8c798a7028dacc45e977f4d7bd353588"
+      "extractedAt": "2026-12-13 05:25:29",
+      "snapshotHash": "712ae90ff293472f6003de4dcf7721891fb1c96754bb7cf3f80a8b33c1eb7350"
     },
     {
       "file": "SP_is.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:29:38",
-      "snapshotHash": "c4fe466646adfcb5311de037841e9402cb553f8fb10d6a3fd5e8a6b5a413457f"
+      "extractedAt": "2026-12-13 05:24:18",
+      "snapshotHash": "a194d0245e8bffb6a903738818e1e2c64036d307aefdf48c531d69ee0a4c8d67"
     },
     {
       "file": "SP_it.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:34:02",
-      "snapshotHash": "6158faeb25e894d3583b3b8338331653a38d3acebd5e7b479319415fab8c106f"
+      "extractedAt": "2026-12-13 05:29:04",
+      "snapshotHash": "5e0f8a4ed066c03a604bc6a22b7e77edb6681271eb8b6500ae1efad23b1bec9d"
     },
     {
       "file": "SP_jp.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:34:57",
-      "snapshotHash": "87c502815f1a8eb55a554af3dfbeecd37b7a7644fbf580a35ee42094a826dab0"
+      "extractedAt": "2026-12-13 05:30:00",
+      "snapshotHash": "b04a3341d81e15f8dacf9f1ed33c12d1144e1f663ccd570e3750f53443538deb"
     },
     {
       "file": "SP_kr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:57:22",
-      "snapshotHash": "72c08a78aaaab3fc6bc3dd8eb586eb08be250680cb07cb63bba568a8ae352e61"
+      "extractedAt": "2026-12-13 05:50:38",
+      "snapshotHash": "2a0fc2022c4681ac3da0dcaeafde1cb5596364ab71ac2fe1ca2c12cd2146f9cc"
     },
     {
       "file": "SP_kz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:35:11",
-      "snapshotHash": "8b44be143a1e8018daa99df41a7b95161e58f9c64e075c5de9ded54938272b11"
+      "extractedAt": "2026-12-13 05:30:11",
+      "snapshotHash": "ba44b824442d12ea0352377b3cfb8b60fb7f05805d5312ed9a9999a8f2d5e9ea"
     },
     {
       "file": "SP_lt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:36:27",
-      "snapshotHash": "88dabc382f6898d3969b0da2c79acfefcdd3c49426a498149c7bbf998495dae9"
+      "extractedAt": "2026-12-13 05:31:21",
+      "snapshotHash": "e9b2892afe1c3b5622d42dd9e069c4748ae0666adc028febe9c6825d8fbc4803"
     },
     {
       "file": "SP_lu.json",
@@ -1584,27 +1606,27 @@
     },
     {
       "file": "SP_lv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:35:39",
-      "snapshotHash": "4cbc4e1477659671a8ed61d76b9838f5871d53981d7e0c6cd7f59609edf4ff28"
+      "extractedAt": "2026-12-13 05:30:33",
+      "snapshotHash": "2d800dd37456dcc5c7db4ea1d698cc9406d50aae6849cdd2d27cce3a2cf95cac"
     },
     {
       "file": "SP_ma.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:39:09",
-      "snapshotHash": "34dc7e021d4e262570f95440742fdd45554761109ce8db1ff50fac170cbf6ebd"
+      "extractedAt": "2026-12-13 05:33:49",
+      "snapshotHash": "9130a9ea9f6b132a8808dc008763c8090468863e38e7f0d231089560709a833f"
     },
     {
       "file": "SP_mx.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:37:50",
-      "snapshotHash": "55b2a318a7c6321e2bfe403bb502e01c811cf2bdbf14f23f168f2ff96dd8718f"
+      "extractedAt": "2026-12-13 05:32:45",
+      "snapshotHash": "cd6dbb58174a8ac0afa309b275665971ba16da96ccbaf06ee431882972356c03"
     },
     {
       "file": "SP_my.json",
@@ -1616,1282 +1638,1282 @@
     },
     {
       "file": "SP_ng.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:42:29",
-      "snapshotHash": "9a416c20ba5aa8eb4f75093c2a31562071c6b449495bd31fce76806c003fad62"
+      "extractedAt": "2026-12-13 05:36:52",
+      "snapshotHash": "e6dc99fe70485fd12b067ccbfeddff4d02ab7f2bdd2449018f707a1ce3e76b40"
     },
     {
       "file": "SP_ni.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:41:25",
-      "snapshotHash": "98323ad351f758527da422977127765d7afd837953b266bc1ec14fa564df4c2c"
+      "extractedAt": "2026-12-13 05:35:53",
+      "snapshotHash": "e58999b238f972af9f230fefe9fba2634902824e121693f0e150cea3c2b35de9"
     },
     {
       "file": "SP_nl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:40:06",
-      "snapshotHash": "9105966c4e0adcf05d55abbe5b85d5b1b80406f69a26f8fc409364e29ea45bd0"
+      "extractedAt": "2026-12-13 05:34:39",
+      "snapshotHash": "8daf083c4843ed2901f559320b291b6c8fd71b4b4249738833eb6c50fb4e7c64"
     },
     {
       "file": "SP_no.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:43:34",
-      "snapshotHash": "21af742582dc340998c0bc865ec62355c5edddc4163379fa70a27fd1cf26fbce"
+      "extractedAt": "2026-12-13 05:37:52",
+      "snapshotHash": "6be8e8006e306825ddddf595c80373095ccd384c09fae03e0ce250c1fbcf6861"
     },
     {
       "file": "SP_nz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:40:54",
-      "snapshotHash": "537e7f7f3f2e82cb62fc630781b071b98a1ad6c84f6f3f04f9934f3d20e06f36"
+      "extractedAt": "2026-12-13 05:35:24",
+      "snapshotHash": "0bd64c5eab93e4649e7eb4e8527fb52300f4a7aa9dade0cc1c541ee63a1ed7e3"
     },
     {
       "file": "SP_pa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:46:11",
-      "snapshotHash": "84bde257b105afedcebe0958b9e80892ccad12553f81c6312710f56b30ff2a5a"
+      "extractedAt": "2026-12-13 05:40:10",
+      "snapshotHash": "26878a8a3c21e9a4e8dfdebaf0a326f3fec1f57983fba81bc30e7cf2e685bddd"
     },
     {
       "file": "SP_pe.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:48:33",
-      "snapshotHash": "5d783b402debc86e3fa246387418f84b543c4c89e23515888775969cab4ab6b6"
+      "extractedAt": "2026-12-13 05:42:22",
+      "snapshotHash": "7378b265970a1d2137091e5449a32f2676543abc959b5a7942060e924a1510f2"
     },
     {
       "file": "SP_ph.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:49:39",
-      "snapshotHash": "6bd6a5234f32af0b4e9a2b28242aaf51efd0c078a590fe9c07e0f16c4e39248c"
+      "extractedAt": "2026-12-13 05:43:21",
+      "snapshotHash": "d500cd1e18bf60990e5776e6f7cc0a306c4494cf0cf1bc500a136f881d905739"
     },
     {
       "file": "SP_pk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:44:18",
-      "snapshotHash": "2ce25fcebb3624f1aa5bf5d76a6b5ab8db71db2be2a71cd46ba727a3bac25ba2"
+      "extractedAt": "2026-12-13 05:38:35",
+      "snapshotHash": "08d902222de256168729fbb7465587a1140cbbce530af0c5af325e4fbbaf9044"
     },
     {
       "file": "SP_pl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:50:12",
-      "snapshotHash": "2de10204746f4d135566d2d845b51908ffbb1ef99dd0fbee2316b825df5211cb"
+      "extractedAt": "2026-12-13 05:43:54",
+      "snapshotHash": "155cd4f8d6faf87903f09078306f23860e955bfb942de65cb9dc1fe3376d6bbd"
     },
     {
       "file": "SP_pt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:51:35",
-      "snapshotHash": "c6b0f5c0b7f528fad26cc9a7c5ebbf8800c9ba507ceba23eec1f3bf3d4f5fff8"
+      "extractedAt": "2026-12-13 05:45:14",
+      "snapshotHash": "560e53502bce0a25a4c9ed900541c1ebb8b8f30ba15e429d43d511280e776f1d"
     },
     {
       "file": "SP_py.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:47:22",
-      "snapshotHash": "63036cd28ece25eb1c280139fbce103816818930917e8adc1080f53ed2367ce7"
+      "extractedAt": "2026-12-13 05:41:17",
+      "snapshotHash": "3cffd8851e19c66489bd06d1311df4516ad265f4b1fa9dd307812d4b2b92eadb"
     },
     {
       "file": "SP_ro.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:52:27",
-      "snapshotHash": "9caf31e42bdce0fac540529fa73f8204e4be3cae15fae120bcb9a280c5734a86"
+      "extractedAt": "2026-12-13 05:46:04",
+      "snapshotHash": "1ebe7a9b7df63907fad947be6e49d2d655fd6cdd3819613709642caef2e0848e"
     },
     {
       "file": "SP_sa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:53:31",
-      "snapshotHash": "b78c978c9add99d54d75d1b075e0acd1447da95252b4056825649203371ac180"
+      "extractedAt": "2026-12-13 05:46:58",
+      "snapshotHash": "10a4fa6d57a84cd6a0fd56406ad3113b745057c269541bf1ca83dd616f6fdc81"
     },
     {
       "file": "SP_se.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:58:47",
-      "snapshotHash": "d3ea725c3bfe2b699128d7480715f283c2caee8eb57c3868a4761ec119fbc165"
+      "extractedAt": "2026-12-13 05:52:13",
+      "snapshotHash": "2d8328eb0f3768d1860c22959e9d6171467fb0893d07cfe47c4f4ee19d8101ce"
     },
     {
       "file": "SP_sg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:54:02",
-      "snapshotHash": "ed8f77ddea3cf5532a51425a9f327bf548b52c0ccc7ce821b0f3ddf0acb3a5b4"
+      "extractedAt": "2026-12-13 05:47:27",
+      "snapshotHash": "e3f377bc64c45fd2e657f92075befec4c946f9d8ef7fcde4210767c8c4840b4b"
     },
     {
       "file": "SP_sk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:54:33",
-      "snapshotHash": "6a388e8ad9adcdf090f8df7f3e8965f6d0a5cf1db3f05e08e1ba3691dda4f87f"
+      "extractedAt": "2026-12-13 05:47:56",
+      "snapshotHash": "b46da32a56cccc79f20ae80e41e592c72632b54c5c00e6cf672afe8c1647ed21"
     },
     {
       "file": "SP_sv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:20:24",
-      "snapshotHash": "2d9c350810066d518bebcc379cb21d09b9d3605505ad78b05c8c68e5a4ab6407"
+      "extractedAt": "2026-12-13 05:11:56",
+      "snapshotHash": "6bd125797390e87cc05658a10683b08878d179c6650f9e3af9123f425804ac83"
     },
     {
       "file": "SP_th.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:00:33",
-      "snapshotHash": "ee3be2e14267f3eb3a77fda5238e4909dc220e9b742aebe8515a719b20e20bc3"
+      "extractedAt": "2026-12-13 05:54:01",
+      "snapshotHash": "99efec12767952af45ef6afb3c74fb3bf71588702f3d60d11fb7cfa88bbcd325"
     },
     {
       "file": "SP_tr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:01:08",
-      "snapshotHash": "75dc0f590be5577ba22414031feb58f1bbacc0c6115bd3bcd2be5c38624381cb"
+      "extractedAt": "2026-12-13 05:54:29",
+      "snapshotHash": "81786a86200e3d18d9b1c59c8360294ffb3d7cd0f9fef3aeeb4f09a28ebabc13"
     },
     {
       "file": "SP_tw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:00:16",
-      "snapshotHash": "99d1ed17e3ce8c4dbcb591deefc135d746743eca8d7ad1f2630afca126358f67"
+      "extractedAt": "2026-12-13 05:53:45",
+      "snapshotHash": "b319b3a4d234f1131ed507f77bbad2b4fbc740a896ce761abb0ad94851305e88"
     },
     {
       "file": "SP_ua.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:01:46",
-      "snapshotHash": "d71615cfe65a5342af04369c235de0640fab1ee6f85482805716765717e42e54"
+      "extractedAt": "2026-12-13 05:55:05",
+      "snapshotHash": "8cf4df9bae5ebbc4aea9ee0e4bdfb24dd77136ec7a3d030f23bef98b0d33b9a9"
     },
     {
       "file": "SP_us.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:04:25",
-      "snapshotHash": "a20706e3f83c0081e590c6396cc94ae07409e4ad93181f0274981e537fdb694f"
+      "extractedAt": "2026-12-13 04:53:48",
+      "snapshotHash": "e8ea441a9f5592c8e73a61c89a419aed15facdecd3235a7d14a53e0a8ae27101"
     },
     {
       "file": "SP_uy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:03:15",
-      "snapshotHash": "a61937cb69192bdbcd55de867b4d58813e5f9cc0d78fb7edb19274e6ac0093bd"
+      "extractedAt": "2026-12-13 05:56:31",
+      "snapshotHash": "8454e4aeae594c2d43f66bc5fa2cbb4a971dd937e973dade46899fd19e853001"
     },
     {
       "file": "SP_ve.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:04:25",
-      "snapshotHash": "455ea1b11535ea4cda1464fa06b3cb414e5e39879a36c50c3641ca91fe06a670"
+      "extractedAt": "2026-12-13 05:57:35",
+      "snapshotHash": "a22bbf5a9f36ae484d9893ffa8c39c3f155b66631209741bbf63f34ac078f7cc"
     },
     {
       "file": "SP_vn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 19:05:33",
-      "snapshotHash": "a36dd24d15cb299c8512951f7050fa07309a5e748bccca63baa55a58bf8cdaa6"
+      "extractedAt": "2026-12-13 05:58:35",
+      "snapshotHash": "7eee78abe99d59aa4a51a458fc8f0a98068cb16a939e8f1c95b43aa37d1c48e0"
     },
     {
       "file": "SP_za.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 200,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 18:55:49",
-      "snapshotHash": "ed53ef62c43e6054d5cbcd2ae9526d00cc11bc26c5878bd62da8de056808e9d6"
+      "extractedAt": "2026-12-13 05:49:04",
+      "snapshotHash": "ed05dc03eafba17198497d16bd0de1f5f6c93e37bd5d5175d3f3e2f2e7fe24c7"
     },
     {
       "file": "yt_ae.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:39",
+      "extractedAt": "2026-12-13 07:31:36",
       "snapshotHash": "faafb18fb2b991367411e1c62c71100b05e7056869bf672427c8293238e9fc50"
     },
     {
       "file": "yt_al.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:19",
+      "extractedAt": "2026-12-13 07:24:54",
       "snapshotHash": "b99eb723b8a58b5e96e66ebd4d379061a28a9d570cbb25888c2814b1ce4bca1f"
     },
     {
       "file": "yt_am.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:35",
+      "extractedAt": "2026-12-13 07:25:07",
       "snapshotHash": "9a697baca65eb13f0c6a3e5b6490baf13f92d18be327eedc96e9bfa926fe5001"
     },
     {
       "file": "yt_ao.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:32",
+      "extractedAt": "2026-12-13 07:25:04",
       "snapshotHash": "f5a7b7dec4900a6a1019a47228074d35102a9ebfbc595f70a8bc4153886d4fcd"
     },
     {
       "file": "yt_ar.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:40",
+      "extractedAt": "2026-12-13 07:23:11",
       "snapshotHash": "d5b53a95bef7263ba0afab120a0505989c13e4b83a62029ed35d62e1ec43376d"
     },
     {
       "file": "yt_at.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:40",
+      "extractedAt": "2026-12-13 07:25:10",
       "snapshotHash": "0a09f4f17afaad601092d583dbae9f3dc95b99456a3b7b7929ddb7aafa9cc19d"
     },
     {
       "file": "yt_au.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:44",
+      "extractedAt": "2026-12-13 07:23:16",
       "snapshotHash": "e937c217ec2a2254e8492e7a8011e1406a1ec467a0c2f98df6a6e913521a393f"
     },
     {
       "file": "yt_az.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:43",
+      "extractedAt": "2026-12-13 07:25:13",
       "snapshotHash": "a147401b2a8bba0ee684df205c1c0943054c6ed9ad0a755831217e57500277c7"
     },
     {
       "file": "yt_ba.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:13",
+      "extractedAt": "2026-12-13 07:25:40",
       "snapshotHash": "c47a19f04a6bb02200fa2948e8d462e9e82da67c58654d0f20e61de58e66a599"
     },
     {
       "file": "yt_bd.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:51",
+      "extractedAt": "2026-12-13 07:25:18",
       "snapshotHash": "e5a7381cf72bdcd876f403af8d666416a75a05e96c9b642cf36014e7432fc349"
     },
     {
       "file": "yt_be.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:02",
+      "extractedAt": "2026-12-13 07:25:28",
       "snapshotHash": "3fa5d1bcb89430068ee6ebbc53e34c371a3ae08e1cd03dbdbbc6e446a5a26ba6"
     },
     {
       "file": "yt_bf.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:28",
+      "extractedAt": "2026-12-13 07:25:54",
       "snapshotHash": "638baf87eea584aa6cdfc33c10385c8f45eba830d29834b696eb002e8d4bac1f"
     },
     {
       "file": "yt_bg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:25",
+      "extractedAt": "2026-12-13 07:25:49",
       "snapshotHash": "6e496163680d9c607116aa0ea10f05b902661773b1db0b50ccd55bc6a9524467"
     },
     {
       "file": "yt_bh.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:47",
+      "extractedAt": "2026-12-13 07:25:14",
       "snapshotHash": "d282bdfe24a3ab149e37f02f040891e3952ad45d120dbe035a1ee8a83f340c25"
     },
     {
       "file": "yt_bn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:22",
+      "extractedAt": "2026-12-13 07:25:47",
       "snapshotHash": "bc658285712d38ce9f4e6ef5893a30b31a373d3d3f54eee501b5a00812f701e2"
     },
     {
       "file": "yt_bo.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:08",
+      "extractedAt": "2026-12-13 07:25:35",
       "snapshotHash": "31a7aa8d76e5e88d16bf6559d7f81148bd841d4248fd1d9ed16ac8acc108c436"
     },
     {
       "file": "yt_br.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:47",
+      "extractedAt": "2026-12-13 07:23:20",
       "snapshotHash": "f7a931e074296afd2d4cd2653d39d436e21ada316fd9cb2e64c23b21e74b1d37"
     },
     {
       "file": "yt_bs.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:24",
+      "extractedAt": "2026-12-13 07:31:24",
       "snapshotHash": "93c5848ea75a339e7f9774384f91b8036b09aabd9ea42670041a9f8e8891c4d0"
     },
     {
       "file": "yt_by.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:56",
+      "extractedAt": "2026-12-13 07:25:24",
       "snapshotHash": "b40b49b578fa926c27f0ac38f3e984eb572c18256641358ce9d009fd3ebe2114"
     },
     {
       "file": "yt_bz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:04",
+      "extractedAt": "2026-12-13 07:25:31",
       "snapshotHash": "b0dda3813f46f67eda81e18b01396805de195f171dc7e86429558288e7043690"
     },
     {
       "file": "yt_ca.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:53",
+      "extractedAt": "2026-12-13 07:23:27",
       "snapshotHash": "2b867c583043f6ca54b03d9199e2c6dec90be99e38576e45197125ef1ba2f84b"
     },
     {
       "file": "yt_cd.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:07",
+      "extractedAt": "2026-12-13 07:26:32",
       "snapshotHash": "c22efa6e017a8775bca03fe6f20e987ddfc400734170233088077d1d1372919b"
     },
     {
       "file": "yt_ch.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:12",
+      "extractedAt": "2026-12-13 07:31:11",
       "snapshotHash": "83189230c5407a2532e4a0131baad88190a93dce1d31a7415c62e43ad8079a44"
     },
     {
       "file": "yt_ci.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:03",
+      "extractedAt": "2026-12-13 07:26:28",
       "snapshotHash": "ad0bd94a64badec3bcdd9c5a795180328b6ae28d8131cc494087c0aebff9b5ef"
     },
     {
       "file": "yt_cl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:46",
+      "extractedAt": "2026-12-13 07:26:10",
       "snapshotHash": "5528021a80c058e781b95c59f2897f9aca0c6288da64ed29352f420356c3b977"
     },
     {
       "file": "yt_cm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:37",
+      "extractedAt": "2026-12-13 07:26:03",
       "snapshotHash": "a7f008f7d7a4abc342a67a6cb366dd1ed9d3ca16dc00628c37352bba435c050f"
     },
     {
       "file": "yt_co.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:56",
+      "extractedAt": "2026-12-13 07:23:31",
       "snapshotHash": "6c351a8a884f5ff721a8a5c8943660c5bada85e881576eeb2b26f7b60219189b"
     },
     {
       "file": "yt_cr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:49",
+      "extractedAt": "2026-12-13 07:26:14",
       "snapshotHash": "bb9333513aabc438110bae9005f089269c1849e1f44e05ed674fe266122d5c9d"
     },
     {
       "file": "yt_cv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:40",
+      "extractedAt": "2026-12-13 07:26:07",
       "snapshotHash": "b546c8150a48740bd359a370ce72c98eea38fe284befe5c82c60df3ed5bf9b05"
     },
     {
       "file": "yt_cy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:58",
+      "extractedAt": "2026-12-13 07:26:22",
       "snapshotHash": "80871a4229a105b31dbbcf465aca7f228bdf2d11a4889c159544857aaa9717b0"
     },
     {
       "file": "yt_cz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:02",
+      "extractedAt": "2026-12-13 07:26:26",
       "snapshotHash": "d4243925949a76c00f6543e4970c8760c5614fb929b61cebc6d53bbc6122f1f8"
     },
     {
       "file": "yt_de.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:09",
+      "extractedAt": "2026-12-13 07:23:40",
       "snapshotHash": "94dd3e2cab2181dd2bc77df04c658d6c19b1eaa5321ee437c8d8b925d4688bf4"
     },
     {
       "file": "yt_dk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:13",
+      "extractedAt": "2026-12-13 07:26:37",
       "snapshotHash": "51ceb02aeca984622514d8208d27fdc721f583b6279f48035328b35009b6c7fc"
     },
     {
       "file": "yt_do.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:15",
+      "extractedAt": "2026-12-13 07:26:40",
       "snapshotHash": "1ce79145f8f9ec1d9cc34bb630f7c7bade5e40e457256282cc3cc38ee4b35721"
     },
     {
       "file": "yt_dz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:27",
+      "extractedAt": "2026-12-13 07:25:00",
       "snapshotHash": "b82d7623e9405b1fb36767938624a90c91afb966c0492f61636afb68ae47bd14"
     },
     {
       "file": "yt_ec.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:23",
+      "extractedAt": "2026-12-13 07:26:48",
       "snapshotHash": "28de0063eaf0858fcb1757093982cad8eca36a423a34c2780078592e820062bb"
     },
     {
       "file": "yt_ee.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:33",
+      "extractedAt": "2026-12-13 07:26:59",
       "snapshotHash": "56bedadde0bc660eb88862b254e3b8d13e74377c7caf0749528767cd5b9294a2"
     },
     {
       "file": "yt_eg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:27",
+      "extractedAt": "2026-12-13 07:26:53",
       "snapshotHash": "880b82a477638f799b6e92e66b78095a2370f3be83ac296398de14507020d2b1"
     },
     {
       "file": "yt_es.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:01",
+      "extractedAt": "2026-12-13 07:24:33",
       "snapshotHash": "dc239d411463fd745a9e0f0080c1c4586839ce89cbdb26975c039741d5d60d4b"
     },
     {
       "file": "yt_et.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:36",
+      "extractedAt": "2026-12-13 07:27:02",
       "snapshotHash": "9933f4516743dc8f489f51c104cf14859dc9479b9b8742b111078759d63ea137"
     },
     {
       "file": "yt_fi.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:50",
+      "extractedAt": "2026-12-13 07:27:09",
       "snapshotHash": "0053ea0f655c5b54c3e36cbfb17e87293f729f27d6da68c7a5f6e6d4e06150ba"
     },
     {
       "file": "yt_fj.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:45",
+      "extractedAt": "2026-12-13 07:27:06",
       "snapshotHash": "83da3e9928112e2e4fc468e6744037e5eb35bb1c2239fdffa5a795b52ddbc732"
     },
     {
       "file": "yt_fr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:04",
+      "extractedAt": "2026-12-13 07:23:36",
       "snapshotHash": "38b213d01d2a40054a3fbb31e9249550a5266ca0b680af708654e747613046f7"
     },
     {
       "file": "yt_gb.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:37",
+      "extractedAt": "2026-12-13 07:23:08",
       "snapshotHash": "d51b2313136573c43cd24e9a3848cc9172ea51ccf2384989dbdf5751948171a7"
     },
     {
       "file": "yt_ge.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:53",
+      "extractedAt": "2026-12-13 07:27:12",
       "snapshotHash": "131174429ae05387e3ca38cde3bebb2d829eadba67c3184fb13d05503c87e59b"
     },
     {
       "file": "yt_gh.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:59",
+      "extractedAt": "2026-12-13 07:27:14",
       "snapshotHash": "3146db1229b6809bc3dfde70e76a6f1fe6e4c66fe323cd49791903a4bf89592f"
     },
     {
       "file": "yt_gr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:06",
+      "extractedAt": "2026-12-13 07:27:20",
       "snapshotHash": "fce9e12b105ebf14fc7ad052470097578f6c322aeaacc7297780118ed396d618"
     },
     {
       "file": "yt_gt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:11",
+      "extractedAt": "2026-12-13 07:27:25",
       "snapshotHash": "cc8fba8cd27c00531100834b8e0361b39d73dfbbc515416b7848aa0115fd7053"
     },
     {
       "file": "yt_gy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:13",
+      "extractedAt": "2026-12-13 07:27:27",
       "snapshotHash": "a52b0f13a514838d6c9f857a6327f80b2aa7f1fd5b836cf1c558d0d2919ce48a"
     },
     {
       "file": "yt_hk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:20",
+      "extractedAt": "2026-12-13 07:27:34",
       "snapshotHash": "c0380d5faf4a4fcc19ccc85b8a03aef1a030c6ec86a212252aa5480b8af8b4bb"
     },
     {
       "file": "yt_hn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:17",
+      "extractedAt": "2026-12-13 07:27:31",
       "snapshotHash": "26e9fb9aed34942d941c1fd6f75e3bff3bec1aa3146fb204b078af78a91be067"
     },
     {
       "file": "yt_hr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:53",
+      "extractedAt": "2026-12-13 07:26:18",
       "snapshotHash": "ec72902ca517417c9157929e9c381d2583e06121c3138045a9c176b27a8b702c"
     },
     {
       "file": "yt_hu.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:25",
+      "extractedAt": "2026-12-13 07:27:39",
       "snapshotHash": "e79ff6856c81ed8ac16de3def5396c7e73b42e039656339c2faf8ff59c5cf075"
     },
     {
       "file": "yt_id.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:25",
+      "extractedAt": "2026-12-13 07:23:55",
       "snapshotHash": "8253b1dffb2051e20c3d40a621b5ace99fc9dd78d7ecc8d91e34f9cce2c896ed"
     },
     {
       "file": "yt_ie.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:33",
+      "extractedAt": "2026-12-13 07:27:46",
       "snapshotHash": "8e503005eb2018afa4e78a979e1f2671e22692b2536f3ed730923f6db0e63296"
     },
     {
       "file": "yt_il.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:36",
+      "extractedAt": "2026-12-13 07:27:49",
       "snapshotHash": "d5684858a0b8a19112503168a3902ae5e2bda4b4391896521b1fd95b2882923c"
     },
     {
       "file": "yt_in.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:14",
+      "extractedAt": "2026-12-13 07:23:45",
       "snapshotHash": "0f7b587aec07cacdd820ef18af52517a1435212c287fc229f0f6bc1622777c0b"
     },
     {
       "file": "yt_is.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:29",
+      "extractedAt": "2026-12-13 07:27:42",
       "snapshotHash": "e4e53b9291d3252aad8dd92388a0f4311f8a0271af1038726779f767bd158780"
     },
     {
       "file": "yt_it.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:29",
+      "extractedAt": "2026-12-13 07:23:58",
       "snapshotHash": "d8393542de69558e48ba7fa16e300a1a37b614ba59e13121f7ccfcdc3ff51b3a"
     },
     {
       "file": "yt_jm.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:38",
+      "extractedAt": "2026-12-13 07:27:51",
       "snapshotHash": "982988a06a146aa1364f3f34d64185a7edcc34ef4c462a0e32371b1c4ed3c5d9"
     },
     {
       "file": "yt_jo.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:46",
+      "extractedAt": "2026-12-13 07:27:58",
       "snapshotHash": "8b4073e8e507418c34cbb7411186e0935f177692177e0913d01e3d4b4ff152cf"
     },
     {
       "file": "yt_jp.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:33",
+      "extractedAt": "2026-12-13 07:24:02",
       "snapshotHash": "a3f04f41194c79b8e5b829785f24ed979bc4921fc6142a869c27c5f527fbdd6c"
     },
     {
       "file": "yt_ke.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:53",
+      "extractedAt": "2026-12-13 07:28:04",
       "snapshotHash": "89f84ea8dcad0063b005304f708ec5a92def5b936507caec61f33438a048f48d"
     },
     {
       "file": "yt_kg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:11",
+      "extractedAt": "2026-12-13 07:28:19",
       "snapshotHash": "d616412d8cea1c7887be9d06ad075294d9cadf560ee9436a318b8e52ec64e788"
     },
     {
       "file": "yt_kh.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:38:34",
+      "extractedAt": "2026-12-13 07:25:59",
       "snapshotHash": "9dc142d5cd780190eb250bb5f9849ee1419abd71e9e56a4b769d749631f34f84"
     },
     {
       "file": "yt_kr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:59",
+      "extractedAt": "2026-12-13 07:24:30",
       "snapshotHash": "04613d88fba4c72b282b6b09dfd8c82d3eb00d9b9a998223338910683f0d8526"
     },
     {
       "file": "yt_kw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:08",
+      "extractedAt": "2026-12-13 07:28:16",
       "snapshotHash": "5a4bc475fb15b40e62bee20b421d49586702994d953e88b457a43ef5b295323e"
     },
     {
       "file": "yt_kz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:51",
+      "extractedAt": "2026-12-13 07:28:00",
       "snapshotHash": "9c92a40826eaac3eb63e0bd9361bc2a02ac89921957c38cecc218a42399de7a8"
     },
     {
       "file": "yt_la.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:12",
+      "extractedAt": "2026-12-13 07:28:20",
       "snapshotHash": "ab3eadeeda43636ec1728d269b883cabb4f5784a80bf1871f72506a61bf84894"
     },
     {
       "file": "yt_lb.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:18",
+      "extractedAt": "2026-12-13 07:28:25",
       "snapshotHash": "8216356af23cdb1d7172af7a8a749523381c8990291f1301958d586dc87449c5"
     },
     {
       "file": "yt_lk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:00",
+      "extractedAt": "2026-12-13 07:30:58",
       "snapshotHash": "514e8e12edba87c0524b74c95cd52a257a20729c87234779064dc8163068688f"
     },
     {
       "file": "yt_lt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:27",
+      "extractedAt": "2026-12-13 07:28:32",
       "snapshotHash": "0d47f51d43ef91c4a6ce77bef7b1cb7df4abd307daae60940d4127c5d671236f"
     },
     {
       "file": "yt_lu.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:30",
+      "extractedAt": "2026-12-13 07:28:36",
       "snapshotHash": "e53ab45c87604dcb1103e65b7896fe80d56f290044dfa192965a98fc8bffbe5e"
     },
     {
       "file": "yt_lv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:15",
+      "extractedAt": "2026-12-13 07:28:23",
       "snapshotHash": "1c8591870e86e85a7224f577c2c3515f64837e5b0b9c9478ac277115b619f7b7"
     },
     {
       "file": "yt_ly.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:24",
+      "extractedAt": "2026-12-13 07:28:29",
       "snapshotHash": "a3bd052e9ddbce58982e9ff53e98da304c0134db01f0f332316c325115aa616d"
     },
     {
       "file": "yt_ma.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:09",
+      "extractedAt": "2026-12-13 07:29:11",
       "snapshotHash": "0a88502b247d05ed49d2b4745547c84b542854ec3eb688f888529f05b115aa75"
     },
     {
       "file": "yt_md.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:02",
+      "extractedAt": "2026-12-13 07:29:06",
       "snapshotHash": "c470e23bf1e51b9a17a3fdaa58fdfb345a639bac7af65902b3dc5d4c9b55e6b6"
     },
     {
       "file": "yt_mg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:33",
+      "extractedAt": "2026-12-13 07:28:39",
       "snapshotHash": "f74aced7152327a434b44e9c650b2687ac98cddd2b783e5f2b1fa7a27dae102b"
     },
     {
       "file": "yt_mk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:43",
+      "extractedAt": "2026-12-13 07:29:43",
       "snapshotHash": "fd475de3a7e0e242acfd0402a500dc488fa61bc05c75a8016df9d47d5b111830"
     },
     {
       "file": "yt_ml.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:42",
+      "extractedAt": "2026-12-13 07:28:47",
       "snapshotHash": "adeb43d917a43cef55d08d7d9d62494173dedec5b58a77a8b4e1062ec2b5598b"
     },
     {
       "file": "yt_mn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:06",
+      "extractedAt": "2026-12-13 07:29:09",
       "snapshotHash": "a00d6a14eebab8809df6f88f94a53204e235213fb22c7cb11fe7ae283ab1a602"
     },
     {
       "file": "yt_mr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:52",
+      "extractedAt": "2026-12-13 07:28:56",
       "snapshotHash": "83ae7d7948b665c3c922fe301a8d740ff12cdde8f0d5d9ef6d6d06271b394c4b"
     },
     {
       "file": "yt_mt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:49",
+      "extractedAt": "2026-12-13 07:28:53",
       "snapshotHash": "401cd3b5aa4b4498933eb434008034c75d8960c1ad29574877cda7762f349535"
     },
     {
       "file": "yt_mu.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:56",
+      "extractedAt": "2026-12-13 07:29:00",
       "snapshotHash": "8389fec1af72e1774f59148033f32822ccbaf975d1e4d25f83653ffca76c839d"
     },
     {
       "file": "yt_mv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:45:21",
+      "extractedAt": "2026-12-13 07:32:21",
       "snapshotHash": "3fe01f162ccf9b872273b2627dd7983250f118f828e071a0005a91b8b96f81cb"
     },
     {
       "file": "yt_mx.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:35",
+      "extractedAt": "2026-12-13 07:24:04",
       "snapshotHash": "638e068d2ba4a5e96fb4c5cf0afbb449be5605ac50ec74a7adf709a2b60a4088"
     },
     {
       "file": "yt_my.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:41:40",
+      "extractedAt": "2026-12-13 07:28:44",
       "snapshotHash": "20ff460be84733fd5b5983c23e03860cf0fc5f8feb56cb00302144cfc2f0a2fa"
     },
     {
       "file": "yt_mz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:14",
+      "extractedAt": "2026-12-13 07:29:14",
       "snapshotHash": "549b23fa93452abb36b51a7b8c0b090ab6e8ac62de130419c966a13c482aec56"
     },
     {
       "file": "yt_na.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:17",
+      "extractedAt": "2026-12-13 07:29:17",
       "snapshotHash": "1822c7210b8de95d91ef2aa30b27ac9f1f55a59e68c8851457d42f2799d9cd17"
     },
     {
       "file": "yt_ng.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:36",
+      "extractedAt": "2026-12-13 07:29:35",
       "snapshotHash": "91f54fd3977e14f9a307efe18b2b335b9f734c80533df527b6ef83677463a883"
     },
     {
       "file": "yt_ni.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:33",
+      "extractedAt": "2026-12-13 07:29:32",
       "snapshotHash": "92a0de67bb72875b27359c2b2eca35bb808193525e90ec72706e4106408e7532"
     },
     {
       "file": "yt_nl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:38",
+      "extractedAt": "2026-12-13 07:24:08",
       "snapshotHash": "975fc3d1f84043617e9e84b3c24ce01850fde7d423c1dd2659bb01fdfee81ef3"
     },
     {
       "file": "yt_no.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:49",
+      "extractedAt": "2026-12-13 07:29:50",
       "snapshotHash": "7de410e877bfc5326903f1cbd082461148e15676fca0b3238060585304df3233"
     },
     {
       "file": "yt_np.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:23",
+      "extractedAt": "2026-12-13 07:29:21",
       "snapshotHash": "d02fb42037725db5f5ff9e155708c94d513decaecb19997873be9261db935d03"
     },
     {
       "file": "yt_nz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:29",
+      "extractedAt": "2026-12-13 07:29:29",
       "snapshotHash": "31c144a2ac6406eceb499d35758c1dbd0ee7f41e0b15a614ff26dc26a6a0e841"
     },
     {
       "file": "yt_om.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:52",
+      "extractedAt": "2026-12-13 07:29:53",
       "snapshotHash": "11ac0e604b587b08a0cbbbc0ac49e3ffadc881503ab80ff8231d47232cd9aec8"
     },
     {
       "file": "yt_pa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:04",
+      "extractedAt": "2026-12-13 07:30:03",
       "snapshotHash": "0714e66a514579b9c6fc4ecd2c9de2e4b84f0d144cd6443f20d9c1db908c4d31"
     },
     {
       "file": "yt_pe.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:43",
+      "extractedAt": "2026-12-13 07:24:13",
       "snapshotHash": "2a300d0db2dd4ff9716f587a20c2e8c56347c88985aaa0be5affc08f81f75e9b"
     },
     {
       "file": "yt_ph.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:45",
+      "extractedAt": "2026-12-13 07:24:16",
       "snapshotHash": "ef4f7d329621cac0e31a02e4c24270a48eaafd507d9fb066e98c9803e5cad1a0"
     },
     {
       "file": "yt_pk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:42:58",
+      "extractedAt": "2026-12-13 07:29:57",
       "snapshotHash": "e2419685619d4fbd749a5d2f050877c882759da09610479058dd8fabb38b507c"
     },
     {
       "file": "yt_pl.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:50",
+      "extractedAt": "2026-12-13 07:24:20",
       "snapshotHash": "5b22d138c1325b7200a366987aec62ef6938fa9417ddc966208ba286e84ba843"
     },
     {
       "file": "yt_pr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:45:05",
+      "extractedAt": "2026-12-13 07:32:03",
       "snapshotHash": "714b6449e8b7f0281af7edc79012ce485e6080f4013edd1f57d6cbefa899b75b"
     },
     {
       "file": "yt_pt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:11",
+      "extractedAt": "2026-12-13 07:30:10",
       "snapshotHash": "e2b28888354a3a0bc9fc625e87a6142f760985ce4d953a517f09b80ecc48b953"
     },
     {
       "file": "yt_py.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:08",
+      "extractedAt": "2026-12-13 07:30:08",
       "snapshotHash": "e22aa6a8f7a7932fe6d38f70a20cdb3108608ed25c57dc29cb178216170c0cf7"
     },
     {
       "file": "yt_qa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:14",
+      "extractedAt": "2026-12-13 07:30:14",
       "snapshotHash": "a970f1b907f1cf97b58bf7fb9c58af58ced020d0ca5d2bf8c5e55ae890299cda"
     },
     {
       "file": "yt_re.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:45:10",
+      "extractedAt": "2026-12-13 07:32:08",
       "snapshotHash": "435168b525a9c9c506a785948d5d137acff6c823434325cbaed7798f684fb3e9"
     },
     {
       "file": "yt_ro.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:20",
+      "extractedAt": "2026-12-13 07:30:19",
       "snapshotHash": "a1fdee3b2b2fa2229f979f8f3565300fb306261bda59225a14cc9b4803737d0e"
     },
     {
       "file": "yt_rs.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:33",
+      "extractedAt": "2026-12-13 07:30:31",
       "snapshotHash": "6249920545fb3bbdb34eb26d841b339ca0bbed716a71e9359cf053cfe0d98f7d"
     },
     {
       "file": "yt_ru.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:36:55",
+      "extractedAt": "2026-12-13 07:24:26",
       "snapshotHash": "6a95f9be3f876754698f3fca1dfa342d9a0bbcebbfc370d7bad2e3bfe04ac791"
     },
     {
       "file": "yt_sa.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:26",
+      "extractedAt": "2026-12-13 07:30:25",
       "snapshotHash": "7efb7243ea5fb1cef19bd4fc0273ea8d5a67c9e8ce9c1587d993e1dedc7b6413"
     },
     {
       "file": "yt_se.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:08",
+      "extractedAt": "2026-12-13 07:31:08",
       "snapshotHash": "10d003a1282a8d5a97a083e66bba48e6b9a771d1127e53000d6364a30e50adb3"
     },
     {
       "file": "yt_sg.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:39",
+      "extractedAt": "2026-12-13 07:30:38",
       "snapshotHash": "3f74cfe51be129bc41b2a58e14aa93f2684f053a33adbfa580a30df2bfaa07ba"
     },
     {
       "file": "yt_si.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:44",
+      "extractedAt": "2026-12-13 07:30:45",
       "snapshotHash": "6f20d8b5c823c7b71a1cf6b103157a7e484e8df8f22ddd06173cb9be91a30d44"
     },
     {
       "file": "yt_sk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:43",
+      "extractedAt": "2026-12-13 07:30:43",
       "snapshotHash": "ffb6645bb911ac798cf405bb730be347574277b363c41580f12946b8363ce517"
     },
     {
       "file": "yt_sn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:30",
+      "extractedAt": "2026-12-13 07:30:29",
       "snapshotHash": "2c778b2e3be29133e57861ad59220eff18444dd5bd4735ac365945d27e1c61bc"
     },
     {
       "file": "yt_sr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:45:15",
+      "extractedAt": "2026-12-13 07:32:15",
       "snapshotHash": "2400a81d3fcef7f7fa8ab7c66fa5870cb815c2d731c8496f61f09beee4beeb1d"
     },
     {
       "file": "yt_sv.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:39:30",
+      "extractedAt": "2026-12-13 07:26:56",
       "snapshotHash": "7e7be6ab2b16c01ea7b7b63a822fa6ac5f8ac319b0cd9ac41550ee5d509c7488"
     },
     {
       "file": "yt_th.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:06",
+      "extractedAt": "2026-12-13 07:24:39",
       "snapshotHash": "29106492c4f26ea7b6d007a9b435fb482565e4b302e89f57db1ed9e1cc89a44b"
     },
     {
       "file": "yt_tn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:32",
+      "extractedAt": "2026-12-13 07:31:30",
       "snapshotHash": "31deaaf01dbc367a303e29b374f9c8bb45007cddb683bfdba861e9b5e3daa2e6"
     },
     {
       "file": "yt_tr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:11",
+      "extractedAt": "2026-12-13 07:24:45",
       "snapshotHash": "4031d3abfed33bfe0cb70813c4d158efd992318cb36e9aa71e6b1f0b1ffe1375"
     },
     {
       "file": "yt_tt.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:27",
+      "extractedAt": "2026-12-13 07:31:27",
       "snapshotHash": "abf42597b1a9abe22d26787f35a993379998100b90ff9ac54f7625b26765ee69"
     },
     {
       "file": "yt_tw.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:04",
+      "extractedAt": "2026-12-13 07:24:36",
       "snapshotHash": "65e7167ec78e03b6dfe203b75ca0aaf8de1b20d360f9ef085fd3addbc816eea3"
     },
     {
       "file": "yt_tz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:18",
+      "extractedAt": "2026-12-13 07:31:16",
       "snapshotHash": "c2df66774dbce33420830c82e98004ea3da540946ef21749a0b61891f6a12cb0"
     },
     {
       "file": "yt_ua.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:38",
+      "extractedAt": "2026-12-13 07:31:35",
       "snapshotHash": "ee42cd5e8d2ecaf6e6097f02d44faf95a1ffb18246b52b091e10bdb50d94e7a1"
     },
     {
       "file": "yt_us.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:35:35",
+      "extractedAt": "2026-12-13 07:23:06",
       "snapshotHash": "dcc6a85214195eed0efc0673bc259974773ffb56df16535ca33dc10eb0ba9596"
     },
     {
       "file": "yt_uy.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:45",
+      "extractedAt": "2026-12-13 07:31:43",
       "snapshotHash": "aaa0530f60f3c70bed9a107526df3e4732bc29d09bbc2bb934756bdc875c0c4b"
     },
     {
       "file": "yt_uz.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:50",
+      "extractedAt": "2026-12-13 07:31:48",
       "snapshotHash": "70f57e92d139a87a8dc1ac9424bbecb47e0ed1a8f4c7ef2bff592d9864cc0241"
     },
     {
       "file": "yt_ve.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:44:55",
+      "extractedAt": "2026-12-13 07:31:53",
       "snapshotHash": "2d49d4348365bb9b9ac88ea99a729e15cc0c94bde2966f2553e94f3e2ac4b3bf"
     },
     {
       "file": "yt_vn.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:37:13",
+      "extractedAt": "2026-12-13 07:24:48",
       "snapshotHash": "0c716cbf96b65262605b545740c48147d2e740a177261bb5b639951d0253f33e"
     },
     {
       "file": "yt_xk.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 15,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:40:59",
+      "extractedAt": "2026-12-13 07:28:10",
       "snapshotHash": "4b553124ba800dbd8f97a616151b63dc3653d275b9266d8c4b1d85816c79a3f5"
     },
     {
       "file": "yt_ye.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:45:00",
+      "extractedAt": "2026-12-13 07:31:57",
       "snapshotHash": "61f216b65e29a452bab487ad982ce072adec6917a0efc65bb76061e826fb0260"
     },
     {
       "file": "yt_za.json",
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "rows": 20,
       "sourceWeek": "2026-W50",
-      "extractedAt": "2026-12-09 20:43:51",
+      "extractedAt": "2026-12-13 07:30:48",
       "snapshotHash": "2badbd6038afd79e90df2805499c369d28788da49dab7d112dcb13879b0fabbf"
     }
   ],
-  "UnresolvedInputRows": 4622,
-  "SongCandidates": 18052,
-  "ArtistCandidates": 7839,
-  "CanonicalSongsWithoutEligibleCredits": 933,
+  "UnresolvedInputRows": 4505,
+  "SongCandidates": 18570,
+  "ArtistCandidates": 8197,
+  "CanonicalSongsWithoutEligibleCredits": 1262,
   "Selection": "LATEST_VALIDATED_AS_OF",
-  "CutoffDate": "2026-12-09",
+  "CutoffDate": "2026-12-13",
   "StatusReason": "Source consumption periods and historical market coverage are not verified."
 }

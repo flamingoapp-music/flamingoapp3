@@ -16,7 +16,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -51,7 +51,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -86,7 +86,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -119,7 +119,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
@@ -152,7 +152,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
@@ -196,10 +196,10 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
-    "SongIDSource": "verified_billboard_recording",
-    "MatchConfidence": 95,
+    "SongIDSource": "previous_identity_key",
+    "MatchConfidence": 70,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
@@ -233,7 +233,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -266,21 +266,21 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
-    "ISRC": "QMFMG2676791",
-    "DurationMs": 200869,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676791",
+    "DurationMs": 200869
   },
   {
     "SongID": 1274870635,
@@ -299,21 +299,21 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
-    "ISRC": "QMFMG2676862",
-    "DurationMs": 149647,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676862",
+    "DurationMs": 149647
   },
   {
     "SongID": 1274845607,
@@ -332,21 +332,21 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
+    "ISRC": "QMBZ92656954",
+    "DurationMs": 159840,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ],
-    "ISRC": "QMBZ92656954",
-    "DurationMs": 159840
+    ]
   },
   {
     "SongID": 1274871807,
@@ -365,7 +365,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "not_found",
     "MatchConfidence": 0,
@@ -389,7 +389,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
@@ -424,7 +424,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -465,7 +465,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -500,7 +500,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -531,7 +531,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "billboard_verified_market_alias",
     "MatchConfidence": 95,
@@ -575,7 +575,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_canonical_raw_billboard",
     "MatchConfidence": 95,
@@ -606,21 +606,21 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
-    "ISRC": "QMFMG2676872",
-    "DurationMs": 168888,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676872",
+    "DurationMs": 168888
   },
   {
     "SongID": 1274870639,
@@ -639,7 +639,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -672,7 +672,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -705,7 +705,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -736,21 +736,21 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
-    "ISRC": "QMFMG2676939",
-    "DurationMs": 168000,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676939",
+    "DurationMs": 168000
   },
   {
     "SongID": 1274870640,
@@ -769,21 +769,21 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
-    "ISRC": "QMFMG2676944",
-    "DurationMs": 248807,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676944",
+    "DurationMs": 248807
   },
   {
     "SongID": 1274871817,
@@ -802,7 +802,7 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_artist",
     "MatchConfidence": 90,
@@ -837,15 +837,13 @@
     "CountryName": "Chile Songs",
     "CountryCode": "cl",
     "ChartDate": "2026-12-12",
-    "ExtractedAt": "2026-12-09 20:48:51",
+    "ExtractedAt": "2026-12-13 07:36:43",
     "WeekFolder": "2026-W50",
     "SongIDSource": "master_unique_title_primary_artist",
     "MatchConfidence": 0,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "billboard",
-    "ISRC": "USWL12605650",
-    "DurationMs": 202573,
     "ArtistLinks": [
       {
         "Artist": "Myke Towers",
@@ -857,6 +855,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq",
         "ArtistID": 54
       }
-    ]
+    ],
+    "ISRC": "USWL12605650",
+    "DurationMs": 202573
   }
 ]
