@@ -44,18 +44,25 @@
 			<!-- Title Strip -->
 			<div class="strip title-strip">
 				<img id="platformLogo" src="images/logo.png" alt="Platform Logo" class="platform-logo" />
-				<h2 id="listName">TOP ARTISTS - WEEKLY</h2>
+				<h2 id="listName">TOP ARTISTS - GENERAL</h2>
 			</div>
 
 			<!-- Selector -->
 			<div class="dropdown-container">
-				<select id="topListSelect">
-					<option value="artists_weekly" selected>🔁 Top Weekly</option>
-					<option value="artists_monthly">📆 Top Monthly</option>
-					<option value="artists_general">📊 Top General</option>
+				<select id="artistPlatformSelect" aria-label="Artist platform">
+				    <option value="flamingo">Flamingo</option>
+				    <option value="sp">Spotify</option>
+				    <option value="billboard">Billboard</option>
+				    <option value="am">Apple Music</option>
+				    <option value="yt">YouTube</option>
+				</select>
+				<select id="topListSelect" aria-label="Artist ranking">
+				    <option value="artists_general">GENERAL</option>
+				    <option value="artists_new">NEWS</option>
 				</select>
 			</div>
 
+			<p class="chart-view-details" id="artistRankingSource" hidden></p>
 			<!-- List Section -->
 			<div class="blue-box">
 				<ul id="songList" class="song-list">

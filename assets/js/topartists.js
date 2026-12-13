@@ -1,459 +1,170 @@
-document.addEventListener("DOMContentLoaded", function () {
-    const basePath = "DATABASES/TOP_ARTISTS/";
+document.addEventListener("DOMContentLoaded", () => {
+    const chartsBase = "DATABASES/ALL_JSON/";
+    const artistBase = "DATABASES/TOP_ARTISTS/";
+    const defaultImage = "images/backgroundlogo.png";
+    const platform = document.getElementById("artistPlatformSelect");
+    const view = document.getElementById("topListSelect");
+    const title = document.getElementById("listName");
+    const source = document.getElementById("artistRankingSource");
+    const list = document.getElementById("songList");
+    const pager = createChartListPager();
+    const requests = new Map();
+    const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
+    let version = 0;
 
-    const topListSelect =
-        document.getElementById("topListSelect");
-    const listName =
-        document.getElementById("listName");
-    const songList =
-        document.getElementById("songList");
-    const platformLogo =
-        document.getElementById("platformLogo");
-
-    const defaultImage =
-        "images/default_cover.jpg";
-
-    async function fetchJson(url, required = true) {
-        try {
-            const response = await fetch(
-                url,
-                {
-                    cache: "no-store"
-                }
-            );
-
-            if (!response.ok) {
-                throw new Error(
-                    `HTTP ${response.status}: ${url}`
-                );
-            }
-
-            return await response.json();
-        } catch (error) {
-            if (required) {
+    function read(path) {
+        if (!requests.has(path)) {
+            requests.set(path, fetch(path, { cache: "no-cache" }).then(response => {
+                if (!response.ok) throw new Error("Could not load artist data.");
+                return response.json();
+            }).catch(error => {
+                requests.delete(path);
                 throw error;
-            }
-
-            console.warn(
-                "Optional artist JSON unavailable:",
-                url,
-                error.message
-            );
-
-            return [];
+            }));
         }
+        return requests.get(path);
     }
 
-    function normalizeText(value) {
-        return String(value || "")
-            .trim()
-            .toLowerCase()
-            .normalize("NFD")
-            .replace(
-                /[\u0300-\u036f]/g,
-                ""
-            )
-            .replace(/\s+/g, " ");
+    const key = value => String(value ?? "").normalize("NFKC").trim().toLowerCase();
+    const artistUrl = value => /^https:\/\/open\.spotify\.com\/artist\/[a-z0-9]+(?:\?.*)?$/i.test(value || "") ? value : "";
+
+    function artistCatalog(rows) {
+        const byID = new Map(), byURL = new Map(), byName = new Map();
+        for (const row of rows) {
+            if (row.ArtistID != null && row.ArtistID !== "") byID.set(String(row.ArtistID), row);
+            const url = artistUrl(row.SpotifyURL)?.split("?")[0];
+            if (url) byURL.set(url, row);
+            const name = key(row.Artist);
+            if (name) byName.set(name, byName.has(name) ? null : row);
+        }
+        return row => byID.get(String(row.ArtistID)) ||
+            byURL.get(artistUrl(row.SpotifyURL)?.split("?")[0]) ||
+            byName.get(key(row.Artist)) || {};
     }
 
-    function buildArtistMaps(artistFeatures) {
-        const byID =
-            new Map();
-        const byName =
-            new Map();
-
-        (artistFeatures || []).forEach(
-            artist => {
-                if (
-                    artist.ArtistID !== null &&
-                    artist.ArtistID !== undefined &&
-                    artist.ArtistID !== ""
-                ) {
-                    byID.set(
-                        String(artist.ArtistID),
-                        artist
-                    );
-                }
-
-                const nameKey =
-                    normalizeText(
-                        artist.Artist
-                    );
-
-                if (nameKey) {
-                    byName.set(
-                        nameKey,
-                        artist
-                    );
+    function calculateArtists(editions, getArtist) {
+        const artists = new Map();
+        for (const { rows, depth } of editions) {
+            for (const track of rows) {
+                const rank = Number(track.Position);
+                if (!Number.isInteger(rank) || rank < 1 || rank > depth) continue;
+                const credits = Array.isArray(track.ArtistLinks) && track.ArtistLinks.length
+                    ? track.ArtistLinks : [{ Artist: track.Artist }];
+                const counted = new Set();
+                for (const credit of credits) {
+                    const entry = { ...credit, Artist: credit.Artist || credit.Name || credit.name };
+                    if (!entry.Artist) continue;
+                    const artist = getArtist(entry);
+                    const id = artist.ArtistID ?? entry.ArtistID ?? (artistUrl(entry.SpotifyURL) || key(entry.Artist));
+                    if (counted.has(id)) continue;
+                    counted.add(id);
+                    if (!artists.has(id)) artists.set(id, { ...entry, ...artist, points: 0 });
+                    artists.get(id).points += (depth - rank + 1) / depth;
                 }
             }
-        );
+        }
+        return [...artists.values()].sort((a, b) => b.points - a.points || a.Artist.localeCompare(b.Artist))
+            .slice(0, 100).map((artist, index) => ({ ...artist, Position: index + 1 }));
+    }
 
+    async function platformRanking(code, news, getArtist) {
+        const manifest = await read(chartsBase + "chart_views_manifest.json");
+        const charts = manifest.Charts.filter(chart => chart.Platform === code);
+        const global = charts.find(chart => chart.Market === "GLOBAL");
+        const comparable = (global ? [global] : charts).filter(chart => !news || chart.Status === "AVAILABLE");
+        const editionLabel = global ? "Global chart" : comparable.length + " national charts";
+        if (!comparable.length) return { rows: [], note: global ? editionLabel : "", empty: "No comparable edition is available." };
+
+        const editions = [];
+        for (let start = 0; start < comparable.length; start += 12) {
+            const batch = comparable.slice(start, start + 12);
+            editions.push(...await Promise.all(batch.map(async chart => {
+                const general = await read(chartsBase + chart.GeneralFile);
+                const rows = news ? (await read(chartsBase + chart.NewFile)).Tracks : general;
+                return { rows, depth: Math.max(...general.map(track => Number(track.Position) || 0)) };
+            })));
+        }
         return {
-            byID,
-            byName
+            rows: calculateArtists(editions, getArtist),
+            note: "Based on track chart positions · " + editionLabel,
+            empty: "No artists in this edition.",
         };
     }
 
-    function getFeatureForEntry(
-        entry,
-        maps
-    ) {
-        const artistID =
-            entry?.ArtistID;
+    function renderArtist(artist, feature) {
+        const li = document.createElement("li");
+        const rank = document.createElement("div");
+        rank.className = "song-rank";
+        rank.textContent = artist.Position + ".";
+        const image = document.createElement("img");
+        image.loading = "lazy";
+        image.alt = "";
+        image.src = artist.SpotifyImageURL || feature.SpotifyImageURL || defaultImage;
+        image.addEventListener("error", () => { image.src = defaultImage; }, { once: true });
+        const info = document.createElement("div");
+        info.className = "song-info-list";
+        const name = document.createElement("span");
+        name.className = "song-title";
+        name.textContent = artist.Artist || feature.Artist;
+        info.appendChild(name);
+        li.append(rank, image, info);
 
-        if (
-            artistID !== null &&
-            artistID !== undefined &&
-            artistID !== ""
-        ) {
-            const byID =
-                maps.byID.get(
-                    String(artistID)
-                );
-
-            if (byID) {
-                return byID;
-            }
+        const country = String(artist.Country || feature.Country || "").trim().toUpperCase().replace(/^UK$/, "GB");
+        if (/^[A-Z]{2}$/.test(country)) {
+            const countryName = regionNames.of(country);
+            const label = document.createElement("span");
+            label.className = "artist-country";
+            label.textContent = countryName;
+            li.appendChild(label);
         }
 
-        const nameKey =
-            normalizeText(
-                entry?.Artist
-            );
-
-        if (nameKey) {
-            return (
-                maps.byName.get(
-                    nameKey
-                ) ||
-                {}
-            );
-        }
-
-        return {};
-    }
-
-    const pager = createChartListPager();
-    let loadVersion = 0;
-
-    async function loadArtistData(
-        listFile
-    ) {
-        if (!songList) {
-            return;
-        }
-
-        const currentVersion = ++loadVersion;
-        pager.stop();
-        songList.innerHTML =
-            "<li>Loading artist data...</li>";
-
-        try {
-            /*
-             * SCORE_MASTER V4 now writes SpotifyImageURL/SpotifyURL
-             * directly into EVERY ranking JSON.
-             *
-             * ARTIST_FEATURES.json remains an optional fallback for
-             * compatibility with older generated files.
-             */
-            const [
-                rankingData,
-                artistFeatures
-            ] = await Promise.all([
-                fetchJson(
-                    basePath +
-                    listFile +
-                    ".json",
-                    true
-                ),
-                fetchJson(
-                    basePath +
-                    "ARTIST_FEATURES.json",
-                    false
-                )
-            ]);
-
-            if (
-                !Array.isArray(rankingData)
-            ) {
-                throw new Error(
-                    `${listFile}.json is not an array.`
-                );
-            }
-
-            const maps =
-                buildArtistMaps(
-                    artistFeatures
-                );
-
-            const merged =
-                rankingData.map(
-                    (entry, index) => {
-                        const fallback =
-                            getFeatureForEntry(
-                                entry,
-                                maps
-                            );
-
-                        return {
-                            Position:
-                                Number(
-                                    entry.Position
-                                ) ||
-                                index + 1,
-
-                            Artist:
-                                entry.Artist ||
-                                fallback.Artist ||
-                                "Unknown Artist",
-
-                            Image:
-                                entry.SpotifyImageURL ||
-                                fallback.SpotifyImageURL ||
-                                defaultImage,
-
-                            URL:
-                                entry.SpotifyURL ||
-                                fallback.SpotifyURL ||
-                                null,
-
-                            Hits:
-                                entry["Number of hits"] ??
-                                entry.Hits ??
-                                0
-                        };
-                    }
-                );
-
-            if (currentVersion === loadVersion) renderList(merged);
-
-        } catch (error) {
-            if (currentVersion !== loadVersion) return;
-            console.error(
-                "Error loading artist data:",
-                error
-            );
-
-            songList.innerHTML =
-                "<li>Error loading artist data.</li>";
-        }
-    }
-
-    function renderList(artists) {
-        if (!songList) {
-            return;
-        }
-
-        songList.innerHTML = "";
-
-        if (
-            !Array.isArray(artists) ||
-            artists.length === 0
-        ) {
-            songList.innerHTML =
-                "<li>No artist data available.</li>";
-            return;
-        }
-
-        pager.render(songList, artists, artist => {
-            const li =
-                document.createElement("li");
-
-            const rank =
-                document.createElement("div");
-            rank.className =
-                "song-rank";
-            rank.textContent =
-                `${artist.Position}.`;
-
-            const img =
-                document.createElement("img");
-            img.loading = "lazy";
-            img.src =
-                artist.Image ||
-                defaultImage;
-            img.alt =
-                `${artist.Artist} Image`;
-
-            img.addEventListener(
-                "error",
-                () => {
-                    img.src =
-                        defaultImage;
-                },
-                {
-                    once: true
-                }
-            );
-
-            const info =
-                document.createElement("div");
-            info.className =
-                "song-info-list";
-
-            const title =
-                document.createElement("span");
-            title.className =
-                "song-title";
-            title.textContent =
-                artist.Artist;
-
-            const hits =
-                document.createElement("div");
-            hits.className =
-                "song-artist";
-            hits.textContent =
-                `Hits: ${artist.Hits}`;
-
-            info.appendChild(title);
-            info.appendChild(hits);
-
-            li.appendChild(rank);
-            li.appendChild(img);
-            li.appendChild(info);
-
-            li.addEventListener(
-                "click",
-                () => {
-                    document
-                        .querySelectorAll(
-                            ".song-list li"
-                        )
-                        .forEach(el =>
-                            el.classList.remove(
-                                "selected"
-                            )
-                        );
-
-                    li.classList.add(
-                        "selected"
-                    );
-                }
-            );
-
-            if (artist.URL) {
-                img.style.cursor =
-                    "pointer";
-
-                img.addEventListener(
-                    "click",
-                    event => {
-                        event.stopPropagation();
-
-                        const isSelected =
-                            li.classList.contains(
-                                "selected"
-                            );
-
-                        if (!isSelected) {
-                            document
-                                .querySelectorAll(
-                                    ".song-list li"
-                                )
-                                .forEach(el =>
-                                    el.classList.remove(
-                                        "selected"
-                                    )
-                                );
-
-                            li.classList.add(
-                                "selected"
-                            );
-                        } else {
-                            window.open(
-                                artist.URL,
-                                "_blank",
-                                "noopener"
-                            );
-                        }
-                    }
-                );
-            }
-
-            return li;
+        const url = artistUrl(artist.SpotifyURL) || artistUrl(feature.SpotifyURL);
+        li.addEventListener("click", () => {
+            for (const row of list.querySelectorAll(".selected")) row.classList.remove("selected");
+            li.classList.add("selected");
         });
-    }
-
-    function setListTitle(value) {
-        if (!listName) {
-            return;
+        if (url) {
+            image.style.cursor = "pointer";
+            image.addEventListener("click", event => {
+                event.stopPropagation();
+                if (li.classList.contains("selected")) window.open(url, "_blank", "noopener,noreferrer");
+                else li.click();
+            });
         }
-
-        listName.textContent =
-            `TOP ARTISTS - ${
-                String(value || "")
-                    .replace(
-                        "artists_",
-                        ""
-                    )
-                    .toUpperCase()
-            }`;
+        return li;
     }
 
-    if (topListSelect) {
-        topListSelect.addEventListener(
-            "change",
-            function () {
-                const selected =
-                    this.value;
-
-                setListTitle(
-                    selected
-                );
-
-                if (platformLogo) {
-                    platformLogo.src =
-                        "images/logo.png";
-                }
-
-                loadArtistData(
-                    selected
-                );
+    async function load() {
+        const current = ++version;
+        const code = platform.value;
+        const news = view.value === "artists_new";
+        const scope = platform.selectedOptions[0].textContent;
+        title.textContent = `TOP ARTISTS - ${scope.toUpperCase()} - ${news ? "NEWS" : "GENERAL"}`;
+        pager.stop();
+        source.hidden = true;
+        list.textContent = "Loading artist data…";
+        try {
+            const getArtist = artistCatalog(await read(chartsBase + "ARTIST_FEATURES.json"));
+            if (current !== version) return;
+            const ranking = code === "flamingo"
+                ? { rows: await read(artistBase + view.value + ".json"), empty: "No artists in this ranking." }
+                : await platformRanking(code, news, getArtist);
+            if (current !== version) return;
+            source.textContent = ranking.note || "";
+            source.hidden = !ranking.note;
+            if (!ranking.rows.length) {
+                list.textContent = ranking.empty;
+                return;
             }
-        );
+            pager.render(list, ranking.rows, artist => renderArtist(artist, getArtist(artist)));
+        } catch {
+            if (current === version) list.textContent = "Could not load this artist ranking.";
+        }
     }
 
-    const urlParams =
-        new URLSearchParams(
-            window.location.search
-        );
-
-    let chartParam =
-        urlParams.get("chart") ||
-        "artists_weekly";
-
-    const validOptions =
-        topListSelect
-            ? Array.from(
-                topListSelect.options
-            ).map(
-                option =>
-                    option.value
-            )
-            : [];
-
-    if (
-        validOptions.length > 0 &&
-        !validOptions.includes(
-            chartParam
-        )
-    ) {
-        chartParam =
-            "artists_weekly";
-    }
-
-    if (topListSelect) {
-        topListSelect.value =
-            chartParam;
-    }
-
-    setListTitle(chartParam);
-
-    if (platformLogo) {
-        platformLogo.src =
-            "images/logo.png";
-    }
-
-    loadArtistData(chartParam);
+    const requested = new URLSearchParams(window.location.search).get("chart");
+    view.value = requested === "artists_new" ? "artists_new" : "artists_general";
+    platform.addEventListener("change", load);
+    view.addEventListener("change", load);
+    load();
 });
