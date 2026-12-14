@@ -10,6 +10,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const pager = createChartListPager();
     const requests = new Map();
     const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
+    // Verified countries for artists whose catalog entries lack them.
+    const verifiedCountries = new Map([
+        ["104097", "FR"], // Mauvais djo (French music scene)
+        ["97274", "GB"], // Harry Styles
+        ["103604", "CO"], // Koddy G
+        ["104588", "CZ"], // P T K
+    ]);
+    const countryCode = value => {
+        const code = String(value ?? "").trim().toUpperCase().replace(/^UK$/, "GB");
+        return /^[A-Z]{2}$/.test(code) && code !== "ZZ" && regionNames.of(code) !== code ? code : "";
+    };
     let version = 0;
 
     function read(path) {
@@ -109,12 +120,18 @@ document.addEventListener("DOMContentLoaded", () => {
         info.appendChild(name);
         li.append(rank, image, info);
 
-        const country = String(artist.Country || feature.Country || "").trim().toUpperCase().replace(/^UK$/, "GB");
-        if (/^[A-Z]{2}$/.test(country)) {
+        const country = countryCode(artist.Country) || countryCode(feature.Country) ||
+            verifiedCountries.get(String(artist.ArtistID || feature.ArtistID));
+        if (country) {
             const countryName = regionNames.of(country);
             const label = document.createElement("span");
             label.className = "artist-country";
-            label.textContent = countryName;
+            const flag = document.createElement("img");
+            flag.alt = "";
+            flag.loading = "lazy";
+            flag.src = "https://flagcdn.com/w40/" + country.toLowerCase() + ".png";
+            flag.addEventListener("error", () => flag.remove(), { once: true });
+            label.append(flag, countryName);
             li.appendChild(label);
         }
 

@@ -298,9 +298,23 @@
 }
 
 #songList .artist-country {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
     flex: 0 1 auto;
     max-width: 32%;
     text-align: right;
     font-size: clamp(0.75rem, 2.5vw, 1rem);
     line-height: 1.2;
+}
+
+#songList .artist-country img {
+    flex: none;
+    width: clamp(18px, 4vw, 24px);
+    height: auto;
+    aspect-ratio: auto;
+    margin: 0;
+    border: 0;
+    border-radius: 2px;
+    box-shadow: none;
 }
