@@ -1,12 +1,774 @@
 {
   "Platform": "am",
   "Market": "MG",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-13",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": null,
-  "Status": "NO_COMPARABLE_EDITION",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-16",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-13",
+  "Status": "AVAILABLE",
   "GeneralFile": "am_mg.json",
   "NewFile": "chart_new_am_mg.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 31,
+      "SongID": 1274873185,
+      "Title": "Hello",
+      "Artist": "No Limit, Tiakola, Burna Boy & Skread",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733cc7ae25598982b2d7b8db37",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 34,
+      "SongID": 1274873953,
+      "Title": "HAFA NY FAHINY",
+      "Artist": "Smaeleann",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c8df4893775bbc606b42e12",
+      "ArtistLinks": [
+        {
+          "Artist": "Smaeleann",
+          "SpotifyURL": "https://open.spotify.com/artist/4DlqOqCxGJuVhX6LCdWVnT"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 80,
+      "SongID": 1247728,
+      "Title": "Je pense à toi",
+      "Artist": "Guy2Bezbar",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a5f29b9fe6b830be1e353929",
+      "ArtistLinks": [
+        {
+          "Artist": "Guy2Bezbar",
+          "SpotifyURL": "https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 86,
+      "SongID": 1272903,
+      "Title": "Adriano",
+      "Artist": "Niska",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f60630d86f8428728726451",
+      "ArtistLinks": [
+        {
+          "Artist": "Niska",
+          "SpotifyURL": "https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 91,
+      "SongID": 1272920,
+      "Title": "melodrama",
+      "Artist": "disiz & Theodora",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee5f01b81fd02d6b2dbd70c5",
+      "ArtistLinks": [
+        {
+          "Artist": "disiz",
+          "SpotifyURL": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g",
+          "ArtistID": 3889
+        },
+        {
+          "Artist": "Theodora",
+          "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
+          "ArtistID": 12284
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 92,
+      "SongID": 1274828882,
+      "Title": "BADMAN GANGSTA",
+      "Artist": "Asake & Tiakola",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db8582d51a88b1f54d9fd315",
+      "ArtistLinks": [
+        {
+          "Artist": "Asake",
+          "SpotifyURL": "https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg"
+        },
+        {
+          "Artist": "Tiakola",
+          "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 97,
+      "SongID": 1228178,
+      "Title": "Pélican",
+      "Artist": "L2B",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273376ba192df0fd4d5d239bfe1",
+      "ArtistLinks": [
+        {
+          "Artist": "L2B",
+          "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 99,
+      "SongID": 1274799958,
+      "Title": "Grand bain",
+      "Artist": "Dadju, Ninho",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303bb9e103697ae15187f16d8",
+      "ArtistLinks": [
+        {
+          "Artist": "Dadju",
+          "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+        },
+        {
+          "Artist": "Ninho",
+          "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 100,
+      "SongID": 150,
+      "Title": "When I Was Your Man",
+      "Artist": "Bruno Mars",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273926f43e7cce571e62720fd46",
+      "ArtistLinks": [
+        {
+          "Artist": "Bruno Mars",
+          "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 106,
+      "SongID": 538742,
+      "Title": "POUR ELLE",
+      "Artist": "SDM",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370f8508745ea2e7fff2f510f",
+      "ArtistLinks": [
+        {
+          "Artist": "SDM",
+          "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 108,
+      "SongID": 9088,
+      "Title": "Oublie-le",
+      "Artist": "Dadju",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273926dbcf60c7126b8db67e2da",
+      "ArtistLinks": [
+        {
+          "Artist": "Dadju",
+          "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 113,
+      "SongID": 1274804147,
+      "Title": "200 KM/H",
+      "Artist": "Ronisia & Gazo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e7f0412606c90a63db1a3212",
+      "ArtistLinks": [
+        {
+          "Artist": "Ronisia",
+          "SpotifyURL": "https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV"
+        },
+        {
+          "Artist": "Gazo",
+          "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 117,
+      "SongID": 1274873380,
+      "Title": "Naomi Campbell",
+      "Artist": "Bouss",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27384529020ece11541f62d3a67",
+      "ArtistLinks": [
+        {
+          "Artist": "Bouss",
+          "SpotifyURL": "https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 120,
+      "SongID": 1289821,
+      "Title": "Mood (feat. D2 & kulturr)",
+      "Artist": "R2",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee840a46d158804ac74fd81f",
+      "ArtistLinks": [
+        {
+          "Artist": "R2",
+          "SpotifyURL": "https://open.spotify.com/artist/2D8Vb8JwQhndC6H6heA1kD"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 124,
+      "SongID": 1274849184,
+      "Title": "Vera reka",
+      "Artist": "Lion Hill, Ljo & Ceasar",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738a65dda80d77dfee434ddc4a",
+      "ArtistLinks": [
+        {
+          "Artist": "Lion Hill",
+          "SpotifyURL": "https://open.spotify.com/artist/31vHw8ZAKtLoTTEWa3kZfQ"
+        },
+        {
+          "Artist": "Ljo",
+          "SpotifyURL": "https://open.spotify.com/artist/5vCNZszhsanp4pGtZUwimt"
+        },
+        {
+          "Artist": "Ceasar",
+          "SpotifyURL": "https://open.spotify.com/artist/4LwujHmwWYYtNq2ja0L7Bn"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 131,
+      "SongID": 210,
+      "Title": "drivers license",
+      "Artist": "Olivia Rodrigo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Rodrigo",
+          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 132,
+      "SongID": 1274861091,
+      "Title": "Housewife",
+      "Artist": "Tate McRae",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
+      "ArtistLinks": [
+        {
+          "Artist": "Tate McRae",
+          "SpotifyURL": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 133,
+      "SongID": 1272927,
+      "Title": "Die On This Hill",
+      "Artist": "SIENNA SPIRO",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f20b14e6ef58c5153e62cd48",
+      "ArtistLinks": [
+        {
+          "Artist": "SIENNA SPIRO",
+          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 134,
+      "SongID": 144996,
+      "Title": "Jolie madame (feat. Ronisia)",
+      "Artist": "Joé Dwèt Filé, Ronisia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b281869c6d4df037a15096fd",
+      "ArtistLinks": [
+        {
+          "Artist": "Joé Dwèt Filé",
+          "SpotifyURL": "https://open.spotify.com/artist/26zgIfFyTCImkHAp5gwKW8"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 136,
+      "SongID": 1272623,
+      "Title": "Love Me Not",
+      "Artist": "Ravyn Lenae",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bd4f5de6e2f93c01590176f",
+      "ArtistLinks": [
+        {
+          "Artist": "Ravyn Lenae",
+          "SpotifyURL": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 138,
+      "SongID": 1270048,
+      "Title": "Solide",
+      "Artist": "Ronisia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273131d51d1a8b8dcd897b9484b",
+      "ArtistLinks": [
+        {
+          "Artist": "Ronisia",
+          "SpotifyURL": "https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 143,
+      "SongID": 17286,
+      "Title": "Amour toxic",
+      "Artist": "Dadju",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303bb9e103697ae15187f16d8",
+      "ArtistLinks": [
+        {
+          "Artist": "Dadju",
+          "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 144,
+      "SongID": 1274799090,
+      "Title": "Stuck with U",
+      "Artist": "Ariana Grande & Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732babb9dbd8f5146112f1bf86",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 145,
+      "SongID": 1274848102,
+      "Title": "Mi Chico (Jason Derulo x Melody Version)",
+      "Artist": "DJ Goja, Jason Derulo & Melody",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1eddd41334d7100b94e602a",
+      "ArtistLinks": [
+        {
+          "Artist": "DJ Goja",
+          "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg",
+          "ArtistID": 69291
+        },
+        {
+          "Artist": "Jason Derulo",
+          "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y",
+          "ArtistID": 88966
+        },
+        {
+          "Artist": "Melody",
+          "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
+          "ArtistID": 106041
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 146,
+      "SongID": 1274873400,
+      "Title": "Memento MORI",
+      "Artist": "Josman",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27363eb0a9394dabd63f6097b3a",
+      "ArtistLinks": [
+        {
+          "Artist": "Josman",
+          "SpotifyURL": "https://open.spotify.com/artist/6dbdXbyAWk2qx8Qttw0knR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 147,
+      "SongID": 1274848098,
+      "Title": "Pure",
+      "Artist": "SIENNA SPIRO",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+      "ArtistLinks": [
+        {
+          "Artist": "SIENNA SPIRO",
+          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 150,
+      "SongID": 1274804549,
+      "Title": "Hiara dia",
+      "Artist": "SHYN",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3d799d2a62e18466a27d92b",
+      "ArtistLinks": [
+        {
+          "Artist": "Shyn",
+          "SpotifyURL": "https://open.spotify.com/artist/4oEpUae4MWlyjaGx5751ho"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 151,
+      "SongID": 1274829834,
+      "Title": "D&G (feat. Ryan Anthony & Gidro)",
+      "Artist": "Ratsilahy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732730288dc4e345a555e90f11",
+      "ArtistLinks": [
+        {
+          "Artist": "Ratsilahy",
+          "SpotifyURL": "https://open.spotify.com/artist/7Lv6ZfwIz51ODtUflUV7hy"
+        },
+        {
+          "Artist": "Ryan Anthony",
+          "SpotifyURL": "https://open.spotify.com/artist/3ZJc0wpx6Qoi0nzC74Qmrj"
+        },
+        {
+          "Artist": "GIDRO",
+          "SpotifyURL": "https://open.spotify.com/artist/2V9u8Kdujadbgm7x60lCih"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 155,
+      "SongID": 1274857332,
+      "Title": "FALY (feat. Bob Tobias & Jonas Androx)",
+      "Artist": "Tefihaja",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273692e0e6df18654f250cd22e0",
+      "ArtistLinks": [
+        {
+          "Artist": "Tefihaja",
+          "SpotifyURL": "https://open.spotify.com/artist/2GDkIXAziNp1WxAmP7THsu"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 156,
+      "SongID": 1274799087,
+      "Title": "7 rings",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356ac7b86e090f307e218e9c8",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 157,
+      "SongID": 1274804259,
+      "Title": "Too Good at Goodbyes",
+      "Artist": "Sam Smith",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273005cd7d0ae87b081601f6cca",
+      "ArtistLinks": [
+        {
+          "Artist": "Sam Smith",
+          "SpotifyURL": "https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 161,
+      "SongID": 1274801861,
+      "Title": "Mwaka Moon (feat. Damso)",
+      "Artist": "Kalash",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273531966e5d3c515a15d4d9aba",
+      "ArtistLinks": [
+        {
+          "Artist": "Kalash",
+          "SpotifyURL": "https://open.spotify.com/artist/3J7r4VsNmuWixU0nXvyPd8"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 162,
+      "SongID": 1129,
+      "Title": "If I Ain't Got You",
+      "Artist": "Alicia Keys",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356ff19308ebeb48e2ba6094b",
+      "ArtistLinks": [
+        {
+          "Artist": "Alicia Keys",
+          "SpotifyURL": "https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 163,
+      "SongID": 298,
+      "Title": "Treat You Better",
+      "Artist": "Shawn Mendes",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731376b4b16f4bfcba02dc571b",
+      "ArtistLinks": [
+        {
+          "Artist": "Shawn Mendes",
+          "SpotifyURL": "https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 164,
+      "SongID": 1274830038,
+      "Title": "MANON B",
+      "Artist": "Tiakola, Ryflo & Oskoow",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba09a511119fcd94d2ce8858",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 166,
+      "SongID": 800046,
+      "Title": "The Visitor",
+      "Artist": "SIENNA SPIRO",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef729e70c894394c1a4461fb",
+      "ArtistLinks": [
+        {
+          "Artist": "SIENNA SPIRO",
+          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 170,
+      "SongID": 1274804551,
+      "Title": "Snowman",
+      "Artist": "Sia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "ArtistLinks": [
+        {
+          "Artist": "Sia",
+          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+          "ArtistID": 104454
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 171,
+      "SongID": 1274804359,
+      "Title": "Prince de la Calle",
+      "Artist": "SDM",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27377abc0f4f0d8f70fe97012a9",
+      "ArtistLinks": [
+        {
+          "Artist": "SDM",
+          "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 178,
+      "SongID": 121035,
+      "Title": "Dégaine (feat. Damso)",
+      "Artist": "Aya Nakamura, Damso",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273082f7d6628daeb0aa83cafec",
+      "ArtistLinks": [
+        {
+          "Artist": "Aya Nakamura",
+          "SpotifyURL": "https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 183,
+      "SongID": 1274830639,
+      "Title": "Gisa Mainty",
+      "Artist": "Martiora Freedom",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27381b4a5d03ea803bdc3a1a457",
+      "ArtistLinks": [
+        {
+          "Artist": "Martiora Freedom",
+          "SpotifyURL": "https://open.spotify.com/artist/6qfEZonPVOvXdtzfZNSPhO"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 186,
+      "SongID": 147211,
+      "Title": "One Last Time",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273be58cd5a2dbe92c2b43cc713",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 188,
+      "SongID": 1239394,
+      "Title": "Thinking Out Loud",
+      "Artist": "Ed Sheeran",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 191,
+      "SongID": 1274809847,
+      "Title": "Ambila",
+      "Artist": "Lion Hill",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea585bef85027af98b5c7a2e",
+      "ArtistLinks": [
+        {
+          "Artist": "Lion Hill",
+          "SpotifyURL": "https://open.spotify.com/artist/31vHw8ZAKtLoTTEWa3kZfQ"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 192,
+      "SongID": 31751,
+      "Title": "I Feel It Coming",
+      "Artist": "The Weeknd, Daft Punk",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c8599cbde51245c128bcea9",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "Artist": "Daft Punk",
+          "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 194,
+      "SongID": 1272904,
+      "Title": "4h44",
+      "Artist": "ZZ & Timar",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c899abb7ce839fab1a17cc64",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 200,
+      "SongID": 1274841880,
+      "Title": "NETFLIX CHILL",
+      "Artist": "Zola, Kalash & PRINC€",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e87332eee3e68a3cd7fb32e7",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

@@ -1,521 +1,183 @@
 {
   "Platform": "sp",
   "Market": "GB",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-13",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": "2026-12-06",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-16",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
   "GeneralFile": "SP_gb.json",
   "NewFile": "chart_new_sp_gb.json",
   "Tracks": [
     {
-      "Position": 56,
-      "SongID": 1274872995,
-      "Title": "My Only Vice",
-      "Artist": "Justice, The Weeknd, Grand Theft Auto VI",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f5c39659ecbfe9caadcd00b5",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 85,
-      "SongID": 2615,
-      "Title": "American Pie",
-      "Artist": "Don McLean",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730085dd4362653ef4c54ebbeb",
+      "Position": 154,
+      "SongID": 624103,
+      "Title": "Lover, You Should've Come Over",
+      "Artist": "Jeff Buckley",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273afc2d1d2c8703a10aeded0af",
       "ArtistLinks": [
         {
-          "Artist": "Don McLean",
-          "SpotifyURL": "https://open.spotify.com/artist/1gRNBaI4yn6wCCTvRhGWh8"
+          "Artist": "Jeff Buckley",
+          "SpotifyURL": "https://open.spotify.com/artist/3nnQpaTvKb5jCQabZefACI"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 94,
-      "SongID": 211,
-      "Title": "deja vu",
+      "Position": 162,
+      "SongID": 1274845624,
+      "Title": "cigarette smoke",
       "Artist": "Olivia Rodrigo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
       "ArtistLinks": [
         {
           "Artist": "Olivia Rodrigo",
           "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 99,
-      "SongID": 572063,
-      "Title": "Baby It's Cold Outside (duet with Michael Bublé)",
-      "Artist": "Idina Menzel, Michael Bublé",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b942e9ff43d692b700328ecc",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 122,
-      "SongID": 123134,
-      "Title": "Unforgettable",
-      "Artist": "French Montana, Swae Lee",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738a31195a371b2233456f6c07",
-      "ArtistLinks": [
-        {
-          "Artist": "French Montana",
-          "SpotifyURL": "https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv"
-        },
-        {
-          "Artist": "Swae Lee",
-          "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 127,
-      "SongID": 5550,
-      "Title": "DJ Play A Christmas Song",
-      "Artist": "Cher",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273975b86124c181e9477f0d154",
-      "ArtistLinks": [
-        {
-          "Artist": "Cher",
-          "SpotifyURL": "https://open.spotify.com/artist/72OaDtakiy6yFqkt4TsiFt"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 134,
-      "SongID": 124258,
-      "Title": "Rockin' Around the Christmas Tree (Re-Recorded Version)",
-      "Artist": "Brenda Lee",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e2a2730d70c4cf8ea5f1873a",
-      "ArtistLinks": [
-        {
-          "Artist": "Brenda Lee",
-          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 137,
-      "SongID": 1405,
-      "Title": "Bitter Sweet Symphony",
-      "Artist": "The Verve",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273707d13d3f87652e737e94d45",
-      "ArtistLinks": [
-        {
-          "Artist": "The Verve",
-          "SpotifyURL": "https://open.spotify.com/artist/2cGwlqi3k18jFpUyTrsR84"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 147,
-      "SongID": 102,
-      "Title": "No Role Modelz",
-      "Artist": "J. Cole",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6e0948bbb0681ff29cdbae8",
-      "ArtistLinks": [
-        {
-          "Artist": "J. Cole",
-          "SpotifyURL": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 148,
-      "SongID": 1274871826,
-      "Title": "The Christmas Song",
-      "Artist": "Olivia Dean",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d06d742f447db58556906bc",
-      "ArtistLinks": [
-        {
-          "Artist": "Olivia Dean",
-          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 153,
-      "SongID": 2677,
-      "Title": "Naive",
-      "Artist": "The Kooks",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27363a28c5ecb7b13e9b329fe47",
-      "ArtistLinks": [
-        {
-          "Artist": "The Kooks",
-          "SpotifyURL": "https://open.spotify.com/artist/1GLtl8uqKmnyCWxHmw9tL4"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 155,
-      "SongID": 7945,
-      "Title": "What Christmas Means To Me",
-      "Artist": "Stevie Wonder",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eebf685888d59949f405b0d8",
-      "ArtistLinks": [
-        {
-          "Artist": "Stevie Wonder",
-          "SpotifyURL": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 157,
-      "SongID": 1274872897,
-      "Title": "Starting From Zero",
-      "Artist": "Justice, Michael McDonald, Grand Theft Auto VI",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e16ce775a36dd9e1ad777b47",
-      "ArtistLinks": [
-        {
-          "Artist": "Justice",
-          "SpotifyURL": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "Artist": "Michael McDonald",
-          "SpotifyURL": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy"
-        },
-        {
-          "Artist": "Grand Theft Auto VI",
-          "SpotifyURL": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 162,
-      "SongID": 322,
-      "Title": "Promiscuous",
-      "Artist": "Nelly Furtado, Timbaland",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6f439c8957170652f9410e2",
-      "ArtistLinks": [
-        {
-          "Artist": "Nelly Furtado",
-          "SpotifyURL": "https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc"
-        },
-        {
-          "Artist": "Timbaland",
-          "SpotifyURL": "https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 169,
-      "SongID": 1274094,
-      "Title": "Only Girl (In The World)",
-      "Artist": "Rihanna",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331548865f7c729290b96c794",
-      "ArtistLinks": [
-        {
-          "Artist": "Rihanna",
-          "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 170,
-      "SongID": 546731,
-      "Title": "Run Rudolph Run - Spotify Singles Holiday",
-      "Artist": "Mark Ambor",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bd23af25b9cf738eb1abb755",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 172,
-      "SongID": 1492,
-      "Title": "Drops of Jupiter",
-      "Artist": "Train",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731a0278d4109c0f974821aa33",
-      "ArtistLinks": [
-        {
-          "Artist": "Train",
-          "SpotifyURL": "https://open.spotify.com/artist/3FUY2gzHeIiaesXtOAdB7A"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 175,
-      "SongID": 1274872410,
-      "Title": "Christmas Time Is Here - Vocal /",
-      "Artist": "Vince Guaraldi Trio",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1a04f5b1f06b342028e9a09",
-      "ArtistLinks": [
-        {
-          "Artist": "Vince Guaraldi Trio",
-          "SpotifyURL": "https://open.spotify.com/artist/4ytkhMSAnrDP8XzRNlw9FS"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "SongID": 1274823222,
+      "Title": "Un-thinkable (I'm Ready)",
+      "Artist": "Alicia Keys, Drake",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b48a4de5f65fcf44f04663a",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 176,
-      "SongID": 501,
-      "Title": "Feel Good Inc.",
-      "Artist": "Gorillaz, De La Soul",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273622aefd794f6fe4d8e714358",
+      "SongID": 324,
+      "Title": "Everlong",
+      "Artist": "Foo Fighters",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734bc9bcdbdc9ac34e37d8b6bb",
       "ArtistLinks": [
         {
-          "Artist": "Gorillaz",
-          "SpotifyURL": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ"
-        },
-        {
-          "Artist": "De La Soul",
-          "SpotifyURL": "https://open.spotify.com/artist/1Z8ODXyhEBi3WynYw0Rya6"
+          "Artist": "Foo Fighters",
+          "SpotifyURL": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 177,
-      "SongID": 1274873410,
-      "Title": "Touched by the BBC",
-      "Artist": "Crewkerne Gazette",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f151a78b13dc8fb012c48b0b",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 179,
-      "SongID": 1143,
-      "Title": "Don't Stop The Music",
-      "Artist": "Rihanna",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f9f27162ab1ed45b8d7a7e98",
+      "Position": 180,
+      "SongID": 1388,
+      "Title": "Fade Into You",
+      "Artist": "Mazzy Star",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27389a392107ebd79818022b3ea",
       "ArtistLinks": [
         {
-          "Artist": "Rihanna",
-          "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+          "Artist": "Mazzy Star",
+          "SpotifyURL": "https://open.spotify.com/artist/37w38cCSGgKLdayTRjna4W"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 181,
-      "SongID": 198620,
-      "Title": "Christmas Time (Don't Let the Bells End)",
-      "Artist": "The Darkness",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec1eab8fe4ef7309aa96d772",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 182,
-      "SongID": 1274873413,
-      "Title": "Mistletoe & Wine - 1999",
-      "Artist": "Cliff Richard",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c59bdcbc6946bc034051590",
+      "SongID": 1227608,
+      "Title": "Messy",
+      "Artist": "Lola Young",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a017c32f729067bc47b83e4",
       "ArtistLinks": [
         {
-          "Artist": "Cliff Richard",
-          "SpotifyURL": "https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy"
+          "Artist": "Lola Young",
+          "SpotifyURL": "https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 183,
-      "SongID": 1274800217,
-      "Title": "Money For Nothing",
-      "Artist": "Dire Straits",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737ed2600002d1482f1fa4c1c6",
+      "Position": 191,
+      "SongID": 771,
+      "Title": "How to Save a Life",
+      "Artist": "The Fray",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27359b8b957f164ce660919f1f4",
       "ArtistLinks": [
         {
-          "Artist": "Dire Straits",
-          "SpotifyURL": "https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T"
+          "Artist": "The Fray",
+          "SpotifyURL": "https://open.spotify.com/artist/0zOcE3mg9nS6l3yxt1Y0bK"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 184,
-      "SongID": 1274802572,
-      "Title": "Can't Hold Us (feat. Ray Dalton)",
-      "Artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a6b364528b128a4a17d100d",
-      "ArtistLinks": [
-        {
-          "Artist": "Macklemore",
-          "SpotifyURL": "https://open.spotify.com/artist/3JhNCzhSMTxs9WLGJJxWOY"
-        },
-        {
-          "Artist": "Ryan Lewis",
-          "SpotifyURL": "https://open.spotify.com/artist/5mZJerulcERBZV7xnhrVp1"
-        },
-        {
-          "Artist": "Macklemore & Ryan Lewis",
-          "SpotifyURL": "https://open.spotify.com/artist/5BcAKTbp20cv7tC5VqPFoC"
-        },
-        {
-          "Artist": "Ray Dalton",
-          "SpotifyURL": "https://open.spotify.com/artist/4e0nWw2r4BoQSKPQ2zpU13"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 31172,
-      "Title": "All Alone on Christmas",
-      "Artist": "Darlene Love",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ddeb5bd676fbc5c2631ac3fe",
-      "ArtistLinks": [
-        {
-          "Artist": "Darlene Love",
-          "SpotifyURL": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 190,
-      "SongID": 1274871418,
-      "Title": "Cowboys and Angels",
-      "Artist": "George Michael",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fcfe16b59dd398fe8b79e0a8",
-      "ArtistLinks": [
-        {
-          "Artist": "George Michael",
-          "SpotifyURL": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 192,
-      "SongID": 1274800353,
-      "Title": "Hold On, We're Going Home",
-      "Artist": "Drake, Majid Jordan",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273adfb5909ec66db5fbb4d06c8",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 193,
-      "SongID": 533,
-      "Title": "Take Me To Church",
-      "Artist": "Hozier",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a9bf5f82e32d33d4503fe7b",
+      "SongID": 130782,
+      "Title": "Smells Like Teen Spirit",
+      "Artist": "Nirvana",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e175a19e530c898d167d39bf",
       "ArtistLinks": [
         {
-          "Artist": "Hozier",
-          "SpotifyURL": "https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS"
+          "Artist": "Nirvana",
+          "SpotifyURL": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 194,
+      "SongID": 374,
+      "Title": "Les",
+      "Artist": "Childish Gambino",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736182cfe2e2a090d125c81dc0",
+      "ArtistLinks": [
+        {
+          "Artist": "Childish Gambino",
+          "SpotifyURL": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 195,
-      "SongID": 1295944,
-      "Title": "Dakota",
-      "Artist": "Stereophonics",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ecdb914ea9cbbb31c5a6b71b",
+      "SongID": 12451,
+      "Title": "BIRDS OF A FEATHER",
+      "Artist": "Billie Eilish",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
       "ArtistLinks": [
         {
-          "Artist": "Stereophonics",
-          "SpotifyURL": "https://open.spotify.com/artist/21UJ7PRWb3Etgsu99f8yo8"
+          "Artist": "Billie Eilish",
+          "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 197,
-      "SongID": 1901,
-      "Title": "Disturbia",
-      "Artist": "Rihanna",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f9f27162ab1ed45b8d7a7e98",
+      "Position": 196,
+      "SongID": 1272654,
+      "Title": "DAISIES",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d65c4773bc5061fd27facc5b",
       "ArtistLinks": [
         {
-          "Artist": "Rihanna",
-          "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 200,
-      "SongID": 14457,
-      "Title": "What Christmas Means to Me",
-      "Artist": "John Legend, Stevie Wonder",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e9f1f0031a5d063bd4325eb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

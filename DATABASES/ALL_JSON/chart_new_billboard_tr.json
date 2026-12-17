@@ -1,44 +1,60 @@
 {
   "Platform": "billboard",
   "Market": "TR",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-12",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": "2026-12-05",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-19",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-12",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_tr.json",
   "NewFile": "chart_new_billboard_tr.json",
   "Tracks": [
     {
-      "Position": 21,
-      "SongID": 1277604,
-      "Title": "Kusura Bakma",
-      "Artist": "BLOK3",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305ec948a0ec692650462cb8f",
+      "Position": 23,
+      "SongID": 1274849802,
+      "Title": "Oy Dedim",
+      "Artist": "Onur Atmaca",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361d36e635c7d135c9ca0a0dd",
       "ArtistLinks": [
         {
-          "Artist": "BLOK3",
-          "SpotifyURL": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
+          "Artist": "Onur Atmaca",
+          "SpotifyURL": "https://open.spotify.com/artist/2wlyVkL3KJmboFNEsUP5dB"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-12",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 22,
-      "SongID": 1274848770,
-      "Title": "Toz Pembe",
-      "Artist": "manifest",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273872e8421fdd7c0e50c76060f",
+      "Position": 24,
+      "SongID": 1269959,
+      "Title": "Geri Ver",
+      "Artist": "Wegh",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec22314a182a8386204fcb54",
       "ArtistLinks": [
         {
-          "Artist": "manifest",
-          "SpotifyURL": "https://open.spotify.com/artist/2WjzL05RyqIk5n53sZc9nf"
+          "Artist": "Wegh",
+          "SpotifyURL": "https://open.spotify.com/artist/747jtvVsxwzOLCJeOOz3oT"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-12",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 1274873760,
+      "Title": "Gun Agardi",
+      "Artist": "Murat Boz",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dfc5ebaffb685b8492ceb13",
+      "ArtistLinks": [
+        {
+          "Artist": "Murat Boz",
+          "SpotifyURL": "https://open.spotify.com/artist/53oeVgECSa18dkHBQ9X6Eh"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

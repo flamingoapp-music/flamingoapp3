@@ -1,508 +1,136 @@
 {
   "Platform": "sp",
   "Market": "ES",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-13",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": "2026-12-06",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-16",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
   "GeneralFile": "SP_es.json",
   "NewFile": "chart_new_sp_es.json",
   "Tracks": [
     {
-      "Position": 1,
-      "SongID": 1274873283,
-      "Title": "Otro Hotel",
-      "Artist": "mvrk, Quevedo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732aaeffde8b15d45f700e9aa1",
+      "Position": 123,
+      "SongID": 1274811047,
+      "Title": "GUAYA",
+      "Artist": "Lucho RK, Quevedo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736575dadefb517877215028da",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 2,
-      "SongID": 1274873286,
-      "Title": "YES",
-      "Artist": "mvrk, Quevedo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732aaeffde8b15d45f700e9aa1",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 26,
-      "SongID": 1274873288,
-      "Title": "Supersubmarina",
-      "Artist": "Vetusta Morla",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737f89223dff1315859f2fd2da",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 41,
-      "SongID": 1274873290,
-      "Title": "IMPAGABLES",
-      "Artist": "Natos y Waor, Recycled J, Duki, YSY A, Hijos de la Ruina",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c2eb4f3cb50930190216320b",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 46,
-      "SongID": 1274873292,
-      "Title": "Algo Que Sirva Como Luz",
-      "Artist": "Viva Suecia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27353572c46c1739af5048d29bf",
-      "ArtistLinks": [
-        {
-          "Artist": "Viva Suecia",
-          "SpotifyURL": "https://open.spotify.com/artist/57s0ep3eNSg81D7ZxiuHbC"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 54,
-      "SongID": 1274873294,
-      "Title": "Viento de Cara",
-      "Artist": "Love of Lesbian",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f56fe4ccaafedba0e98fb881",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 75,
-      "SongID": 1274873295,
-      "Title": "Niebla",
-      "Artist": "Dani Fernández",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": [
-        {
-          "Artist": "Dani Fernández",
-          "SpotifyURL": "https://open.spotify.com/artist/0CVOcYvRcSvOXyuR4YGKaC"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 79,
-      "SongID": 1274873297,
-      "Title": "Aunque a veces duela",
-      "Artist": "Rvfv",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731eb53fa187d1c8075d3770f5",
-      "ArtistLinks": [
-        {
-          "Artist": "Rvfv",
-          "SpotifyURL": "https://open.spotify.com/artist/2CCgb0KApjfQDuTppovpf8"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 96,
-      "SongID": 1274873298,
-      "Title": "Canción de Guerra",
-      "Artist": "Rozalén",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 97,
-      "SongID": 1274873301,
-      "Title": "LN Granada",
-      "Artist": "Lori Meyers",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d5705d8e9672f37e71dc20c",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 98,
-      "SongID": 1274873302,
-      "Title": "Kevin McAlister",
-      "Artist": "Arde Bogotá",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": [
-        {
-          "Artist": "Arde Bogotá",
-          "SpotifyURL": "https://open.spotify.com/artist/2Wwiu1wnq1W8AMYbWuRFDH"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 103,
-      "SongID": 1274873306,
-      "Title": "Puta Vida",
-      "Artist": "Dani Martín",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736abc22aa89dcf6dd7dcdfb9e",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 105,
-      "SongID": 1274873308,
-      "Title": "De las Dudas Infinitas",
-      "Artist": "Zahara",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 109,
-      "SongID": 1274873310,
-      "Title": "En Mis Venas",
-      "Artist": "Ivan Ferreiro",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 116,
-      "SongID": 128919,
-      "Title": "Viento de Cara",
-      "Artist": "Supersubmarina",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273956c346f82926e1f60ebbf61",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 118,
-      "SongID": 753644,
-      "Title": "Palillos y Panderos",
-      "Artist": "Niña Pastori",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386b9545def2aa04c18a871fd",
-      "ArtistLinks": [
-        {
-          "Artist": "Niña Pastori",
-          "SpotifyURL": "https://open.spotify.com/artist/6UelqIK8qwhWFc2f6nSEh8"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 129,
-      "SongID": 3836,
-      "Title": "Bailando Bachata",
-      "Artist": "Chayanne",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bf0ce87e2004f9fed53151c",
-      "ArtistLinks": [
-        {
-          "Artist": "Chayanne",
-          "SpotifyURL": "https://open.spotify.com/artist/1JbemQ1fPt2YmSLjAFhPBv"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 130,
-      "SongID": 1274873312,
-      "Title": "Supersubmarina",
-      "Artist": "Supersubmarina",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b998581795f2cd5d8cd2ca05",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 147,
-      "SongID": 1273851,
-      "Title": "Stand By",
-      "Artist": "Extremoduro",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bc660a783e17b98e8af1f30",
+      "SongID": 1274827105,
+      "Title": "HOOKAH Y CALOR",
+      "Artist": "Quevedo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
       "ArtistLinks": [
         {
-          "Artist": "Extremoduro",
-          "SpotifyURL": "https://open.spotify.com/artist/3bgsNtcf5d5h9jbQbohfBK"
+          "Artist": "Quevedo",
+          "SpotifyURL": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 148,
-      "SongID": 1274848266,
-      "Title": "DAALE",
-      "Artist": "mvrk",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331e46a99a69e1cf0138bc1ff",
+      "Position": 149,
+      "SongID": 1274851156,
+      "Title": "QUE HAGO",
+      "Artist": "La Pantera",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e07791b306f2d35905621159",
       "ArtistLinks": [
         {
-          "Artist": "mvrk",
-          "SpotifyURL": "https://open.spotify.com/artist/6WCTfR8dIuTqWrFrzt2yl0"
+          "Artist": "La Pantera",
+          "SpotifyURL": "https://open.spotify.com/artist/0IEzMvarfVycBJAXjjEZOL"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 152,
-      "SongID": 1274848271,
-      "Title": "COACHELLA",
-      "Artist": "Juseph",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313c8d32bddf9dae7c67095a1",
-      "ArtistLinks": [
-        {
-          "Artist": "Juseph",
-          "SpotifyURL": "https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 155,
-      "SongID": 89,
-      "Title": "MOJABI GHOST",
-      "Artist": "Tainy & Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f885fb64a381318a1c9c14e4",
-      "ArtistLinks": [
-        {
-          "Artist": "Tainy",
-          "SpotifyURL": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-        },
-        {
-          "Artist": "Bad Bunny",
-          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "SongID": 1274827103,
+      "Title": "GÁLDAR",
+      "Artist": "Quevedo, Tonny Tun Tun",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 156,
-      "SongID": 1274873314,
-      "Title": "LN Granada",
-      "Artist": "Supersubmarina",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b998581795f2cd5d8cd2ca05",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "SongID": 12606,
+      "Title": "End of Beginning",
+      "Artist": "Djo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
+      "ArtistLinks": [
+        {
+          "Artist": "Djo",
+          "SpotifyURL": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 162,
-      "SongID": 1274873315,
-      "Title": "Cientocero",
-      "Artist": "Sidecars",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "SongID": 473,
+      "Title": "Iris",
+      "Artist": "The Goo Goo Dolls",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
+      "ArtistLinks": [
+        {
+          "Artist": "The Goo Goo Dolls",
+          "SpotifyURL": "https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 167,
+      "SongID": 1273949,
+      "Title": "Every Breath You Take",
+      "Artist": "The Police",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730408dc279dd7c7354ff41014",
+      "ArtistLinks": [
+        {
+          "Artist": "The Police",
+          "SpotifyURL": "https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 170,
-      "SongID": 118691,
-      "Title": "BESO",
-      "Artist": "ROSALÍA, Rauw Alejandro",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d6cf0d0d5e32ca4fa3a59e1",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 172,
-      "SongID": 1285588,
-      "Title": "IA",
-      "Artist": "Clarent, Mora",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b38693e1d74bafc265fe7bb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 173,
-      "SongID": 501305,
-      "Title": "UWAIE",
-      "Artist": "Kapo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273acfbf7d95b4dd77f8e414859",
+      "SongID": 13005,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Bobby Helms",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
       "ArtistLinks": [
         {
-          "Artist": "Kapo",
-          "SpotifyURL": "https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i"
+          "Artist": "Bobby Helms",
+          "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 174,
-      "SongID": 1256413,
-      "Title": "Qué Pasaría...",
-      "Artist": "Rauw Alejandro & Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6224f2f93c0ab4b2e01b44b",
-      "ArtistLinks": [
-        {
-          "Artist": "Rauw Alejandro",
-          "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-        },
-        {
-          "Artist": "Bad Bunny",
-          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 175,
-      "SongID": 1278403,
-      "Title": "Salir",
-      "Artist": "Extremoduro",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730ebf207d528429be0eea1a6e",
-      "ArtistLinks": [
-        {
-          "Artist": "Extremoduro",
-          "SpotifyURL": "https://open.spotify.com/artist/3bgsNtcf5d5h9jbQbohfBK"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 179,
-      "SongID": 1274804145,
-      "Title": "Propuesta Indecente",
-      "Artist": "Romeo Santos",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
-      "ArtistLinks": [
-        {
-          "Artist": "Romeo Santos",
-          "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 185,
-      "SongID": 1274804551,
-      "Title": "Snowman",
-      "Artist": "Sia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
-      "ArtistLinks": [
-        {
-          "Artist": "Sia",
-          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
-          "ArtistID": 104454
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 1274836927,
-      "Title": "Gata Linda",
-      "Artist": "Xiyo, Fernandezz, dn.aire",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b3708509a4d190487692ed4",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 191,
-      "SongID": 1274873317,
-      "Title": "FAMOSA",
-      "Artist": "Cris Lora",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731171f465d9b8b06c51fe8655",
-      "ArtistLinks": [
-        {
-          "Artist": "Cris Lora",
-          "SpotifyURL": "https://open.spotify.com/artist/6qksD3IxPOFl23vSKcwmvi"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 195,
-      "SongID": 129664,
-      "Title": "El hombre pájaro",
-      "Artist": "Robe",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735043d72bbdd36cbee49af7c5",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 197,
-      "SongID": 1274861289,
-      "Title": "Olivos",
-      "Artist": "Arde Bogotá",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a869d7a3acbe292477391172",
-      "ArtistLinks": [
-        {
-          "Artist": "Arde Bogotá",
-          "SpotifyURL": "https://open.spotify.com/artist/2Wwiu1wnq1W8AMYbWuRFDH"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 198,
-      "SongID": 1274873318,
-      "Title": "Tecnicolor",
-      "Artist": "Sidonie",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c1377ea5a0f2da7676e2c3bb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 199,
-      "SongID": 1274872327,
-      "Title": "por ahora",
+      "Position": 178,
+      "SongID": 1274871952,
+      "Title": "Monalisa",
       "Artist": "Alleh",
       "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e1c98326c2f17d336abc69da",
       "ArtistLinks": [
@@ -511,8 +139,189 @@
           "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 182,
+      "SongID": 1274812393,
+      "Title": "La Mujer de Verde",
+      "Artist": "IZAL",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27312a61ffb040cc6e0a317fc17",
+      "ArtistLinks": [
+        {
+          "Artist": "IZAL",
+          "SpotifyURL": "https://open.spotify.com/artist/2hazSY4Ef3aB9ATXW7F5w3"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 184,
+      "SongID": 1274870765,
+      "Title": "ALTÓKE",
+      "Artist": "Juseph",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f3b3e312eebbb988120d6fb",
+      "ArtistLinks": [
+        {
+          "Artist": "Juseph",
+          "SpotifyURL": "https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 185,
+      "SongID": 127858,
+      "Title": "La promesa",
+      "Artist": "Melendi",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bebbbfeb614d51835b817beb",
+      "ArtistLinks": [
+        {
+          "Artist": "Melendi",
+          "SpotifyURL": "https://open.spotify.com/artist/1EXjXQpDx2pROygh8zvHs4"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 186,
+      "SongID": 1274861281,
+      "Title": "FACE ID",
+      "Artist": "Lucho RK",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a544af82b6e7bbbf9aff62eb",
+      "ArtistLinks": [
+        {
+          "Artist": "Lucho RK",
+          "SpotifyURL": "https://open.spotify.com/artist/1y6tVxTqgNfqxTayfohSKJ"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 187,
+      "SongID": 1277700,
+      "Title": "LIP SYNC",
+      "Artist": "Lucho RK, La Pantera",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dde3d16b29b14773781a0931",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 190,
+      "SongID": 1274857780,
+      "Title": "La Nieve - Original song from the film La Bola Negra",
+      "Artist": "Guitarricadelafuente",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739557578fa3f38b4bca47d4d5",
+      "ArtistLinks": [
+        {
+          "Artist": "Guitarricadelafuente",
+          "SpotifyURL": "https://open.spotify.com/artist/0oBiYchunKTMDesVICwrvL"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 191,
+      "SongID": 1274827104,
+      "Title": "HIJO DE VOLCÁN",
+      "Artist": "Quevedo, Los Gofiones",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b84b5d956376cb8e55425f5",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 192,
+      "SongID": 127695,
+      "Title": "Piel de Cordero",
+      "Artist": "Quevedo, La Pantera",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c019056033dfa6c6987f25ce",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 195,
+      "SongID": 123842,
+      "Title": "Just Give Me a Reason (feat. Nate Ruess)",
+      "Artist": "P!nk, Nate Ruess",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324a1ac503b55e6eef9a7bb8c",
+      "ArtistLinks": [
+        {
+          "Artist": "P!nk",
+          "SpotifyURL": "https://open.spotify.com/artist/1KCSPY1glIKqW2TotWuXOR"
+        },
+        {
+          "Artist": "Nate Ruess",
+          "SpotifyURL": "https://open.spotify.com/artist/1qUjOF5fzrpoNycD36b2jZ"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 196,
+      "SongID": 1274800759,
+      "Title": "Antes de que cuente diez",
+      "Artist": "Fito y Fitipaldis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733ffdf972ac6e0e84783cab7a",
+      "ArtistLinks": [
+        {
+          "Artist": "Fito y Fitipaldis",
+          "SpotifyURL": "https://open.spotify.com/artist/1tZ99AnqyjgrmPwLfGU5eo"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 197,
+      "SongID": 1274861707,
+      "Title": "uno+1",
+      "Artist": "Alleh",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736f6122b7c6c499a67796a275",
+      "ArtistLinks": [
+        {
+          "Artist": "Alleh",
+          "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 200,
+      "SongID": 1274845698,
+      "Title": "amoureux",
+      "Artist": "Alleh",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bed3161d2cb88d1f959bd88f",
+      "ArtistLinks": [
+        {
+          "Artist": "Alleh",
+          "SpotifyURL": "https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

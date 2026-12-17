@@ -1,12 +1,77 @@
 {
   "Platform": "billboard",
   "Market": "HU",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-12",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": null,
-  "Status": "NO_COMPARABLE_EDITION",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-19",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-12",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_hu.json",
   "NewFile": "chart_new_billboard_hu.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 18,
+      "SongID": 1274861111,
+      "Title": "Shotta's.",
+      "Artist": "Season 25",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739be17a761f47f76f5d21f8ae",
+      "ArtistLinks": [
+        {
+          "Artist": "Season 25",
+          "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 21,
+      "SongID": 1271,
+      "Title": "Underneath The Tree",
+      "Artist": "Kelly Clarkson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 578,
+      "Title": "Let It Snow! Let It Snow! Let It Snow!",
+      "Artist": "Dean Martin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+      "ArtistLinks": [
+        {
+          "Artist": "Dean Martin",
+          "SpotifyURL": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 9713,
+      "Title": "Santa Tell Me",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

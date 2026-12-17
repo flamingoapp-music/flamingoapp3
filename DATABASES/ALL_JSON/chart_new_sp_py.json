@@ -1,484 +1,185 @@
 {
   "Platform": "sp",
   "Market": "PY",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-13",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": "2026-12-06",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-16",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
   "GeneralFile": "SP_py.json",
   "NewFile": "chart_new_sp_py.json",
   "Tracks": [
     {
-      "Position": 60,
-      "SongID": 1274871851,
-      "Title": "Resenha 011",
-      "Artist": "DG e Batidão Stronda, Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc6b14d9324a7df51da7440d",
-      "ArtistLinks": [
-        {
-          "Artist": "DG e Batidão Stronda",
-          "SpotifyURL": "https://open.spotify.com/artist/7gIeuq2qBfYhO1budb6TSQ"
-        },
-        {
-          "Artist": "Mc Livinho",
-          "SpotifyURL": "https://open.spotify.com/artist/7me0S5Z40qVWj3gzyK8aC3"
-        },
-        {
-          "Artist": "Mc Lele JP",
-          "SpotifyURL": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
-        },
-        {
-          "Artist": "MC Jvila",
-          "SpotifyURL": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
-        },
-        {
-          "Artist": "DLIMA7",
-          "SpotifyURL": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
-        },
-        {
-          "Artist": "Davi Motta",
-          "SpotifyURL": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
-        },
-        {
-          "Artist": "Iguzin",
-          "SpotifyURL": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
-        },
-        {
-          "Artist": "Mc Davi",
-          "SpotifyURL": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
-        },
-        {
-          "Artist": "Mc Don Juan",
-          "SpotifyURL": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
-        },
-        {
-          "Artist": "Gaab",
-          "SpotifyURL": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
-        },
-        {
-          "Artist": "MC Dricka",
-          "SpotifyURL": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
-        },
-        {
-          "Artist": "MC Mari",
-          "SpotifyURL": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 93,
-      "SongID": 1274871856,
-      "Title": "Oh Galega da Porra | Meu Vício é Galega",
-      "Artist": "Iguzin, DLIMA7",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737d15bb3c44dcdb8ee83da779",
-      "ArtistLinks": [
-        {
-          "Artist": "Iguzin",
-          "SpotifyURL": "https://open.spotify.com/artist/7ub8q6QONytBzB5nEuq2te"
-        },
-        {
-          "Artist": "DLIMA7",
-          "SpotifyURL": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 106,
-      "SongID": 4066,
-      "Title": "Hace Mucho Tiempo",
-      "Artist": "Arcángel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27369f943d4d094f77b42e5aadf",
-      "ArtistLinks": [
-        {
-          "Artist": "Arcángel",
-          "SpotifyURL": "https://open.spotify.com/artist/4SsVbpTthjScTS7U2hmr1X"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 128,
-      "SongID": 1273066,
-      "Title": "Loco (Tu Forma De Ser)",
-      "Artist": "Los Auténticos Decadentes",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27362d6b9c62691db6f63608eac",
-      "ArtistLinks": [
-        {
-          "Artist": "Los Auténticos Decadentes",
-          "SpotifyURL": "https://open.spotify.com/artist/3HrbmsYpKjWH1lzhad7alj"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 132,
-      "SongID": 1274871850,
-      "Title": "LNMLDM",
-      "Artist": "Hades66",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330c6441076b24df8cbb57445",
-      "ArtistLinks": [
-        {
-          "Artist": "Hades66",
-          "SpotifyURL": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 136,
-      "SongID": 1274872368,
-      "Title": "Resenha dos Amigos 4.0",
-      "Artist": "DG e Batidão Stronda, Luan Pereira, Zé Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c81abd77b77bb5e9cc2ed17f",
+      "Position": 70,
+      "SongID": 1274874008,
+      "Title": "Saudade Eterna",
+      "Artist": "Ana Liz, Ana Castela",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273502150ede0e42f57f17b413e",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 139,
-      "SongID": 245501,
-      "Title": "De Pronto Llegó el Amor",
+      "Position": 135,
+      "SongID": 136586,
+      "Title": "Las Babys Me Llaman",
+      "Artist": "Carly, Anuel AA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273893ec25f64f3c327d6bacd30",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 158,
+      "SongID": 178934,
+      "Title": "Te Voy Amar",
       "Artist": "Jorge Acosta",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba24012691b8984496d1d3b0",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b51aed5f96886a1aeb83df2",
       "ArtistLinks": [
         {
           "Artist": "Jorge Acosta",
           "SpotifyURL": "https://open.spotify.com/artist/3JgxYKorIJ2z5QIRSCsfMw"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 140,
-      "SongID": 604,
-      "Title": "Neverita",
-      "Artist": "Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
+      "Position": 159,
+      "SongID": 618585,
+      "Title": "Se Murió De Amor",
+      "Artist": "Super Express",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27354e55e0675b70990bee817a0",
       "ArtistLinks": [
         {
-          "Artist": "Bad Bunny",
-          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+          "Artist": "Super Express",
+          "SpotifyURL": "https://open.spotify.com/artist/2fEqFVta8r3Umo6VbjJGWU"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 145,
-      "SongID": 117043,
-      "Title": "Si Tu Novio Te Deja Sola",
-      "Artist": "J Balvin, Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d06dc1a3228db7db2a15f1ed",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 150,
-      "SongID": 1747,
-      "Title": "Es Por Ti",
-      "Artist": "Juanes",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323a1613112c1ecf946f51177",
-      "ArtistLinks": [
-        {
-          "Artist": "Juanes",
-          "SpotifyURL": "https://open.spotify.com/artist/0UWZUmn7sybxMCqrw9tGa7"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 151,
-      "SongID": 3883,
-      "Title": "Otra Noche en Miami",
-      "Artist": "Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273519266cd05491a5b5bc22d1e",
-      "ArtistLinks": [
-        {
-          "Artist": "Bad Bunny",
-          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 154,
-      "SongID": 1269465,
-      "Title": "El Efecto",
-      "Artist": "Rauw Alejandro, Chencho Corleone",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273976be14b5e8f1e7b5d8e340c",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 170,
-      "SongID": 4019,
-      "Title": "Flaca",
-      "Artist": "Andrés Calamaro",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27365ebee0f60d65c0e37e93a26",
-      "ArtistLinks": [
-        {
-          "Artist": "Andrés Calamaro",
-          "SpotifyURL": "https://open.spotify.com/artist/3tAICgiSR5PfYY4B8qsoAU"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "SongID": 605410,
+      "Title": "BEBE",
+      "Artist": "6ix9ine, Anuel AA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273104271798dc8a150dcc7bee7",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 171,
-      "SongID": 1274806003,
-      "Title": "La Curiosidad",
-      "Artist": "Jay Wheeler, DJ Nelson, Myke Towers",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273509c45194c1ef6c1cb509e5d",
+      "Position": 173,
+      "SongID": 1274806151,
+      "Title": "Colgando en tus manos (con Marta Sánchez)",
+      "Artist": "Carlos Baute, Marta Sánchez",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733da862a011bf8190c78bac2b",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 175,
-      "SongID": 1974,
-      "Title": "Eres Mía",
-      "Artist": "Romeo Santos",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273daf6b6b3f482dd7a24b3a6eb",
+      "SongID": 1517,
+      "Title": "Caraluna",
+      "Artist": "Bacilos",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e1f4c211ce1ef95454bbbcc4",
       "ArtistLinks": [
         {
-          "Artist": "Romeo Santos",
-          "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
+          "Artist": "Bacilos",
+          "SpotifyURL": "https://open.spotify.com/artist/1mux8L6xg2Cmrc7k0wQczl"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 177,
-      "SongID": 1268709,
-      "Title": "CÓMO SE SIENTE - Remix",
-      "Artist": "JHAYCO, Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273464c8458b8b0cfcfb655fbfc",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 179,
-      "SongID": 4920,
-      "Title": "Aquel Nap ZzZz",
-      "Artist": "Rauw Alejandro",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f793c0c53727d8c5c950f809",
-      "ArtistLinks": [
-        {
-          "Artist": "Rauw Alejandro",
-          "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 180,
-      "SongID": 2368,
-      "Title": "Si No Le Contesto",
-      "Artist": "Plan B",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732bf273f977582e8f890192fe",
-      "ArtistLinks": [
-        {
-          "Artist": "Plan B",
-          "SpotifyURL": "https://open.spotify.com/artist/2jSGzJw0ebJLu7OLVSOcBP"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 181,
-      "SongID": 18863,
-      "Title": "EL AMOR DE SU VIDA",
-      "Artist": "Grupo Frontera, Grupo Firme",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ce4c7bbf861185252e82ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Grupo Frontera",
-          "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-        },
-        {
-          "Artist": "Grupo Firme",
-          "SpotifyURL": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 183,
-      "SongID": 1284786,
-      "Title": "Yo sé",
-      "Artist": "Yan Block, TORRRES",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730ba9580b90b07d30d5547697",
-      "ArtistLinks": [
-        {
-          "Artist": "Yan Block",
-          "SpotifyURL": "https://open.spotify.com/artist/6TKygPpVT29oGUogu4J9Ec"
-        },
-        {
-          "Artist": "TORRRES",
-          "SpotifyURL": "https://open.spotify.com/artist/34PYzJSu4DHKEyhdBfsn0E"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 185,
-      "SongID": 538941,
-      "Title": "Hecha Pa' Mí",
-      "Artist": "Grupo Frontera",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b05a2b0e902fc2cef0210264",
-      "ArtistLinks": [
-        {
-          "Artist": "Grupo Frontera",
-          "SpotifyURL": "https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 186,
-      "SongID": 1274864595,
-      "Title": "Olimpo",
-      "Artist": "Neton Vega & Fuerza Regida",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e1ad864f2e476cdd9ebc42b",
-      "ArtistLinks": [
-        {
-          "Artist": "Neton Vega",
-          "SpotifyURL": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
-        },
-        {
-          "Artist": "Fuerza Regida",
-          "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 189,
-      "SongID": 1274848179,
-      "Title": "Te Estoy Correteando",
-      "Artist": "LATIN MAFIA & Fred again..",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+      "SongID": 1274799558,
+      "Title": "NORMAL",
+      "Artist": "BTS",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
       "ArtistLinks": [
         {
-          "Artist": "LATIN MAFIA",
-          "SpotifyURL": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF"
-        },
-        {
-          "Artist": "Fred again..",
-          "SpotifyURL": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+          "Artist": "BTS",
+          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 190,
-      "SongID": 123144,
-      "Title": "La Pregunta",
-      "Artist": "J Alvarez",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e93cfba8e8b807ad53171216",
+      "Position": 191,
+      "SongID": 118679,
+      "Title": "Hawái",
+      "Artist": "Maluma",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273079fb6c5ba37dc11d66ce1e2",
       "ArtistLinks": [
         {
-          "Artist": "J Alvarez",
-          "SpotifyURL": "https://open.spotify.com/artist/6XFITTl7cFTdopDY3lUdlY"
+          "Artist": "Maluma",
+          "SpotifyURL": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 194,
-      "SongID": 1255654,
-      "Title": "La Forma en Que Me Miras",
-      "Artist": "Super Yei, Jone Quest, Sammy, Myke Towers, Lenny Tavárez, Rafa Pabón",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732b4d1c23ce5ed2529868b4e2",
+      "Position": 192,
+      "SongID": 1466,
+      "Title": "Beauty And A Beat",
+      "Artist": "Justin Bieber, Nicki Minaj",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1d02a6cec967f8b6b78f76e",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 195,
-      "SongID": 4579,
-      "Title": "Cuando Me Enamoro",
-      "Artist": "Enrique Iglesias, Juan Luis Guerra 4.40",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361b07d8471f34aa6616eaf21",
+      "SongID": 122988,
+      "Title": "Madura (feat. Bad Bunny)",
+      "Artist": "Cosculluela, Bad Bunny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738224652a5fd5d3c207e41e11",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 573040,
-      "Title": "Cumbia Francesa",
-      "Artist": "Grupo Cariño De Tomás Cruz, Tomás Cruz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27394d905b240766c695c65e4e4",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 198,
-      "SongID": 1274848123,
-      "Title": "Estoy Pa' Ti",
-      "Artist": "Brytiago",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355952199337ba567182f1f1b",
+      "SongID": 1274852523,
+      "Title": "Déjala Que Vuelva",
+      "Artist": "Piso 21, Manuel Turizo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ed4c2e64f7bf0977aa70b42",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 200,
+      "SongID": 3836,
+      "Title": "Bailando Bachata",
+      "Artist": "Chayanne",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bf0ce87e2004f9fed53151c",
       "ArtistLinks": [
         {
-          "Artist": "Brytiago",
-          "SpotifyURL": "https://open.spotify.com/artist/00XhexlJEXQstHimpZN910"
+          "Artist": "Chayanne",
+          "SpotifyURL": "https://open.spotify.com/artist/1JbemQ1fPt2YmSLjAFhPBv"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

@@ -1,352 +1,462 @@
 {
   "Platform": "am",
   "Market": "MM",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-13",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": "2026-12-06",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-16",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
   "GeneralFile": "am_mm.json",
   "NewFile": "chart_new_am_mm.json",
   "Tracks": [
     {
-      "Position": 11,
-      "SongID": 542070,
-      "Title": "Please Don't Change (feat. DJ Snake)",
-      "Artist": "Jung Kook, DJ Snake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273741fd4807f442af3f7359316",
+      "Position": 49,
+      "SongID": 1274810653,
+      "Title": "Eain Mat",
+      "Artist": "X-Boxin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d0eac79f60b039b5712142af",
+      "ArtistLinks": [
+        {
+          "Artist": "X-Boxin",
+          "SpotifyURL": "https://open.spotify.com/artist/28ASrnNEeeqjuzWscQ9tKj"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 60,
+      "SongID": 1274840863,
+      "Title": "Hurt (feat. Jessica Parry)",
+      "Artist": "X-Boxin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d64de1b71cbed7f248420896",
+      "ArtistLinks": [
+        {
+          "Artist": "X-Boxin",
+          "SpotifyURL": "https://open.spotify.com/artist/28ASrnNEeeqjuzWscQ9tKj"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 61,
+      "SongID": 1274842331,
+      "Title": "Lay Har Nal",
+      "Artist": "Lu Hpring",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273212311dd7003a9abdd99c231",
+      "ArtistLinks": [
+        {
+          "Artist": "Lu Hpring",
+          "SpotifyURL": "https://open.spotify.com/artist/7cnFS4D1ARNV0jDwKSIbMA"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 68,
+      "SongID": 600127,
+      "Title": "APT.",
+      "Artist": "ROSÉ & Bruno Mars",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a",
+      "ArtistLinks": [
+        {
+          "Artist": "ROSÉ",
+          "SpotifyURL": "https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9"
+        },
+        {
+          "Artist": "Bruno Mars",
+          "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 70,
+      "SongID": 81,
+      "Title": "Snooze",
+      "Artist": "SZA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bc18bdade69ec5ef0bb25b17",
+      "ArtistLinks": [
+        {
+          "Artist": "SZA",
+          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 71,
+      "SongID": 1228578,
+      "Title": "Die With A Smile",
+      "Artist": "Lady Gaga & Bruno Mars",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382ea2e9e1858aa012c57cd45",
+      "ArtistLinks": [
+        {
+          "Artist": "Lady Gaga",
+          "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
+          "ArtistID": 3168
+        },
+        {
+          "Artist": "Bruno Mars",
+          "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
+          "ArtistID": 113
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 73,
+      "SongID": 1274799089,
+      "Title": "positions",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355b8f4c3458e256eca14f18f",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 79,
+      "SongID": 1274842349,
+      "Title": "A Yan Lwan Nay P",
+      "Artist": "May",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730a1404892ce05b675d3dcc96",
+      "ArtistLinks": [
+        {
+          "Artist": "May",
+          "SpotifyURL": "https://open.spotify.com/artist/2nt1ojatBZhwEyJ3I3cKEk"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 97,
+      "SongID": 1274862531,
+      "Title": "အမှတ်တရနွေ",
+      "Artist": "Adjustor",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d6ac9a315271ba5e8ca25328",
+      "ArtistLinks": [
+        {
+          "Artist": "Adjustor",
+          "SpotifyURL": "https://open.spotify.com/artist/4KJ6UBdVO4PqLqSr3w13RL"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 101,
+      "SongID": 445,
+      "Title": "STAY",
+      "Artist": "The Kid LAROI & Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aed1660585c1e3c9ffb50b6a",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 103,
+      "SongID": 1274816946,
+      "Title": "Ta Ko Taw Valentine",
+      "Artist": "Sai Sai Kham Leng, Bunny Phyoe",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea89f77840114360667eabf1",
+      "ArtistLinks": [
+        {
+          "Artist": "Sai Sai Kham Leng",
+          "SpotifyURL": "https://open.spotify.com/artist/7yVauL0WNAnLDBz8SF8JXa"
+        },
+        {
+          "Artist": "Bunny Phyoe",
+          "SpotifyURL": "https://open.spotify.com/artist/5zO858jAk9omSVmrOGtHh8"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 111,
+      "SongID": 1093,
+      "Title": "Dreamers [Music from the FIFA World Cup Qatar 2022 Official Soundtrack]",
+      "Artist": "Jung Kook, BTS, FIFA Sound",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ef57183066d6cac0cabb85c6",
       "ArtistLinks": [
         {
           "Artist": "Jung Kook",
           "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
         },
         {
-          "Artist": "DJ Snake",
-          "SpotifyURL": "https://open.spotify.com/artist/540vIaP2JwjQb9dm3aArA4"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 41,
-      "SongID": 1274817303,
-      "Title": "Btnml",
-      "Artist": "ZiGdgafxxk",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738d0fad69516d4181aa4a3b23",
-      "ArtistLinks": [
-        {
-          "Artist": "ZiGdgafxxk",
-          "SpotifyURL": "https://open.spotify.com/artist/4xQo137dOMP9KGQnx2CVaw"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 46,
-      "SongID": 1274871783,
-      "Title": "VOGUE (feat. Tame Impala & FKA twigs)",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 51,
-      "SongID": 1274799563,
-      "Title": "they don’t know ’bout us",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-      "ArtistLinks": [
-        {
           "Artist": "BTS",
           "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 66,
-      "SongID": 1274834450,
-      "Title": "My Forever",
-      "Artist": "Bunny Phyoe",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737bd7e566c5ca4ba8bb3d4b6c",
-      "ArtistLinks": [
-        {
-          "Artist": "Bunny Phyoe",
-          "SpotifyURL": "https://open.spotify.com/artist/5zO858jAk9omSVmrOGtHh8"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 71,
-      "SongID": 304,
-      "Title": "God's Plan",
-      "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f907de96b9a4fbc04accc0d5",
-      "ArtistLinks": [
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 73,
-      "SongID": 1274805001,
-      "Title": "Wicked Games",
-      "Artist": "The Weeknd",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273274b406a7e18acebcf743079",
-      "ArtistLinks": [
-        {
-          "Artist": "The Weeknd",
-          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 79,
-      "SongID": 1274862175,
-      "Title": "Purple",
-      "Artist": "pGb & Wink",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27363937fd4f1c7c812d794402d",
-      "ArtistLinks": [
-        {
-          "Artist": "pGb",
-          "SpotifyURL": "https://open.spotify.com/artist/4NFI2BcIpSihUthQx9Yoyg"
         },
         {
-          "Artist": "Wink",
-          "SpotifyURL": "https://open.spotify.com/artist/12zhECtz6sIwtvL5BMkLLp"
+          "Artist": "FIFA Sound",
+          "SpotifyURL": "https://open.spotify.com/artist/5C01hDqpEmrmDfUhX9YWsH"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 82,
-      "SongID": 1274873089,
-      "Title": "Hnin",
-      "Artist": "Hlwan Paing & Po Po Heather",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a29114a44f4d601fc2c1f2cb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 87,
-      "SongID": 1274838054,
-      "Title": "Where?",
-      "Artist": "pGb",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c818a2ab42ed994c8204ed2b",
-      "ArtistLinks": [
-        {
-          "Artist": "pGb",
-          "SpotifyURL": "https://open.spotify.com/artist/4NFI2BcIpSihUthQx9Yoyg"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 90,
-      "SongID": 1146,
-      "Title": "Poker Face",
-      "Artist": "Lady Gaga",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
-      "ArtistLinks": [
-        {
-          "Artist": "Lady Gaga",
-          "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 94,
-      "SongID": 1274826298,
-      "Title": "Gipsy",
-      "Artist": "Doublej",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f1a3964faa2c34d3528c75ff",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 96,
-      "SongID": 1284108,
-      "Title": "Golden",
-      "Artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
-      "ArtistLinks": [
-        {
-          "Artist": "HUNTR/X",
-          "SpotifyURL": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
-        },
-        {
-          "Artist": "EJAE",
-          "SpotifyURL": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
-        },
-        {
-          "Artist": "AUDREY NUNA",
-          "SpotifyURL": "https://open.spotify.com/artist/0Wwji82sLA0Hcvtuak3omb"
-        },
-        {
-          "Artist": "REI AMI",
-          "SpotifyURL": "https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5"
-        },
-        {
-          "Artist": "KPop Demon Hunters Cast",
-          "SpotifyURL": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 102,
-      "SongID": 105,
-      "Title": "Believer",
-      "Artist": "Imagine Dragons",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735675e83f707f1d7271e5cf8a",
-      "ArtistLinks": [
-        {
-          "Artist": "Imagine Dragons",
-          "SpotifyURL": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 103,
-      "SongID": 211,
-      "Title": "deja vu",
-      "Artist": "Olivia Rodrigo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
-      "ArtistLinks": [
-        {
-          "Artist": "Olivia Rodrigo",
-          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 104,
-      "SongID": 1274829329,
-      "Title": "It's Me",
-      "Artist": "ILLIT",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361eea484e31bca065904f1c6",
-      "ArtistLinks": [
-        {
-          "Artist": "ILLIT",
-          "SpotifyURL": "https://open.spotify.com/artist/36cgvBn0aadzOijnjjwqMN"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 105,
-      "SongID": 1274799554,
-      "Title": "Into the Sun",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-      "ArtistLinks": [
-        {
-          "Artist": "BTS",
-          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 107,
-      "SongID": 1274862180,
-      "Title": "Chit Kae Tar Lar Yuu Kae Tar Lar",
-      "Artist": "Wyne Su Khaing Thein",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736dcd72e09a0bc4ead0087140",
-      "ArtistLinks": [
-        {
-          "Artist": "Wyne Su Khaing Thein",
-          "SpotifyURL": "https://open.spotify.com/artist/6tIEdthMoSUu4f1yFysoZo"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 109,
-      "SongID": 1272684,
-      "Title": "So Easy (To Fall In Love)",
-      "Artist": "Olivia Dean",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417",
-      "ArtistLinks": [
-        {
-          "Artist": "Olivia Dean",
-          "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 111,
-      "SongID": 1274851654,
-      "Title": "Than Yaw Zin",
-      "Artist": "Lay Phyu",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e585f1e8fd3b7d7ebe6b16d8",
-      "ArtistLinks": [
-        {
-          "Artist": "Lay Phyu",
-          "SpotifyURL": "https://open.spotify.com/artist/6OLLgcQVTEZhlp6bDPvYvC"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 112,
-      "SongID": 6590,
-      "Title": "Lover",
+      "SongID": 1274800241,
+      "Title": "I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",
+      "Artist": "DJ Khaled, Justin Bieber, Quavo, Chance the Rapper, Lil Wayne",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f2b55cfff049e03f92834b50",
+      "ArtistLinks": [
+        {
+          "Artist": "DJ Khaled",
+          "SpotifyURL": "https://open.spotify.com/artist/0QHgL1lAIqAw0HtD7YldmP"
+        },
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        },
+        {
+          "Artist": "Quavo",
+          "SpotifyURL": "https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5"
+        },
+        {
+          "Artist": "Chance the Rapper",
+          "SpotifyURL": "https://open.spotify.com/artist/1anyVhU62p31KFi8MEzkbf"
+        },
+        {
+          "Artist": "Lil Wayne",
+          "SpotifyURL": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 115,
+      "SongID": 1493,
+      "Title": "Complicated",
+      "Artist": "Avril Lavigne",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7ec724fbf97a30869d06240",
+      "ArtistLinks": [
+        {
+          "Artist": "Avril Lavigne",
+          "SpotifyURL": "https://open.spotify.com/artist/0p4nmQO2msCgU4IF37Wi3j"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 116,
+      "SongID": 1274873927,
+      "Title": "Tha Di Ya Chin",
+      "Artist": "Eternal Gosh",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d73c3b2a2e7d1a68de978332",
+      "ArtistLinks": [
+        {
+          "Artist": "Eternal Gosh",
+          "SpotifyURL": "https://open.spotify.com/artist/37dsIRBPrGgHKRA2uuY4yA"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 117,
+      "SongID": 1274816752,
+      "Title": "အလကားပဲ",
+      "Artist": "NI NI KHIN ZAW",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f75064a38f00f86b8c0d2b93",
+      "ArtistLinks": [
+        {
+          "Artist": "NI NI KHIN ZAW",
+          "SpotifyURL": "https://open.spotify.com/artist/38kI2OdoOaB8hbNXkdrWKq"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 118,
+      "SongID": 1274812893,
+      "Title": "Nga Yae Hlyoh Wat Chat",
+      "Artist": "PHOE KAR",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373e37dd5dd66d13c9a8daa1b",
+      "ArtistLinks": [
+        {
+          "Artist": "PHOE KAR",
+          "SpotifyURL": "https://open.spotify.com/artist/49cIuYesPoCtkSsILBPCrr"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 119,
+      "SongID": 1273311,
+      "Title": "Choosin' Texas",
+      "Artist": "Ella Langley",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
+      "ArtistLinks": [
+        {
+          "Artist": "Ella Langley",
+          "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 124,
+      "SongID": 2766,
+      "Title": "34+35",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355b8f4c3458e256eca14f18f",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 126,
+      "SongID": 1274800592,
+      "Title": "Thein Chit Nay Mal",
+      "Artist": "Eternal Gosh",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d73c3b2a2e7d1a68de978332",
+      "ArtistLinks": [
+        {
+          "Artist": "Eternal Gosh",
+          "SpotifyURL": "https://open.spotify.com/artist/37dsIRBPrGgHKRA2uuY4yA"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 127,
+      "SongID": 1274862530,
+      "Title": "D Nae",
+      "Artist": "G Fatt",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d99ca13e7547d294eadd892f",
+      "ArtistLinks": [
+        {
+          "Artist": "G Fatt",
+          "SpotifyURL": "https://open.spotify.com/artist/675aQi7siVU69CMuT9OvZ7"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 128,
+      "SongID": 1274851657,
+      "Title": "A Pyone (To) A Shone",
+      "Artist": "Yair Yint Aung",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736db131c45301d970c63f3d1d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 132,
+      "SongID": 125,
+      "Title": "Say Yes To Heaven",
+      "Artist": "Lana Del Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273aa27708d07f49c82ff0d0dae",
+      "ArtistLinks": [
+        {
+          "Artist": "Lana Del Rey",
+          "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 134,
+      "SongID": 318,
+      "Title": "Summertime Sadness",
+      "Artist": "Lana Del Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+      "ArtistLinks": [
+        {
+          "Artist": "Lana Del Rey",
+          "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 135,
+      "SongID": 1274804221,
+      "Title": "A Yin Lo Bawa Myo Youk Chin Tal",
+      "Artist": "SAI HTEE SAING",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273664c2692d4ece4f2cbd70156",
+      "ArtistLinks": [
+        {
+          "Artist": "SAI HTEE SAING",
+          "SpotifyURL": "https://open.spotify.com/artist/5eic8CYcFSnPQFc15nZ1TK"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 136,
+      "SongID": 297,
+      "Title": "Photograph",
+      "Artist": "Ed Sheeran",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 139,
+      "SongID": 554,
+      "Title": "Daylight",
       "Artist": "Taylor Swift",
       "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e787cffec20aa2a396a61647",
       "ArtistLinks": [
@@ -355,615 +465,540 @@
           "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 113,
-      "SongID": 1274808998,
-      "Title": "I Don't Cry Like I Used To",
-      "Artist": "Gunn",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df8a271be409b4c7f159b0d4",
-      "ArtistLinks": [
-        {
-          "Artist": "GUNN",
-          "SpotifyURL": "https://open.spotify.com/artist/2KDt9Rz3p86mUcACqo6sNF"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 115,
-      "SongID": 1274823364,
-      "Title": "REDRED",
-      "Artist": "CORTIS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324ace1518851b27e9983f739",
-      "ArtistLinks": [
-        {
-          "Artist": "CORTIS",
-          "SpotifyURL": "https://open.spotify.com/artist/1ebt9HnXdyYA6KgLXr1n4P"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 117,
-      "SongID": 1274830187,
-      "Title": "SSYMS",
-      "Artist": "ZiGdgafxxk",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738e0cfe0809987cf27d7e5a26",
-      "ArtistLinks": [
-        {
-          "Artist": "ZiGdgafxxk",
-          "SpotifyURL": "https://open.spotify.com/artist/4xQo137dOMP9KGQnx2CVaw"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 119,
-      "SongID": 3036,
-      "Title": "Angel Baby",
-      "Artist": "Troye Sivan",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cf05521594fbf41d2a48893",
-      "ArtistLinks": [
-        {
-          "Artist": "Troye Sivan",
-          "SpotifyURL": "https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 120,
-      "SongID": 1274845954,
-      "Title": "BAD",
-      "Artist": "ATEEZ",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e77585ffef632e51313b3e0",
-      "ArtistLinks": [
-        {
-          "Artist": "ATEEZ",
-          "SpotifyURL": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 123,
-      "SongID": 1274873087,
-      "Title": "Haunted",
-      "Artist": "AND2BLE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f289ebd6bacf2cc9be235efe",
-      "ArtistLinks": [
-        {
-          "Artist": "AND2BLE",
-          "SpotifyURL": "https://open.spotify.com/artist/3vAHTO5HJ4FmzrLmVbOKRF"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 127,
-      "SongID": 1274816948,
-      "Title": "Yone Par (ယုံပါ)",
-      "Artist": "Sai Sai Kham Leng",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c4ff74a0b67fe2b6ea901af3",
-      "ArtistLinks": [
-        {
-          "Artist": "Sai Sai Kham Leng",
-          "SpotifyURL": "https://open.spotify.com/artist/7yVauL0WNAnLDBz8SF8JXa"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 130,
-      "SongID": 1274810179,
-      "Title": "၂: ၄၅ (feat. Yair Yint Aung)",
-      "Artist": "Pone Yape",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e4654f0078ca54113efe52d7",
-      "ArtistLinks": [
-        {
-          "Artist": "Pone Yape",
-          "SpotifyURL": "https://open.spotify.com/artist/4m6T3TwbSH8vaLbk4B3nMq"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 131,
-      "SongID": 1274839641,
-      "Title": "Ma Pai Khin Ashone",
-      "Artist": "Double Tape",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273acaf8775ef9786d5b99254f5",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 132,
-      "SongID": 1274829316,
-      "Title": "A Phyae Khan",
+      "Position": 140,
+      "SongID": 1274816270,
+      "Title": "A Pyit Ma Shi Khae",
       "Artist": "Hlwan Paing",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cc3b99ee1efbc34e56cb8d3c",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c14a2d5d026a3d9c9089df96",
       "ArtistLinks": [
         {
           "Artist": "Hlwan Paing",
           "SpotifyURL": "https://open.spotify.com/artist/2ZYioL0Jy15u3W14aslapb"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 140,
-      "SongID": 1274810522,
-      "Title": "Shin Kwal",
-      "Artist": "Theinkpan Htun",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27368005efcbfd70115618ecd00",
+      "Position": 144,
+      "SongID": 1274809597,
+      "Title": "Thunder",
+      "Artist": "Imagine Dragons",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735675e83f707f1d7271e5cf8a",
       "ArtistLinks": [
         {
-          "Artist": "Theinkpan Htun",
-          "SpotifyURL": "https://open.spotify.com/artist/2pl1soooT8lmmLCLSXI8Z5"
+          "Artist": "Imagine Dragons",
+          "SpotifyURL": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 142,
-      "SongID": 1274842626,
-      "Title": "Ma Mae Nae",
-      "Artist": "X-Boxin, Yair Yint Aung",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d0eac79f60b039b5712142af",
-      "ArtistLinks": [
-        {
-          "Artist": "X-Boxin",
-          "SpotifyURL": "https://open.spotify.com/artist/28ASrnNEeeqjuzWscQ9tKj"
-        },
-        {
-          "Artist": "Yair Yint Aung",
-          "SpotifyURL": "https://open.spotify.com/artist/0z2fnnUhkFL7JTFqEtO1ew"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 143,
-      "SongID": 1274843582,
-      "Title": "Sate Kuu Yin Sar Oat",
-      "Artist": "Shwe Htoo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732dae7ef67ff731a7b879fe5b",
-      "ArtistLinks": [
-        {
-          "Artist": "Shwe Htoo",
-          "SpotifyURL": "https://open.spotify.com/artist/6sT6S8XD3bkd5aIXFscNTI"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 145,
-      "SongID": 1274865209,
-      "Title": "Min Mha Min",
-      "Artist": "Lay Phyu",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738819d8aef77a73aeae0e1ec8",
-      "ArtistLinks": [
-        {
-          "Artist": "Lay Phyu",
-          "SpotifyURL": "https://open.spotify.com/artist/6OLLgcQVTEZhlp6bDPvYvC"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 146,
-      "SongID": 12959,
-      "Title": "WILDFLOWER",
-      "Artist": "Billie Eilish",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
+      "SongID": 1274812193,
+      "Title": "Chay Htauk",
+      "Artist": "Eternal Gosh",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27352ececf583e72e076aa0d980",
       "ArtistLinks": [
         {
-          "Artist": "Billie Eilish",
-          "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+          "Artist": "Eternal Gosh",
+          "SpotifyURL": "https://open.spotify.com/artist/37dsIRBPrGgHKRA2uuY4yA"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 147,
-      "SongID": 1274812246,
-      "Title": "Sabel Phyu Lay Nae Twae Tae Nout",
-      "Artist": "G Fatt",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f31c6fad4382f6968d8556c6",
+      "Position": 149,
+      "SongID": 1274817292,
+      "Title": "Lay Pyay",
+      "Artist": "Zaw Win Htut",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273189953bb2ee7749ce082b881",
+      "ArtistLinks": [
+        {
+          "Artist": "Zaw Win Htut",
+          "SpotifyURL": "https://open.spotify.com/artist/1KIXV9yFodHsXdHIoMTqbW"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 156,
+      "SongID": 1274835436,
+      "Title": "A Thel Kwel Yat Yar Zar",
+      "Artist": "Wyne Su Khaing Thein",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734cccdf3e5ad7bc1eef73d329",
+      "ArtistLinks": [
+        {
+          "Artist": "Wyne Su Khaing Thein",
+          "SpotifyURL": "https://open.spotify.com/artist/6tIEdthMoSUu4f1yFysoZo"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 161,
+      "SongID": 1274816208,
+      "Title": "Ywat Hlae",
+      "Artist": "G Fatt & Amera Hpone",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dfb3c8d5fd22a843fd8b724",
       "ArtistLinks": [
         {
           "Artist": "G Fatt",
           "SpotifyURL": "https://open.spotify.com/artist/675aQi7siVU69CMuT9OvZ7"
+        },
+        {
+          "Artist": "Amera Hpone",
+          "SpotifyURL": "https://open.spotify.com/artist/0SKBN6mzUjriQsuS42E4mN"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 148,
-      "SongID": 1274848095,
-      "Title": "Stop The Wedding!",
-      "Artist": "Ashe",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
+      "Position": 162,
+      "SongID": 1247692,
+      "Title": "Opalite",
+      "Artist": "Taylor Swift",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d7812467811a7da6e6a44902",
       "ArtistLinks": [
         {
-          "Artist": "Ashe",
-          "SpotifyURL": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+          "Artist": "Taylor Swift",
+          "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 150,
-      "SongID": 1274872898,
-      "Title": "Strongest (Alan Walker Remix)",
-      "Artist": "Ina Wroldsen",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735510097a6f4875a4ad7c9095",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 152,
-      "SongID": 1274823543,
-      "Title": "Kyi Phyu Mal So Yin",
-      "Artist": "Hlwan Paing & Yaw Min Oo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb9569db3cf6dd22f2eaa8c2",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 153,
-      "SongID": 704,
-      "Title": "Call Me Maybe",
-      "Artist": "Carly Rae Jepsen",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d3ee4bf67c2ac2154006ad72",
+      "Position": 163,
+      "SongID": 42,
+      "Title": "Anti-Hero",
+      "Artist": "Taylor Swift",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bb54dde68cd23e2a268ae0f5",
       "ArtistLinks": [
         {
-          "Artist": "Carly Rae Jepsen",
-          "SpotifyURL": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
+          "Artist": "Taylor Swift",
+          "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 155,
-      "SongID": 1274838898,
-      "Title": "A Thel Lay Yal (My Love) [feat. Oak Soe Khant]",
-      "Artist": "Htet Yan",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27371c0442d6e5e99d700897c41",
+      "Position": 165,
+      "SongID": 502085,
+      "Title": "Something Just Like This",
+      "Artist": "The Chainsmokers & Coldplay",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c13d3d5a503c84fcc60ae94",
       "ArtistLinks": [
         {
-          "Artist": "Htet Yan",
-          "SpotifyURL": "https://open.spotify.com/artist/31vqTnmKzw4UybufdOrFVA"
+          "Artist": "The Chainsmokers",
+          "SpotifyURL": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        },
+        {
+          "Artist": "Coldplay",
+          "SpotifyURL": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 167,
-      "SongID": 209,
-      "Title": "traitor",
-      "Artist": "Olivia Rodrigo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
+      "Position": 169,
+      "SongID": 1281434,
+      "Title": "All I Want for Christmas Is You",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
       "ArtistLinks": [
         {
-          "Artist": "Olivia Rodrigo",
-          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 171,
-      "SongID": 105785,
-      "Title": "The Hills",
-      "Artist": "The Weeknd",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
-      "ArtistLinks": [
-        {
-          "Artist": "The Weeknd",
-          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 174,
-      "SongID": 1274843087,
-      "Title": "1 9 9 0",
-      "Artist": "Shine",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c5e504bb071d4e98269789",
-      "ArtistLinks": [
-        {
-          "Artist": "Shine",
-          "SpotifyURL": "https://open.spotify.com/artist/4m45Gfg1u9Q05JhnLNdur0"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 176,
-      "SongID": 1274816084,
-      "Title": "Chit Lu Mike",
-      "Artist": "Doublej",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739de20ff8c3ed6b96e4470a46",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 177,
-      "SongID": 1274851651,
-      "Title": "Kout Tay (feat. G Fatt)",
+      "SongID": 1274834451,
+      "Title": "My Home",
       "Artist": "Bunny Phyoe",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397adbd43a29a198494e5e75b",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737bd7e566c5ca4ba8bb3d4b6c",
       "ArtistLinks": [
         {
           "Artist": "Bunny Phyoe",
           "SpotifyURL": "https://open.spotify.com/artist/5zO858jAk9omSVmrOGtHh8"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 172,
+      "SongID": 289,
+      "Title": "K.",
+      "Artist": "Cigarettes After Sex",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736b701428ed4c6e053902174a",
+      "ArtistLinks": [
+        {
+          "Artist": "Cigarettes After Sex",
+          "SpotifyURL": "https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 173,
+      "SongID": 843,
+      "Title": "Still With You",
+      "Artist": "Jung Kook",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a7f42c375578df426b37638d",
+      "ArtistLinks": [
+        {
+          "Artist": "Jung Kook",
+          "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 176,
+      "SongID": 1274813038,
+      "Title": "Cherry Ko Thar Pan Par Kwel",
+      "Artist": "SAI HTEE SAING",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273664c2692d4ece4f2cbd70156",
+      "ArtistLinks": [
+        {
+          "Artist": "SAI HTEE SAING",
+          "SpotifyURL": "https://open.spotify.com/artist/5eic8CYcFSnPQFc15nZ1TK"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 177,
+      "SongID": 1274810686,
+      "Title": "Just Friend",
+      "Artist": "Yung Hugo, Eillie",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b47765307d19c44c6ac90f27",
+      "ArtistLinks": [
+        {
+          "Artist": "Yung Hugo",
+          "SpotifyURL": "https://open.spotify.com/artist/0drqerVPudvQOI621qjJal"
+        },
+        {
+          "Artist": "Eillie",
+          "SpotifyURL": "https://open.spotify.com/artist/1eCiI0YKn1sBnYmgdreiCp"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 179,
+      "SongID": 963,
+      "Title": "double take",
+      "Artist": "Dhruv",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736f04e53cb5309f8e88286842",
+      "ArtistLinks": [
+        {
+          "Artist": "Dhruv",
+          "SpotifyURL": "https://open.spotify.com/artist/70NcAr4ZtA3FAqU16iQZSb"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 180,
-      "SongID": 540421,
-      "Title": "Mantra",
-      "Artist": "JENNIE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dcf27dec5e479b2e39c4c993",
+      "SongID": 1274799420,
+      "Title": "Haru Haru",
+      "Artist": "BIGBANG",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273256b86508bfdc54899e4685e",
       "ArtistLinks": [
         {
-          "Artist": "JENNIE",
-          "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+          "Artist": "BIGBANG",
+          "SpotifyURL": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 182,
-      "SongID": 1274870646,
-      "Title": "365",
-      "Artist": "Sampagne",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735075c603d33c05ad8eddb5bd",
+      "Position": 181,
+      "SongID": 1274873886,
+      "Title": "အရမ်းချစ်တယ်",
+      "Artist": "May",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d65b8b7961be131b5b058d2a",
       "ArtistLinks": [
         {
-          "Artist": "Sampagne",
-          "SpotifyURL": "https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS"
+          "Artist": "May",
+          "SpotifyURL": "https://open.spotify.com/artist/2nt1ojatBZhwEyJ3I3cKEk"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 183,
-      "SongID": 1274799417,
-      "Title": "Accident",
-      "Artist": "Big Bag, Mary",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27321572b77ae9c5eb6378681ba",
+      "SongID": 1274861387,
+      "Title": "NEON",
+      "Artist": "A2O LITE, A2O",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325b69ed0c9ed813822eb3a3a",
       "ArtistLinks": [
         {
-          "Artist": "Big Bag",
-          "SpotifyURL": "https://open.spotify.com/artist/0bfrBj49eulFwRW1IIfi9G"
+          "Artist": "A2O LITE",
+          "SpotifyURL": "https://open.spotify.com/artist/0Vkn28k7P4K95Ce3knN0hQ"
         },
         {
-          "Artist": "Mary",
-          "SpotifyURL": "https://open.spotify.com/artist/4AbrmMIa6JxWUtDTTatEcp"
+          "Artist": "A2O",
+          "SpotifyURL": "https://open.spotify.com/artist/7rBQch7KtqQNQjV5AxdHlE"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 185,
+      "SongID": 1228649,
+      "Title": "blue",
+      "Artist": "yung kai",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c78500833c22279f8bef841",
+      "ArtistLinks": [
+        {
+          "Artist": "yung kai",
+          "SpotifyURL": "https://open.spotify.com/artist/6zO1dZ40fTZ5hY9NnnRJSk"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 186,
-      "SongID": 1274799560,
-      "Title": "Please",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
+      "SongID": 1274839776,
+      "Title": "Carbon dioxide",
+      "Artist": "Hlwan Paing",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b03a2c12f950abaf3ddc2be5",
       "ArtistLinks": [
         {
-          "Artist": "BTS",
-          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+          "Artist": "Hlwan Paing",
+          "SpotifyURL": "https://open.spotify.com/artist/2ZYioL0Jy15u3W14aslapb"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 187,
-      "SongID": 600128,
-      "Title": "That’s So True",
-      "Artist": "Gracie Abrams",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dac3694b3289cd903cb3acf",
+      "SongID": 1585,
+      "Title": "Love Me Harder",
+      "Artist": "Ariana Grande & The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273deec12a28d1e336c5052e9aa",
       "ArtistLinks": [
         {
-          "Artist": "Gracie Abrams",
-          "SpotifyURL": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 192,
-      "SongID": 1274871788,
-      "Title": "MSG (feat. SZA)",
-      "Artist": "Don Toliver",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Toliver",
-          "SpotifyURL": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 193,
-      "SongID": 1274873088,
-      "Title": "Beautiful",
-      "Artist": "AND2BLE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f289ebd6bacf2cc9be235efe",
-      "ArtistLinks": [
-        {
-          "Artist": "AND2BLE",
-          "SpotifyURL": "https://open.spotify.com/artist/3vAHTO5HJ4FmzrLmVbOKRF"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 194,
-      "SongID": 1274799557,
-      "Title": "No. 29",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-      "ArtistLinks": [
-        {
-          "Artist": "BTS",
-          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 195,
-      "SongID": 1274799559,
-      "Title": "One More Night",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-      "ArtistLinks": [
-        {
-          "Artist": "BTS",
-          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 197,
-      "SongID": 1274848416,
-      "Title": "MONEYMONEYMONEY",
-      "Artist": "CORTIS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273da2a04ef57dfebfb8946fd49",
-      "ArtistLinks": [
-        {
-          "Artist": "CORTIS",
-          "SpotifyURL": "https://open.spotify.com/artist/1ebt9HnXdyYA6KgLXr1n4P"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 198,
-      "SongID": 1274812913,
-      "Title": "Ma Myint",
-      "Artist": "Pone Yape",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dc57120337ee10d11218de33",
-      "ArtistLinks": [
-        {
-          "Artist": "Pone Yape",
-          "SpotifyURL": "https://open.spotify.com/artist/4m6T3TwbSH8vaLbk4B3nMq"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 199,
-      "SongID": 2115,
-      "Title": "Rewrite the Stars",
-      "Artist": "James Arthur & Anne-Marie",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fdcd66dc526a25e1555ae81d",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 200,
-      "SongID": 1253396,
-      "Title": "After Hours",
-      "Artist": "The Weeknd",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36",
-      "ArtistLinks": [
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        },
         {
           "Artist": "The Weeknd",
           "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 189,
+      "SongID": 1274815030,
+      "Title": "Next To You (feat. Justin Bieber)",
+      "Artist": "Chris Brown",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730a1d20ec09cab4bb17a36aab",
+      "ArtistLinks": [
+        {
+          "Artist": "Chris Brown",
+          "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+        },
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 191,
+      "SongID": 179768,
+      "Title": "Robbers",
+      "Artist": "The 1975",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304f21e12e67ba0dfd5db4fbf",
+      "ArtistLinks": [
+        {
+          "Artist": "The 1975",
+          "SpotifyURL": "https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 192,
+      "SongID": 1272654,
+      "Title": "DAISIES",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d65c4773bc5061fd27facc5b",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 194,
+      "SongID": 539462,
+      "Title": "Fortnight (feat. Post Malone)",
+      "Artist": "Taylor Swift, Post Malone",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735076e4160d018e378f488c33",
+      "ArtistLinks": [
+        {
+          "Artist": "Taylor Swift",
+          "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+        },
+        {
+          "Artist": "Post Malone",
+          "SpotifyURL": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 195,
+      "SongID": 1274848776,
+      "Title": "SaWaDiKa",
+      "Artist": "LISA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373ae1df692b540f56d14617e",
+      "ArtistLinks": [
+        {
+          "Artist": "LISA",
+          "SpotifyURL": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 196,
+      "SongID": 1274858613,
+      "Title": "Seven - David Guetta Remix",
+      "Artist": "Jung Kook, Latto, David Guetta",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373e9b16ea59c2f0a97b40262",
+      "ArtistLinks": [
+        {
+          "Artist": "Jung Kook",
+          "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+        },
+        {
+          "Artist": "Latto",
+          "SpotifyURL": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ"
+        },
+        {
+          "Artist": "David Guetta",
+          "SpotifyURL": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 197,
+      "SongID": 1274812245,
+      "Title": "Pyi Pa Tho Pay Ser",
+      "Artist": "G Fatt",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d99ca13e7547d294eadd892f",
+      "ArtistLinks": [
+        {
+          "Artist": "G Fatt",
+          "SpotifyURL": "https://open.spotify.com/artist/675aQi7siVU69CMuT9OvZ7"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 198,
+      "SongID": 1274831578,
+      "Title": "A Lwan a Htar (feat. Bunny Phyoe)",
+      "Artist": "Sai Sai Kham Leng",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea89f77840114360667eabf1",
+      "ArtistLinks": [
+        {
+          "Artist": "Sai Sai Kham Leng",
+          "SpotifyURL": "https://open.spotify.com/artist/7yVauL0WNAnLDBz8SF8JXa"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 199,
+      "SongID": 1274851655,
+      "Title": "come here",
+      "Artist": "zenithlovesdaisy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee0a88187fb68c369ef87fcd",
+      "ArtistLinks": [
+        {
+          "Artist": "zenithlovesdaisy",
+          "SpotifyURL": "https://open.spotify.com/artist/4XRphCUpWkFPCHBexkBy3g"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

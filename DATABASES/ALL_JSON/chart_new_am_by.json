@@ -1,1028 +1,608 @@
 {
   "Platform": "am",
   "Market": "BY",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-13",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": "2026-12-06",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-16",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
   "GeneralFile": "am_by.json",
   "NewFile": "chart_new_am_by.json",
   "Tracks": [
     {
-      "Position": 37,
-      "SongID": 1274873549,
-      "Title": "DOOMSDAY HOLIDAY",
-      "Artist": "NOT A TOY",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732136d681fa98e445233de7c6",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 38,
-      "SongID": 1274873419,
-      "Title": "Above Me Is a Foreign Sky (Instrumental Version)",
-      "Artist": "Schizo's boots",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
-      "ArtistLinks": [
-        {
-          "Artist": "Schizo's boots",
-          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 39,
-      "SongID": 1274859325,
-      "Title": "Грустный дэнс",
-      "Artist": "Артём Качер & ARTIK & ASTI",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6893bbb944a923c98f9616d",
-      "ArtistLinks": [
-        {
-          "Artist": "РНК",
-          "SpotifyURL": "https://open.spotify.com/artist/7bGroPWLuWGuBAREi10Okm"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 40,
-      "SongID": 1274873037,
-      "Title": "Outward",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273397c22780c731a634f656f74",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 42,
-      "SongID": 1188,
-      "Title": "Step into Christmas",
-      "Artist": "Elton John",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d005d6881d80313c1127580",
-      "ArtistLinks": [
-        {
-          "Artist": "Elton John",
-          "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 46,
-      "SongID": 1274861829,
-      "Title": "IamOkey",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e57c064c4c57d32dd15eecef",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 47,
-      "SongID": 1274873420,
-      "Title": "Inhaling the Midnight Thirst (Instrumental Version)",
-      "Artist": "Schizo's boots",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
-      "ArtistLinks": [
-        {
-          "Artist": "Schizo's boots",
-          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 48,
-      "SongID": 1274864871,
-      "Title": "Drink or Not",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e87068ff17d891ee3a92bd17",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 49,
-      "SongID": 1274864870,
-      "Title": "Good Luck",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304c13f173021da4383de09fb",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 54,
-      "SongID": 1274858166,
-      "Title": "Funny Days",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734021bfcfe01245b871f762a4",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 55,
-      "SongID": 1274805749,
-      "Title": "Привет",
-      "Artist": "Женя Трофимов & Комната культуры",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734be5425f892dd3258b367acd",
-      "ArtistLinks": [
-        {
-          "Artist": "Женя Трофимов",
-          "SpotifyURL": "https://open.spotify.com/artist/3JYowG5k65ROJjN5PXx9Ce"
-        },
-        {
-          "Artist": "Комната культуры",
-          "SpotifyURL": "https://open.spotify.com/artist/0dTuwuNVB1hXbxaDM42ncA"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 56,
-      "SongID": 1274858164,
-      "Title": "In the Wind",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732292210246b49b72c642c15b",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 58,
-      "SongID": 130666,
-      "Title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "Artist": "Nat King Cole",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273270024bedd3d700bf371665f",
-      "ArtistLinks": [
-        {
-          "Artist": "Nat King Cole",
-          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 59,
-      "SongID": 1274858165,
-      "Title": "After",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e918240c83295c8cc857b1b1",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 60,
-      "SongID": 1274851335,
-      "Title": "Run Away",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f607b901638887e2472b1d02",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 61,
-      "SongID": 1274873418,
-      "Title": "I Went Outside Naked (Instrumental Version)",
-      "Artist": "Schizo's boots",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
-      "ArtistLinks": [
-        {
-          "Artist": "Schizo's boots",
-          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 65,
-      "SongID": 1274864872,
-      "Title": "A Rough Morning",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf911cfadc8e6518b5aa98d9",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 66,
-      "SongID": 1274844268,
-      "Title": "Абсолютно всё",
-      "Artist": "МОТ, Bianka",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370ef3134aaee332258532916",
-      "ArtistLinks": [
-        {
-          "Artist": "МОТ",
-          "SpotifyURL": "https://open.spotify.com/artist/6OTMjaRQ9kxdwoPRYTmyOM"
-        },
-        {
-          "Artist": "Bianka",
-          "SpotifyURL": "https://open.spotify.com/artist/76ZDdIwxzIsdzCAgf8gXaJ"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 75,
-      "SongID": 1274858168,
-      "Title": "Swamp_Bagna",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273655896bc927a17ede4a3a543",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 79,
-      "SongID": 1274873031,
-      "Title": "Shadow",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eae40de3850fe7a110c5d1d5",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 81,
-      "SongID": 1274857175,
-      "Title": "Where?When?",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343ed3860ca2c96fcd344682c",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 84,
-      "SongID": 1274858167,
-      "Title": "Through the Forest",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f0bc22605ecf15121c18dcd1",
-      "ArtistLinks": [
-        {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
       "Position": 85,
-      "SongID": 207321,
-      "Title": "Не влюбляйся",
-      "Artist": "Mary Gu",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324474b89338b304132e796f3",
+      "SongID": 1147,
+      "Title": "Not Afraid",
+      "Artist": "Eminem",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c08d5fa5c0f1a834acef5100",
       "ArtistLinks": [
         {
-          "Artist": "Mary Gu",
-          "SpotifyURL": "https://open.spotify.com/artist/5w98ILth0uq2xi2am1vu5g"
+          "Artist": "Eminem",
+          "SpotifyURL": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 86,
-      "SongID": 725913,
-      "Title": "Иордан",
-      "Artist": "MONA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ee9b6513ba564e667fe6ded4",
+      "Position": 103,
+      "SongID": 1274848776,
+      "Title": "SaWaDiKa",
+      "Artist": "LISA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27373ae1df692b540f56d14617e",
       "ArtistLinks": [
         {
-          "Artist": "MONA",
-          "SpotifyURL": "https://open.spotify.com/artist/791r7uYF9uUkMi7yBveXBj"
+          "Artist": "LISA",
+          "SpotifyURL": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 88,
-      "SongID": 1274855223,
-      "Title": "Two Wings",
-      "Artist": "when? where?",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734b515f74e59918d970556a48",
+      "Position": 104,
+      "SongID": 1274874022,
+      "Title": "A Snow Covered Field in the Rays of a Bright Sun",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f60f40ed7b1ea1126dc91044",
       "ArtistLinks": [
         {
-          "Artist": "when? where?",
-          "SpotifyURL": "https://open.spotify.com/artist/0JK5hDN4HlPAr1j9RRn3sl"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 90,
-      "SongID": 1274834353,
-      "Title": "V Prozu Nie Leziet",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27378d7760a67a82f56ca6b07b3",
+      "Position": 110,
+      "SongID": 1274874030,
+      "Title": "Tomorrow Will Be a New Day",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f60f40ed7b1ea1126dc91044",
       "ArtistLinks": [
         {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 91,
-      "SongID": 1238969,
-      "Title": "We Are the People",
-      "Artist": "Empire Of The Sun",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3aa0e6ca22a382007f61e4d",
+      "Position": 111,
+      "SongID": 1274874015,
+      "Title": "Fairy Tale (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
       "ArtistLinks": [
         {
-          "Artist": "Empire Of The Sun",
-          "SpotifyURL": "https://open.spotify.com/artist/67hb7towEyKvt5Z8Bx306c"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 98,
-      "SongID": 1290360,
-      "Title": "Сыпь, гармоника! (First Take Master)",
-      "Artist": "СДП",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9d5dcb02b1781ad641b3438",
+      "Position": 112,
+      "SongID": 1274874029,
+      "Title": "Thousands of Moments Scattered by an Echo",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f60f40ed7b1ea1126dc91044",
       "ArtistLinks": [
         {
-          "Artist": "СДП",
-          "SpotifyURL": "https://open.spotify.com/artist/3cPUmBsbDOwuEaKi4creAN"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 99,
-      "SongID": 1274864873,
-      "Title": "Cowbell Drift",
-      "Artist": "Liquid Skeleton",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b781c7abd5184f56da11c56e",
-      "ArtistLinks": [
-        {
-          "Artist": "Liquid Skeleton",
-          "SpotifyURL": "https://open.spotify.com/artist/2KBNypPilLrQuMyhwuXlcC"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 101,
-      "SongID": 1274846386,
-      "Title": "Дышать",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730ff47ab36ee7b72b4c4ecd4e",
-      "ArtistLinks": [
-        {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 105,
-      "SongID": 1274873032,
-      "Title": "There Are Good People All Around",
-      "Artist": "the poet must die",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735756b24d00b1f9046425ddca",
-      "ArtistLinks": [
-        {
-          "Artist": "the poet must die",
-          "SpotifyURL": "https://open.spotify.com/artist/2D0En2asmzvF1FGNiXEGqf"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 106,
-      "SongID": 618689,
-      "Title": "Rudolph the Red-Nosed Reindeer (feat. The Pinafores)",
-      "Artist": "Gene Autry",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e6132fb338146dcd82b2bb5c",
-      "ArtistLinks": [
-        {
-          "Artist": "Gene Autry",
-          "SpotifyURL": "https://open.spotify.com/artist/5ixB75BQR3ADoWQkcHQJTs"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 113,
-      "SongID": 1274873033,
-      "Title": "We Will Enjoy Life",
-      "Artist": "the poet must die",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735756b24d00b1f9046425ddca",
+      "SongID": 1274874016,
+      "Title": "Girl Autumn (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
       "ArtistLinks": [
         {
-          "Artist": "the poet must die",
-          "SpotifyURL": "https://open.spotify.com/artist/2D0En2asmzvF1FGNiXEGqf"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 114,
+      "SongID": 1274874021,
+      "Title": "A Cosmic Anticipation of Universal Proportions",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f60f40ed7b1ea1126dc91044",
+      "ArtistLinks": [
+        {
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 117,
-      "SongID": 1274873035,
-      "Title": "To Walk in the Rain",
-      "Artist": "the poet must die",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735756b24d00b1f9046425ddca",
+      "SongID": 1274874023,
+      "Title": "Through a Hole in a Small Heart",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f60f40ed7b1ea1126dc91044",
       "ArtistLinks": [
         {
-          "Artist": "the poet must die",
-          "SpotifyURL": "https://open.spotify.com/artist/2D0En2asmzvF1FGNiXEGqf"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 118,
-      "SongID": 1274873041,
-      "Title": "Cross out the Name",
-      "Artist": "the poet must die",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735756b24d00b1f9046425ddca",
+      "Position": 120,
+      "SongID": 1274874019,
+      "Title": "Following the Thread of Idle Conversation (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
       "ArtistLinks": [
         {
-          "Artist": "the poet must die",
-          "SpotifyURL": "https://open.spotify.com/artist/2D0En2asmzvF1FGNiXEGqf"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 121,
+      "SongID": 1274874027,
+      "Title": "To the Point of Trembling of Fury of Shivering (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
+      "ArtistLinks": [
+        {
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 1274874017,
+      "Title": "The Last Handful Of Warmth (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
+      "ArtistLinks": [
+        {
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 123,
+      "SongID": 1274874025,
+      "Title": "Smoke and Ash in the Corners (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
+      "ArtistLinks": [
+        {
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 124,
-      "SongID": 1274848867,
-      "Title": "Don't Remember",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273753a90cc13e2941e695c58af",
-      "ArtistLinks": [
-        {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 126,
-      "SongID": 1274810699,
-      "Title": "ариведерчи",
-      "Artist": "Zemfira",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a4df93ca3cef1fe53c036e3a",
-      "ArtistLinks": [
-        {
-          "Artist": "Zemfira",
-          "SpotifyURL": "https://open.spotify.com/artist/6oO3QiWdVj5FZQwbdRtsRh"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 127,
-      "SongID": 1274873039,
-      "Title": "I Did Not Write You Any Letters",
-      "Artist": "the poet must die",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735756b24d00b1f9046425ddca",
-      "ArtistLinks": [
-        {
-          "Artist": "the poet must die",
-          "SpotifyURL": "https://open.spotify.com/artist/2D0En2asmzvF1FGNiXEGqf"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 130,
-      "SongID": 1274846388,
-      "Title": "Z'jeli Dzieda (Open Version)",
-      "Artist": "Sam-Nasam",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b1b2675430babb9db474395f",
-      "ArtistLinks": [
-        {
-          "Artist": "Sam-Nasam",
-          "SpotifyURL": "https://open.spotify.com/artist/7tikRFYNyAAr6GTs05TUdl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 135,
-      "SongID": 804551,
-      "Title": "Like It's Christmas",
-      "Artist": "Jonas Brothers",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e393950ed26cf61970d1e798",
-      "ArtistLinks": [
-        {
-          "Artist": "Jonas Brothers",
-          "SpotifyURL": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 136,
-      "SongID": 1274846387,
-      "Title": "Z'jeli Dzieda",
-      "Artist": "Sam-Nasam",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db0c4b52fc97457232051148",
-      "ArtistLinks": [
-        {
-          "Artist": "Sam-Nasam",
-          "SpotifyURL": "https://open.spotify.com/artist/7tikRFYNyAAr6GTs05TUdl"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 138,
-      "SongID": 1274873027,
-      "Title": "Breathe Easily",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731720cc8452fbd0af3d3d929e",
-      "ArtistLinks": [
-        {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 139,
-      "SongID": 9713,
-      "Title": "Santa Tell Me",
+      "SongID": 1274799087,
+      "Title": "7 rings",
       "Artist": "Ariana Grande",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356ac7b86e090f307e218e9c8",
       "ArtistLinks": [
         {
           "Artist": "Ariana Grande",
           "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 140,
-      "SongID": 1274873029,
-      "Title": "It Doesn't Lend Itself to Prose (Instrumental Version)",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731720cc8452fbd0af3d3d929e",
+      "Position": 126,
+      "SongID": 1274874014,
+      "Title": "Kisses the Cold Lips (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
       "ArtistLinks": [
         {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 141,
-      "SongID": 1274873026,
-      "Title": "The Sun Licks the Chilled Soul",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731720cc8452fbd0af3d3d929e",
+      "Position": 127,
+      "SongID": 1274874013,
+      "Title": "Red Haired Girl Autumn (Instrumental Version)",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737745e10c366276bee12c5a3f",
       "ArtistLinks": [
         {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 142,
-      "SongID": 1274873024,
-      "Title": "Don't Remember What Happens Next",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731720cc8452fbd0af3d3d929e",
+      "Position": 131,
+      "SongID": 1274874032,
+      "Title": "Everything Feels Like the First Time",
+      "Artist": "Schizo's boots",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f60f40ed7b1ea1126dc91044",
       "ArtistLinks": [
         {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
+          "Artist": "Schizo's boots",
+          "SpotifyURL": "https://open.spotify.com/artist/30IExEVtaOwE9G28nfA23m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 145,
-      "SongID": 1274848869,
-      "Title": "Солнце",
-      "Artist": "ANTY-DOTE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27355f7681fb8435795606d1b24",
+      "Position": 132,
+      "SongID": 202271,
+      "Title": "МАЛИНОВАЯ ЛАДА",
+      "Artist": "GAYAZOV$ BROTHER$",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a1227fe1e1272d1c4cd23cf",
       "ArtistLinks": [
         {
-          "Artist": "ANTY-DOTE",
-          "SpotifyURL": "https://open.spotify.com/artist/6977CBnV7l66u6yEM9MwMW"
+          "Artist": "GAYAZOV$ BROTHER$",
+          "SpotifyURL": "https://open.spotify.com/artist/0xTdDjeCoM89b7n9fLcZvR"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 148,
-      "SongID": 1274850009,
-      "Title": "Вычеркни",
-      "Artist": "the poet must die",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730271b7acadbffa1da5e7de6a",
+      "Position": 134,
+      "SongID": 1274802237,
+      "Title": "Telephone",
+      "Artist": "Lady Gaga, Beyoncé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735c9890c0456a3719eeecd8aa",
       "ArtistLinks": [
         {
-          "Artist": "the poet must die",
-          "SpotifyURL": "https://open.spotify.com/artist/2D0En2asmzvF1FGNiXEGqf"
+          "Artist": "Lady Gaga",
+          "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        },
+        {
+          "Artist": "Beyoncé",
+          "SpotifyURL": "https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 152,
-      "SongID": 1238335,
-      "Title": "Beat It",
-      "Artist": "Michael Jackson",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+      "Position": 135,
+      "SongID": 1274802142,
+      "Title": "Дороги снегом замело...",
+      "Artist": "kutas",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399cbdeb7a697f362d698dbce",
       "ArtistLinks": [
         {
-          "Artist": "Michael Jackson",
-          "SpotifyURL": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+          "Artist": "kutas",
+          "SpotifyURL": "https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 138,
+      "SongID": 760,
+      "Title": "Careless Whisper",
+      "Artist": "George Michael",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27364c19b24ce947ffa363f8f96",
+      "ArtistLinks": [
+        {
+          "Artist": "George Michael",
+          "SpotifyURL": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 143,
+      "SongID": 1274802144,
+      "Title": "Космос ждёт!",
+      "Artist": "kutas",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc26a6a9e295cfa2e3507fc3",
+      "ArtistLinks": [
+        {
+          "Artist": "kutas",
+          "SpotifyURL": "https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 144,
+      "SongID": 1274814936,
+      "Title": "Merry Christmas",
+      "Artist": "Ed Sheeran & Elton John",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+          "ArtistID": 92
+        },
+        {
+          "Artist": "Elton John",
+          "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+          "ArtistID": 298
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 154,
+      "SongID": 13914,
+      "Title": "Царица",
+      "Artist": "ANNA ASTI",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6f1ade459affcb42a10077e",
+      "ArtistLinks": [
+        {
+          "Artist": "ANNA ASTI",
+          "SpotifyURL": "https://open.spotify.com/artist/40YXr3tdSqFv0kfmgjj8vP"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 155,
+      "SongID": 605457,
+      "Title": "Somebody That I Used To Know",
+      "Artist": "Gotye, Kimbra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738ac5768205ad97df3f4f4c0e",
+      "ArtistLinks": [
+        {
+          "Artist": "Gotye",
+          "SpotifyURL": "https://open.spotify.com/artist/2AsusXITU8P25dlRNhcAbG"
+        },
+        {
+          "Artist": "Kimbra",
+          "SpotifyURL": "https://open.spotify.com/artist/6hk7Yq1DU9QcCCrz9uc0Ti"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 156,
-      "SongID": 202161,
-      "Title": "Зима в сердце",
-      "Artist": "Moya Mishel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273abcab15ddf0f58bfea7b1a6d",
-      "ArtistLinks": [
-        {
-          "Artist": "Moya Mishel",
-          "SpotifyURL": "https://open.spotify.com/artist/28oFVU5sNejm6p76RkSwtQ"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "SongID": 620252,
+      "Title": "Полковнику никто не пишет",
+      "Artist": "Bi-2",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f11c5deea2149a38d3b55349",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 160,
-      "SongID": 21986,
-      "Title": "Жить в кайф",
-      "Artist": "Max Korzh",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb71e259699f07484c4eed1a",
+      "Position": 165,
+      "SongID": 97,
+      "Title": "Another Love",
+      "Artist": "Tom Odell",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739adb17697c5a5bb02b5cebb7",
       "ArtistLinks": [
         {
-          "Artist": "Max Korzh",
-          "SpotifyURL": "https://open.spotify.com/artist/5meD8C7oGK5yUEY2T7ZZ7W"
+          "Artist": "Tom Odell",
+          "SpotifyURL": "https://open.spotify.com/artist/2txHhyCwHjUEpJjWrEyqyX"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 163,
-      "SongID": 473,
-      "Title": "Iris",
-      "Artist": "The Goo Goo Dolls",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eda9478c39a21e1cdc6609ca",
+      "Position": 188,
+      "SongID": 202158,
+      "Title": "Лесник",
+      "Artist": "Korol I Shut",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730a18f0330e3d0826896847a1",
       "ArtistLinks": [
         {
-          "Artist": "The Goo Goo Dolls",
-          "SpotifyURL": "https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA"
+          "Artist": "Korol i Shut",
+          "SpotifyURL": "https://open.spotify.com/artist/0qc4X567Fs1DUbQ7bS2XSJ"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 164,
-      "SongID": 202519,
-      "Title": "П.М.М.Л.",
-      "Artist": "Zemfira",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c044eb2bcc1c20f76916fcf7",
+      "Position": 191,
+      "SongID": 1144,
+      "Title": "Just Dance (feat. Colby O'Donis)",
+      "Artist": "Lady Gaga",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0",
       "ArtistLinks": [
         {
-          "Artist": "Zemfira",
-          "SpotifyURL": "https://open.spotify.com/artist/6oO3QiWdVj5FZQwbdRtsRh"
+          "Artist": "Lady Gaga",
+          "SpotifyURL": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+        },
+        {
+          "Artist": "Colby O'Donis",
+          "SpotifyURL": "https://open.spotify.com/artist/7fObcBw9VM3x7ntWKCYl0z"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 166,
-      "SongID": 1274804551,
-      "Title": "Snowman",
-      "Artist": "Sia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "Position": 193,
+      "SongID": 1274842591,
+      "Title": "Свет уходящего солнца (feat. Вахтанг)",
+      "Artist": "Valeriy Meladze",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe5c98343f1a1eeb75f30a10",
       "ArtistLinks": [
         {
-          "Artist": "Sia",
-          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
-          "ArtistID": 104454
+          "Artist": "Valery Meladze",
+          "SpotifyURL": "https://open.spotify.com/artist/2igtm1MhKEpmG3PzToJT40"
+        },
+        {
+          "Artist": "Вахтанг",
+          "SpotifyURL": "https://open.spotify.com/artist/1rBSaPFnsHLWUssBXaCcPX"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 170,
-      "SongID": 249546,
-      "Title": "Сон",
-      "Artist": "Ramil'",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27326022caca89455eb19c0f429",
+      "Position": 194,
+      "SongID": 1259813,
+      "Title": "Силуэт (из к/ф «Алиса в Стране Чудес»)",
+      "Artist": "Ваня Дмитриенко & Аня Пересильд",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba3f091696189cc3c8507d8f",
       "ArtistLinks": [
         {
-          "Artist": "Ramil'",
-          "SpotifyURL": "https://open.spotify.com/artist/7blTwZGiTplsvBEvYOsDot"
+          "Artist": "Ваня Дмитриенко",
+          "SpotifyURL": "https://open.spotify.com/artist/1kxqshyCqWuOQJNCTgHKzM"
+        },
+        {
+          "Artist": "Аня Пересильд",
+          "SpotifyURL": "https://open.spotify.com/artist/3vz7YOTm6wZUxQkvaq2Mu3"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 171,
-      "SongID": 304,
-      "Title": "God's Plan",
-      "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f907de96b9a4fbc04accc0d5",
+      "Position": 197,
+      "SongID": 527,
+      "Title": "We Found Love",
+      "Artist": "Rihanna, Calvin Harris",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273439c7d14cc7e91953b8ab9fd",
       "ArtistLinks": [
         {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 180,
-      "SongID": 1274832162,
-      "Title": "Please Come Home for Christmas",
-      "Artist": "Eagles",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
-      "ArtistLinks": [
-        {
-          "Artist": "Eagles",
-          "SpotifyURL": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 181,
-      "SongID": 1274857178,
-      "Title": "Street Pulse",
-      "Artist": "Liquid Skeleton",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b781c7abd5184f56da11c56e",
-      "ArtistLinks": [
-        {
-          "Artist": "Liquid Skeleton",
-          "SpotifyURL": "https://open.spotify.com/artist/2KBNypPilLrQuMyhwuXlcC"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 184,
-      "SongID": 236462,
-      "Title": "Комета",
-      "Artist": "JONY",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b9fa34773b324eb86b34b4c",
-      "ArtistLinks": [
-        {
-          "Artist": "JONY",
-          "SpotifyURL": "https://open.spotify.com/artist/2ISiyx4DLCMAMBCvPesCoq"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 185,
-      "SongID": 1274799554,
-      "Title": "Into the Sun",
-      "Artist": "BTS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfa17fad7f190c901603270e",
-      "ArtistLinks": [
-        {
-          "Artist": "BTS",
-          "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 249593,
-      "Title": "Родной",
-      "Artist": "LOBODA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273433f88d1c39ae8731dd6a3b5",
-      "ArtistLinks": [
-        {
-          "Artist": "LOBODA",
-          "SpotifyURL": "https://open.spotify.com/artist/59oe7CAquFZ5mNjQ1efKPN"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 195,
-      "SongID": 615033,
-      "Title": "Вселенная бесконечна?",
-      "Artist": "Noize MC",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732ccfbea69d1365b802b6d74d",
-      "ArtistLinks": [
-        {
-          "Artist": "Noize MC",
-          "SpotifyURL": "https://open.spotify.com/artist/69v4ZOOomf1TNp59YYB1j7"
-        }
-      ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 2782,
-      "Title": "How Deep Is Your Love",
-      "Artist": "Calvin Harris, Disciples",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304983fd825ffccc2828f5f5b",
-      "ArtistLinks": [
+          "Artist": "Rihanna",
+          "SpotifyURL": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+        },
         {
           "Artist": "Calvin Harris",
           "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
-        },
-        {
-          "Artist": "Disciples",
-          "SpotifyURL": "https://open.spotify.com/artist/5EehXjjMktLuJmbRsM7YfB"
         }
       ],
-      "WeekFolder": "2026-W50",
-      "ChartDate": "2026-12-13",
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 198,
+      "SongID": 202190,
+      "Title": "Космос",
+      "Artist": "Skryptonite, Charusha",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273666f45319fbd2f9085712cbf",
+      "ArtistLinks": [
+        {
+          "Artist": "Skryptonite",
+          "SpotifyURL": "https://open.spotify.com/artist/3vvLuXEEf7sl3izJcw0GIn"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 199,
+      "SongID": 1730,
+      "Title": "Don't Speak",
+      "Artist": "No Doubt",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27343ce3d7c5b2b07ce264512ff",
+      "ArtistLinks": [
+        {
+          "Artist": "No Doubt",
+          "SpotifyURL": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 200,
+      "SongID": 1274848102,
+      "Title": "Mi Chico (Jason Derulo x Melody Version)",
+      "Artist": "DJ Goja, Jason Derulo & Melody",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1eddd41334d7100b94e602a",
+      "ArtistLinks": [
+        {
+          "Artist": "DJ Goja",
+          "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg",
+          "ArtistID": 69291
+        },
+        {
+          "Artist": "Jason Derulo",
+          "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y",
+          "ArtistID": 88966
+        },
+        {
+          "Artist": "Melody",
+          "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
+          "ArtistID": 106041
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-16",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]
