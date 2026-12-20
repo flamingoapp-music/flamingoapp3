@@ -2,7 +2,7 @@
   "Platform": "am",
   "Market": "DE",
   "Week": "2026-W51",
-  "ChartDate": "2026-12-16",
+  "ChartDate": "2026-12-20",
   "PreviousWeek": "2026-W50",
   "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
@@ -10,7 +10,7 @@
   "NewFile": "chart_new_am_de.json",
   "Tracks": [
     {
-      "Position": 42,
+      "Position": 27,
       "SongID": 1274873734,
       "Title": "Your Christmas",
       "Artist": "Tokio Hotel",
@@ -22,122 +22,342 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 146,
-      "SongID": 1230839,
-      "Title": "Schön, dass du da warst",
-      "Artist": "Chapo102 & 102 Boyz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b70b624df71c9fee171fdd71",
+      "Position": 47,
+      "SongID": 1274875496,
+      "Title": "HER",
+      "Artist": "LACAZETTE & Juju",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b3b09a05b4ee6ebae221e997",
       "ArtistLinks": null,
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 156,
-      "SongID": 800020,
-      "Title": "FEVER DREAM",
-      "Artist": "Alex Warren",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273867f5a2310b84cf508f9764b",
+      "Position": 73,
+      "SongID": 34257,
+      "Title": "Christmas Day",
+      "Artist": "Dido",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6ed72caa3fb8277f58e997b",
       "ArtistLinks": [
         {
-          "Artist": "Alex Warren",
-          "SpotifyURL": "https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB"
+          "Artist": "Dido",
+          "SpotifyURL": "https://open.spotify.com/artist/2mpeljBig2IXLXRAFO9AAs"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 162,
-      "SongID": 1274800369,
-      "Title": "Training Season",
-      "Artist": "Dua Lipa",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732f8790ed72296c2614607575",
+      "Position": 89,
+      "SongID": 1274873653,
+      "Title": "Officially Christmas",
+      "Artist": "Dan + Shay",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361b897df4787ebe3a8fbca46",
       "ArtistLinks": [
         {
-          "Artist": "Dua Lipa",
-          "SpotifyURL": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
+          "Artist": "Dan + Shay",
+          "SpotifyURL": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 91,
+      "SongID": 1274832671,
+      "Title": "Run Rudolph Run",
+      "Artist": "Chuck Berry",
+      "CoverImage": "",
+      "ArtistLinks": [
+        {
+          "Artist": "Chuck Berry",
+          "SpotifyURL": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 110,
+      "SongID": 1274875547,
+      "Title": "FOREIGN",
+      "Artist": "Shindy & KALIM",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737962881cc987c43686531067",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 113,
+      "SongID": 1274875545,
+      "Title": "Bete für mich",
+      "Artist": "Haftbefehl, Azet & NGEE",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d14e77eb53495a24930f6277",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 115,
+      "SongID": 1274875499,
+      "Title": "Gottlos",
+      "Artist": "Haftbefehl",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d14e77eb53495a24930f6277",
+      "ArtistLinks": [
+        {
+          "Artist": "Haftbefehl",
+          "SpotifyURL": "https://open.spotify.com/artist/6ynopZPMBXcIGBI9M02Un5"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 1274832174,
+      "Title": "Little Saint Nick",
+      "Artist": "The Beach Boys",
+      "CoverImage": "",
+      "ArtistLinks": [
+        {
+          "Artist": "The Beach Boys",
+          "SpotifyURL": "https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 124,
+      "SongID": 9931,
+      "Title": "Someday At Christmas",
+      "Artist": "Stevie Wonder",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eebf685888d59949f405b0d8",
+      "ArtistLinks": [
+        {
+          "Artist": "Stevie Wonder",
+          "SpotifyURL": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 135,
+      "SongID": 1274832165,
+      "Title": "Jingle Bells",
+      "Artist": "Frank Sinatra",
+      "CoverImage": "",
+      "ArtistLinks": [
+        {
+          "Artist": "Frank Sinatra",
+          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 136,
+      "SongID": 1274865312,
+      "Title": "Never Had a Dream Come True",
+      "Artist": "S Club",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273705cd66d6cc175506bd826ee",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 137,
+      "SongID": 1274873664,
+      "Title": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+      "Artist": "John Legend",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738f948a5ae6aff8fd9f800d70",
+      "ArtistLinks": [
+        {
+          "Artist": "John Legend",
+          "SpotifyURL": "https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 138,
+      "SongID": 26030,
+      "Title": "Little Things",
+      "Artist": "ABBA",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273225d9c1b06ca69aec9b08381",
+      "ArtistLinks": [
+        {
+          "Artist": "ABBA",
+          "SpotifyURL": "https://open.spotify.com/artist/4RKWFqTIHTNr1LtRBvGqNK"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 141,
+      "SongID": 1284699,
+      "Title": "Blue Christmas",
+      "Artist": "Elvis Presley & Kane Brown",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2a6d54759001ebdfe9a37a1",
+      "ArtistLinks": [
+        {
+          "Artist": "Elvis Presley",
+          "SpotifyURL": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 143,
+      "SongID": 618564,
+      "Title": "1 Wish",
+      "Artist": "Ava Max",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe8e3661299f5cc9963c5383",
+      "ArtistLinks": [
+        {
+          "Artist": "Ava Max",
+          "SpotifyURL": "https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 152,
+      "SongID": 1274875561,
+      "Title": "Nicht das Gleiche",
+      "Artist": "AK AUSSERKONTROLLE",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db3a5bf9ebfcb7c2c47cb229",
+      "ArtistLinks": [
+        {
+          "Artist": "AK AUSSERKONTROLLE",
+          "SpotifyURL": "https://open.spotify.com/artist/07SFzTMeYf5P8Rd32a9Zzw"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 157,
+      "SongID": 1274833124,
+      "Title": "Winter Wonderland",
+      "Artist": "Aretha Franklin",
+      "CoverImage": "",
+      "ArtistLinks": [
+        {
+          "Artist": "Aretha Franklin",
+          "SpotifyURL": "https://open.spotify.com/artist/7nwUJBm0HE4ZxD3f5cy5ok"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 164,
+      "SongID": 606555,
+      "Title": "Have Yourself a Merry Little Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 166,
-      "SongID": 1274824744,
-      "Title": "White Keys",
-      "Artist": "Dominic Fike",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733696096119ef08824cf85ede",
+      "SongID": 16830,
+      "Title": "Happy Xmas (War Is Over)",
+      "Artist": "John Lennon, The Plastic Ono Band, Yoko Ono & The Harlem Community Choir",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27366142e29f8b982a466879b0d",
       "ArtistLinks": [
         {
-          "Artist": "Dominic Fike",
-          "SpotifyURL": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
+          "Artist": "John Lennon",
+          "SpotifyURL": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H"
+        },
+        {
+          "Artist": "Yoko Ono",
+          "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 168,
-      "SongID": 1274848091,
-      "Title": "MO' MONEY MO' HATERS",
-      "Artist": "Summer Cem & Shirin David",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df4acf854059f17c8008e340",
+      "Position": 171,
+      "SongID": 1274872374,
+      "Title": "Weihnachten mit Dir",
+      "Artist": "Wincent Weiss",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730618583698a666d807c6a513",
       "ArtistLinks": [
         {
-          "Artist": "Summer Cem",
-          "SpotifyURL": "https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg"
-        },
-        {
-          "Artist": "Shirin David",
-          "SpotifyURL": "https://open.spotify.com/artist/0JBdTCGs111JKKYfLqOEBa"
+          "Artist": "Wincent Weiss",
+          "SpotifyURL": "https://open.spotify.com/artist/12xme1fwd3iGEW7rF9b6tp"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 172,
-      "SongID": 1274815516,
-      "Title": "Video Games (Remastered)",
-      "Artist": "Lana Del Rey",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59",
-      "ArtistLinks": [
-        {
-          "Artist": "Lana Del Rey",
-          "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        }
-      ],
+      "SongID": 1274875498,
+      "Title": "Keine reichen Kinder",
+      "Artist": "Capital Bra & Samra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27304378fd08f3230133f44f0c8",
+      "ArtistLinks": null,
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 173,
-      "SongID": 1272662,
-      "Title": "12 to 12",
-      "Artist": "sombr",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734229702de91cb3d3a4383302",
-      "ArtistLinks": [
-        {
-          "Artist": "sombr",
-          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 174,
+      "SongID": 1274832168,
+      "Title": "I Saw Mommy Kissing Santa Claus",
+      "Artist": "Jackson 5",
+      "CoverImage": "",
+      "ArtistLinks": [
+        {
+          "Artist": "Jackson 5",
+          "SpotifyURL": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 189,
       "SongID": 2015,
       "Title": "Into You",
       "Artist": "Ariana Grande",
@@ -149,226 +369,50 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 176,
-      "SongID": 1243660,
-      "Title": "Loser",
-      "Artist": "Tame Impala",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
+      "Position": 193,
+      "SongID": 1280063,
+      "Title": "White Christmas (Duet With Shania Twain)",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
       "ArtistLinks": [
         {
-          "Artist": "Tame Impala",
-          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 179,
-      "SongID": 1274848096,
-      "Title": "Augenblick",
-      "Artist": "Pashanim",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f3a40de140573a3d70b6eaf4",
+      "Position": 198,
+      "SongID": 1274815516,
+      "Title": "Video Games (Remastered)",
+      "Artist": "Lana Del Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59",
       "ArtistLinks": [
         {
-          "Artist": "Pashanim",
-          "SpotifyURL": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
+          "Artist": "Lana Del Rey",
+          "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 184,
-      "SongID": 1272623,
-      "Title": "Love Me Not",
-      "Artist": "Ravyn Lenae",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735bd4f5de6e2f93c01590176f",
-      "ArtistLinks": [
-        {
-          "Artist": "Ravyn Lenae",
-          "SpotifyURL": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 186,
-      "SongID": 1274848102,
-      "Title": "Mi Chico (Jason Derulo x Melody Version)",
-      "Artist": "DJ Goja, Jason Derulo & Melody",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1eddd41334d7100b94e602a",
-      "ArtistLinks": [
-        {
-          "Artist": "DJ Goja",
-          "SpotifyURL": "https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg",
-          "ArtistID": 69291
-        },
-        {
-          "Artist": "Jason Derulo",
-          "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y",
-          "ArtistID": 88966
-        },
-        {
-          "Artist": "Melody",
-          "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
-          "ArtistID": 106041
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 1274846601,
-      "Title": "Rise Slow",
-      "Artist": "Kimo Sounds",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27333501384a4fc6a1902b1175b",
-      "ArtistLinks": [
-        {
-          "Artist": "Kimo Sounds",
-          "SpotifyURL": "https://open.spotify.com/artist/70fL7XxXl5nMIKAuSCKwgA"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 190,
-      "SongID": 7045,
-      "Title": "Sommergewitter",
-      "Artist": "Pashanim",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4021229806dee1ed58835d2",
-      "ArtistLinks": [
-        {
-          "Artist": "Pashanim",
-          "SpotifyURL": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 191,
-      "SongID": 1273311,
-      "Title": "Choosin' Texas",
-      "Artist": "Ella Langley",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
-      "ArtistLinks": [
-        {
-          "Artist": "Ella Langley",
-          "SpotifyURL": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 192,
-      "SongID": 1291145,
-      "Title": "Homewrecker",
-      "Artist": "sombr",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739a8d41dca4c7d0ef23d76dd7",
-      "ArtistLinks": [
-        {
-          "Artist": "sombr",
-          "SpotifyURL": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 194,
-      "SongID": 304,
-      "Title": "God's Plan",
-      "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f907de96b9a4fbc04accc0d5",
-      "ArtistLinks": [
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 216,
-      "Title": "Counting Stars",
-      "Artist": "OneRepublic",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739e2f95ae77cf436017ada9cb",
-      "ArtistLinks": [
-        {
-          "Artist": "OneRepublic",
-          "SpotifyURL": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 197,
-      "SongID": 36974,
-      "Title": "Legendary Lovers",
-      "Artist": "Katy Perry",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27347f930accd8ac01686401fa2",
-      "ArtistLinks": [
-        {
-          "Artist": "Katy Perry",
-          "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 199,
-      "SongID": 1227752,
-      "Title": "Creep",
-      "Artist": "Radiohead",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec548c00d3ac2f10be73366d",
-      "ArtistLinks": [
-        {
-          "Artist": "Radiohead",
-          "SpotifyURL": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
-        }
-      ],
+      "SongID": 1274875570,
+      "Title": "Eminem",
+      "Artist": "Haftbefehl & Samra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d14e77eb53495a24930f6277",
+      "ArtistLinks": null,
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 200,
-      "SongID": 211,
-      "Title": "deja vu",
-      "Artist": "Olivia Rodrigo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
-      "ArtistLinks": [
-        {
-          "Artist": "Olivia Rodrigo",
-          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

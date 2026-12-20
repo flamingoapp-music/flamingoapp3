@@ -2,7 +2,7 @@
   "Platform": "am",
   "Market": "TW",
   "Week": "2026-W51",
-  "ChartDate": "2026-12-16",
+  "ChartDate": "2026-12-20",
   "PreviousWeek": "2026-W50",
   "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
@@ -10,25 +10,35 @@
   "NewFile": "chart_new_am_tw.json",
   "Tracks": [
     {
-      "Position": 195,
-      "SongID": 1274819113,
-      "Title": "Seven",
-      "Artist": "Jung Kook & Latto",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273741fd4807f442af3f7359316",
+      "Position": 73,
+      "SongID": 13005,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Bobby Helms",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
       "ArtistLinks": [
         {
-          "Artist": "Jung Kook",
-          "SpotifyURL": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc",
-          "ArtistID": 4
-        },
-        {
-          "Artist": "Latto",
-          "SpotifyURL": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ",
-          "ArtistID": 5
+          "Artist": "Bobby Helms",
+          "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 190,
+      "SongID": 1274849691,
+      "Title": "KISS N TELL",
+      "Artist": "aespa",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273304c46fde5f5244a66f7317b",
+      "ArtistLinks": [
+        {
+          "Artist": "aespa",
+          "SpotifyURL": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

@@ -1,12 +1,40 @@
 {
   "Platform": "billboard",
   "Market": "JP",
-  "Week": "2026-W50",
-  "ChartDate": "2026-12-12",
-  "PreviousWeek": "2026-W49",
-  "PreviousChartDate": null,
-  "Status": "NO_COMPARABLE_EDITION",
+  "Week": "2026-W51",
+  "ChartDate": "2026-12-19",
+  "PreviousWeek": "2026-W50",
+  "PreviousChartDate": "2026-12-12",
+  "Status": "AVAILABLE",
   "GeneralFile": "billboard_jp.json",
   "NewFile": "chart_new_billboard_jp.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 12,
+      "SongID": 1274875486,
+      "Title": "Call My Name",
+      "Artist": "TWS",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342b0a21fded101d2c859c295",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 1274828900,
+      "Title": "Christmas Song",
+      "Artist": "back number",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358fadbd1251c21cada4895e4",
+      "ArtistLinks": [
+        {
+          "Artist": "back number",
+          "SpotifyURL": "https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-19",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

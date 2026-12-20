@@ -2,11 +2,60 @@
   "Platform": "am",
   "Market": "CN",
   "Week": "2026-W51",
-  "ChartDate": "2026-12-16",
+  "ChartDate": "2026-12-20",
   "PreviousWeek": "2026-W50",
   "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
   "GeneralFile": "am_cn.json",
   "NewFile": "chart_new_am_cn.json",
-  "Tracks": []
+  "Tracks": [
+    {
+      "Position": 193,
+      "SongID": 601476,
+      "Title": "我知道",
+      "Artist": "By2",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273691ad8457c6e896ca39ab979",
+      "ArtistLinks": [
+        {
+          "Artist": "BY2",
+          "SpotifyURL": "https://open.spotify.com/artist/3DOs7Bsr9x4eJHqv6ViPvR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 198,
+      "SongID": 1274810736,
+      "Title": "那时雨",
+      "Artist": "徐良",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7069b17c0400fda4c1de35c",
+      "ArtistLinks": [
+        {
+          "Artist": "徐良",
+          "SpotifyURL": "https://open.spotify.com/artist/6sqXIwIIs1LWj6OQuBVPpR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 199,
+      "SongID": 1274859385,
+      "Title": "我想念",
+      "Artist": "汪苏泷",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e3bc31dc8881474607333ad6",
+      "ArtistLinks": [
+        {
+          "Artist": "乌兰托娅",
+          "SpotifyURL": "https://open.spotify.com/artist/0Mh2ERTiXJvtFycEbhVM4S"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    }
+  ]
 }

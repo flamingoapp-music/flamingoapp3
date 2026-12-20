@@ -2,7 +2,7 @@
   "Platform": "am",
   "Market": "LC",
   "Week": "2026-W51",
-  "ChartDate": "2026-12-16",
+  "ChartDate": "2026-12-20",
   "PreviousWeek": "2026-W50",
   "PreviousChartDate": "2026-12-13",
   "Status": "AVAILABLE",
@@ -10,7 +10,208 @@
   "NewFile": "chart_new_am_lc.json",
   "Tracks": [
     {
-      "Position": 58,
+      "Position": 30,
+      "SongID": 1274873159,
+      "Title": "System",
+      "Artist": "Teejay & Medz Boss",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27369ec36d11ffdda40a9dd2d06",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 90,
+      "SongID": 1274799810,
+      "Title": "Rolling Calf",
+      "Artist": "Chronic Law",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2abb918aed400e6c5a9723c",
+      "ArtistLinks": [
+        {
+          "Artist": "Chronic Law",
+          "SpotifyURL": "https://open.spotify.com/artist/3zorWCDx017sz4UYP2fC9w"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 92,
+      "SongID": 1274873459,
+      "Title": "Sweet",
+      "Artist": "Voice & Yung Bredda",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a18bd25155ca5f77f35f7fca",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 103,
+      "SongID": 1274798764,
+      "Title": "Woie",
+      "Artist": "Aidonia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273353cb91ac3d9f546a6bebf8f",
+      "ArtistLinks": [
+        {
+          "Artist": "Aidonia",
+          "SpotifyURL": "https://open.spotify.com/artist/5mYWkDD4b1eM4ZjFq5axxs"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 107,
+      "SongID": 1274798866,
+      "Title": "Mirage",
+      "Artist": "ALKALINE",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f15aee71e9cc23243a432c26",
+      "ArtistLinks": [
+        {
+          "Artist": "Alkaline",
+          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 108,
+      "SongID": 1274803790,
+      "Title": "We Caa Done (feat. Drake)",
+      "Artist": "Popcaan, Drake",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331964d5b752d199f3febe389",
+      "ArtistLinks": [
+        {
+          "Artist": "Popcaan",
+          "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        },
+        {
+          "Artist": "Drake",
+          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 112,
+      "SongID": 1274798885,
+      "Title": "Pretty Girl Team",
+      "Artist": "ALKALINE",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c4bf6b17b23d4aae4445a4a",
+      "ArtistLinks": [
+        {
+          "Artist": "Alkaline",
+          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 114,
+      "SongID": 1274840669,
+      "Title": "Bum Bum Whistle",
+      "Artist": "Tallyboy & Sedale",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb966a5fc2becddd4a569176",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 119,
+      "SongID": 545970,
+      "Title": "prada dem (feat. Offset)",
+      "Artist": "Gunna, Offset",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b06a4655662375a2a7bbdcbe",
+      "ArtistLinks": [
+        {
+          "Artist": "Gunna",
+          "SpotifyURL": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
+        },
+        {
+          "Artist": "Offset",
+          "SpotifyURL": "https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 124,
+      "SongID": 4709,
+      "Title": "Controlla",
+      "Artist": "Drake",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739416ed64daf84936d89e671c",
+      "ArtistLinks": [
+        {
+          "Artist": "Drake",
+          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 126,
+      "SongID": 1274820572,
+      "Title": "Wine",
+      "Artist": "Popcaan",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dad8c06da325bcf6ae3b99ce",
+      "ArtistLinks": [
+        {
+          "Artist": "Popcaan",
+          "SpotifyURL": "https://open.spotify.com/artist/62DmErcU7dqZbJaDqwsqzR"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 131,
+      "SongID": 1274805001,
+      "Title": "Wicked Games",
+      "Artist": "The Weeknd",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273274b406a7e18acebcf743079",
+      "ArtistLinks": [
+        {
+          "Artist": "The Weeknd",
+          "SpotifyURL": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 135,
+      "SongID": 1274803808,
+      "Title": "BBQ Badness",
+      "Artist": "Prince Swanny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4c4a2d835db8b985085eb6d",
+      "ArtistLinks": [
+        {
+          "Artist": "Prince Swanny",
+          "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 137,
       "SongID": 1274800821,
       "Title": "Death Do Us Part (feat. Mariah The Scientist)",
       "Artist": "Fridayy, Mariah the Scientist",
@@ -26,70 +227,11 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 64,
-      "SongID": 1274873159,
-      "Title": "System",
-      "Artist": "Teejay & Medz Boss",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27369ec36d11ffdda40a9dd2d06",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 66,
-      "SongID": 1274799810,
-      "Title": "Rolling Calf",
-      "Artist": "Chronic Law",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2abb918aed400e6c5a9723c",
-      "ArtistLinks": [
-        {
-          "Artist": "Chronic Law",
-          "SpotifyURL": "https://open.spotify.com/artist/3zorWCDx017sz4UYP2fC9w"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 73,
-      "SongID": 1274803808,
-      "Title": "BBQ Badness",
-      "Artist": "Prince Swanny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4c4a2d835db8b985085eb6d",
-      "ArtistLinks": [
-        {
-          "Artist": "Prince Swanny",
-          "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 85,
-      "SongID": 1274803952,
-      "Title": "Gogo",
-      "Artist": "RajahWild",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736810bf21ebf1f511857172e4",
-      "ArtistLinks": [
-        {
-          "Artist": "RajahWild",
-          "SpotifyURL": "https://open.spotify.com/artist/5t36kC15OK6oYHpfb3rDPI"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 96,
+      "Position": 138,
       "SongID": 1274804902,
       "Title": "Airplane Mode",
       "Artist": "Teejay",
@@ -101,143 +243,31 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 101,
-      "SongID": 1274798873,
-      "Title": "Nice & Easy",
-      "Artist": "ALKALINE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27320ff823da263bfbd170c8825",
+      "Position": 139,
+      "SongID": 1274861955,
+      "Title": "Gyal of the Year",
+      "Artist": "Voice",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f23de0f16ec6fa3bbe8a3786",
       "ArtistLinks": [
         {
-          "Artist": "Alkaline",
-          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+          "Artist": "Voice",
+          "SpotifyURL": "https://open.spotify.com/artist/61buXyJGplh38VDpEaB2ds"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 105,
-      "SongID": 1274800683,
-      "Title": "UNETHICAL",
-      "Artist": "Faouzia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
-      "ArtistLinks": [
-        {
-          "Artist": "Faouzia",
-          "SpotifyURL": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 110,
-      "SongID": 1274798866,
-      "Title": "Mirage",
-      "Artist": "ALKALINE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f15aee71e9cc23243a432c26",
-      "ArtistLinks": [
-        {
-          "Artist": "Alkaline",
-          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 115,
-      "SongID": 8527,
-      "Title": "Un-thinkable (I'm Ready)",
-      "Artist": "Alicia Keys",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe6a98e875958c7d7080584e",
-      "ArtistLinks": [
-        {
-          "Artist": "Alicia Keys",
-          "SpotifyURL": "https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 117,
-      "SongID": 1274872530,
-      "Title": "Problem",
-      "Artist": "RajahWild",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273414345b6e86e061e802addd2",
-      "ArtistLinks": [
-        {
-          "Artist": "RajahWild",
-          "SpotifyURL": "https://open.spotify.com/artist/5t36kC15OK6oYHpfb3rDPI"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 131,
-      "SongID": 4709,
-      "Title": "Controlla",
-      "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739416ed64daf84936d89e671c",
-      "ArtistLinks": [
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 133,
-      "SongID": 1274798865,
-      "Title": "Masterpiece",
-      "Artist": "ALKALINE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273006843447130021c5e8d2f31",
-      "ArtistLinks": [
-        {
-          "Artist": "Alkaline",
-          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 137,
-      "SongID": 1274798860,
-      "Title": "Key Man",
-      "Artist": "ALKALINE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27310c052f7a866af66a05f7df5",
-      "ArtistLinks": [
-        {
-          "Artist": "Alkaline",
-          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 138,
-      "SongID": 1274800133,
-      "Title": "Twinkle",
+      "Position": 140,
+      "SongID": 1274800130,
+      "Title": "No Underwear",
       "Artist": "Dexta Daps",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27372dcc21971f12f739a59ab1b",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730085f3e87eb4181de0cb8158",
       "ArtistLinks": [
         {
           "Artist": "Dexta Daps",
@@ -245,35 +275,47 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 139,
-      "SongID": 1274808652,
-      "Title": "Moca",
-      "Artist": "Byron Messia, Extol",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273777d597c58a7ffd51f8d7bf6",
+      "Position": 142,
+      "SongID": 1274804630,
+      "Title": "Go",
+      "Artist": "Skippa",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e43b545aae51e530285a401",
       "ArtistLinks": [
         {
-          "Artist": "Byron Messia",
-          "SpotifyURL": "https://open.spotify.com/artist/3IDfJpj4YVkaBl7Dd52Pxv"
-        },
-        {
-          "Artist": "Extol",
-          "SpotifyURL": "https://open.spotify.com/artist/3ReabnaThIxgrhVNwiGIQj"
+          "Artist": "Skippa",
+          "SpotifyURL": "https://open.spotify.com/artist/5EWUPUksGg8Gslp0xz7zbv"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 143,
-      "SongID": 1274802685,
-      "Title": "No More Entertainers",
+      "Position": 147,
+      "SongID": 1274833703,
+      "Title": "Girls Need Love",
+      "Artist": "Summer Walker",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb023e6073e38a52082cc7b6",
+      "ArtistLinks": [
+        {
+          "Artist": "Summer Walker",
+          "SpotifyURL": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 149,
+      "SongID": 253010,
+      "Title": "Spread Thin",
       "Artist": "Mariah the Scientist",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27300f16c94b1996a6da42dede8",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27306dc36d24b15a6660b24e05a",
       "ArtistLinks": [
         {
           "Artist": "Mariah the Scientist",
@@ -281,11 +323,27 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 145,
+      "Position": 152,
+      "SongID": 1274798658,
+      "Title": "Spin",
+      "Artist": "38 from BL",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e77e3c53bf21e43b25b5e3d3",
+      "ArtistLinks": [
+        {
+          "Artist": "38 from BL",
+          "SpotifyURL": "https://open.spotify.com/artist/3dgEGCM7G8z1gd6mgOjYSv"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 153,
       "SongID": 1249892,
       "Title": "Raindance",
       "Artist": "Dave, Tems",
@@ -301,134 +359,147 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 146,
-      "SongID": 1274802834,
-      "Title": "Promises (feat. Joe L Barnes)",
-      "Artist": "Maverick City Music & Naomi Raine",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c5dab918b2349ab0baeb015",
-      "ArtistLinks": [
-        {
-          "Artist": "Maverick City Music",
-          "SpotifyURL": "https://open.spotify.com/artist/58r1rB5t3VF5X6yXGPequV"
-        },
-        {
-          "Artist": "Joe L Barnes",
-          "SpotifyURL": "https://open.spotify.com/artist/5nO7Yt0Jon48sqKR6VME4T"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 147,
-      "SongID": 1274804630,
-      "Title": "Go",
-      "Artist": "Skippa",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736e43b545aae51e530285a401",
-      "ArtistLinks": [
-        {
-          "Artist": "Skippa",
-          "SpotifyURL": "https://open.spotify.com/artist/5EWUPUksGg8Gslp0xz7zbv"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 151,
-      "SongID": 1274810263,
-      "Title": "Aston Martin Music",
-      "Artist": "Rick Ross, Drake, Chrisette Michele",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730fbb5046ac2211a4aab5ecfa",
-      "ArtistLinks": [
-        {
-          "Artist": "Rick Ross",
-          "SpotifyURL": "https://open.spotify.com/artist/1sBkRIssrMs1AbVkOJbc7a"
-        },
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "Artist": "Chrisette Michele",
-          "SpotifyURL": "https://open.spotify.com/artist/3YJMzGjAm245zwJooY7PEj"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 154,
-      "SongID": 1274840669,
-      "Title": "Bum Bum Whistle",
-      "Artist": "Tallyboy & Sedale",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb966a5fc2becddd4a569176",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 158,
-      "SongID": 1274802628,
-      "Title": "Reboot",
-      "Artist": "Malie Donn",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730db1d29f19b3568386471c99",
-      "ArtistLinks": [
-        {
-          "Artist": "Malie Donn",
-          "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 159,
-      "SongID": 1274798760,
-      "Title": "Le Le Le",
-      "Artist": "Aidonia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c856ae655c89dc8a62c45984",
-      "ArtistLinks": [
-        {
-          "Artist": "Aidonia",
-          "SpotifyURL": "https://open.spotify.com/artist/5mYWkDD4b1eM4ZjFq5axxs"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 162,
-      "SongID": 1274799107,
-      "Title": "Gift Wrap",
-      "Artist": "Armanii",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d776857990a8acdd5a05dd2b",
+      "Position": 160,
+      "SongID": 1274799115,
+      "Title": "LINK UP (KENYA)",
+      "Artist": "Armanii & CJTheChemist",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27314af787281776a2684695da3",
       "ArtistLinks": [
         {
           "Artist": "Armanii",
           "SpotifyURL": "https://open.spotify.com/artist/48ZXHIYtqeBiklzhu3lAey"
+        },
+        {
+          "Artist": "cjthechemist",
+          "SpotifyURL": "https://open.spotify.com/artist/6RDY4LRYno0UwPMHsxOKAe"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 162,
+      "SongID": 1274873607,
+      "Title": "Bank Roll",
+      "Artist": "Jada Kingdom",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273130321e071669f81f33aa85f",
+      "ArtistLinks": [
+        {
+          "Artist": "Jada Kingdom",
+          "SpotifyURL": "https://open.spotify.com/artist/2FgooFaZzZy6PUyJImk0kG"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 163,
-      "SongID": 1274798885,
-      "Title": "Pretty Girl Team",
+      "SongID": 1274802882,
+      "Title": "Blood",
+      "Artist": "Medz Boss",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382f8136ae2d7361e5c7f1601",
+      "ArtistLinks": [
+        {
+          "Artist": "Medz Boss",
+          "SpotifyURL": "https://open.spotify.com/artist/6QJrx4J9XqIxXUBhacoJHC"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 165,
+      "SongID": 8527,
+      "Title": "Un-thinkable (I'm Ready)",
+      "Artist": "Alicia Keys",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe6a98e875958c7d7080584e",
+      "ArtistLinks": [
+        {
+          "Artist": "Alicia Keys",
+          "SpotifyURL": "https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 166,
+      "SongID": 1274803814,
+      "Title": "Expert",
+      "Artist": "Prince Swanny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e40432df154ae0f06c357b81",
+      "ArtistLinks": [
+        {
+          "Artist": "Prince Swanny",
+          "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 172,
+      "SongID": 1274800133,
+      "Title": "Twinkle",
+      "Artist": "Dexta Daps",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27372dcc21971f12f739a59ab1b",
+      "ArtistLinks": [
+        {
+          "Artist": "Dexta Daps",
+          "SpotifyURL": "https://open.spotify.com/artist/28UDeKu2FPrU0T7dpUiSGY"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 173,
+      "SongID": 1274803825,
+      "Title": "Pablo",
+      "Artist": "Prince Swanny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323db76d170a7c1c916e85a1c",
+      "ArtistLinks": [
+        {
+          "Artist": "Prince Swanny",
+          "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 175,
+      "SongID": 1274802791,
+      "Title": "Noo Cat Fishing",
+      "Artist": "Mastaa T",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738ac0c39273d7d20368f59830",
+      "ArtistLinks": [
+        {
+          "Artist": "Mastaa T",
+          "SpotifyURL": "https://open.spotify.com/artist/4ukw97lFJErNJ3ffRo6BTf"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 176,
+      "SongID": 1274798865,
+      "Title": "Masterpiece",
       "Artist": "ALKALINE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732c4bf6b17b23d4aae4445a4a",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273006843447130021c5e8d2f31",
       "ArtistLinks": [
         {
           "Artist": "Alkaline",
@@ -436,63 +507,59 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 165,
-      "SongID": 1274848079,
-      "Title": "Great Expectation",
-      "Artist": "SIENNA SPIRO",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+      "Position": 177,
+      "SongID": 1274804637,
+      "Title": "No Budget",
+      "Artist": "Skippa",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0b04f0e835b476413d3451e",
       "ArtistLinks": [
         {
-          "Artist": "SIENNA SPIRO",
-          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+          "Artist": "Skippa",
+          "SpotifyURL": "https://open.spotify.com/artist/5EWUPUksGg8Gslp0xz7zbv"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 166,
-      "SongID": 1605,
-      "Title": "Broken Clocks",
-      "Artist": "SZA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27306d56b057cce5797538a16d5",
+      "Position": 180,
+      "SongID": 1274799111,
+      "Title": "ROUGH PATCH",
+      "Artist": "Armanii",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f37f2d000a149b7b70b62742",
       "ArtistLinks": [
         {
-          "Artist": "SZA",
-          "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+          "Artist": "Armanii",
+          "SpotifyURL": "https://open.spotify.com/artist/48ZXHIYtqeBiklzhu3lAey"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 167,
-      "SongID": 1274802370,
-      "Title": "All My Life (feat. J. Cole)",
-      "Artist": "Lil Durk, J. Cole",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f782b3c6871d032183a4150",
+      "Position": 181,
+      "SongID": 1274809125,
+      "Title": "Better",
+      "Artist": "Aidonia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273827bb0c62a250778089fab8d",
       "ArtistLinks": [
         {
-          "Artist": "Lil Durk",
-          "SpotifyURL": "https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7"
-        },
-        {
-          "Artist": "J. Cole",
-          "SpotifyURL": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+          "Artist": "Aidonia",
+          "SpotifyURL": "https://open.spotify.com/artist/5mYWkDD4b1eM4ZjFq5axxs"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 169,
+      "Position": 182,
       "SongID": 1274805243,
       "Title": "Passport Princess",
       "Artist": "Valiant & Rvssian",
@@ -508,130 +575,79 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 171,
-      "SongID": 1274810622,
-      "Title": "Cheat Pon Him",
-      "Artist": "Vybz Kartel & Birchill",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe99bb887fc7780009f7ae0f",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 175,
-      "SongID": 1274801017,
-      "Title": "how you did that (feat. Kodak Black)",
-      "Artist": "Gunna, Kodak Black",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273095bca744b48a058767a8f48",
+      "Position": 186,
+      "SongID": 1274799107,
+      "Title": "Gift Wrap",
+      "Artist": "Armanii",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d776857990a8acdd5a05dd2b",
       "ArtistLinks": [
         {
-          "Artist": "Gunna",
-          "SpotifyURL": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
-        },
-        {
-          "Artist": "Kodak Black",
-          "SpotifyURL": "https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7"
+          "Artist": "Armanii",
+          "SpotifyURL": "https://open.spotify.com/artist/48ZXHIYtqeBiklzhu3lAey"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 177,
-      "SongID": 1274804718,
-      "Title": "Lattry",
-      "Artist": "SQUASH",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad6b4b8609d9395ecc5ecbcd",
-      "ArtistLinks": [
-        {
-          "Artist": "Squash",
-          "SpotifyURL": "https://open.spotify.com/artist/1HXkVBU6RwIxxN6xuI6b00"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 178,
-      "SongID": 971,
-      "Title": "Knife Talk (feat. 21 Savage & Project Pat)",
-      "Artist": "Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd945b4e3de57edd28481a3f",
-      "ArtistLinks": [
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 179,
-      "SongID": 1274802681,
-      "Title": "2 You",
-      "Artist": "Mariah the Scientist",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273002c8cbceb1df76904fae95d",
-      "ArtistLinks": [
-        {
-          "Artist": "Mariah the Scientist",
-          "SpotifyURL": "https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 182,
-      "SongID": 1274812957,
-      "Title": "Monster",
-      "Artist": "RajahWild, Zimi",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273132e42d80c1202512636ac2c",
+      "Position": 188,
+      "SongID": 1274803952,
+      "Title": "Gogo",
+      "Artist": "RajahWild",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736810bf21ebf1f511857172e4",
       "ArtistLinks": [
         {
           "Artist": "RajahWild",
           "SpotifyURL": "https://open.spotify.com/artist/5t36kC15OK6oYHpfb3rDPI"
-        },
-        {
-          "Artist": "Zimi",
-          "SpotifyURL": "https://open.spotify.com/artist/1CDJaUv1aGeoQQFlIGrqDA"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 184,
-      "SongID": 1274798894,
-      "Title": "Spoil You",
-      "Artist": "ALKALINE",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329ac94d529d804cefbf8645e",
+      "Position": 190,
+      "SongID": 1274831720,
+      "Title": "North Carolina",
+      "Artist": "Valiant",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273da2696d982daf8bf02b562f4",
       "ArtistLinks": [
         {
-          "Artist": "Alkaline",
-          "SpotifyURL": "https://open.spotify.com/artist/2LIAgeQ5NZurwixfoG3CWZ"
+          "Artist": "Valiant",
+          "SpotifyURL": "https://open.spotify.com/artist/7dvG18F378r7HRxmiHn3ti"
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 185,
-      "SongID": 1274820572,
-      "Title": "Wine",
+      "Position": 194,
+      "SongID": 1274800132,
+      "Title": "Shabba Madda Pot",
+      "Artist": "Dexta Daps",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730acc2cddf8e1c77b7dd5cfb5",
+      "ArtistLinks": [
+        {
+          "Artist": "Dexta Daps",
+          "SpotifyURL": "https://open.spotify.com/artist/28UDeKu2FPrU0T7dpUiSGY"
+        }
+      ],
+      "WeekFolder": "2026-W51",
+      "ChartDate": "2026-12-20",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 195,
+      "SongID": 1274803774,
+      "Title": "Baby Yuh Tight",
       "Artist": "Popcaan",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dad8c06da325bcf6ae3b99ce",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735f22f79c56887679a3c0b62a",
       "ArtistLinks": [
         {
           "Artist": "Popcaan",
@@ -639,147 +655,11 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 186,
-      "SongID": 1274803825,
-      "Title": "Pablo",
-      "Artist": "Prince Swanny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27323db76d170a7c1c916e85a1c",
-      "ArtistLinks": [
-        {
-          "Artist": "Prince Swanny",
-          "SpotifyURL": "https://open.spotify.com/artist/2Jv0w50BNaGlwnXpq69HGm"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 1274803627,
-      "Title": "SOMEBODY LOVES ME",
-      "Artist": "PARTYNEXTDOOR & Drake",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b5a28a256eae6dc0424fef59",
-      "ArtistLinks": [
-        {
-          "Artist": "PARTYNEXTDOOR",
-          "SpotifyURL": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV"
-        },
-        {
-          "Artist": "Drake",
-          "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 190,
-      "SongID": 1274833703,
-      "Title": "Girls Need Love",
-      "Artist": "Summer Walker",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fb023e6073e38a52082cc7b6",
-      "ArtistLinks": [
-        {
-          "Artist": "Summer Walker",
-          "SpotifyURL": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 193,
-      "SongID": 1274802770,
-      "Title": "Whites",
-      "Artist": "Masicka",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e8ecdc18ef2494f9a9ecaffd",
-      "ArtistLinks": [
-        {
-          "Artist": "Masicka",
-          "SpotifyURL": "https://open.spotify.com/artist/2Gzy8TYJ5xrEMDyUjZuDsK"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 194,
-      "SongID": 1272927,
-      "Title": "Die On This Hill",
-      "Artist": "SIENNA SPIRO",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f20b14e6ef58c5153e62cd48",
-      "ArtistLinks": [
-        {
-          "Artist": "SIENNA SPIRO",
-          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 19581,
-      "Title": "24/7 (feat. Ella Mai)",
-      "Artist": "Meek Mill",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cd63c5962050729d260077d6",
-      "ArtistLinks": [
-        {
-          "Artist": "Meek Mill",
-          "SpotifyURL": "https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 197,
-      "SongID": 1274804906,
-      "Title": "Moon Light",
-      "Artist": "Teejay",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27311d82ef88878c63ceb478dd8",
-      "ArtistLinks": [
-        {
-          "Artist": "Teejay",
-          "SpotifyURL": "https://open.spotify.com/artist/30hElzuHCZ1qzCl364SHma"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 199,
-      "SongID": 1274802636,
-      "Title": "Best Best",
-      "Artist": "Malie Donn & Attomatic",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738cb317e77258f8890da9b088",
-      "ArtistLinks": [
-        {
-          "Artist": "Malie Donn",
-          "SpotifyURL": "https://open.spotify.com/artist/0sP79Bq6zJj6EskteStNBW"
-        },
-        {
-          "Artist": "Attomatic",
-          "SpotifyURL": "https://open.spotify.com/artist/5QkYxKkEofNkQc82SgamSb"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 200,
       "SongID": 1274803834,
       "Title": "Believe",
       "Artist": "Prince Swanny & Major Seven",
@@ -795,7 +675,7 @@
         }
       ],
       "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-16",
+      "ChartDate": "2026-12-20",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]
