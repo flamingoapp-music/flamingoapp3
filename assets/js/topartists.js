@@ -79,10 +79,18 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     async function platformRanking(code, news, getArtist) {
+        if (news) {
+            const debuts = await read(chartsBase + "artist_debuts.json");
+            return {
+                rows: debuts.Platforms[code] || [],
+                note: "First Flamingo chart appearance · " + debuts.Week + " · All markets",
+                empty: "No artist debuts recorded for this platform this week.",
+            };
+        }
         const manifest = await read(chartsBase + "chart_views_manifest.json");
         const charts = manifest.Charts.filter(chart => chart.Platform === code);
         const global = charts.find(chart => chart.Market === "GLOBAL");
-        const comparable = (global ? [global] : charts).filter(chart => !news || chart.Status === "AVAILABLE");
+        const comparable = global ? [global] : charts;
         const editionLabel = global ? "Global chart" : comparable.length + " national charts";
         if (!comparable.length) return { rows: [], note: global ? editionLabel : "", empty: "No comparable edition is available." };
 
@@ -91,8 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const batch = comparable.slice(start, start + 12);
             editions.push(...await Promise.all(batch.map(async chart => {
                 const general = await read(chartsBase + chart.GeneralFile);
-                const rows = news ? (await read(chartsBase + chart.NewFile)).Tracks : general;
-                return { rows, depth: Math.max(...general.map(track => Number(track.Position) || 0)) };
+                return { rows: general, depth: Math.max(...general.map(track => Number(track.Position) || 0)) };
             })));
         }
         return {
@@ -167,6 +174,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 ? { rows: await read(artistBase + view.value + ".json"), empty: "No artists in this ranking." }
                 : await platformRanking(code, news, getArtist);
             if (current !== version) return;
+            if (news && code === "flamingo" && ranking.rows.length) ranking.note = "First Flamingo chart appearance · " + ranking.rows[0].FirstChartWeek;
             source.textContent = ranking.note || "";
             source.hidden = !ranking.note;
             if (!ranking.rows.length) {
