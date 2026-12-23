@@ -1,15 +1,16 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 <head>
 	<title>FlamingoApp</title>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<link rel="stylesheet" href="assets/css/main.css" />
 	<link rel="stylesheet" href="assets/css/displayer.css" />
+	<link rel="stylesheet" href="assets/css/home.css" />
 	<link rel="icon" href="images/logoo.ico" type="image/x-icon">
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	<link rel="preconnect" href="https://flagcdn.com" crossorigin>
 </head>
-<link rel="preconnect" href="https://flagcdn.com" crossorigin>
 
 <body class="is-preload">
 
@@ -40,20 +41,46 @@
 		</div>
 	</header>
 
-	<!-- Banner -->
-	<section id="banner" class="major">
-		<div class="inner">
-			<header class="major">
-				<h1>FlamingoApp</h1>
-			</header>
-			<div class="content">
-				<p>Your hub for top music charts and trends</p>
-				<ul class="actions">
-					<li><a href="spotifycharts.html" class="button next scrolly">FIND CHARTS</a></li>
-				</ul>
+	<main class="flamingo-home">
+		<section class="home-edition" aria-labelledby="home-heading">
+			<h1>Music in the charts</h1>
+			<nav class="home-platforms" aria-label="Explore charts">
+				<a href="flamingocharts.html">Flamingo</a>
+				<a href="spotifycharts.html">Spotify</a>
+				<a href="applemusiccharts.html">Apple Music</a>
+				<a href="youtubecharts.html">YouTube</a>
+				<a href="billboardcharts.html">Billboard</a>
+			</nav>
+
+			<div class="home-stories">
+				<article class="home-lead" id="homeLead">
+					<img class="home-cover" alt="" width="320" height="320" hidden />
+					<div class="home-story">
+						<p class="home-kicker">Flamingo weekly · No. 1 song</p>
+						<h2 aria-live="polite">Loading the weekly leader…</h2>
+						<p class="home-summary"></p>
+						<p class="home-date"></p>
+						<a href="#chart-preview">See top songs <span aria-hidden="true">↓</span></a>
+					</div>
+				</article>
+				<div class="home-briefs">
+					<article class="home-story" id="homeNew">
+						<p class="home-kicker">Recent releases · No. 1</p>
+						<h2 aria-live="polite">Loading recent releases…</h2>
+						<p class="home-summary"></p>
+						<p class="home-date"></p>
+						<a href="flamingocharts.html">Explore Flamingo charts <span aria-hidden="true">→</span></a>
+					</article>
+					<article class="home-story" id="homeArtist">
+						<p class="home-kicker">Flamingo weekly · No. 1 artist</p>
+						<h2 aria-live="polite">Loading the leading artist…</h2>
+						<p class="home-date"></p>
+						<a href="#chart-preview-artists">See top artists <span aria-hidden="true">↓</span></a>
+					</article>
+				</div>
 			</div>
-		</div>
-	</section>
+			<noscript><p>Enable JavaScript to load the weekly rankings.</p></noscript>
+		</section>
 
 	<!-- Chart Preview Section -->
 	<section id="chart-preview">
@@ -120,13 +147,7 @@
 		</div>
 
 	</section>
-
-
-
-
-
-	</section>
-
+	</main>
 
 </div>
 
@@ -138,6 +159,7 @@
 <script src="assets/js/breakpoints.min.js" defer></script>
 <script src="assets/js/util.js" defer></script>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/chart-views.js" defer></script>
 <script src="assets/js/displayer.js" defer></script>
 
 
