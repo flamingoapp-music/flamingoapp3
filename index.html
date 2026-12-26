@@ -10,6 +10,26 @@
 	<link rel="icon" href="images/logoo.ico" type="image/x-icon">
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	<link rel="preconnect" href="https://flagcdn.com" crossorigin>
+<style>
+.home-edition{padding-top:2.5rem}
+.feature25{display:grid;grid-template-columns:42% 1fr;align-items:center;overflow:hidden;background:linear-gradient(110deg,#161326,#352338 60%,#22273f);border:1px solid #58405a;border-radius:18px;margin-bottom:1.2rem}
+.feature25 img{width:100%;height:clamp(270px,25vw,345px);object-fit:cover;object-position:center 31%;mask-image:linear-gradient(90deg,black 75%,transparent)}
+.feature25 span{padding:1.6rem}
+.feature25 b{color:#ffb1cc;text-transform:uppercase;font-size:.82rem;letter-spacing:.1em}
+.feature25 strong{display:block;font-size:clamp(1.9rem,3.3vw,3.2rem);line-height:1.05;letter-spacing:-.025em;margin:.65rem 0 1rem}
+.feature25 em{font-style:normal;color:#8ae7ce;font-weight:600}
+.feature25:hover strong{color:#ffb1cc}
+.home-edition .home-stories{grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-stories .home-briefs,.home-lead .home-story{display:contents}
+.home-stories #homeLead,.home-briefs .home-story{display:block;padding:1rem;background:linear-gradient(135deg,#292e49,#1d2135)}
+.home-stories .home-cover{width:clamp(65px,6vw,92px);border-radius:12px;float:right;margin:0 0 .6rem .6rem}
+#homeArtist img{border-radius:50%}
+.home-stories h2{font-size:1.36rem;line-height:1.1;margin:.4rem 0}
+.home-stories .home-summary,.home-stories a{font-size:1rem}
+.home-stories .home-date{clear:both}
+@media(max-width:950px){.home-edition .home-stories{grid-template-columns:1fr}}
+@media(max-width:700px){.feature25{grid-template-columns:1fr}.feature25 img{height:215px;mask-image:linear-gradient(black 80%,transparent)}.feature25 span{padding:1rem}.feature25 b{font-size:.7rem}}
+</style>
 </head>
 
 <body class="is-preload">
@@ -52,12 +72,11 @@
 				<a href="billboardcharts.html">Billboard</a>
 			</nav>
 
-			<a href="spotify-global-2026-12-20.html" style="display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;background:#23273c;border:1px solid #484c63;border-left:4px solid #ffb0c9;border-radius:12px;padding:1rem 1.25rem;margin-bottom:1rem;line-height:1.25">
-				<span style="flex:1 1 22rem">
-					<span style="display:block;color:#ffb0c9;font-size:.8rem;font-weight:700;letter-spacing:.08em;margin-bottom:.35rem">SPOTIFY GLOBAL · TOP 25 · 20 DEC 2026</span>
-					<strong style="font-size:clamp(1.15rem,2vw,1.6rem)">Wham! hold off Mariah Carey by 482,097 streams</strong>
-				</span>
-				<span style="color:#8ae7ce;font-weight:600">Read the story →</span>
+			<a class="feature25" href="spotify-global-2026-12-20.html">
+				<img src="images/wham-20261220.jpg" alt="Wham!" />
+				<span><b>Spotify Global · Top 25 · 20 Dec 2026</b>
+				<strong>Wham! hold off Mariah Carey by 482,097 streams</strong>
+				<em>Read the story →</em></span>
 			</a>
 
 			<div class="home-stories">
@@ -72,14 +91,14 @@
 					</div>
 				</article>
 				<div class="home-briefs">
-					<article class="home-story" id="homeNew">
+					<article class="home-story" id="homeNew"><img class="home-cover" hidden alt="" />
 						<p class="home-kicker">Recent releases · No. 1</p>
 						<h2 aria-live="polite">Loading recent releases…</h2>
 						<p class="home-summary"></p>
 						<p class="home-date"></p>
 						<a href="flamingocharts.html">Explore Flamingo charts <span aria-hidden="true">→</span></a>
 					</article>
-					<article class="home-story" id="homeArtist">
+					<article class="home-story" id="homeArtist"><img class="home-cover" hidden alt="" />
 						<p class="home-kicker">Flamingo weekly · No. 1 artist</p>
 						<h2 aria-live="polite">Loading the leading artist…</h2>
 						<p class="home-date"></p>
@@ -168,7 +187,7 @@
 <script src="assets/js/util.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/chart-views.js" defer></script>
-<script src="assets/js/displayer.js" defer></script>
+<script src="assets/js/displayer.js?v=25photo" defer></script>
 
 
 </body>

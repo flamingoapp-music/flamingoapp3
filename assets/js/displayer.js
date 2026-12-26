@@ -362,7 +362,7 @@
 		const cover = $(".home-cover", panel);
 		if (cover) {
 			cover.addEventListener("error", () => { cover.src = DEFAULT_COVER; }, { once: true });
-			cover.src = safeExternalURL(leader.CoverImage) || DEFAULT_COVER;
+			cover.src = safeExternalURL(isArtist ? leader.SpotifyImageURL : leader.CoverImage) || DEFAULT_COVER;
 			cover.hidden = false;
 		}
 	}
