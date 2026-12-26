@@ -239,6 +239,10 @@
 	function makeRankingCard(row, artistView, feature) {
 		const card = document.createElement("article");
 		card.className = artistView ? "chart-card artist-card" : "chart-card";
+		const rank = document.createElement("span");
+		rank.className = "ranking-position";
+		rank.textContent = row.Position;
+		card.appendChild(rank);
 		const name = artistView ? row.Artist : row.Title;
 		const image = document.createElement("img");
 		image.className = "chart-img";
@@ -260,7 +264,10 @@
 		const title = document.createElement("div");
 		title.className = "chart-title";
 		title.textContent = name;
-		card.appendChild(title);
+		const details = document.createElement("div");
+		details.className = "ranking-details";
+		details.appendChild(title);
+		card.appendChild(details);
 		if (artistView) {
 			const country = String(row.Country || feature?.Country || "").trim().toLowerCase();
 			if (/^[a-z]{2}$/.test(country)) {
@@ -272,7 +279,7 @@
 				flag.height = 18;
 				flag.loading = "lazy";
 				flag.onerror = () => flag.remove();
-				card.appendChild(flag);
+				details.appendChild(flag);
 			}
 		} else {
 			const artist = document.createElement("div");
@@ -295,15 +302,16 @@
 				cursor = entry.start + entry.label.length;
 			}
 			artist.appendChild(document.createTextNode(credit.slice(cursor)));
-			card.appendChild(artist);
+			details.appendChild(artist);
 		}
 		return card;
 	}
-	function initRankingPanel(container, tabs, paths, artistView) {
+	function initRankingPanel(container, tabs, rankings) {
 		if (!container) return;
 		let version = 0;
 		async function render(key) {
 			const request = ++version;
+			const [path, artistView] = rankings[key];
 			for (const tab of tabs) {
 				const active = tab.dataset.chart === key;
 				tab.classList.toggle("active", active);
@@ -311,12 +319,12 @@
 			}
 			container.textContent = "Loading ranking…";
 			const [data, features] = await Promise.all([
-				getJSON(paths[key]),
+				getJSON(path),
 				artistView ? getJSON(JSON_BASE_ALL + "ARTIST_FEATURES.json") : [],
 			]);
 			if (request !== version) return;
 			if (!Array.isArray(data) || !data.length) {
-				container.textContent = "Could not load the " + key.toUpperCase() + " ranking.";
+				container.textContent = "Could not load this ranking.";
 				return;
 			}
 			const byID = indexBy(features, "ArtistID");
@@ -325,17 +333,15 @@
 			));
 		}
 		for (const tab of tabs) tab.addEventListener("click", () => render(tab.dataset.chart));
-		render("general");
+		render("topSongs");
 	}
 
-	initRankingPanel($("#chartCardsContainer"), $$(".chart-tab"), {
-		general: JSON_BASE_ALL + "top_15_flamingo_current_week.json",
-		new: JSON_BASE_SONGS + "top_15_new_songs.json",
-	}, false);
-	initRankingPanel($("#chartCardsContainerArtists"), $$(".chart-tab-artist"), {
-		general: JSON_BASE_ALL + "artists_top15_flamingo_current_week.json",
-		new: JSON_BASE_ARTISTS + "artists_top15_new.json",
-	}, true);
+	initRankingPanel($("#chartCardsContainer"), $$(".ranking-options button"), {
+		topSongs: [JSON_BASE_ALL + "top_15_flamingo_current_week.json", false],
+		newSongs: [JSON_BASE_SONGS + "top_15_new_songs.json", false],
+		topArtists: [JSON_BASE_ALL + "artists_top15_flamingo_current_week.json", true],
+		newArtists: [JSON_BASE_ARTISTS + "artists_top15_new.json", true],
+	});
 
 	// STREAMING HIGHLIGHTS
 	// ======================================================

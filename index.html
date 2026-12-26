@@ -11,7 +11,7 @@
 	<link rel="stylesheet" href="assets/css/news.css" />
 	<script src="assets/js/news.js" defer></script>
     <link rel="stylesheet" href="assets/css/editorial.css">
-<link rel="stylesheet" href="assets/css/front.css?v=mobile-grid-2"><script defer src="assets/js/pulse.js"></script></head>
+<link rel="stylesheet" href="assets/css/front.css?v=ranking-panel-1"><script defer src="assets/js/pulse.js"></script></head>
 <link rel="preconnect" href="https://flagcdn.com" crossorigin>
 
 <body class="is-preload">
@@ -58,49 +58,16 @@
     </section>
 
     <!-- Chart Preview Section -->
-	<section id="chart-preview">
-		<header class="section-header">
-			<h2>Top Songs</h2>
-
-		</header>
-
-		<div class="chart-toggle-buttons">
-			<button type="button" class="chart-tab active" data-chart="general" aria-pressed="true">GENERAL</button>
-			<button type="button" class="chart-tab" data-chart="new" aria-pressed="false">NEW</button>
+	<section id="chart-preview" class="home-rankings" aria-labelledby="home-rankings-title">
+		<h2 id="home-rankings-title">Flamingo Rankings</h2>
+		<div class="ranking-options" role="group" aria-label="Choose a ranking">
+			<button type="button" data-chart="topSongs" aria-pressed="true">Top Songs</button>
+			<button type="button" data-chart="newSongs" aria-pressed="false">New Songs</button>
+			<button type="button" data-chart="topArtists" aria-pressed="false">Top Artists</button>
+			<button type="button" data-chart="newArtists" aria-pressed="false">New Artists</button>
 		</div>
-
-		<div class="chart-cards" id="chartCardsContainer" aria-live="polite">
-
-		</div>
-
+		<div id="chartCardsContainer" aria-live="polite"></div>
 	</section>
-
-	<section id="chart-preview-artists">
-		<header class="section-header">
-			<h2>Top Artists</h2>
-
-		</header>
-
-		<div class="chart-toggle-buttons">
-			<button type="button" class="chart-tab-artist active" data-chart="general" aria-pressed="true">GENERAL</button>
-			<button type="button" class="chart-tab-artist" data-chart="new" aria-pressed="false">NEW</button>
-		</div>
-
-		<div class="chart-cards" id="chartCardsContainerArtists" aria-live="polite">
-
-		</div>
-
-
-	</section>
-
-
-
-
-
-
-
-	</section>
-
 
 </div>
 
@@ -112,7 +79,7 @@
 <script src="assets/js/breakpoints.min.js" defer></script>
 <script src="assets/js/util.js" defer></script>
 <script src="assets/js/main.js" defer></script>
-<script src="assets/js/displayer.js" defer></script>
+<script src="assets/js/displayer.js?v=ranking-panel-1" defer></script>
 
 
 </body>
