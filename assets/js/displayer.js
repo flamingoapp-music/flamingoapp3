@@ -328,50 +328,14 @@
 		render("general");
 	}
 
-	const songRankings = {
+	initRankingPanel($("#chartCardsContainer"), $$(".chart-tab"), {
 		general: JSON_BASE_ALL + "top_15_flamingo_current_week.json",
 		new: JSON_BASE_SONGS + "top_15_new_songs.json",
-	};
-	const artistRankings = {
+	}, false);
+	initRankingPanel($("#chartCardsContainerArtists"), $$(".chart-tab-artist"), {
 		general: JSON_BASE_ALL + "artists_top15_flamingo_current_week.json",
 		new: JSON_BASE_ARTISTS + "artists_top15_new.json",
-	};
-
-	async function renderHomeStory(panel, path, isArtist = false) {
-		if (!panel) return;
-		const rows = await getJSON(path);
-		const leader = (Array.isArray(rows) ? rows : []).find(row => Number(row?.Position) === 1);
-		const headline = $("h2", panel);
-		const title = isArtist ? leader?.Artist : leader?.Title;
-		if (!title) {
-			headline.textContent = "Ranking unavailable";
-			return;
-		}
-
-		headline.textContent = title;
-		const summary = $(".home-summary", panel);
-		if (summary) {
-			const countries = Number(leader.CountryCount);
-			const reach = Number.isInteger(countries) && countries > 0
-				? " · Charted in " + countries + (countries === 1 ? " market" : " markets")
-				: "";
-			summary.textContent = (leader.Artist || "") + reach;
-		}
-		$(".home-date", panel).textContent = formatChartWeekRange(leader.CurrentWeek);
-
-		const cover = $(".home-cover", panel);
-		if (cover) {
-			cover.addEventListener("error", () => { cover.src = DEFAULT_COVER; }, { once: true });
-			cover.src = safeExternalURL(isArtist ? leader.SpotifyImageURL : leader.CoverImage) || DEFAULT_COVER;
-			cover.hidden = false;
-		}
-	}
-
-	renderHomeStory($("#homeLead"), songRankings.general);
-	renderHomeStory($("#homeNew"), songRankings.new);
-	renderHomeStory($("#homeArtist"), artistRankings.general, true);
-	initRankingPanel($("#chartCardsContainer"), $$(".chart-tab"), songRankings, false);
-	initRankingPanel($("#chartCardsContainerArtists"), $$(".chart-tab-artist"), artistRankings, true);
+	}, true);
 
 	// STREAMING HIGHLIGHTS
 	// ======================================================

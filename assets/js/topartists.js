@@ -171,7 +171,12 @@ document.addEventListener("DOMContentLoaded", () => {
             const getArtist = artistCatalog(await read(chartsBase + "ARTIST_FEATURES.json"));
             if (current !== version) return;
             const ranking = code === "flamingo"
-                ? { rows: await read(artistBase + view.value + ".json"), empty: "No artists in this ranking." }
+                ? {
+                    rows: await read(news
+                        ? artistBase + "artists_new.json"
+                        : chartsBase + "artists_top15_flamingo_current_week.json"),
+                    empty: "No artists in this ranking."
+                }
                 : await platformRanking(code, news, getArtist);
             if (current !== version) return;
             if (news && code === "flamingo" && ranking.rows.length) ranking.note = "First Flamingo chart appearance · " + ranking.rows[0].FirstChartWeek;
