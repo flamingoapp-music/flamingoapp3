@@ -1,5 +1,25 @@
 (() => {
     const stories = [
+
+    {
+        "url": "january-2026-dec26.html",
+        "image": "images/january-dec26.jpg",
+        "edition": "Flamingo · New music · 21–27 Dec 2026 · Provisional",
+        "title": "Five songs to take into January once the holiday playlist ends"
+    },
+    {
+        "url": "north-2026-dec26.html",
+        "image": "images/north-dec26.jpg",
+        "edition": "Spotify · US & Canada · 25 Dec 2026",
+        "title": "Wham! win Canada by 495 streams as Brenda Lee takes the US"
+    },
+    {
+        "url": "south-2026-dec26.html",
+        "image": "images/south-dec26.jpg",
+        "edition": "Spotify · South America · 25 Dec 2026",
+        "title": "One song tops three of five South American charts"
+    }
+,
         {
             url: "top-artists-2026-w52.html",
             image: "images/w52-mariah.jpg",
