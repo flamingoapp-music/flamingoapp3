@@ -31,3 +31,57 @@ section.editorial-front{display:grid;width:min(1250px,94%);margin:3rem auto;grid
 #pulse .pulse-icon:empty:not(.fab) { display: none; }
 #pulse .pulse-flag { width: 20px; height: auto; border-radius: 2px; }
 #pulse .pulse-flag[hidden] { display: none; }
+
+/* Compact ranking cards on phones, with the last row centered. */
+@media (max-width: 600px) {
+    :is(#chartCardsContainer, #chartCardsContainerArtists) {
+        gap: 12px 8px;
+        margin: 1.25rem auto 0;
+        width: min(100%, 460px);
+    }
+
+    :is(#chartCardsContainer, #chartCardsContainerArtists) .chart-card {
+        flex: 0 0 calc((100% - 16px) / 3);
+        min-width: 0;
+        padding: 5px 5px 9px;
+        border-radius: 10px;
+    }
+
+    :is(#chartCardsContainer, #chartCardsContainerArtists) .chart-img {
+        display: block;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 7px;
+    }
+
+    :is(#chartCardsContainer, #chartCardsContainerArtists) .chart-card .chart-title {
+        margin-top: 7px;
+        font-size: clamp(14px, 3.7vw, 18px);
+        line-height: 1.24;
+        overflow-wrap: anywhere;
+    }
+
+    :is(#chartCardsContainer, #chartCardsContainerArtists) .chart-card .chart-artist {
+        margin-top: 4px;
+        font-size: clamp(13px, 3.4vw, 16px);
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+}
+
+.pulse-sidebar { display: none; }
+@media (min-width: 1100px) and (hover: hover) and (pointer: fine) {
+    body.has-pulse-sidebar { padding-right: clamp(304px, 25vw, 358px); }
+    #pulse.pulse-sidebar {
+        display: block;
+        position: fixed;
+        right: 16px;
+        top: 5.4rem;
+        width: clamp(280px, 23vw, 320px);
+        max-height: calc(100dvh - 6.4rem);
+        overflow: auto;
+        box-sizing: border-box;
+        z-index: 10;
+        color: #fff;
+    }
+}
