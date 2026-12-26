@@ -1,260 +1,436 @@
 {
   "Platform": "am",
   "Market": "PE",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-20",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-13",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-25",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-20",
   "Status": "AVAILABLE",
   "GeneralFile": "am_pe.json",
   "NewFile": "chart_new_am_pe.json",
   "Tracks": [
     {
-      "Position": 4,
-      "SongID": 1274875508,
-      "Title": "Romansexx del Ruido",
-      "Artist": "Feid & Álvaro Díaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "Position": 1,
+      "SongID": 118967,
+      "Title": "Santa Claus Llegó a La Ciudad",
+      "Artist": "Luis Miguel",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315a3198274f6ddbebc681670",
+      "ArtistLinks": [
+        {
+          "Artist": "Luis Miguel",
+          "SpotifyURL": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 7,
-      "SongID": 1274875509,
-      "Title": "LOS TUYOS SI",
-      "Artist": "Feid & Álvaro Díaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "Position": 3,
+      "SongID": 1281434,
+      "Title": "All I Want for Christmas Is You",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+      "ArtistLinks": [
+        {
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 6,
+      "SongID": 1285218,
+      "Title": "Feliz Navidad",
+      "Artist": "José Feliciano",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
+      "ArtistLinks": [
+        {
+          "Artist": "José Feliciano",
+          "SpotifyURL": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 11,
-      "SongID": 1274875510,
-      "Title": "Dualingo",
+      "SongID": 245666,
+      "Title": "Cholito Jesús",
+      "Artist": "Los Toribianitos",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739aa79f4cbfebcb449ddb3dbf",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 17,
+      "SongID": 1277459,
+      "Title": "It's the Most Wonderful Time of the Year",
+      "Artist": "Andy Williams",
+      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
+      "ArtistLinks": [
+        {
+          "Artist": "Andy Williams",
+          "SpotifyURL": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 9713,
+      "Title": "Santa Tell Me",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 1284716,
+      "Title": "Ven A Cantar",
+      "Artist": "Yuri, Tatiana, Arianna, Denise de Kalafe, Mijares, Pandora, Daniela Romo, Hernaldo Zuniga & Oscar Athie",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d1d9c74bb5c781be616af476",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 29,
+      "SongID": 13005,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Bobby Helms",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+      "ArtistLinks": [
+        {
+          "Artist": "Bobby Helms",
+          "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 36,
+      "SongID": 118690,
+      "Title": "Holly Jolly Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 46,
+      "SongID": 26086,
+      "Title": "Blanca Navidad",
+      "Artist": "Luis Miguel",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315a3198274f6ddbebc681670",
+      "ArtistLinks": [
+        {
+          "Artist": "Luis Miguel",
+          "SpotifyURL": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 50,
+      "SongID": 1271,
+      "Title": "Underneath the Tree",
+      "Artist": "Kelly Clarkson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 55,
+      "SongID": 1274804551,
+      "Title": "Snowman",
+      "Artist": "Sia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "ArtistLinks": [
+        {
+          "Artist": "Sia",
+          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+          "ArtistID": 104454
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 59,
+      "SongID": 578,
+      "Title": "Let It Snow! Let It Snow! Let It Snow!",
+      "Artist": "Dean Martin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+      "ArtistLinks": [
+        {
+          "Artist": "Dean Martin",
+          "SpotifyURL": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 62,
+      "SongID": 1281423,
+      "Title": "Rockin' Around the Christmas Tree (Single Version)",
+      "Artist": "Brenda Lee",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
+      "ArtistLinks": [
+        {
+          "Artist": "Brenda Lee",
+          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 63,
+      "SongID": 1282823,
+      "Title": "It's Beginning to Look a Lot like Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 64,
+      "SongID": 22688,
+      "Title": "Sleigh Ride",
+      "Artist": "The Ronettes",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f0d5a8ff630fd5944c3936d",
+      "ArtistLinks": [
+        {
+          "Artist": "The Ronettes",
+          "SpotifyURL": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 65,
+      "SongID": 4920,
+      "Title": "Aquel Nap ZzZz",
+      "Artist": "Rauw Alejandro",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f793c0c53727d8c5c950f809",
+      "ArtistLinks": [
+        {
+          "Artist": "Rauw Alejandro",
+          "SpotifyURL": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 109570,
+      "Title": "Mistletoe",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 127,
+      "SongID": 123825,
+      "Title": "Los Peces en el Río",
+      "Artist": "Pandora",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d1d9c74bb5c781be616af476",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 129,
+      "SongID": 1274833156,
+      "Title": "Cozy Little Christmas",
+      "Artist": "Katy Perry",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
+      "ArtistLinks": [
+        {
+          "Artist": "Katy Perry",
+          "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 133,
+      "SongID": 1274875511,
+      "Title": "GS VOL 2",
       "Artist": "Feid & Álvaro Díaz",
       "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 12,
-      "SongID": 1274875512,
-      "Title": "Lagrimita",
-      "Artist": "Feid & Álvaro Díaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
+      "Position": 135,
+      "SongID": 179210,
+      "Title": "Te Vas",
+      "Artist": "Grupo 5",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d3c4cb0d3096e3ab4bb4f3db",
+      "ArtistLinks": [
+        {
+          "Artist": "Grupo 5",
+          "SpotifyURL": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 143,
+      "SongID": 179118,
+      "Title": "El Ritmo de Mi Corazón",
+      "Artist": "Grupo 5",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cc18878d944c58f091948036",
+      "ArtistLinks": [
+        {
+          "Artist": "Grupo 5",
+          "SpotifyURL": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 157,
+      "SongID": 179112,
+      "Title": "Motor Y Motivo",
+      "Artist": "Grupo 5",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730d64c35e92cfafcabd0cba46",
+      "ArtistLinks": [
+        {
+          "Artist": "Grupo 5",
+          "SpotifyURL": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 171,
+      "SongID": 245641,
+      "Title": "Eres Mi Bien",
+      "Artist": "Grupo 5",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735cde9e7056f52e796218e3f1",
+      "ArtistLinks": [
+        {
+          "Artist": "Grupo 5",
+          "SpotifyURL": "https://open.spotify.com/artist/0l8RtvcBMjeOqfgRSVo2d6"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 173,
+      "SongID": 601306,
+      "Title": "Olvídame",
+      "Artist": "Corazón Serrano",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349ebb619a529370c825ff111",
+      "ArtistLinks": [
+        {
+          "Artist": "Corazón Serrano",
+          "SpotifyURL": "https://open.spotify.com/artist/4UuICMmKQKNyCJfBg6lFFD"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 183,
+      "SongID": 1290009,
+      "Title": "Cuando se Ama",
+      "Artist": "Masiel Malaga Y Su Salsa Red",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c701bdcb5b9e0128ad1f5a0f",
+      "ArtistLinks": [
+        {
+          "Artist": "Masiel Malaga Y Su Salsa Red",
+          "SpotifyURL": "https://open.spotify.com/artist/5YP9xkr9fmA28e2XWOrouc"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 184,
+      "SongID": 179216,
+      "Title": "Paloma ajena",
+      "Artist": "Agua Marina",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27339252907d5d0776adc551c30",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 119,
-      "SongID": 1274872004,
-      "Title": "The End Of The World (From “Avengers: Doomsday”)",
-      "Artist": "SIENNA SPIRO",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330f4e9f1df826d5d2da6af34",
-      "ArtistLinks": [
-        {
-          "Artist": "SIENNA SPIRO",
-          "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 134,
-      "SongID": 632,
-      "Title": "Back In Black",
-      "Artist": "AC/DC",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ff191d7fbdb5a13eaf84132b",
-      "ArtistLinks": [
-        {
-          "Artist": "AC/DC",
-          "SpotifyURL": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 137,
-      "SongID": 1274875542,
-      "Title": "cigarette smoke (live from The Unraveled Tour)",
-      "Artist": "Olivia Rodrigo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ab425098cbb893b6b7e9389",
-      "ArtistLinks": [
-        {
-          "Artist": "Olivia Rodrigo",
-          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 168,
-      "SongID": 33549,
-      "Title": "Permitame (feat. Yandel)",
-      "Artist": "Tony Dize, Yandel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27386f54c23950987a4bd0eba02",
-      "ArtistLinks": [
-        {
-          "Artist": "Tony Dize",
-          "SpotifyURL": "https://open.spotify.com/artist/3LKXWvXFWrkwUzJWxzwVpW"
-        },
-        {
-          "Artist": "Yandel",
-          "SpotifyURL": "https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 178,
-      "SongID": 17762,
-      "Title": "EQUIX",
-      "Artist": "Myke Towers",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d646ace05ec913ac690a00c3",
-      "ArtistLinks": [
-        {
-          "Artist": "Myke Towers",
-          "SpotifyURL": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 180,
-      "SongID": 1274847751,
-      "Title": "Solos (feat. Plan B)",
-      "Artist": "Tony Dize",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb87cf1fbb9ae7af0555023a",
-      "ArtistLinks": [
-        {
-          "Artist": "Tony Dize",
-          "SpotifyURL": "https://open.spotify.com/artist/3LKXWvXFWrkwUzJWxzwVpW"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 188,
-      "SongID": 123544,
-      "Title": "El Teléfono",
-      "Artist": "Héctor El Father & Wisin & Yandel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d48062765f4871ca6a2917e1",
-      "ArtistLinks": [
-        {
-          "Artist": "Héctor \"El Father\"",
-          "SpotifyURL": "https://open.spotify.com/artist/2TjgzYcbTdsZjbT9OItIeB"
-        },
-        {
-          "Artist": "Wisin & Yandel",
-          "SpotifyURL": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 7517,
-      "Title": "Dale Don Dale",
-      "Artist": "Don Omar",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b4070df60fced11f282548d0",
-      "ArtistLinks": [
-        {
-          "Artist": "Don Omar",
-          "SpotifyURL": "https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 190,
-      "SongID": 9437,
-      "Title": "¿Qué Tengo Que Hacer?",
-      "Artist": "Daddy Yankee",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bcc30c5fa48fca3218c3ffa4",
-      "ArtistLinks": [
-        {
-          "Artist": "Daddy Yankee",
-          "SpotifyURL": "https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 191,
-      "SongID": 123144,
-      "Title": "La Pregunta",
-      "Artist": "J Alvarez",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e93cfba8e8b807ad53171216",
-      "ArtistLinks": [
-        {
-          "Artist": "J Alvarez",
-          "SpotifyURL": "https://open.spotify.com/artist/6XFITTl7cFTdopDY3lUdlY"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 193,
-      "SongID": 40592,
-      "Title": "Reggaeton Latino",
-      "Artist": "Boy Wonder CF, Don Omar",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738941b42660532a333599d605",
-      "ArtistLinks": [
-        {
-          "Artist": "Boy Wonder CF",
-          "SpotifyURL": "https://open.spotify.com/artist/01nUdqwuIHCHLZNP2TvYVF"
-        },
-        {
-          "Artist": "Don Omar",
-          "SpotifyURL": "https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 198,
-      "SongID": 151,
-      "Title": "Do I Wanna Know?",
-      "Artist": "Arctic Monkeys",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
-      "ArtistLinks": [
-        {
-          "Artist": "Arctic Monkeys",
-          "SpotifyURL": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

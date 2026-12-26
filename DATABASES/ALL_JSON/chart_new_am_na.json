@@ -1,232 +1,389 @@
 {
   "Platform": "am",
   "Market": "NA",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-20",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-13",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-25",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-20",
   "Status": "AVAILABLE",
   "GeneralFile": "am_na.json",
   "NewFile": "chart_new_am_na.json",
   "Tracks": [
     {
-      "Position": 35,
-      "SongID": 1274812260,
-      "Title": "Shikishiki (feat. Nally)",
+      "Position": 9,
+      "SongID": 1281434,
+      "Title": "All I Want for Christmas Is You",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+      "ArtistLinks": [
+        {
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 54,
+      "SongID": 13005,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Bobby Helms",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+      "ArtistLinks": [
+        {
+          "Artist": "Bobby Helms",
+          "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 62,
+      "SongID": 109570,
+      "Title": "Mistletoe",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 73,
+      "SongID": 1271,
+      "Title": "Underneath the Tree",
+      "Artist": "Kelly Clarkson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 78,
+      "SongID": 9713,
+      "Title": "Santa Tell Me",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 111,
+      "SongID": 1282823,
+      "Title": "It's Beginning to Look a Lot like Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 804551,
+      "Title": "Like It's Christmas",
+      "Artist": "Jonas Brothers",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e393950ed26cf61970d1e798",
+      "ArtistLinks": [
+        {
+          "Artist": "Jonas Brothers",
+          "SpotifyURL": "https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 125,
+      "SongID": 1281461,
+      "Title": "Mary's Boy Child / Oh My Lord",
+      "Artist": "Boney M.",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27350aa0f2afd71cc8da311742d",
+      "ArtistLinks": [
+        {
+          "Artist": "Boney M.",
+          "SpotifyURL": "https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 127,
+      "SongID": 1274870657,
+      "Title": "take me home (4 christmas)",
+      "Artist": "Olivia Rodrigo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273046e076b1fba2bac0770f65f",
+      "ArtistLinks": [
+        {
+          "Artist": "Olivia Rodrigo",
+          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 164,
+      "SongID": 1274816725,
+      "Title": "Siku Enene",
+      "Artist": "Nakale",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273672c716454a950da824e906c",
+      "ArtistLinks": [
+        {
+          "Artist": "Nakale",
+          "SpotifyURL": "https://open.spotify.com/artist/60VL6rbgTEbU8Ee2bm8AJf"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 169,
+      "SongID": 1274800261,
+      "Title": "Dorado",
+      "Artist": "DJ Vuyo, Page",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af3c59a754932814bae117e0",
+      "ArtistLinks": [
+        {
+          "Artist": "DJ Vuyo",
+          "SpotifyURL": "https://open.spotify.com/artist/2M4AAIPp6QTdiyb9tik039"
+        },
+        {
+          "Artist": "Page",
+          "SpotifyURL": "https://open.spotify.com/artist/5Fzm75kD7tt6ldqv3TInbG"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 178,
+      "SongID": 1274844620,
+      "Title": "Arikana Muhona Uandje",
+      "Artist": "Jacky Kasenda",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273abdc4ff2fcc031c753f9db72",
+      "ArtistLinks": [
+        {
+          "Artist": "Jacky Kasenda",
+          "SpotifyURL": "https://open.spotify.com/artist/2kjneM8fQxKAdjXlNw5ugv"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 180,
+      "SongID": 1227498,
+      "Title": "Residuals",
+      "Artist": "Chris Brown",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731abf43c4daa3767d9357aee2",
+      "ArtistLinks": [
+        {
+          "Artist": "Chris Brown",
+          "SpotifyURL": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 181,
+      "SongID": 1274850584,
+      "Title": "My Boeta",
       "Artist": "Gazza",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27320399f391d3e3322af9fef12",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734bcf3a09351bf13ae97d5dbc",
       "ArtistLinks": [
         {
           "Artist": "Gazza",
           "SpotifyURL": "https://open.spotify.com/artist/2iJAcAiEP4hi9ITa5TV42U"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 119,
-      "SongID": 1274851949,
-      "Title": "Piano Man",
-      "Artist": "Brandy",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8d806919cb602e1c7ccad5b",
+      "Position": 188,
+      "SongID": 1274833161,
+      "Title": "Under The Mistletoe",
+      "Artist": "Kelly Clarkson & Brett Eldredge",
+      "CoverImage": "",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 190,
+      "SongID": 1274873653,
+      "Title": "Officially Christmas",
+      "Artist": "Dan + Shay",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361b897df4787ebe3a8fbca46",
       "ArtistLinks": [
         {
-          "Artist": "Brandy",
-          "SpotifyURL": "https://open.spotify.com/artist/05oH07COxkXKIMt6mIPRee"
+          "Artist": "Dan + Shay",
+          "SpotifyURL": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 153,
-      "SongID": 1278235,
-      "Title": "ZEP (feat. Uncool MC)",
-      "Artist": "Dj Smallz, ZinedinexSguche, 031CHOPPA, Uncool MC",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27330e652e0e73eb7741fedb888",
+      "Position": 191,
+      "SongID": 1245961,
+      "Title": "uMoya",
+      "Artist": "Thukuthela, GL_Ceejay, JAZZWRLD & Makhadzi Entertainment",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c2a66fc9b9938f38f2cafebd",
       "ArtistLinks": [
         {
-          "Artist": "Dj Smallz",
-          "SpotifyURL": "https://open.spotify.com/artist/4TvbQDO2cOQqr9oCKHaGTM"
+          "Artist": "Thukuthela",
+          "SpotifyURL": "https://open.spotify.com/artist/4yNx0crmKm3VRGTjWR1L3n"
         },
         {
-          "Artist": "ZinedinexSguche",
-          "SpotifyURL": "https://open.spotify.com/artist/3p375AB4ZQn1HKupXuDCCX"
+          "Artist": "GL_Ceejay",
+          "SpotifyURL": "https://open.spotify.com/artist/3KC80ll13daYYiCUGEoXSh"
         },
         {
-          "Artist": "031CHOPPA",
-          "SpotifyURL": "https://open.spotify.com/artist/5CqbErFqBV89u0gqQfH3ks"
+          "Artist": "JAZZWRLD",
+          "SpotifyURL": "https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz"
         },
         {
-          "Artist": "Uncool MC",
-          "SpotifyURL": "https://open.spotify.com/artist/6t3c6bpXVLzQGiKf00urM1"
+          "Artist": "Makhadzi Entertainment",
+          "SpotifyURL": "https://open.spotify.com/artist/24Hon9044L6JUKWcqQSjma"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 155,
-      "SongID": 1274858162,
-      "Title": "Tsotsi",
-      "Artist": "Njelic, MalumNator, De Mthuda, Ntokzin",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27399a3b6ca4cf3bf624e870a37",
+      "Position": 194,
+      "SongID": 1274829997,
+      "Title": "Shi Shi Shi Shi",
+      "Artist": "Tate Buti, Kamati, Glo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e54f5d46e92798d0212a0485",
       "ArtistLinks": [
         {
-          "Artist": "Njelic",
-          "SpotifyURL": "https://open.spotify.com/artist/7MKSufJrPmpqpg2mVWJET1"
+          "Artist": "Tate Buti",
+          "SpotifyURL": "https://open.spotify.com/artist/3zp2UaZwdmvfZFskEPg87o"
         },
         {
-          "Artist": "MalumNator",
-          "SpotifyURL": "https://open.spotify.com/artist/25IVkspnS4ZKKxGVyOgVnK"
+          "Artist": "Kamati",
+          "SpotifyURL": "https://open.spotify.com/artist/3Aydxcg8WDtQQE6jLbzOU6"
         },
+        {
+          "Artist": "Glo",
+          "SpotifyURL": "https://open.spotify.com/artist/57lHOS3cwtkUcudvVWGehR"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 196,
+      "SongID": 1274814936,
+      "Title": "Merry Christmas",
+      "Artist": "Ed Sheeran & Elton John",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+          "ArtistID": 92
+        },
+        {
+          "Artist": "Elton John",
+          "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+          "ArtistID": 298
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 197,
+      "SongID": 1274804877,
+      "Title": "I Was Born for This",
+      "Artist": "Tate Buti, Ponti, Gazza",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c99eaa553e238e990cd7d537",
+      "ArtistLinks": [
+        {
+          "Artist": "Tate Buti",
+          "SpotifyURL": "https://open.spotify.com/artist/3zp2UaZwdmvfZFskEPg87o"
+        },
+        {
+          "Artist": "Ponti",
+          "SpotifyURL": "https://open.spotify.com/artist/3njf3L1kDGzE66uu2WlJN0"
+        },
+        {
+          "Artist": "Gazza",
+          "SpotifyURL": "https://open.spotify.com/artist/2iJAcAiEP4hi9ITa5TV42U"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 199,
+      "SongID": 187344,
+      "Title": "John Wick",
+      "Artist": "De Mthuda, Sir Trill, Da Muziqal Chef",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273859034ee079c678b8ccb5f72",
+      "ArtistLinks": [
         {
           "Artist": "De Mthuda",
           "SpotifyURL": "https://open.spotify.com/artist/1w2P5nNsO5W7FYq2Oui0cM"
         },
         {
-          "Artist": "Ntokzin",
-          "SpotifyURL": "https://open.spotify.com/artist/01n03WadoqgmHHDQ24v3kV"
+          "Artist": "Sir Trill",
+          "SpotifyURL": "https://open.spotify.com/artist/4QkKUb73NVonTlAZaShsuY"
+        },
+        {
+          "Artist": "Da Muziqal Chef",
+          "SpotifyURL": "https://open.spotify.com/artist/25uuaH9QdKIygoWTDzKuve"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 170,
-      "SongID": 1274851720,
-      "Title": "Can U Feel It",
-      "Artist": "The Dogg & Tre",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273293d8b484beea173f359052b",
-      "ArtistLinks": [
-        {
-          "Artist": "The Dogg",
-          "SpotifyURL": "https://open.spotify.com/artist/0mgv8nkOOVpolrVGpgDzNY"
-        },
-        {
-          "Artist": "Tre",
-          "SpotifyURL": "https://open.spotify.com/artist/1miSWDJtC6fhHpafROHANS"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 171,
-      "SongID": 1274813406,
-      "Title": "Wiibalanca",
-      "Artist": "Young T WokOngha",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731666639e7a81add4e8226c57",
-      "ArtistLinks": [
-        {
-          "Artist": "Young T WokOngha",
-          "SpotifyURL": "https://open.spotify.com/artist/6pmkL5XX2ndBDlLEP4jJk2"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 175,
-      "SongID": 1274851719,
-      "Title": "Ubaba wam",
-      "Artist": "Beekay Monalayzzar, METT4LIQ-151, UDUBE & Simah Nation",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b8ae89aac8a17f78f1050d5f",
-      "ArtistLinks": [
-        {
-          "Artist": "Beekay Monalayzzar",
-          "SpotifyURL": "https://open.spotify.com/artist/4JWpONb9Zo8S3YBFCGKmgR"
-        },
-        {
-          "Artist": "METT4LIQ-151",
-          "SpotifyURL": "https://open.spotify.com/artist/2M7J7R1eUUTJ048WSvqhNp"
-        },
-        {
-          "Artist": "UDUBE",
-          "SpotifyURL": "https://open.spotify.com/artist/6GEiTTDQEpIGf3E3Ow4YR9"
-        },
-        {
-          "Artist": "Simah Nation",
-          "SpotifyURL": "https://open.spotify.com/artist/2UaDSBdb4aZzEBF9jiOVR2"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 177,
-      "SongID": 1274862560,
-      "Title": "Long Distance",
-      "Artist": "Brandy",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c8d806919cb602e1c7ccad5b",
-      "ArtistLinks": [
-        {
-          "Artist": "Brandy",
-          "SpotifyURL": "https://open.spotify.com/artist/05oH07COxkXKIMt6mIPRee"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 183,
-      "SongID": 1274872631,
-      "Title": "He He He",
-      "Artist": "The Dogg",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273293d8b484beea173f359052b",
-      "ArtistLinks": [
-        {
-          "Artist": "The Dogg",
-          "SpotifyURL": "https://open.spotify.com/artist/0mgv8nkOOVpolrVGpgDzNY"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 194,
-      "SongID": 17576,
-      "Title": "Nana Thula (feat. Njelic, Young Stunna, Nkosazana Daughter & Xolani Guitar)",
-      "Artist": "Kabza De Small, DJ Maphorisa, Njelic, Young Stunna, Nkosazana Daughter, Xolani Guitar",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ac2a1618191017ea1b175b5c",
-      "ArtistLinks": [
-        {
-          "Artist": "Kabza De Small",
-          "SpotifyURL": "https://open.spotify.com/artist/1bNjWBFWsAAzZSR59lRdpR"
-        },
-        {
-          "Artist": "DJ Maphorisa",
-          "SpotifyURL": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
-        },
-        {
-          "Artist": "Njelic",
-          "SpotifyURL": "https://open.spotify.com/artist/7MKSufJrPmpqpg2mVWJET1"
-        },
-        {
-          "Artist": "Young Stunna",
-          "SpotifyURL": "https://open.spotify.com/artist/6WQFTzqYHmh8Ph2X0L0QLQ"
-        },
-        {
-          "Artist": "Nkosazana Daughter",
-          "SpotifyURL": "https://open.spotify.com/artist/4AnNB3lPD0Sv7ziKVHqI66"
-        },
-        {
-          "Artist": "Xolani Guitar",
-          "SpotifyURL": "https://open.spotify.com/artist/6JW537YAB9yeAtjVbYGGI9"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

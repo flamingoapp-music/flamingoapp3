@@ -1,466 +1,208 @@
 {
   "Platform": "sp",
   "Market": "CO",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-20",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-13",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-25",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-20",
   "Status": "AVAILABLE",
   "GeneralFile": "SP_co.json",
   "NewFile": "chart_new_sp_co.json",
   "Tracks": [
     {
-      "Position": 1,
-      "SongID": 1274875508,
-      "Title": "Romansexx del Ruido",
-      "Artist": "Feid, Alvaro Diaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 3,
-      "SongID": 1274875509,
-      "Title": "LOS TUYOS SI",
-      "Artist": "Feid, Alvaro Diaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 4,
-      "SongID": 1274875510,
-      "Title": "Dualingo",
-      "Artist": "Feid, Alvaro Diaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 6,
-      "SongID": 1274875511,
-      "Title": "GS VOL 2",
-      "Artist": "Feid, Alvaro Diaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 9,
-      "SongID": 1274875512,
-      "Title": "Lagrimita",
-      "Artist": "Feid, Alvaro Diaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 93,
-      "SongID": 1284868,
-      "Title": "Ojitos Hechiceros",
-      "Artist": "Rodolfo Aicardi, La Tipica Ra7",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a01196a1e5763a38cb9cedaf",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 110,
-      "SongID": 123125,
-      "Title": "Emociones",
-      "Artist": "Hades66",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273050b0f9bf4fb6fdf9de0d677",
-      "ArtistLinks": [
-        {
-          "Artist": "Hades66",
-          "SpotifyURL": "https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 112,
-      "SongID": 1284862,
-      "Title": "Ron Pa' Todo el Mundo",
-      "Artist": "Joe Arroyo, Diomedes Diaz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732554141c34218b1f8f8634b2",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 136,
-      "SongID": 11539,
-      "Title": "Pam Pam",
-      "Artist": "Wisin & Yandel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27398801315ec41f483b53a2d01",
-      "ArtistLinks": [
-        {
-          "Artist": "Wisin & Yandel",
-          "SpotifyURL": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 142,
-      "SongID": 1274875549,
-      "Title": "Una Sola Nota",
-      "Artist": "Køddy G, THE FAVORITES",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273634a0b36e76338791913b5cc",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 143,
-      "SongID": 1287580,
-      "Title": "Dardos",
-      "Artist": "Romeo Santos, Prince Royce",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27391750ed467a5ecc14beaa03f",
-      "ArtistLinks": [
-        {
-          "Artist": "Romeo Santos",
-          "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
-        },
-        {
-          "Artist": "Prince Royce",
-          "SpotifyURL": "https://open.spotify.com/artist/3MHaV05u0io8fQbZ2XPtlC"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 147,
-      "SongID": 1274875550,
-      "Title": "El Tal Iván",
-      "Artist": "Hernan Dario Hernandez",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736f66ecd04247d9d061eaaad4",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 152,
-      "SongID": 122676,
-      "Title": "Señora",
-      "Artist": "Otto Serge, Rafael Ricardo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a96bfcb79b11b97f67263841",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 156,
-      "SongID": 601130,
-      "Title": "Imagínate",
-      "Artist": "Danny Ocean, Kapo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273175920091dc6d0911e63ff5b",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 157,
-      "SongID": 8468,
-      "Title": "Dutty Love",
-      "Artist": "Don Omar, NATTI NATASHA",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a5e45cc0dc2afb858f861736",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 158,
-      "SongID": 1274810611,
-      "Title": "El Mayor De Los Ranas",
-      "Artist": "Victor Valverde, JR Torres",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731fb2467fc5ad65c20450a85e",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 161,
-      "SongID": 1272718,
-      "Title": "KLOuFRENS",
+      "Position": 167,
+      "SongID": 3883,
+      "Title": "Otra Noche en Miami",
       "Artist": "Bad Bunny",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273519266cd05491a5b5bc22d1e",
       "ArtistLinks": [
         {
           "Artist": "Bad Bunny",
           "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 163,
-      "SongID": 1274840862,
-      "Title": "Escápate Conmigo - Remix",
-      "Artist": "Wolfine, Ñejo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27335520de3fc4a7a98f3ad24b9",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 171,
-      "SongID": 31479,
-      "Title": "El Hijo de Tuta",
-      "Artist": "Lisandro Meza",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329584fe5c98d87c126bbd197",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 172,
-      "SongID": 1269027,
-      "Title": "Olvídala",
-      "Artist": "Binomio de Oro de América",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27325add2d6f8ea9e06b0be4a6a",
-      "ArtistLinks": [
-        {
-          "Artist": "Binomio de Oro de América",
-          "SpotifyURL": "https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "SongID": 122782,
+      "Title": "Así Te Quiero Yo",
+      "Artist": "La Gran Banda Caleña, Jorge Solís",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cf6b3076392d297384ba5e44",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 179,
-      "SongID": 45543,
-      "Title": "Las Cuatro Fiestas",
-      "Artist": "Diomedes Diaz, Juancho Rois",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d289523c4625bb92e93d53df",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "Position": 175,
+      "SongID": 947371,
+      "Title": "VeLDÁ",
+      "Artist": "Bad Bunny, Omar Courtz, Dei V",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+      "ArtistLinks": [
+        {
+          "Artist": "Bad Bunny",
+          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        {
+          "Artist": "Omar Courtz",
+          "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
+        },
+        {
+          "Artist": "Dei V",
+          "SpotifyURL": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 178,
+      "SongID": 1274847912,
+      "Title": "Ayer La Vi",
+      "Artist": "Don Omar",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bc5d7aad963bf0cb74958114",
+      "ArtistLinks": [
+        {
+          "Artist": "Don Omar",
+          "SpotifyURL": "https://open.spotify.com/artist/33ScadVnbm2X8kkUqOkC6Z"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 180,
-      "SongID": 8263,
-      "Title": "Tu Eres Ajena",
-      "Artist": "Eddy Herrera",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27301f87b543398568f978c7ea5",
+      "SongID": 1018533,
+      "Title": "Aquél Viejo Motel",
+      "Artist": "David Pabon",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273caa2dfca5176135b3bb1d829",
       "ArtistLinks": [
         {
-          "Artist": "Eddy Herrera",
-          "SpotifyURL": "https://open.spotify.com/artist/4yNdrUaF54csrLixVTnqzC"
+          "Artist": "David Pabon",
+          "SpotifyURL": "https://open.spotify.com/artist/3L3YHYkS8b2vgAbnqBTXrE"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 182,
-      "SongID": 4957,
-      "Title": "More",
-      "Artist": "Zion, Jory Boy, Ken-Y",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273008fe26913ad10177b360b45",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 183,
-      "SongID": 1287681,
-      "Title": "Cuando No Era Cantante",
-      "Artist": "El Bogueto, Yung Beef",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315110c9ad66e065592cc3496",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 184,
-      "SongID": 1274848181,
-      "Title": "A Xon De Que",
-      "Artist": "Feid",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe2d3f5aab7314b71f8f9754",
+      "Position": 185,
+      "SongID": 1228278,
+      "Title": "quédate",
+      "Artist": "Beéle",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732feb67a486bcf117e7fb15b0",
       "ArtistLinks": [
         {
-          "Artist": "Feid",
-          "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+          "Artist": "Beéle",
+          "SpotifyURL": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 188,
-      "SongID": 1274866207,
-      "Title": "El Amor",
-      "Artist": "Lisandro Meza",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b6b647bde98628f98f5642dd",
+      "Position": 186,
+      "SongID": 1274811710,
+      "Title": "Camuflaje (Remix)",
+      "Artist": "Alexis y Fido, Arcángel, De La Ghetto",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273917e8385379a116a0e237467",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 187,
+      "SongID": 33179,
+      "Title": "Todo el Mundo Necesita un Beso",
+      "Artist": "Los Tupamaros, Rochy Álvarez, José",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27360874433e5e227b8b9907915",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 190,
-      "SongID": 1269485,
-      "Title": "FERXXO 151",
-      "Artist": "Feid, ICON",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731e76d5d8c654a8f5e640392b",
+      "SongID": 1274821181,
+      "Title": "Quiero Ser Feliz",
+      "Artist": "La Cheverisima de Mauricio Rodríguez",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cfae6e689b77abe724e2abf6",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 191,
-      "SongID": 23373,
-      "Title": "Tal Para Cual",
-      "Artist": "Joe Arroyo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cb0f81e9fe3db3d44b610ec0",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 192,
-      "SongID": 1274845696,
-      "Title": "Se Le Ve",
-      "Artist": "Kybba, Ryan Castro, Bad Gyal & Topboy TGR",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27328f1339fc31bdba46751678d",
+      "SongID": 1253952,
+      "Title": "Zun Da Da",
+      "Artist": "Zion",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f4371bfd653207b5def22d80",
       "ArtistLinks": [
         {
-          "Artist": "Kybba",
-          "SpotifyURL": "https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA"
-        },
-        {
-          "Artist": "Ryan Castro",
-          "SpotifyURL": "https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz"
-        },
-        {
-          "Artist": "Bad Gyal",
-          "SpotifyURL": "https://open.spotify.com/artist/4F4pp8NUW08JuXwnoxglpN"
-        },
-        {
-          "Artist": "Topboy TGR",
-          "SpotifyURL": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
+          "Artist": "Zion",
+          "SpotifyURL": "https://open.spotify.com/artist/1pgDilWYDWLoOgGjf1iHNu"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 193,
-      "SongID": 16073,
-      "Title": "Todo Lo Bueno Tarda",
-      "Artist": "Alcolirykoz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bd5535137387c1538753a546",
+      "SongID": 5749,
+      "Title": "Manos de Tijera",
+      "Artist": "Yiyo Sarante",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f48f15cdd815c4f922c501e",
       "ArtistLinks": [
         {
-          "Artist": "Alcolirykoz",
-          "SpotifyURL": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+          "Artist": "Yiyo Sarante",
+          "SpotifyURL": "https://open.spotify.com/artist/2rwLjVHS15sfzciKXXNbgA"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 195,
-      "SongID": 1260038,
-      "Title": "Verano Rosa",
-      "Artist": "KAROL G, Feid",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736c0294796e2ee5cf87a47b5f",
+      "Position": 198,
+      "SongID": 605582,
+      "Title": "Sola (Remix)",
+      "Artist": "Anuel AA, Daddy Yankee, Zion & Lennox, Farruko, Wisin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a66def7d649149464edc8f1e",
       "ArtistLinks": [
         {
-          "Artist": "KAROL G",
-          "SpotifyURL": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+          "Artist": "Anuel AA",
+          "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
         },
         {
-          "Artist": "Feid",
-          "SpotifyURL": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 1274803484,
-      "Title": "Una Hoja en Blanco",
-      "Artist": "Omar Geles, Esmeralda",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730ae9b81c61f75f20ae4d305c",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 197,
-      "SongID": 972707,
-      "Title": "Rio",
-      "Artist": "J Balvin",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bddf0628aa237031aaf5eb8e",
-      "ArtistLinks": [
+          "Artist": "Daddy Yankee",
+          "SpotifyURL": "https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m"
+        },
         {
-          "Artist": "J Balvin",
-          "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 199,
-      "SongID": 607816,
-      "Title": "La Foto De Los Dos",
-      "Artist": "El Andariego",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27379d18d93607d8dbdabe94833",
-      "ArtistLinks": [
+          "Artist": "Zion & Lennox",
+          "SpotifyURL": "https://open.spotify.com/artist/21451j1KhjAiaYKflxBjr1"
+        },
         {
-          "Artist": "El Andariego",
-          "SpotifyURL": "https://open.spotify.com/artist/7umWQMinvyqkJIWOdo02OW"
+          "Artist": "Farruko",
+          "SpotifyURL": "https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO"
+        },
+        {
+          "Artist": "Wisin",
+          "SpotifyURL": "https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

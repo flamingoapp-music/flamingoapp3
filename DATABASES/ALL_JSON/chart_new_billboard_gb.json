@@ -1,16 +1,36 @@
 {
   "Platform": "billboard",
   "Market": "GB",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-19",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-12",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-26",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-19",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_gb.json",
   "NewFile": "chart_new_billboard_gb.json",
   "Tracks": [
     {
-      "Position": 15,
+      "Position": 5,
+      "SongID": 1274877204,
+      "Title": "Fairytale Of New York",
+      "Artist": "The Pogues, Kirsty MacColl",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273747702d1338767d6b76f5147",
+      "ArtistLinks": [
+        {
+          "Artist": "The Pogues",
+          "SpotifyURL": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+        },
+        {
+          "Artist": "Kirsty MacColl",
+          "SpotifyURL": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 18,
       "SongID": 16830,
       "Title": "Happy Xmas (War Is Over)",
       "Artist": "John Lennon, Yoko Ono",
@@ -25,40 +45,40 @@
           "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 22,
-      "SongID": 118690,
-      "Title": "Holly Jolly Christmas",
-      "Artist": "Michael Bublé",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
-      "ArtistLinks": [
-        {
-          "Artist": "Michael Bublé",
-          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 24,
-      "SongID": 130666,
-      "Title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "Artist": "Nat King Cole",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273270024bedd3d700bf371665f",
+      "SongID": 7957,
+      "Title": "I Wish It Could Be Christmas Everyday",
+      "Artist": "Wizzard",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739109e03c3af357db6c39c085",
       "ArtistLinks": [
         {
-          "Artist": "Nat King Cole",
-          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+          "Artist": "Wizzard",
+          "SpotifyURL": "https://open.spotify.com/artist/7823Dim2TzjiQQ9wRQxyi9"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 109570,
+      "Title": "Mistletoe",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

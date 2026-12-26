@@ -1,374 +1,738 @@
 {
   "Platform": "am",
   "Market": "FR",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-20",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-13",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-25",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-20",
   "Status": "AVAILABLE",
   "GeneralFile": "am_fr.json",
   "NewFile": "chart_new_am_fr.json",
   "Tracks": [
     {
+      "Position": 7,
+      "SongID": 1285218,
+      "Title": "Feliz Navidad",
+      "Artist": "José Feliciano",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
+      "ArtistLinks": [
+        {
+          "Artist": "José Feliciano",
+          "SpotifyURL": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 8,
+      "SongID": 13005,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Bobby Helms",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fd56f3c7a294f5cfe51c7b17",
+      "ArtistLinks": [
+        {
+          "Artist": "Bobby Helms",
+          "SpotifyURL": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 10,
+      "SongID": 578,
+      "Title": "Let It Snow! Let It Snow! Let It Snow!",
+      "Artist": "Dean Martin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+      "ArtistLinks": [
+        {
+          "Artist": "Dean Martin",
+          "SpotifyURL": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 15,
+      "SongID": 118843,
+      "Title": "Happy Xmas (War Is Over)",
+      "Artist": "Céline Dion",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733095cc2cb7ce3079685d4787",
+      "ArtistLinks": [
+        {
+          "Artist": "Céline Dion",
+          "SpotifyURL": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 17,
+      "SongID": 1271,
+      "Title": "Underneath the Tree",
+      "Artist": "Kelly Clarkson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
+      "ArtistLinks": [
+        {
+          "Artist": "Kelly Clarkson",
+          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 19,
+      "SongID": 130666,
+      "Title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "Artist": "Nat King Cole",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273270024bedd3d700bf371665f",
+      "ArtistLinks": [
+        {
+          "Artist": "Nat King Cole",
+          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 1285019,
+      "Title": "Let It Snow! Let It Snow! Let It Snow!",
+      "Artist": "Ibrahim Maalouf",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d82718d87655ccc671d6e0b6",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 1282823,
+      "Title": "It's Beginning to Look a Lot like Christmas",
+      "Artist": "Michael Bublé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Bublé",
+          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 26,
+      "SongID": 618123,
+      "Title": "Under the Tree (from “That Christmas”)",
+      "Artist": "Ed Sheeran",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734656e522904b589d57c48dcc",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 28,
+      "SongID": 34073,
+      "Title": "Christmas (Baby Please Come Home)",
+      "Artist": "Darlene Love",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
+      "ArtistLinks": [
+        {
+          "Artist": "Darlene Love",
+          "SpotifyURL": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 29,
+      "SongID": 1274875855,
+      "Title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+      "Artist": "Frank Sinatra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739457e3a848ca8bc8270f6057",
+      "ArtistLinks": [
+        {
+          "Artist": "Frank Sinatra",
+          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 30,
+      "SongID": 605245,
+      "Title": "White Christmas",
+      "Artist": "Bing Crosby",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735e8ed9b5848e7139dc087c48",
+      "ArtistLinks": [
+        {
+          "Artist": "Bing Crosby",
+          "SpotifyURL": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 39,
+      "SongID": 1284680,
+      "Title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+      "Artist": "Perry Como & The Fontane Sisters",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733a6c7b337d0788ffeb82ff83",
+      "ArtistLinks": [
+        {
+          "Artist": "Perry Como",
+          "SpotifyURL": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 42,
+      "SongID": 1274832162,
+      "Title": "Please Come Home for Christmas",
+      "Artist": "Eagles",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d4362a2b2e39422000f8ed3",
+      "ArtistLinks": [
+        {
+          "Artist": "Eagles",
+          "SpotifyURL": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 49,
+      "SongID": 1274875855,
+      "Title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+      "Artist": "Frank Sinatra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739457e3a848ca8bc8270f6057",
+      "ArtistLinks": [
+        {
+          "Artist": "Frank Sinatra",
+          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 52,
+      "SongID": 123292,
+      "Title": "Jingle Bell Rock (Daryl's Version)",
+      "Artist": "Daryl Hall & John Oates",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273758f7f6791ee819e6c2999b4",
+      "ArtistLinks": [
+        {
+          "Artist": "Daryl Hall & John Oates",
+          "SpotifyURL": "https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 53,
+      "SongID": 7052,
+      "Title": "Have Yourself A Merry Little Christmas",
+      "Artist": "Judy Garland",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a4455634c11f5b75d6e2999",
+      "ArtistLinks": [
+        {
+          "Artist": "Judy Garland",
+          "SpotifyURL": "https://open.spotify.com/artist/0hItVPjwJLVZrFqOyIsxPf"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 55,
+      "SongID": 1274875472,
+      "Title": "Carol of the Bells",
+      "Artist": "John Williams",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fe3ba6c488af672b48e78dee",
+      "ArtistLinks": [
+        {
+          "Artist": "John Williams",
+          "SpotifyURL": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 57,
+      "SongID": 1284699,
+      "Title": "Blue Christmas",
+      "Artist": "Elvis Presley",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2a6d54759001ebdfe9a37a1",
+      "ArtistLinks": [
+        {
+          "Artist": "Elvis Presley",
+          "SpotifyURL": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 64,
+      "SongID": 9713,
+      "Title": "Santa Tell Me",
+      "Artist": "Ariana Grande",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "ArtistLinks": [
+        {
+          "Artist": "Ariana Grande",
+          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 65,
+      "SongID": 1285020,
+      "Title": "Mon Beau Sapin",
+      "Artist": "Les Petits Écoliers Chantants de Bondy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273659b96abc6fe75d34e20e7a9",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
       "Position": 66,
-      "SongID": 1274875674,
-      "Title": "Chambre d'hôtel",
-      "Artist": "Rsko & Mauvais Djo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca38d5e753bc29a72eab59b5",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 74,
-      "SongID": 1274875673,
-      "Title": "Red Flag",
-      "Artist": "Le Crime & GIMS",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730bf242a4e71a9fe7e385fcef",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 89,
-      "SongID": 1274844048,
-      "Title": "Chaussures Roses",
-      "Artist": "TeddyBear",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733d23a860626b5ac56a7b7373",
+      "SongID": 191199,
+      "Title": "Jingle Bell Rock",
+      "Artist": "Brenda Lee",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3",
       "ArtistLinks": [
         {
-          "Artist": "TeddyBear",
-          "SpotifyURL": "https://open.spotify.com/artist/2wMA0cyQGggqKOjMfUNenu"
+          "Artist": "Brenda Lee",
+          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 116,
-      "SongID": 1274804551,
-      "Title": "Snowman",
-      "Artist": "Sia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "Position": 68,
+      "SongID": 14214,
+      "Title": "Hallelujah",
+      "Artist": "Pentatonix",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fbeaac6a873e249523e948d",
       "ArtistLinks": [
         {
-          "Artist": "Sia",
-          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
-          "ArtistID": 104454
+          "Artist": "Pentatonix",
+          "SpotifyURL": "https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 77,
+      "SongID": 1281423,
+      "Title": "Rockin' Around the Christmas Tree (Single Version)",
+      "Artist": "Brenda Lee",
+      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/6a/20/5b6a2081-5029-a5af-625d-e22e4a41dea0/06UMGIM16678.rgb.jpg/600x600bb.jpg",
+      "ArtistLinks": [
+        {
+          "Artist": "Brenda Lee",
+          "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 78,
+      "SongID": 1285023,
+      "Title": "White Christmas",
+      "Artist": "Elvis Presley & Royal Philharmonic Orchestra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a2a6d54759001ebdfe9a37a1",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 81,
+      "SongID": 1274832165,
+      "Title": "Jingle Bells",
+      "Artist": "Frank Sinatra",
+      "CoverImage": "",
+      "ArtistLinks": [
+        {
+          "Artist": "Frank Sinatra",
+          "SpotifyURL": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 83,
+      "SongID": 610726,
+      "Title": "Wishing You a Merry Christmas",
+      "Artist": "Gaspard Royant & Aurélie Saada",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27367366b89576740d094c0eae2",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 86,
+      "SongID": 7969,
+      "Title": "Silver Bells",
+      "Artist": "Dean Martin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7a9f0ea9b8bec1861217321",
+      "ArtistLinks": [
+        {
+          "Artist": "Dean Martin",
+          "SpotifyURL": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 88,
+      "SongID": 1274822972,
+      "Title": "Come and Get Your Love",
+      "Artist": "Redbone",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739664387d422959620c0bbb53",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 92,
+      "SongID": 578,
+      "Title": "Let It Snow! Let It Snow! Let It Snow!",
+      "Artist": "Dean Martin",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+      "ArtistLinks": [
+        {
+          "Artist": "Dean Martin",
+          "SpotifyURL": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 93,
+      "SongID": 217523,
+      "Title": "Ave Maria",
+      "Artist": "Céline Dion",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733095cc2cb7ce3079685d4787",
+      "ArtistLinks": [
+        {
+          "Artist": "Céline Dion",
+          "SpotifyURL": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 95,
+      "SongID": 3034,
+      "Title": "Christmas (Baby Please Come Home)",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+      "ArtistLinks": [
+        {
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 96,
+      "SongID": 28486,
+      "Title": "My Only Wish (This Year)",
+      "Artist": "Britney Spears",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27316ed688a08ecd351560f4566",
+      "ArtistLinks": [
+        {
+          "Artist": "Britney Spears",
+          "SpotifyURL": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 103,
+      "SongID": 1280076,
+      "Title": "Le mal aimé",
+      "Artist": "Claude François",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733b2283d7b8978d8cf59b3d35",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 112,
+      "SongID": 109570,
+      "Title": "Mistletoe",
+      "Artist": "Justin Bieber",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+      "ArtistLinks": [
+        {
+          "Artist": "Justin Bieber",
+          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 113,
+      "SongID": 7032,
+      "Title": "Winter Wonderland",
+      "Artist": "Tony Bennett",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273835d52eb61628600e466ead9",
+      "ArtistLinks": [
+        {
+          "Artist": "Tony Bennett",
+          "SpotifyURL": "https://open.spotify.com/artist/2lolQgalUvZDfp5vvVtTYV"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 119,
-      "SongID": 1274800683,
-      "Title": "UNETHICAL",
-      "Artist": "Faouzia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
-      "ArtistLinks": [
-        {
-          "Artist": "Faouzia",
-          "SpotifyURL": "https://open.spotify.com/artist/5NhgsV7qPWHZqYEMKzbYvo"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "SongID": 1285018,
+      "Title": "Christmas Time Again (with Eli \"Paperboy\" Reed)",
+      "Artist": "Gaspard Royant",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273137e2ef3c5811910259ceaae",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 124,
-      "SongID": 1277459,
-      "Title": "It's the Most Wonderful Time of the Year",
+      "Position": 130,
+      "SongID": 56285,
+      "Title": "Rudolph The Red-Nosed Reindeer",
+      "Artist": "Helene Fischer",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba6ae8595568248ebc429b3f",
+      "ArtistLinks": [
+        {
+          "Artist": "Helene Fischer",
+          "SpotifyURL": "https://open.spotify.com/artist/7MzHPIXAqIOCnvK0sVY72W"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 158,
+      "SongID": 7057,
+      "Title": "O Holy Night",
+      "Artist": "Mariah Carey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0862332847213b151ffab31",
+      "ArtistLinks": [
+        {
+          "Artist": "Mariah Carey",
+          "SpotifyURL": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 168,
+      "SongID": 1285029,
+      "Title": "Everything's Gonna Be Cool This Christmas",
+      "Artist": "Gaspard Royant",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273137e2ef3c5811910259ceaae",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 173,
+      "SongID": 914,
+      "Title": "Billie Jean",
+      "Artist": "Michael Jackson",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+      "ArtistLinks": [
+        {
+          "Artist": "Michael Jackson",
+          "SpotifyURL": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 176,
+      "SongID": 1274814936,
+      "Title": "Merry Christmas",
+      "Artist": "Ed Sheeran & Elton John",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ff915c9d30f389fa1742d04",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V",
+          "ArtistID": 92
+        },
+        {
+          "Artist": "Elton John",
+          "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+          "ArtistID": 298
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 178,
+      "SongID": 14672,
+      "Title": "Thank God It's Christmas",
+      "Artist": "Queen",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a12daf02bea0c11ac2be610a",
+      "ArtistLinks": [
+        {
+          "Artist": "Queen",
+          "SpotifyURL": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 183,
+      "SongID": 1274836725,
+      "Title": "Dai Dai",
+      "Artist": "Shakira & Burna Boy",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
+      "ArtistLinks": [
+        {
+          "Artist": "Shakira",
+          "SpotifyURL": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+        },
+        {
+          "Artist": "Burna Boy",
+          "SpotifyURL": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 192,
+      "SongID": 1274863034,
+      "Title": "Soon (feat. Gaëtan Roussel)",
+      "Artist": "Mosimann, Gaëtan Roussel",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735b06c4d77cf252f3fc0aefa3",
+      "ArtistLinks": [
+        {
+          "Artist": "Mosimann",
+          "SpotifyURL": "https://open.spotify.com/artist/7sAqpkrQBaOkddsv1Tz1XK"
+        },
+        {
+          "Artist": "Gaëtan Roussel",
+          "SpotifyURL": "https://open.spotify.com/artist/2FDsdMev4pzIXwoJGXi9zf"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 194,
+      "SongID": 42184,
+      "Title": "Ave Maria",
+      "Artist": "Beyoncé",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e13de7b8662b085b0885ffef",
+      "ArtistLinks": [
+        {
+          "Artist": "Beyoncé",
+          "SpotifyURL": "https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 197,
+      "SongID": 35816,
+      "Title": "Happy Holiday / The Holiday Season",
       "Artist": "Andy Williams",
-      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273585897779cf3591ba0f07650",
       "ArtistLinks": [
         {
           "Artist": "Andy Williams",
           "SpotifyURL": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 125,
-      "SongID": 22688,
-      "Title": "Sleigh Ride",
-      "Artist": "The Ronettes",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731f0d5a8ff630fd5944c3936d",
-      "ArtistLinks": [
-        {
-          "Artist": "The Ronettes",
-          "SpotifyURL": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 141,
-      "SongID": 145042,
-      "Title": "Arrivant",
-      "Artist": "Timal",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273581469f9cefbaccd650888b5",
-      "ArtistLinks": [
-        {
-          "Artist": "Timal",
-          "SpotifyURL": "https://open.spotify.com/artist/2ptKt4yP4mYRZmvi09JYyi"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 148,
-      "SongID": 1245436,
-      "Title": "5 bleus",
-      "Artist": "Ninho",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d28c7efe662d97ff58b87484",
-      "ArtistLinks": [
-        {
-          "Artist": "Ninho",
-          "SpotifyURL": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 158,
-      "SongID": 145420,
-      "Title": "Sous la lune",
-      "Artist": "Jul",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a7624705f2fd897adb437a2",
-      "ArtistLinks": [
-        {
-          "Artist": "Jul",
-          "SpotifyURL": "https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 168,
-      "SongID": 1274871987,
-      "Title": "Scuba",
-      "Artist": "Djaksparo & Gambi",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731bb2a56618d058302a4ee372",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 171,
-      "SongID": 8544,
-      "Title": "Solitaire",
-      "Artist": "Werenoi",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27311b232781481f23f659ba798",
-      "ArtistLinks": [
-        {
-          "Artist": "Werenoi",
-          "SpotifyURL": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 180,
-      "SongID": 121070,
-      "Title": "Compliqué",
-      "Artist": "Dadju",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b090b186b958ea2aa02a2275",
-      "ArtistLinks": [
-        {
-          "Artist": "Dadju",
-          "SpotifyURL": "https://open.spotify.com/artist/4sbXXFzEWJY2zsZjelerjX"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 181,
-      "SongID": 534050,
-      "Title": "PSYCHOLOGIQUE",
-      "Artist": "Tiakola",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba09a511119fcd94d2ce8858",
-      "ArtistLinks": [
-        {
-          "Artist": "Tiakola",
-          "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 185,
-      "SongID": 538742,
-      "Title": "POUR ELLE",
-      "Artist": "SDM",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27370f8508745ea2e7fff2f510f",
-      "ArtistLinks": [
-        {
-          "Artist": "SDM",
-          "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 187,
-      "SongID": 203723,
-      "Title": "Ε. Signaler",
-      "Artist": "Damso",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d8ab9910c70f649f1498ff61",
-      "ArtistLinks": [
-        {
-          "Artist": "Damso",
-          "SpotifyURL": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 188,
-      "SongID": 1274803752,
-      "Title": "Pilote (feat. Hamza)",
-      "Artist": "PLK, Hamza",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ab779f2adb1007f0321ecab8",
-      "ArtistLinks": [
-        {
-          "Artist": "PLK",
-          "SpotifyURL": "https://open.spotify.com/artist/3DCWeG2J1fZeu0Oe6i5Q6m"
-        },
-        {
-          "Artist": "Hamza",
-          "SpotifyURL": "https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 191,
-      "SongID": 203722,
-      "Title": "Γ. Mosaïque solitaire",
-      "Artist": "Damso",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737e81bf206d9ec5bbcab4d39d",
-      "ArtistLinks": [
-        {
-          "Artist": "Damso",
-          "SpotifyURL": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 193,
-      "SongID": 1274857804,
-      "Title": "Mode de vie",
-      "Artist": "Tiakola",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273df0dc3baa35a92fc787e6e33",
-      "ArtistLinks": [
-        {
-          "Artist": "Tiakola",
-          "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 195,
-      "SongID": 1274799502,
-      "Title": "Validée",
-      "Artist": "Booba, Benash",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cb1cb32c8f240b91f40b110a",
-      "ArtistLinks": [
-        {
-          "Artist": "Booba",
-          "SpotifyURL": "https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL"
-        },
-        {
-          "Artist": "Benash",
-          "SpotifyURL": "https://open.spotify.com/artist/53loJtHWjCG1TyKarW2mzk"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 1228182,
-      "Title": "Tout Pour L'équipe",
-      "Artist": "L2B",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739cb85275c1e20bcf529c0bd3",
-      "ArtistLinks": [
-        {
-          "Artist": "L2B",
-          "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 197,
-      "SongID": 1274850167,
-      "Title": "Semaine",
-      "Artist": "Timal",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ca714e63a08d3ee09ee11ac1",
-      "ArtistLinks": [
-        {
-          "Artist": "Timal",
-          "SpotifyURL": "https://open.spotify.com/artist/2ptKt4yP4mYRZmvi09JYyi"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 198,
-      "SongID": 1228186,
-      "Title": "NANANI NANANA",
-      "Artist": "Gazo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733f7850233cd4c6da791574b6",
-      "ArtistLinks": [
-        {
-          "Artist": "Gazo",
-          "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

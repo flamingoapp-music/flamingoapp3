@@ -1,77 +1,216 @@
 {
   "Platform": "sp",
   "Market": "IE",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-20",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-13",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-25",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-20",
   "Status": "AVAILABLE",
   "GeneralFile": "SP_ie.json",
   "NewFile": "chart_new_sp_ie.json",
   "Tracks": [
     {
-      "Position": 132,
-      "SongID": 14457,
-      "Title": "What Christmas Means to Me",
-      "Artist": "John Legend, Stevie Wonder",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e9f1f0031a5d063bd4325eb",
+      "Position": 150,
+      "SongID": 618123,
+      "Title": "Under the Tree (from “That Christmas”)",
+      "Artist": "Ed Sheeran",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734656e522904b589d57c48dcc",
+      "ArtistLinks": [
+        {
+          "Artist": "Ed Sheeran",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 151,
+      "SongID": 130957,
+      "Title": "Christmas Eve / Sarajevo 12/24 - Instrumental",
+      "Artist": "Trans-Siberian Orchestra",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733bda6f88e47e64a148c544e1",
+      "ArtistLinks": [
+        {
+          "Artist": "Trans-Siberian Orchestra",
+          "SpotifyURL": "https://open.spotify.com/artist/5OSQDUNmll299ldFIF1Dau"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 156,
+      "SongID": 12028,
+      "Title": "I'll Be Home",
+      "Artist": "Meghan Trainor",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730753a386572b590eb0728227",
+      "ArtistLinks": [
+        {
+          "Artist": "Meghan Trainor",
+          "SpotifyURL": "https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 160,
+      "SongID": 151,
+      "Title": "Do I Wanna Know?",
+      "Artist": "Arctic Monkeys",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
+      "ArtistLinks": [
+        {
+          "Artist": "Arctic Monkeys",
+          "SpotifyURL": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 161,
+      "SongID": 8933,
+      "Title": "Winter Wonderland",
+      "Artist": "Darlene Love",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734bd42504ca3569f71af64fc8",
+      "ArtistLinks": [
+        {
+          "Artist": "Darlene Love",
+          "SpotifyURL": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 169,
+      "SongID": 5538,
+      "Title": "Frosty The Snowman",
+      "Artist": "Ella Fitzgerald",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27356849c42c652a7e4025fd6eb",
+      "ArtistLinks": [
+        {
+          "Artist": "Ella Fitzgerald",
+          "SpotifyURL": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 170,
+      "SongID": 618306,
+      "Title": "Holiday Road - Spotify Singles Holiday",
+      "Artist": "Kesha",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273718d7b61c65ffd686d12d44f",
+      "ArtistLinks": [
+        {
+          "Artist": "Kesha",
+          "SpotifyURL": "https://open.spotify.com/artist/6LqNN22kT3074XbTVUrhzX"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 173,
+      "SongID": 25705,
+      "Title": "Mary, Did You Know?",
+      "Artist": "Pentatonix",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b84dfa6097816fde86e38092",
+      "ArtistLinks": [
+        {
+          "Artist": "Pentatonix",
+          "SpotifyURL": "https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 175,
+      "SongID": 1274871823,
+      "Title": "Merry Christmas Everyone - Extended",
+      "Artist": "Shakin' Stevens",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d962f3b4235f8c6429a829fb",
+      "ArtistLinks": [
+        {
+          "Artist": "Shakin' Stevens",
+          "SpotifyURL": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 178,
+      "SongID": 1274833156,
+      "Title": "Cozy Little Christmas",
+      "Artist": "Katy Perry",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
+      "ArtistLinks": [
+        {
+          "Artist": "Katy Perry",
+          "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 182,
+      "SongID": 1274877215,
+      "Title": "VOGUE",
+      "Artist": "Don Toliver, Tame Impala, FKA twigs",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 133,
-      "SongID": 1274872003,
-      "Title": "2000 Miles - 2018",
-      "Artist": "Pretenders",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27363c18fe73d26c4a43356ee44",
+      "Position": 189,
+      "SongID": 544784,
+      "Title": "Driving Home for Christmas - Spotify Singles Holiday",
+      "Artist": "Dasha",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d59c3079e4d672d12160eda9",
       "ArtistLinks": [
         {
-          "Artist": "Pretenders",
-          "SpotifyURL": "https://open.spotify.com/artist/0GByy3DcfbQwDvXGCWmzv9"
+          "Artist": "Dasha",
+          "SpotifyURL": "https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 136,
-      "SongID": 12059,
-      "Title": "Stop The Cavalry",
-      "Artist": "Jona Lewie",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273323201d90d2cfe54ad0ffe87",
-      "ArtistLinks": [
-        {
-          "Artist": "Jona Lewie",
-          "SpotifyURL": "https://open.spotify.com/artist/3nohf4qILMr5aUSOsolwxB"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "Position": 192,
+      "SongID": 190281,
+      "Title": "The Prayer",
+      "Artist": "Céline Dion, Andrea Bocelli",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733095cc2cb7ce3079685d4787",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 139,
-      "SongID": 1280051,
-      "Title": "O Holy Night - Spotify Singles Holiday",
-      "Artist": "Ravyn Lenae",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351805f060ebf0bd777fa1276",
-      "ArtistLinks": [
-        {
-          "Artist": "Ravyn Lenae",
-          "SpotifyURL": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 152,
-      "SongID": 7945,
-      "Title": "What Christmas Means To Me",
+      "Position": 194,
+      "SongID": 9931,
+      "Title": "Someday At Christmas",
       "Artist": "Stevie Wonder",
       "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eebf685888d59949f405b0d8",
       "ArtistLinks": [
@@ -80,308 +219,51 @@
           "SpotifyURL": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 153,
-      "SongID": 12034,
-      "Title": "Merry Christmas, Happy Holidays",
-      "Artist": "*NSYNC",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f31d7d1d7bb1e68c793c7449",
-      "ArtistLinks": [
-        {
-          "Artist": "*NSYNC",
-          "SpotifyURL": "https://open.spotify.com/artist/6Ff53KvcvAj5U7Z1vojB5o"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 154,
-      "SongID": 39784,
-      "Title": "A Spaceman Came Travelling",
-      "Artist": "Chris de Burgh",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27393b3819c81b5d1e3191de73f",
-      "ArtistLinks": [
-        {
-          "Artist": "Chris de Burgh",
-          "SpotifyURL": "https://open.spotify.com/artist/2RpHsROrX075xfIwHn6B2U"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 155,
-      "SongID": 160046,
-      "Title": "Stay Another Day",
-      "Artist": "East 17",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734a93484ad2d9bc2120c542f7",
-      "ArtistLinks": [
-        {
-          "Artist": "East 17",
-          "SpotifyURL": "https://open.spotify.com/artist/6lOC7lwSO1ql4Gc2Y3QObY"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 158,
-      "SongID": 1274873413,
-      "Title": "Mistletoe & Wine - 1999",
-      "Artist": "Cliff Richard",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730c59bdcbc6946bc034051590",
-      "ArtistLinks": [
-        {
-          "Artist": "Cliff Richard",
-          "SpotifyURL": "https://open.spotify.com/artist/2nvKpWcP8etYTq4JrRiUiy"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 160,
-      "SongID": 1274875542,
-      "Title": "cigarette smoke - live from The Unraveled Tour",
-      "Artist": "Olivia Rodrigo",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734ab425098cbb893b6b7e9389",
-      "ArtistLinks": [
-        {
-          "Artist": "Olivia Rodrigo",
-          "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 161,
-      "SongID": 47037,
-      "Title": "Christmas Wrapping",
-      "Artist": "The Waitresses",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739c647295302c4c03bfde5bb2",
+      "Position": 198,
+      "SongID": 1283552,
+      "Title": "Where Are You Christmas?",
+      "Artist": "The Pretty Reckless",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397f089e76c9d1062ed3a5a42",
       "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 165,
-      "SongID": 123292,
-      "Title": "Jingle Bell Rock - Daryl's Version",
-      "Artist": "Daryl Hall & John Oates",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273758f7f6791ee819e6c2999b4",
+      "Position": 199,
+      "SongID": 1228160,
+      "Title": "Have You Ever Seen The Rain",
+      "Artist": "Creedence Clearwater Revival",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27351f311c2fb06ad2789e3ff91",
       "ArtistLinks": [
         {
-          "Artist": "Daryl Hall & John Oates",
-          "SpotifyURL": "https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H"
+          "Artist": "Creedence Clearwater Revival",
+          "SpotifyURL": "https://open.spotify.com/artist/3IYUhFvPQItj6xySrBmZkd"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 168,
-      "SongID": 1242612,
-      "Title": "Zombie - 2025",
-      "Artist": "The Cranberries",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27320a28883cdd0fc7d5f85a9a9",
-      "ArtistLinks": [
-        {
-          "Artist": "The Cranberries",
-          "SpotifyURL": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 178,
-      "SongID": 1281461,
-      "Title": "Mary's Boy Child / Oh My Lord",
-      "Artist": "Boney M.",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27350aa0f2afd71cc8da311742d",
-      "ArtistLinks": [
-        {
-          "Artist": "Boney M.",
-          "SpotifyURL": "https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 181,
-      "SongID": 3569,
-      "Title": "Santa Claus Is Coming To Town",
-      "Artist": "The Jackson 5",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731dd221971daf25e034de40f8",
-      "ArtistLinks": [
-        {
-          "Artist": "The Jackson 5",
-          "SpotifyURL": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 184,
-      "SongID": 1274816867,
-      "Title": "Free Your Mind",
-      "Artist": "Prospa, Cloonee",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27338974737cba5770d9dba1cd6",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 187,
-      "SongID": 1274824902,
-      "Title": "I'm with You",
-      "Artist": "Avril Lavigne",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f7ec724fbf97a30869d06240",
-      "ArtistLinks": [
-        {
-          "Artist": "Avril Lavigne",
-          "SpotifyURL": "https://open.spotify.com/artist/0p4nmQO2msCgU4IF37Wi3j"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 188,
-      "SongID": 1274867139,
-      "Title": "Easy Lover",
-      "Artist": "Philip Bailey, Phil Collins",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c61fd7cba6914924fea49ea9",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 189,
-      "SongID": 1238985,
-      "Title": "Pocketful of Sunshine",
-      "Artist": "Natasha Bedingfield",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273861f87fea3ad0f7b23453780",
-      "ArtistLinks": [
-        {
-          "Artist": "Natasha Bedingfield",
-          "SpotifyURL": "https://open.spotify.com/artist/7o95ZoZt5ZYn31e9z1Hc0a"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 191,
-      "SongID": 772,
-      "Title": "No Scrubs",
-      "Artist": "TLC",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361ffafd5e31a37336531cf95",
-      "ArtistLinks": [
-        {
-          "Artist": "TLC",
-          "SpotifyURL": "https://open.spotify.com/artist/0TImkz4nPqjegtVSMZnMRq"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 192,
-      "SongID": 6805,
-      "Title": "Silent Night",
-      "Artist": "Teddy Swims",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec399284dc09c328d7a901aa",
-      "ArtistLinks": [
-        {
-          "Artist": "Teddy Swims",
-          "SpotifyURL": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 193,
-      "SongID": 1273949,
-      "Title": "Every Breath You Take",
-      "Artist": "The Police",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730408dc279dd7c7354ff41014",
-      "ArtistLinks": [
-        {
-          "Artist": "The Police",
-          "SpotifyURL": "https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 195,
-      "SongID": 1274840713,
-      "Title": "Dreams",
-      "Artist": "The Cranberries",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273753dbf92830094154a21b193",
-      "ArtistLinks": [
-        {
-          "Artist": "The Cranberries",
-          "SpotifyURL": "https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 196,
-      "SongID": 1274872899,
-      "Title": "Good Girl",
-      "Artist": "Cloonee, Prospa, Tristan Henry",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db55471474bf07ce39347d86",
-      "ArtistLinks": null,
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 200,
-      "SongID": 1274859655,
-      "Title": "I'm Not Alone - 2019 Edit",
-      "Artist": "Calvin Harris",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738daa8ac6367fc997c1873b9b",
+      "SongID": 620845,
+      "Title": "Hard Candy Christmas",
+      "Artist": "Dolly Parton",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b38f229912151ab149f7930",
       "ArtistLinks": [
         {
-          "Artist": "Calvin Harris",
-          "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+          "Artist": "Dolly Parton",
+          "SpotifyURL": "https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-20",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-25",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

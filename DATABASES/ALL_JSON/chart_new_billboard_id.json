@@ -1,64 +1,60 @@
 {
   "Platform": "billboard",
   "Market": "ID",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-19",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-12",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-26",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-19",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_id.json",
   "NewFile": "chart_new_billboard_id.json",
   "Tracks": [
     {
-      "Position": 19,
-      "SongID": 1274873742,
-      "Title": "Titik Nadir",
-      "Artist": "Kahitna, Monita Tahalea",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b1918aa34d335e87d8fe2a10",
+      "Position": 16,
+      "SongID": 1274869924,
+      "Title": "Kita Lewati Berdua",
+      "Artist": "Overnight",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba98a4545f17d964758c9122",
       "ArtistLinks": [
         {
-          "Artist": "Kahitna",
-          "SpotifyURL": "https://open.spotify.com/artist/2WhoMc7XqIzVXWbQqSoqe7"
-        },
-        {
-          "Artist": "Monita Tahalea",
-          "SpotifyURL": "https://open.spotify.com/artist/1xQXTnhREkLm14Wvrogo1g"
+          "Artist": "Overnight",
+          "SpotifyURL": "https://open.spotify.com/artist/0ZkNSRvBK767bNOCdXKeYK"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 22,
+      "SongID": 1162201,
+      "Title": "Lesung Pipi",
+      "Artist": "Raim Laode",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732605ea6f02168bf5a74c012e",
+      "ArtistLinks": [
+        {
+          "Artist": "Raim Laode",
+          "SpotifyURL": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 23,
-      "SongID": 1274381,
-      "Title": "Everything U Are",
-      "Artist": "Hindia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27305898628baab6ef07a0a4d03",
+      "SongID": 1274379,
+      "Title": "Bergema Sampai Selamanya",
+      "Artist": "Nadhif Basalamah",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273b55b8d4574f736630e8469ab",
       "ArtistLinks": [
         {
-          "Artist": "Hindia",
-          "SpotifyURL": "https://open.spotify.com/artist/51kyrUsAVqUBcoDEMFkX12"
+          "Artist": "Nadhif Basalamah",
+          "SpotifyURL": "https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 25,
-      "SongID": 1274372,
-      "Title": "33x",
-      "Artist": "Perunggu",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737b75822516f485d6fc90b60e",
-      "ArtistLinks": [
-        {
-          "Artist": "Perunggu",
-          "SpotifyURL": "https://open.spotify.com/artist/0NbKRRBuiIUwS9irPvi7wD"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

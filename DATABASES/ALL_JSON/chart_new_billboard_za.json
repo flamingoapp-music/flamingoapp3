@@ -1,92 +1,68 @@
 {
   "Platform": "billboard",
   "Market": "ZA",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-19",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-12",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-26",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-19",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_za.json",
   "NewFile": "chart_new_billboard_za.json",
   "Tracks": [
     {
+      "Position": 9,
+      "SongID": 1274871267,
+      "Title": "The Chant (Deep Grove)",
+      "Artist": "CalebX, Inter B & Draad & Jay Music",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27375abdecf9a4bf3ee48463e26",
+      "ArtistLinks": [
+        {
+          "Artist": "CalebX",
+          "SpotifyURL": "https://open.spotify.com/artist/4DWfKYzfyjWyiUiQKvUG7W"
+        },
+        {
+          "Artist": "Inter B & Draad",
+          "SpotifyURL": "https://open.spotify.com/artist/0Hf0OBTv0Ly6zhQDM0m7bn"
+        },
+        {
+          "Artist": "Jay Music",
+          "SpotifyURL": "https://open.spotify.com/artist/7AE6YSdoxlOzzW4kaYcNdi"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
       "Position": 17,
-      "SongID": 1289508,
-      "Title": "Ungenzani",
-      "Artist": "Dlala Thukzin, MK Productions & Blaq Seed",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273753bd171a42d4c9e8ef2530e",
-      "ArtistLinks": [
-        {
-          "Artist": "Dlala Thukzin",
-          "SpotifyURL": "https://open.spotify.com/artist/5kmceQl1Y7lveTVbcy5ycD"
-        },
-        {
-          "Artist": "MK Productions",
-          "SpotifyURL": "https://open.spotify.com/artist/6jUYsFkr46ErYnMV82HgQ8"
-        },
-        {
-          "Artist": "Blaq Seed",
-          "SpotifyURL": "https://open.spotify.com/artist/1BQ05DaaqFSpBdBs6gw81v"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 22,
-      "SongID": 1274872343,
-      "Title": "Thanda",
-      "Artist": "Thatohatsi, Sjava",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e9349dae47d7406c50355c72",
-      "ArtistLinks": [
-        {
-          "Artist": "Thatohatsi",
-          "SpotifyURL": "https://open.spotify.com/artist/1g6DVpTS6w8meqwY8QGy1L"
-        },
-        {
-          "Artist": "Sjava",
-          "SpotifyURL": "https://open.spotify.com/artist/4RfOLIFy2xEmlWzXEVmLJn"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 23,
-      "SongID": 1271566,
-      "Title": "Umaqondana",
+      "SongID": 1274812219,
+      "Title": "Sengithole Omunye",
       "Artist": "Feza",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2735946b81dd7346ed6f7b10e9a",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c603ecacc4c37ed0e10124e",
       "ArtistLinks": [
         {
           "Artist": "Feza",
           "SpotifyURL": "https://open.spotify.com/artist/1UwTwoC4T1i6vzwsQgIWB0"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 24,
-      "SongID": 1274864753,
-      "Title": "Ingoma Ezimnandi (iGwijo)",
-      "Artist": "Culture Motion & Pro Tee",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d003a802e8d90458fc6a0b9d",
+      "SongID": 1274827600,
+      "Title": "Ngithathiwe",
+      "Artist": "Zee Nxumalo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27377c9f6cd9669c28676b4b885",
       "ArtistLinks": [
         {
-          "Artist": "Culture Motion",
-          "SpotifyURL": "https://open.spotify.com/artist/4jhZ5khxnhWSQyH9GM9WZZ"
-        },
-        {
-          "Artist": "Pro-Tee",
-          "SpotifyURL": "https://open.spotify.com/artist/73BxSTlHA75wmlJ4yPxaBc"
+          "Artist": "Zee Nxumalo",
+          "SpotifyURL": "https://open.spotify.com/artist/5m5lgddffBHA2pv0m5E2Ro"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

@@ -1,44 +1,81 @@
 {
   "Platform": "billboard",
   "Market": "FR",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-19",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-12",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-26",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-19",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_fr.json",
   "NewFile": "chart_new_billboard_fr.json",
   "Tracks": [
     {
       "Position": 17,
-      "SongID": 1274871833,
-      "Title": "EGLISE & GRILLZ",
-      "Artist": "Laylow",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+      "SongID": 1274849432,
+      "Title": "Babydoll",
+      "Artist": "Jamie Miller",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273762978a11f6ddee8c55781e7",
       "ArtistLinks": [
         {
-          "Artist": "Laylow",
-          "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
+          "Artist": "Jamie Miller",
+          "SpotifyURL": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 18,
-      "SongID": 1274871834,
-      "Title": "INTENSE",
-      "Artist": "Laylow",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273656ef27578fe0819ee2a599e",
+      "Position": 20,
+      "SongID": 1274873064,
+      "Title": "Romanee-Conti",
+      "Artist": "SCH",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8122693fb13ca2960e7c13a",
       "ArtistLinks": [
         {
-          "Artist": "Laylow",
-          "SpotifyURL": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
+          "Artist": "SCH",
+          "SpotifyURL": "https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 1274804551,
+      "Title": "Snowman",
+      "Artist": "Sia",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "ArtistLinks": [
+        {
+          "Artist": "Sia",
+          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+          "ArtistID": 104454
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 25,
+      "SongID": 1291143,
+      "Title": "Dracula - JENNIE Remix",
+      "Artist": "Tame Impala, JENNIE",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c7c031ce9d06b131f8563676",
+      "ArtistLinks": [
+        {
+          "Artist": "Tame Impala",
+          "SpotifyURL": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "Artist": "JENNIE",
+          "SpotifyURL": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

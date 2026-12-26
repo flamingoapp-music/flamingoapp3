@@ -1,60 +1,96 @@
 {
   "Platform": "billboard",
   "Market": "TR",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-19",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-12",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-26",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-19",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_tr.json",
   "NewFile": "chart_new_billboard_tr.json",
   "Tracks": [
     {
-      "Position": 23,
-      "SongID": 1274849802,
-      "Title": "Oy Dedim",
-      "Artist": "Onur Atmaca",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361d36e635c7d135c9ca0a0dd",
+      "Position": 6,
+      "SongID": 1274873828,
+      "Title": "Medcezir",
+      "Artist": "BEGE, Aleina",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27332e93a768d3811c58572f404",
       "ArtistLinks": [
         {
-          "Artist": "Onur Atmaca",
-          "SpotifyURL": "https://open.spotify.com/artist/2wlyVkL3KJmboFNEsUP5dB"
+          "Artist": "BEGE",
+          "SpotifyURL": "https://open.spotify.com/artist/6q1sTU51oryTTcWTPTd0VC"
+        },
+        {
+          "Artist": "Aleina",
+          "SpotifyURL": "https://open.spotify.com/artist/6P39eRuR054c5g7Ziavmb8"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 12,
+      "SongID": 1274873829,
+      "Title": "Karaca",
+      "Artist": "Ahiyan",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737073a31ae16f8b537f32b76b",
+      "ArtistLinks": [
+        {
+          "Artist": "Ahiyan",
+          "SpotifyURL": "https://open.spotify.com/artist/0U8sdaBYsYld98xOIX1nYB"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 20,
+      "SongID": 1274873830,
+      "Title": "PIONEER",
+      "Artist": "KAVAK",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738366d352878a3e8596cfb24a",
+      "ArtistLinks": [
+        {
+          "Artist": "KAVAK",
+          "SpotifyURL": "https://open.spotify.com/artist/24OGdBr3r58ksMLJkMXZZY"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 23,
+      "SongID": 1274871175,
+      "Title": "Gonca Mualla",
+      "Artist": "Başar Keklik",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b2cd53588c059f74ecb7803",
+      "ArtistLinks": [
+        {
+          "Artist": "Başar Keklik",
+          "SpotifyURL": "https://open.spotify.com/artist/5m5Z5rAO3wYF1rvJmzhv7o"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 24,
-      "SongID": 1269959,
-      "Title": "Geri Ver",
-      "Artist": "Wegh",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ec22314a182a8386204fcb54",
+      "SongID": 1274838762,
+      "Title": "Beyaz",
+      "Artist": "Ebru Gündeş",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ba632c08e3ca8342c20017a5",
       "ArtistLinks": [
         {
-          "Artist": "Wegh",
-          "SpotifyURL": "https://open.spotify.com/artist/747jtvVsxwzOLCJeOOz3oT"
+          "Artist": "Ebru Gündeş",
+          "SpotifyURL": "https://open.spotify.com/artist/5AboYJAlMb9FGadTTDKRoN"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 25,
-      "SongID": 1274873760,
-      "Title": "Gun Agardi",
-      "Artist": "Murat Boz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dfc5ebaffb685b8492ceb13",
-      "ArtistLinks": [
-        {
-          "Artist": "Murat Boz",
-          "SpotifyURL": "https://open.spotify.com/artist/53oeVgECSa18dkHBQ9X6Eh"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

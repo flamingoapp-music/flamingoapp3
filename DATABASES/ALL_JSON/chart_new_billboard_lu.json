@@ -1,14 +1,30 @@
 {
   "Platform": "billboard",
   "Market": "LU",
-  "Week": "2026-W51",
-  "ChartDate": "2026-12-19",
-  "PreviousWeek": "2026-W50",
-  "PreviousChartDate": "2026-12-12",
+  "Week": "2026-W52",
+  "ChartDate": "2026-12-26",
+  "PreviousWeek": "2026-W51",
+  "PreviousChartDate": "2026-12-19",
   "Status": "AVAILABLE",
   "GeneralFile": "billboard_lu.json",
   "NewFile": "chart_new_billboard_lu.json",
   "Tracks": [
+    {
+      "Position": 17,
+      "SongID": 1274870658,
+      "Title": "Dedans",
+      "Artist": "L2B",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27397c0edcaf6d3feabe7ffe69f",
+      "ArtistLinks": [
+        {
+          "Artist": "L2B",
+          "SpotifyURL": "https://open.spotify.com/artist/4hYxvgmTzS29XAXlo5adgM"
+        }
+      ],
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
+      "EntryType": "NEW_THIS_EDITION"
+    },
     {
       "Position": 18,
       "SongID": 16830,
@@ -25,56 +41,46 @@
           "SpotifyURL": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 21,
-      "SongID": 1274832151,
-      "Title": "Wonderful Christmastime",
-      "Artist": "Paul McCartney",
-      "CoverImage": "https://charts-static.billboard.com/img/2007/12/paul-mccartney-grq-wonderfulchristmastime-w34-180x180.jpg",
+      "Position": 22,
+      "SongID": 1274848095,
+      "Title": "Stop The Wedding!",
+      "Artist": "Ashe",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
       "ArtistLinks": [
         {
-          "Artist": "Paul McCartney",
-          "SpotifyURL": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+          "Artist": "Ashe",
+          "SpotifyURL": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 23,
-      "SongID": 109570,
-      "Title": "Mistletoe",
-      "Artist": "Justin Bieber",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+      "Position": 25,
+      "SongID": 1274857696,
+      "Title": "Jet Lag",
+      "Artist": "Tiakola & Jorja Smith",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27342a127c7580690efc4adf97e",
       "ArtistLinks": [
         {
-          "Artist": "Justin Bieber",
-          "SpotifyURL": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-        }
-      ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
-      "EntryType": "NEW_THIS_EDITION"
-    },
-    {
-      "Position": 24,
-      "SongID": 130666,
-      "Title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "Artist": "Nat King Cole",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273270024bedd3d700bf371665f",
-      "ArtistLinks": [
+          "Artist": "Tiakola",
+          "SpotifyURL": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh",
+          "ArtistID": 1201
+        },
         {
-          "Artist": "Nat King Cole",
-          "SpotifyURL": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+          "Artist": "Jorja Smith",
+          "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
+          "ArtistID": 724
         }
       ],
-      "WeekFolder": "2026-W51",
-      "ChartDate": "2026-12-19",
+      "WeekFolder": "2026-W52",
+      "ChartDate": "2026-12-26",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]
