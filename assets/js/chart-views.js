@@ -20,6 +20,10 @@ function formatChartWeekRange(week) {
 }
 
 function createChartViews(platform, select, reload) {
+    const market = new URLSearchParams(window.location.search).get("market");
+    if (market && Array.from(select.options).some(option => option.value === market)) {
+        select.value = market;
+    }
     const base = "DATABASES/ALL_JSON/";
     const viewGroup = document.createElement("div");
     viewGroup.className = "dropdown-container chart-view-toggle";

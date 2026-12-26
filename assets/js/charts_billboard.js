@@ -441,7 +441,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         }
         chartViews = createChartViews("billboard", select, code => loadChartData(byCode.get(code)));
-        loadChartData(markets[0]);
+        loadChartData(byCode.get(select.value) || markets[0]);
     }
 
     initMarkets();

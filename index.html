@@ -11,7 +11,7 @@
 	<link rel="stylesheet" href="assets/css/news.css" />
 	<script src="assets/js/news.js" defer></script>
     <link rel="stylesheet" href="assets/css/editorial.css">
-</head>
+<link rel="stylesheet" href="assets/css/front.css"><script defer src="assets/js/pulse.js"></script></head>
 <link rel="preconnect" href="https://flagcdn.com" crossorigin>
 
 <body class="is-preload">
@@ -51,18 +51,10 @@
             </div>
             <div class="editorial-stories" data-news-list data-news-limit="4" data-news-lead></div>
         </div>
-        <aside class="weekly-preview" aria-labelledby="weekly-preview-title">
-            <h2 id="weekly-preview-title">Flamingo Top 5</h2>
-            <p class="weekly-edition" data-weekly-edition>2026-W52 · Provisional</p>
-            <ol data-weekly-chart>
-                <li><span class="weekly-rank">1</span><span><strong>All I Want for Christmas Is You</strong><small>Mariah Carey</small></span></li>
-<li><span class="weekly-rank">2</span><span><strong>Last Christmas</strong><small>Wham!</small></span></li>
-<li><span class="weekly-rank">3</span><span><strong>Jingle Bell Rock</strong><small>Bobby Helms</small></span></li>
-<li><span class="weekly-rank">4</span><span><strong>Underneath the Tree</strong><small>Kelly Clarkson</small></span></li>
-<li><span class="weekly-rank">5</span><span><strong>Santa Tell Me</strong><small>Ariana Grande</small></span></li>
-            </ol>
-            <a class="weekly-full-chart" href="flamingocharts.html">Explore the full chart <span aria-hidden="true">→</span></a>
-        </aside>
+        <aside id="pulse" aria-label="Top 5 charts">
+<div class="controls"><b>TOP 5</b><button type="button" aria-label="Previous chart" disabled>‹</button><button type="button" aria-label="Next chart" disabled>›</button></div>
+<h2><i class="pulse-icon" aria-hidden="true"></i><span>Flamingo</span></h2><small class="pulse-meta"><img class="pulse-flag" alt="" hidden><span>Loading charts…</span></small><ol></ol><a href="flamingocharts.html">Full chart →</a>
+</aside>
     </section>
 
     <!-- Chart Preview Section -->
@@ -101,35 +93,7 @@
 
 	</section>
 
-	<section id="chart-preview-stream">
-		<header class="section-header">
-			<h2>Streaming Platform Highlights</h2>
-			<p>Preview the current top 5 tracks from Spotify, Apple Music, YouTube, and Billboard.</p>
-		</header>
 
-
-		<div class="chart-toggle-buttons">
-			<button class="chart-tab-stream active" data-platform="spotify">Spotify</button>
-			<button class="chart-tab-stream" data-platform="apple_music">Apple Music</button>
-			<button class="chart-tab-stream" data-platform="youtubeInsights">YouTube</button>
-			<button class="chart-tab-stream" data-platform="billboard">Billboard</button>
-		</div>
-
-
-
-		<div class="spotify-carousel">
-
-			<div class="chart-cards chart-cards-streaming" id="chartCardsContainerStreaming">
-				<!-- One card for top 1 and green list for 2–5 will be injected -->
-			</div>
-
-		</div>
-
-		<div class="chart-footer stream-footer">
-			<a id="viewAllButtonStreaming" href="spotifycharts.html" class="view-all-button stream-button">VIEW ALL</a>
-		</div>
-
-	</section>
 
 
 
