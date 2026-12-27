@@ -1129,14 +1129,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274870909,
@@ -1840,14 +1840,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274859113,
@@ -2795,17 +2795,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877490,
     "Position": 87,
     "Title": "Thank God It's Christmas... Again! (Radio Edit)",
     "Artist": "Queen",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732e7c7b861cd22ef5f09f412a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "Thank God It's Christmas... Again!",
+    "Duration": "4:08",
+    "Popularity": 71,
+    "ReleaseDate": "2026-11-16",
+    "Genre": "classic rock, rock, glam rock",
+    "Spotify_URL": "https://open.spotify.com/track/5AFPpQ03x63NKgIcFuE95r",
+    "SpotifyTrackID": "5AFPpQ03x63NKgIcFuE95r",
     "Platform": "apple_music",
     "CountryName": "Italy",
     "CountryCode": "it",
@@ -2813,8 +2814,8 @@
     "ExtractedAt": "2026-12-25 18:22:08",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "radio_edit",
     "VersionText": "radio_edit",
     "IsRemix": 0,
@@ -4663,17 +4664,18 @@
     "DurationMs": 203192
   },
   {
-    "SongID": null,
+    "SongID": 1274877607,
     "Position": 146,
     "Title": "What Christmas Means to Me (feat. Stevie Wonder)",
     "Artist": "John Legend",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e9f1f0031a5d063bd4325eb",
+    "Album": "A Legendary Christmas",
+    "Duration": "2:40",
+    "Popularity": 82,
+    "ReleaseDate": "2019-11-08",
+    "Genre": "soft pop, neo soul, motown, classic soul, soul",
+    "Spotify_URL": "https://open.spotify.com/track/13XMz3rpVYITzjFIsSYlZ1",
+    "SpotifyTrackID": "13XMz3rpVYITzjFIsSYlZ1",
     "Platform": "apple_music",
     "CountryName": "Italy",
     "CountryCode": "it",
@@ -4681,8 +4683,8 @@
     "ExtractedAt": "2026-12-25 18:22:08",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5018,8 +5020,7 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "3QIoEi8Enr9uHffwInGIsC"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274872004,

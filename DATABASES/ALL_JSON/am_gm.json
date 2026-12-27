@@ -2087,14 +2087,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUYG1835434",
-    "DurationMs": 150302,
     "ArtistLinks": [
       {
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835434",
+    "DurationMs": 150302
   },
   {
     "SongID": 6824,
@@ -2729,14 +2729,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUYG1835436",
-    "DurationMs": 161500,
     "ArtistLinks": [
       {
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835436",
+    "DurationMs": 161500
   },
   {
     "SongID": 1274798935,
@@ -4689,8 +4689,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GXLER2654143",
-    "DurationMs": 173155,
     "ArtistLinks": [
       {
         "Artist": "Darkoo",
@@ -4702,7 +4700,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
         "ArtistID": 100484
       }
-    ]
+    ],
+    "ISRC": "GXLER2654143",
+    "DurationMs": 173155
   },
   {
     "SongID": 1274800350,
@@ -6200,17 +6200,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877538,
     "Position": 189,
     "Title": "Lullaby",
     "Artist": "Masicka",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738d56bb5bae13e95b4c595584",
+    "Album": "Forever Reign (Deluxe)",
+    "Duration": "3:18",
+    "Popularity": 44,
+    "ReleaseDate": "2026-12-04",
+    "Genre": "dancehall, soca, riddim",
+    "Spotify_URL": "https://open.spotify.com/track/16vMdlo6HoARR0d2Em6FmY",
+    "SpotifyTrackID": "16vMdlo6HoARR0d2Em6FmY",
     "Platform": "apple_music",
     "CountryName": "Gambia",
     "CountryCode": "gm",
@@ -6218,8 +6219,8 @@
     "ExtractedAt": "2026-12-25 18:13:29",
     "WeekFolder": "2026-W52",
     "PositionChange": "-61",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6286,8 +6287,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QZS7J2667566",
-    "DurationMs": 146054,
     "ArtistLinks": [
       {
         "Artist": "Mr Eazi",
@@ -6297,7 +6296,9 @@
         "Artist": "MOLIY",
         "SpotifyURL": "https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK"
       }
-    ]
+    ],
+    "ISRC": "QZS7J2667566",
+    "DurationMs": 146054
   },
   {
     "SongID": 1274803777,

@@ -4094,17 +4094,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877054,
     "Position": 124,
     "Title": "Измена",
     "Artist": "Bianka",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27324ec17cb63c650a59e75b91e",
+    "Album": "38 замков",
+    "Duration": "3:26",
+    "Popularity": 49,
+    "ReleaseDate": "2008-08-19",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/6m3W7ZnuRdxVpEmtJZLsOh",
+    "SpotifyTrackID": "6m3W7ZnuRdxVpEmtJZLsOh",
     "Platform": "apple_music",
     "CountryName": "Uzbekistan",
     "CountryCode": "uz",
@@ -4112,8 +4113,8 @@
     "ExtractedAt": "2026-12-25 19:12:48",
     "WeekFolder": "2026-W52",
     "PositionChange": "-50",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5780,14 +5781,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71804190",
-    "DurationMs": 200185,
     "ArtistLinks": [
       {
         "Artist": "Billie Eilish",
         "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
       }
-    ]
+    ],
+    "ISRC": "USUM71804190",
+    "DurationMs": 200185
   },
   {
     "SongID": 1274813130,
@@ -6451,8 +6452,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "RUB422603766",
-    "DurationMs": 145698,
     "ArtistLinks": [
       {
         "Artist": "NEMIGA",
@@ -6462,7 +6461,9 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766",
+    "DurationMs": 145698
   },
   {
     "SongID": 1125,

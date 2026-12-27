@@ -1154,14 +1154,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274802427,
@@ -1376,14 +1376,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274873257,
@@ -2448,8 +2448,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBAHS2101360",
-    "DurationMs": 208546,
     "ArtistLinks": [
       {
         "Artist": "Ed Sheeran",
@@ -2461,7 +2459,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
         "ArtistID": 298
       }
-    ]
+    ],
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546
   },
   {
     "SongID": 1274804551,
@@ -2488,15 +2488,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 723374,
@@ -3244,17 +3244,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877494,
     "Position": 98,
     "Title": "All I Want For Christmas Is You",
     "Artist": "Kelly Clarkson",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273864b40bdc48ba2e6710ede4b",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "All I Want For Christmas Is You",
+    "Duration": "3:46",
+    "Popularity": 45,
+    "ReleaseDate": "2020-11-13",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/6UtRvsYTvnXFtikimRPr2L",
+    "SpotifyTrackID": "6UtRvsYTvnXFtikimRPr2L",
     "Platform": "apple_music",
     "CountryName": "Fiji",
     "CountryCode": "fj",
@@ -3262,8 +3263,8 @@
     "ExtractedAt": "2026-12-25 18:11:16",
     "WeekFolder": "2026-W52",
     "PositionChange": "+88",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3470,13 +3471,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USWB10901504",
     "ArtistLinks": [
       {
         "Artist": "Jason Derulo",
         "SpotifyURL": "https://open.spotify.com/artist/07YZf4WDAMNwqr4jfgOZ8y"
       }
-    ]
+    ],
+    "ISRC": "USWB10901504"
   },
   {
     "SongID": null,
@@ -4219,17 +4220,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877696,
     "Position": 128,
     "Title": "White Christmas (feat. Seth MacFarlane)",
     "Artist": "Meghan Trainor",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273de0ced4daafb33f41d1e316d",
+    "Album": "A Very Trainor Christmas",
+    "Duration": "3:01",
+    "Popularity": 59,
+    "ReleaseDate": "2020-10-30",
+    "Genre": "christmas",
+    "Spotify_URL": "https://open.spotify.com/track/131tJWiJUaF6SzeCnVH82S",
+    "SpotifyTrackID": "131tJWiJUaF6SzeCnVH82S",
     "Platform": "apple_music",
     "CountryName": "Fiji",
     "CountryCode": "fj",
@@ -4237,8 +4239,8 @@
     "ExtractedAt": "2026-12-25 18:11:16",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4318,17 +4320,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877694,
     "Position": 131,
     "Title": "Take Me Home for Christmas",
     "Artist": "Dan + Shay",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361b897df4787ebe3a8fbca46",
+    "Album": "It's Officially Christmas: The Double Album",
+    "Duration": "3:23",
+    "Popularity": 74,
+    "ReleaseDate": "2024-10-18",
+    "Genre": "country",
+    "Spotify_URL": "https://open.spotify.com/track/7jTPldVF7Zt9KBQ94Mgr0M",
+    "SpotifyTrackID": "7jTPldVF7Zt9KBQ94Mgr0M",
     "Platform": "apple_music",
     "CountryName": "Fiji",
     "CountryCode": "fj",
@@ -4336,8 +4339,8 @@
     "ExtractedAt": "2026-12-25 18:11:16",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5626,17 +5629,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877607,
     "Position": 171,
     "Title": "What Christmas Means to Me (feat. Stevie Wonder)",
     "Artist": "John Legend",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e9f1f0031a5d063bd4325eb",
+    "Album": "A Legendary Christmas",
+    "Duration": "2:40",
+    "Popularity": 82,
+    "ReleaseDate": "2019-11-08",
+    "Genre": "soft pop, neo soul, motown, classic soul, soul",
+    "Spotify_URL": "https://open.spotify.com/track/13XMz3rpVYITzjFIsSYlZ1",
+    "SpotifyTrackID": "13XMz3rpVYITzjFIsSYlZ1",
     "Platform": "apple_music",
     "CountryName": "Fiji",
     "CountryCode": "fj",
@@ -5644,8 +5648,8 @@
     "ExtractedAt": "2026-12-25 18:11:16",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5791,8 +5795,7 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "3QIoEi8Enr9uHffwInGIsC"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274802753,
@@ -5859,8 +5862,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "INY092500015",
-    "DurationMs": 357127,
     "ArtistLinks": [
       {
         "Artist": "The Rish",
@@ -5872,7 +5873,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa",
         "ArtistID": 39538
       }
-    ]
+    ],
+    "ISRC": "INY092500015",
+    "DurationMs": 357127
   },
   {
     "SongID": null,

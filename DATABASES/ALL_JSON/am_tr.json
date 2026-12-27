@@ -1580,17 +1580,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877298,
     "Position": 49,
     "Title": "Windows",
     "Artist": "Big Baby Tape & kizaru",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738739b7ad7e71abc564e26b4c",
+    "Album": "Windows",
+    "Duration": "2:53",
+    "Popularity": 56,
+    "ReleaseDate": "2026-12-25",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/1Encx9CL98e0FDkfxTcYGG",
+    "SpotifyTrackID": "1Encx9CL98e0FDkfxTcYGG",
     "Platform": "apple_music",
     "CountryName": "Turkey",
     "CountryCode": "tr",
@@ -5007,15 +5008,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 10073,
@@ -6092,14 +6093,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "TR0012600437",
-    "DurationMs": 191917,
     "ArtistLinks": [
       {
         "Artist": "PERMA",
         "SpotifyURL": "https://open.spotify.com/artist/4P4eANB9QIIM1hFAlG5mPt"
       }
-    ]
+    ],
+    "ISRC": "TR0012600437",
+    "DurationMs": 191917
   },
   {
     "SongID": 194817,
@@ -6458,17 +6459,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274841954,
     "Position": 200,
     "Title": "Beni Al (Ta Ki Seni Görene Kadar) [Beni Al Afro House Remix]",
     "Artist": "Ankara Echoes",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331ac252471eb45aa764524e8",
+    "Album": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
+    "Duration": "4:12",
+    "Popularity": 74,
+    "ReleaseDate": "2026-05-26",
+    "Genre": "turkish pop",
+    "Spotify_URL": "https://open.spotify.com/track/4TpofYIjlzhztvF8kWwPXi",
+    "SpotifyTrackID": "4TpofYIjlzhztvF8kWwPXi",
     "Platform": "apple_music",
     "CountryName": "Turkey",
     "CountryCode": "tr",
@@ -6476,8 +6478,8 @@
     "ExtractedAt": "2026-12-25 19:08:11",
     "WeekFolder": "2026-W52",
     "PositionChange": "-21",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 95,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,

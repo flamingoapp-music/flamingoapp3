@@ -3510,17 +3510,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877448,
     "Position": 105,
     "Title": "Twirl",
     "Artist": "Spize",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d4c4958b11af37ba2e96d24c",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Twirl",
+    "Duration": "2:46",
+    "Popularity": 19,
+    "ReleaseDate": "2026-11-06",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/0ND3eSDL0NBQMfEEkEelux",
+    "SpotifyTrackID": "0ND3eSDL0NBQMfEEkEelux",
     "Platform": "apple_music",
     "CountryName": "Liberia",
     "CountryCode": "lr",
@@ -3528,8 +3529,8 @@
     "ExtractedAt": "2026-12-25 18:28:10",
     "WeekFolder": "2026-W52",
     "PositionChange": "+33",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3774,14 +3775,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUYG1835436",
-    "DurationMs": 161500,
     "ArtistLinks": [
       {
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835436",
+    "DurationMs": 161500
   },
   {
     "SongID": 1274845982,
@@ -4724,8 +4725,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUYG1835432",
-    "DurationMs": 184000,
     "ArtistLinks": [
       {
         "Artist": "FOLA",
@@ -4735,7 +4734,9 @@
         "Artist": "Davido",
         "SpotifyURL": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
       }
-    ]
+    ],
+    "ISRC": "USUYG1835432",
+    "DurationMs": 184000
   },
   {
     "SongID": 1274807480,

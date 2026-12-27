@@ -2295,17 +2295,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877497,
     "Position": 68,
     "Title": "OPT (Ose Pikin Tritna)",
     "Artist": "Keni Lavs",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739dbd9bee8c961a179ec7c57d",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "OPT (Ose Pikin Tritna)",
+    "Duration": "2:24",
+    "Popularity": 31,
+    "ReleaseDate": "2026-11-26",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/3Xdeti73BNcYgsHfAuZV2y",
+    "SpotifyTrackID": "3Xdeti73BNcYgsHfAuZV2y",
     "Platform": "apple_music",
     "CountryName": "Sierra Leone",
     "CountryCode": "sl",
@@ -2313,8 +2314,8 @@
     "ExtractedAt": "2026-12-25 18:54:43",
     "WeekFolder": "2026-W52",
     "PositionChange": "-3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2938,17 +2939,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877499,
     "Position": 88,
     "Title": "God Ar Beg",
     "Artist": "ApreeL & Drizilik",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27336febde9320b3ae2faca9ad7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "N'DUNIE",
+    "Duration": "2:42",
+    "Popularity": 29,
+    "ReleaseDate": "2026-11-25",
+    "Genre": "afro adura, afrobeats",
+    "Spotify_URL": "https://open.spotify.com/track/2viQmBhTRDjLnjR9RnK4x5",
+    "SpotifyTrackID": "2viQmBhTRDjLnjR9RnK4x5",
     "Platform": "apple_music",
     "CountryName": "Sierra Leone",
     "CountryCode": "sl",
@@ -2956,8 +2958,8 @@
     "ExtractedAt": "2026-12-25 18:54:43",
     "WeekFolder": "2026-W52",
     "PositionChange": "+18",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -3231,17 +3233,18 @@
     "DurationMs": 145777
   },
   {
-    "SongID": null,
+    "SongID": 1274877508,
     "Position": 97,
     "Title": "TENSION",
     "Artist": "Jux, Tiwa Savage & Shoday",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2739af9895bf8448009d439a704",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "TENSION",
+    "Duration": "3:26",
+    "Popularity": 59,
+    "ReleaseDate": "2026-11-27",
+    "Genre": "bongo flava, bongo piano, singeli, afrobeats, afrobeat, amapiano, afropop, azonto, afropiano, afro r&b, hiplife, afroswing, afro adura",
+    "Spotify_URL": "https://open.spotify.com/track/58TQadykSdC17KJjHAYE5u",
+    "SpotifyTrackID": "58TQadykSdC17KJjHAYE5u",
     "Platform": "apple_music",
     "CountryName": "Sierra Leone",
     "CountryCode": "sl",
@@ -3249,8 +3252,8 @@
     "ExtractedAt": "2026-12-25 18:54:43",
     "WeekFolder": "2026-W52",
     "PositionChange": "+23",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -4534,8 +4537,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUYG1828845",
-    "DurationMs": 190972,
     "ArtistLinks": [
       {
         "Artist": "FOLA",
@@ -4552,7 +4553,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep",
         "ArtistID": 12316
       }
-    ]
+    ],
+    "ISRC": "USUYG1828845",
+    "DurationMs": 190972
   },
   {
     "SongID": 109570,
@@ -5854,8 +5857,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUYG1826807",
-    "DurationMs": 161096,
     "ArtistLinks": [
       {
         "Artist": "BNXN",
@@ -5865,7 +5866,9 @@
         "Artist": "FOLA",
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
       }
-    ]
+    ],
+    "ISRC": "USUYG1826807",
+    "DurationMs": 161096
   },
   {
     "SongID": 1274801596,

@@ -615,8 +615,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QZTLA2694864",
-    "DurationMs": 125357,
     "ArtistLinks": [
       {
         "Artist": "DJ Goja",
@@ -633,7 +631,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
         "ArtistID": 106041
       }
-    ]
+    ],
+    "ISRC": "QZTLA2694864",
+    "DurationMs": 125357
   },
   {
     "SongID": 1274857252,
@@ -1831,14 +1831,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "EGA012602750",
-    "DurationMs": 213553,
     "ArtistLinks": [
       {
         "Artist": "Wael Kfoury",
         "SpotifyURL": "https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws"
       }
-    ]
+    ],
+    "ISRC": "EGA012602750",
+    "DurationMs": 213553
   },
   {
     "SongID": 8222,
@@ -2350,8 +2350,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "EGA012502323",
-    "DurationMs": 142258,
     "ArtistLinks": [
       {
         "Artist": "Zaid Khaled",
@@ -2363,7 +2361,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4lO4iNwFLpdjj2JRTJlFyy",
         "ArtistID": 97598
       }
-    ]
+    ],
+    "ISRC": "EGA012502323",
+    "DurationMs": 142258
   },
   {
     "SongID": 9525,
@@ -2827,8 +2827,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QMDA62633812",
-    "DurationMs": 209491,
     "ArtistLinks": [
       {
         "Artist": "Marwan Pablo",
@@ -2842,7 +2840,9 @@
         "Artist": "HatemBas",
         "SpotifyURL": "https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU"
       }
-    ]
+    ],
+    "ISRC": "QMDA62633812",
+    "DurationMs": 209491
   },
   {
     "SongID": 1274800645,
@@ -3364,14 +3364,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QZ4UU1800268",
-    "DurationMs": 212924,
     "ArtistLinks": [
       {
         "Artist": "Fairuz",
         "SpotifyURL": "https://open.spotify.com/artist/0dwFxqYkvZLSA6U6XfQcDV"
       }
-    ]
+    ],
+    "ISRC": "QZ4UU1800268",
+    "DurationMs": 212924
   },
   {
     "SongID": null,
@@ -3481,17 +3481,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877502,
     "Position": 114,
     "Title": "one more night",
     "Artist": "GLM-RST",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c06e2331d98b2b22456dbb0f",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "one more night",
+    "Duration": "3:10",
+    "Popularity": 42,
+    "ReleaseDate": "2026-07-10",
+    "Genre": "lo-fi house",
+    "Spotify_URL": "https://open.spotify.com/track/7qG1eX9FNFbg1xZPCM0aN3",
+    "SpotifyTrackID": "7qG1eX9FNFbg1xZPCM0aN3",
     "Platform": "apple_music",
     "CountryName": "Tunisia",
     "CountryCode": "tn",
@@ -3499,8 +3500,8 @@
     "ExtractedAt": "2026-12-25 19:07:17",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4756,14 +4757,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USMC15848998",
-    "DurationMs": 126266,
     "ArtistLinks": [
       {
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": null,
@@ -4968,14 +4969,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "LBA081120003",
-    "DurationMs": 344659,
     "ArtistLinks": [
       {
         "Artist": "Elissa",
         "SpotifyURL": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
       }
-    ]
+    ],
+    "ISRC": "LBA081120003",
+    "DurationMs": 344659
   },
   {
     "SongID": null,
@@ -5899,8 +5900,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "EGWKS2674825",
-    "DurationMs": 165792,
     "ArtistLinks": [
       {
         "Artist": "Amr Mostafa",
@@ -5922,7 +5921,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/2V1MWcYHvKbyzBxqy0rryW",
         "ArtistID": 102149
       }
-    ]
+    ],
+    "ISRC": "EGWKS2674825",
+    "DurationMs": 165792
   },
   {
     "SongID": 1274840905,

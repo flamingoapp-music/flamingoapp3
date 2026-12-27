@@ -3790,14 +3790,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USWB12201878",
-    "DurationMs": 183056,
     "ArtistLinks": [
       {
         "Artist": "OMAH LAY",
         "SpotifyURL": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
       }
-    ]
+    ],
+    "ISRC": "USWB12201878",
+    "DurationMs": 183056
   },
   {
     "SongID": 1274848818,
@@ -5841,8 +5841,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBARL2501960",
-    "DurationMs": 147302,
     "ArtistLinks": [
       {
         "Artist": "Shoday",
@@ -5854,7 +5852,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z",
         "ArtistID": 100484
       }
-    ]
+    ],
+    "ISRC": "GBARL2501960",
+    "DurationMs": 147302
   },
   {
     "SongID": 1274828887,

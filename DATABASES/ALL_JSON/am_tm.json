@@ -309,17 +309,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274841954,
     "Position": 11,
     "Title": "Beni Al (Ta Ki Seni Görene Kadar) [Beni Al Afro House Remix]",
     "Artist": "Ankara Echoes",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331ac252471eb45aa764524e8",
+    "Album": "Beni Al (Ta Ki Seni Görene Kadar) [Afro House Remix]",
+    "Duration": "4:12",
+    "Popularity": 74,
+    "ReleaseDate": "2026-05-26",
+    "Genre": "turkish pop",
+    "Spotify_URL": "https://open.spotify.com/track/4TpofYIjlzhztvF8kWwPXi",
+    "SpotifyTrackID": "4TpofYIjlzhztvF8kWwPXi",
     "Platform": "apple_music",
     "CountryName": "Turkmenistan",
     "CountryCode": "tm",
@@ -327,8 +328,8 @@
     "ExtractedAt": "2026-12-25 19:08:29",
     "WeekFolder": "2026-W52",
     "PositionChange": "-7",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 95,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
@@ -1254,8 +1255,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "RUB422603766",
-    "DurationMs": 145698,
     "ArtistLinks": [
       {
         "Artist": "NEMIGA",
@@ -1265,7 +1264,9 @@
         "Artist": "Дорогой Дневник",
         "SpotifyURL": "https://open.spotify.com/artist/3fJRqnxKCcXKM9H2PKJEg3"
       }
-    ]
+    ],
+    "ISRC": "RUB422603766",
+    "DurationMs": 145698
   },
   {
     "SongID": null,
@@ -1629,14 +1630,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "RUAGW2638980",
-    "DurationMs": 181240,
     "ArtistLinks": [
       {
         "Artist": "МАЯК X",
         "SpotifyURL": "https://open.spotify.com/artist/0WRdR5OBXWtkOHZrOsf5Zq"
       }
-    ]
+    ],
+    "ISRC": "RUAGW2638980",
+    "DurationMs": 181240
   },
   {
     "SongID": 202587,
@@ -3744,8 +3745,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "DGA052656755",
-    "DurationMs": 194253,
     "ArtistLinks": [
       {
         "Artist": "Burak Bulut",
@@ -3757,7 +3756,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/5h2jTdwf4p0dM34aBykPzZ",
         "ArtistID": 1760
       }
-    ]
+    ],
+    "ISRC": "DGA052656755",
+    "DurationMs": 194253
   },
   {
     "SongID": null,

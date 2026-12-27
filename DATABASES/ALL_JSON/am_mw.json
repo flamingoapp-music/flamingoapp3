@@ -3952,14 +3952,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12604801",
-    "DurationMs": 130329,
     "ArtistLinks": [
       {
         "Artist": "Drake",
         "SpotifyURL": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
       }
-    ]
+    ],
+    "ISRC": "USUG12604801",
+    "DurationMs": 130329
   },
   {
     "SongID": 1274848466,
@@ -5896,14 +5896,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274803802,
@@ -6108,17 +6108,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877469,
     "Position": 169,
     "Title": "ZANGAZIJA",
     "Artist": "Em EL & Ca$ino",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27367e94f850c5c236d495f69f2",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "ZANGAZIJA",
+    "Duration": "3:15",
+    "Popularity": 35,
+    "ReleaseDate": "2026-11-25",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2MCxgUuoiackcoz5fnCTyB",
+    "SpotifyTrackID": "2MCxgUuoiackcoz5fnCTyB",
     "Platform": "apple_music",
     "CountryName": "Malawi",
     "CountryCode": "mw",
@@ -6126,8 +6127,8 @@
     "ExtractedAt": "2026-12-25 18:31:54",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"

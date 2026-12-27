@@ -199,17 +199,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877466,
     "Position": 7,
     "Title": "KONAMI",
     "Artist": "Mr Loup P",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737a25baa7763d908242d06edf",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "KONAMI",
+    "Duration": "2:48",
+    "Popularity": 35,
+    "ReleaseDate": "2026-11-20",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/10CiWzggpDmhteQrypWJmX",
+    "SpotifyTrackID": "10CiWzggpDmhteQrypWJmX",
     "Platform": "apple_music",
     "CountryName": "Mali",
     "CountryCode": "ml",
@@ -217,8 +218,8 @@
     "ExtractedAt": "2026-12-25 18:33:00",
     "WeekFolder": "2026-W52",
     "PositionChange": "-2",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2889,17 +2890,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877588,
     "Position": 92,
     "Title": "C'EST PAS UN JEU",
     "Artist": "Himra & Mauvais Djo",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27331cc085d478c5eda1b21ae1a",
+    "Album": "C'EST PAS UN JEU",
+    "Duration": "3:44",
+    "Popularity": 62,
+    "ReleaseDate": "2026-12-04",
+    "Genre": "rap ivoire, coupé décalé, asakaa, new wave, french rap, shatta",
+    "Spotify_URL": "https://open.spotify.com/track/0bRdi0cqdcC0Y0DDmOx1eE",
+    "SpotifyTrackID": "0bRdi0cqdcC0Y0DDmOx1eE",
     "Platform": "apple_music",
     "CountryName": "Mali",
     "CountryCode": "ml",
@@ -2907,8 +2909,8 @@
     "ExtractedAt": "2026-12-25 18:33:00",
     "WeekFolder": "2026-W52",
     "PositionChange": "+35",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -5527,8 +5529,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR9Z12600969",
-    "DurationMs": 163426,
     "ArtistLinks": [
       {
         "Artist": "La Rvfleuze",
@@ -5540,7 +5540,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/1q7T9rFQ2a2ukA1PU51fo3",
         "ArtistID": 3649
       }
-    ]
+    ],
+    "ISRC": "FR9Z12600969",
+    "DurationMs": 163426
   },
   {
     "SongID": 1274804559,
@@ -5692,14 +5694,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "DGA052603310",
-    "DurationMs": 143045,
     "ArtistLinks": [
       {
         "Artist": "Leto",
         "SpotifyURL": "https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY"
       }
-    ]
+    ],
+    "ISRC": "DGA052603310",
+    "DurationMs": 143045
   },
   {
     "SongID": 1274873316,
@@ -5794,8 +5796,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR9W12623301",
-    "DurationMs": 202434,
     "ArtistLinks": [
       {
         "Artist": "Himra",
@@ -5805,7 +5805,9 @@
         "Artist": "Gazo",
         "SpotifyURL": "https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I"
       }
-    ]
+    ],
+    "ISRC": "FR9W12623301",
+    "DurationMs": 202434
   },
   {
     "SongID": 1274799958,

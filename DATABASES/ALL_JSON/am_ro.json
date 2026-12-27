@@ -2653,17 +2653,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877623,
     "Position": 86,
     "Title": "Think of Christmas",
     "Artist": "Anne-Marie",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ffbfebab989a3e76fc3390e4",
+    "Album": "Happiest Season (Music from and Inspired by the Film)",
+    "Duration": "2:50",
+    "Popularity": 63,
+    "ReleaseDate": "2020-11-06",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2FiPkh8vZuELIUAHeAmaqI",
+    "SpotifyTrackID": "2FiPkh8vZuELIUAHeAmaqI",
     "Platform": "apple_music",
     "CountryName": "Romania",
     "CountryCode": "ro",
@@ -2671,8 +2672,8 @@
     "ExtractedAt": "2026-12-25 18:51:18",
     "WeekFolder": "2026-W52",
     "PositionChange": "+100",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3896,8 +3897,7 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "3QIoEi8Enr9uHffwInGIsC"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -4250,17 +4250,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877671,
     "Position": 137,
     "Title": "Everyday Is Christmas",
     "Artist": "Sia",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+    "Album": "Everyday Is Christmas (Deluxe Edition)",
+    "Duration": "3:23",
+    "Popularity": 72,
+    "ReleaseDate": "2018-11-01",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/30DnQCN64v8xBpGZpLgb6l",
+    "SpotifyTrackID": "30DnQCN64v8xBpGZpLgb6l",
     "Platform": "apple_music",
     "CountryName": "Romania",
     "CountryCode": "ro",
@@ -4268,8 +4269,8 @@
     "ExtractedAt": "2026-12-25 18:51:18",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -4527,8 +4528,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBAHS2101360",
-    "DurationMs": 208546,
     "ArtistLinks": [
       {
         "Artist": "Ed Sheeran",
@@ -4540,7 +4539,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
         "ArtistID": 298
       }
-    ]
+    ],
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546
   },
   {
     "SongID": 183894,
@@ -5588,14 +5589,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": null,
@@ -5623,17 +5624,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877702,
     "Position": 179,
     "Title": "Rockin' Around the Christmas Tree",
     "Artist": "The Archies",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27308fc825a38ffb059ee7eaafd",
+    "Album": "The Archies Christmas Album",
+    "Duration": "3:29",
+    "Popularity": 18,
+    "ReleaseDate": "1968-12-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5Zo97nsLY6uus1csWzdnEg",
+    "SpotifyTrackID": "5Zo97nsLY6uus1csWzdnEg",
     "Platform": "apple_music",
     "CountryName": "Romania",
     "CountryCode": "ro",
@@ -5641,8 +5643,8 @@
     "ExtractedAt": "2026-12-25 18:51:18",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -6325,13 +6327,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   }
 ]

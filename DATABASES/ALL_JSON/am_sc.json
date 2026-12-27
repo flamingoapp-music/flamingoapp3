@@ -417,17 +417,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877488,
     "Position": 14,
     "Title": "Nou Lewa",
     "Artist": "Philip Toussaint",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273347eb3667fb18fbe01e1318a",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Nwel Sesel",
+    "Duration": "6:18",
+    "Popularity": 28,
+    "ReleaseDate": "2024-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/5lAgM57qOib23E9siGNCKx",
+    "SpotifyTrackID": "5lAgM57qOib23E9siGNCKx",
     "Platform": "apple_music",
     "CountryName": "Seychelles",
     "CountryCode": "sc",
@@ -435,8 +436,8 @@
     "ExtractedAt": "2026-12-25 18:53:59",
     "WeekFolder": "2026-W52",
     "PositionChange": "+56",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4159,15 +4160,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 1274803898,
@@ -4903,14 +4904,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274844697,
@@ -5076,17 +5077,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877513,
     "Position": 159,
     "Title": "Quem É Voçê?",
     "Artist": "Mr. Page",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273187df7310f8174e620dcaed9",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "Quem É Voçê?",
+    "Duration": "4:54",
+    "Popularity": 52,
+    "ReleaseDate": "2018-11-20",
+    "Genre": "kuduro, kizomba, kompa, zouk",
+    "Spotify_URL": "https://open.spotify.com/track/64q2lbDNlDGsrbF1DYy64n",
+    "SpotifyTrackID": "64q2lbDNlDGsrbF1DYy64n",
     "Platform": "apple_music",
     "CountryName": "Seychelles",
     "CountryCode": "sc",
@@ -5094,8 +5096,8 @@
     "ExtractedAt": "2026-12-25 18:53:59",
     "WeekFolder": "2026-W52",
     "PositionChange": "-39",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -6337,8 +6339,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBAHS2101360",
-    "DurationMs": 208546,
     "ArtistLinks": [
       {
         "Artist": "Ed Sheeran",
@@ -6350,7 +6350,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
         "ArtistID": 298
       }
-    ]
+    ],
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546
   },
   {
     "SongID": 1274801029,

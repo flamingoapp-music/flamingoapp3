@@ -2074,17 +2074,18 @@
     "DurationMs": 207215
   },
   {
-    "SongID": null,
+    "SongID": 1274877504,
     "Position": 65,
     "Title": "Need Yuh",
     "Artist": "Skillibeng",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a47a107f43848947201052c5",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "Need Yuh",
+    "Duration": "2:47",
+    "Popularity": 34,
+    "ReleaseDate": "2019-04-12",
+    "Genre": "dancehall",
+    "Spotify_URL": "https://open.spotify.com/track/5JmoVaNHStHu0jx9VzPumY",
+    "SpotifyTrackID": "5JmoVaNHStHu0jx9VzPumY",
     "Platform": "apple_music",
     "CountryName": "Barbados",
     "CountryCode": "bb",
@@ -2092,8 +2093,8 @@
     "ExtractedAt": "2026-12-25 16:33:07",
     "WeekFolder": "2026-W52",
     "PositionChange": "-9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -3642,14 +3643,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274872620,

@@ -324,8 +324,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM72409273",
-    "DurationMs": 251667,
     "ArtistLinks": [
       {
         "Artist": "Lady Gaga",
@@ -337,7 +335,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C",
         "ArtistID": 113
       }
-    ]
+    ],
+    "ISRC": "USUM72409273",
+    "DurationMs": 251667
   },
   {
     "SongID": 12451,
@@ -1693,13 +1693,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12103658",
     "ArtistLinks": [
       {
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12103658"
   },
   {
     "SongID": 1101,
@@ -1864,17 +1864,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877455,
     "Position": 62,
     "Title": "USDT",
     "Artist": "Mc Mego",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273e727692183b3707b1b637467",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "USDT",
+    "Duration": "3:40",
+    "Popularity": 34,
+    "ReleaseDate": "2026-11-21",
+    "Genre": "arabic hip hop",
+    "Spotify_URL": "https://open.spotify.com/track/7oMqJgzWF6rOyHuDHo1ara",
+    "SpotifyTrackID": "7oMqJgzWF6rOyHuDHo1ara",
     "Platform": "apple_music",
     "CountryName": "Libya",
     "CountryCode": "ly",
@@ -1882,8 +1883,8 @@
     "ExtractedAt": "2026-12-25 18:28:38",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2195,14 +2196,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12506436",
-    "DurationMs": 226073,
     "ArtistLinks": [
       {
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1274802255,
@@ -3343,17 +3344,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877468,
     "Position": 110,
     "Title": "Repeat Until Death",
     "Artist": "Novo Amor",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bb7f4860ea8f7f6515756252",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "Birthplace",
+    "Duration": "3:54",
+    "Popularity": 66,
+    "ReleaseDate": "2018-10-19",
+    "Genre": "ambient folk",
+    "Spotify_URL": "https://open.spotify.com/track/5PzWVmfzu7rePAuFkxPQf0",
+    "SpotifyTrackID": "5PzWVmfzu7rePAuFkxPQf0",
     "Platform": "apple_music",
     "CountryName": "Libya",
     "CountryCode": "ly",
@@ -3361,8 +3363,8 @@
     "ExtractedAt": "2026-12-25 18:28:38",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -4505,14 +4507,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USA2P2682524",
-    "DurationMs": 191219,
     "ArtistLinks": [
       {
         "Artist": "Elyanna",
         "SpotifyURL": "https://open.spotify.com/artist/0jIWKlfmD4Ew7HeVVrq03g"
       }
-    ]
+    ],
+    "ISRC": "USA2P2682524",
+    "DurationMs": 191219
   },
   {
     "SongID": 137071,
@@ -5748,8 +5750,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USRC11701867",
-    "DurationMs": 268866,
     "ArtistLinks": [
       {
         "Artist": "G-Eazy",
@@ -5761,7 +5761,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2",
         "ArtistID": 256
       }
-    ]
+    ],
+    "ISRC": "USRC11701867",
+    "DurationMs": 268866
   },
   {
     "SongID": 3596,

@@ -25,17 +25,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877522,
     "Position": 2,
     "Title": "خاف ماشوفك",
     "Artist": "Akram Alrahal",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737869a17faa8b99cc04bf57e2",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "خاف ماشوفك",
+    "Duration": "5:58",
+    "Popularity": 30,
+    "ReleaseDate": "2021-09-13",
+    "Genre": "khaleeji",
+    "Spotify_URL": "https://open.spotify.com/track/5saSA2sN3g9vos3j1539QV",
+    "SpotifyTrackID": "5saSA2sN3g9vos3j1539QV",
     "Platform": "apple_music",
     "CountryName": "Yemen",
     "CountryCode": "ye",
@@ -43,8 +44,8 @@
     "ExtractedAt": "2026-12-25 19:14:01",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -680,8 +681,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QMDA62633812",
-    "DurationMs": 209491,
     "ArtistLinks": [
       {
         "Artist": "Marwan Pablo",
@@ -695,7 +694,9 @@
         "Artist": "HatemBas",
         "SpotifyURL": "https://open.spotify.com/artist/5kapqwWcLC1LL2xjaxEwJU"
       }
-    ]
+    ],
+    "ISRC": "QMDA62633812",
+    "DurationMs": 209491
   },
   {
     "SongID": null,
@@ -4788,8 +4789,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USRC11701867",
-    "DurationMs": 268866,
     "ArtistLinks": [
       {
         "Artist": "G-Eazy",
@@ -4801,7 +4800,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2",
         "ArtistID": 256
       }
-    ]
+    ],
+    "ISRC": "USRC11701867",
+    "DurationMs": 268866
   },
   {
     "SongID": null,

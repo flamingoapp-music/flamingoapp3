@@ -772,8 +772,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR9W12550711",
-    "DurationMs": 176213,
     "ArtistLinks": [
       {
         "Artist": "disiz",
@@ -785,7 +783,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2",
         "ArtistID": 12284
       }
-    ]
+    ],
+    "ISRC": "FR9W12550711",
+    "DurationMs": 176213
   },
   {
     "SongID": 169773,
@@ -1137,8 +1137,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR9W12630649",
-    "DurationMs": 181000,
     "ArtistLinks": [
       {
         "Artist": "Tiakola",
@@ -1150,7 +1148,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd",
         "ArtistID": 724
       }
-    ]
+    ],
+    "ISRC": "FR9W12630649",
+    "DurationMs": 181000
   },
   {
     "SongID": 1274819642,
@@ -1345,14 +1345,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QT66A2605834",
-    "DurationMs": 142613,
     "ArtistLinks": [
       {
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1272907,
@@ -1379,14 +1379,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR8FB2513800",
-    "DurationMs": 158859,
     "ArtistLinks": [
       {
         "Artist": "GIMS",
         "SpotifyURL": "https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2513800",
+    "DurationMs": 158859
   },
   {
     "SongID": 1274801780,
@@ -3738,14 +3738,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM72601821",
-    "DurationMs": 197949,
     "ArtistLinks": [
       {
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72601821",
+    "DurationMs": 197949
   },
   {
     "SongID": 145238,
@@ -3855,14 +3855,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM72602757",
-    "DurationMs": 158494,
     "ArtistLinks": [
       {
         "Artist": "KATSEYE",
         "SpotifyURL": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
       }
-    ]
+    ],
+    "ISRC": "USUM72602757",
+    "DurationMs": 158494
   },
   {
     "SongID": 1272901,
@@ -4899,14 +4899,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR8FB2618400",
-    "DurationMs": 178000,
     "ArtistLinks": [
       {
         "Artist": "Lagui",
         "SpotifyURL": "https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4"
       }
-    ]
+    ],
+    "ISRC": "FR8FB2618400",
+    "DurationMs": 178000
   },
   {
     "SongID": 1274873400,
@@ -6085,17 +6085,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877612,
     "Position": 190,
     "Title": "Missapi",
     "Artist": "Scarysama & Zuko Ya Deblè",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273bb5c3c86cf6aee7ecd28610e",
+    "Album": "Chaud-Lábas Vol 2",
+    "Duration": "2:41",
+    "Popularity": 22,
+    "ReleaseDate": "2026-12-03",
+    "Genre": "rap ivoire, french rap, coupé décalé, ndombolo",
+    "Spotify_URL": "https://open.spotify.com/track/28nvlNUf7GYQBAcYmiXYTb",
+    "SpotifyTrackID": "28nvlNUf7GYQBAcYmiXYTb",
     "Platform": "apple_music",
     "CountryName": "Algeria",
     "CountryCode": "dz",
@@ -6103,8 +6104,8 @@
     "ExtractedAt": "2026-12-25 16:24:41",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"

@@ -936,14 +936,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USMC15848998",
-    "DurationMs": 126266,
     "ArtistLinks": [
       {
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1015,
@@ -1008,15 +1008,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 1271,
@@ -1383,14 +1383,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274871228,
@@ -1617,17 +1617,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877241,
     "Position": 47,
     "Title": "Dónde Estás Corazón",
     "Artist": "Los del Fuego",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273727b95073f594dac6fa878c6",
+    "Album": "Somos los Mejores... Y Que Sigan Participando",
+    "Duration": "2:56",
+    "Popularity": 64,
+    "ReleaseDate": "2011-04-20",
+    "Genre": "cumbia, cuarteto",
+    "Spotify_URL": "https://open.spotify.com/track/4fpg7DjOeH0fXx7gpVe426",
+    "SpotifyTrackID": "4fpg7DjOeH0fXx7gpVe426",
     "Platform": "apple_music",
     "CountryName": "Argentina",
     "CountryCode": "ar",
@@ -3458,17 +3459,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877238,
     "Position": 103,
     "Title": "Amor Clasificado",
     "Artist": "Rodrigo",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731c8d531e581a1d34741e4d04",
+    "Album": "Cuarteto Característico (A2000)",
+    "Duration": "5:44",
+    "Popularity": 62,
+    "ReleaseDate": "2000-08-12",
+    "Genre": "cuarteto, cumbia",
+    "Spotify_URL": "https://open.spotify.com/track/5MK642wCaNr9hRDZ3kWyDX",
+    "SpotifyTrackID": "5MK642wCaNr9hRDZ3kWyDX",
     "Platform": "apple_music",
     "CountryName": "Argentina",
     "CountryCode": "ar",
@@ -4007,14 +4009,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "ARF060600823",
-    "DurationMs": 247066,
     "ArtistLinks": [
       {
         "Artist": "Los Palmeras",
         "SpotifyURL": "https://open.spotify.com/artist/2Htm0q72SjGSmsy8EOIhRG"
       }
-    ]
+    ],
+    "ISRC": "ARF060600823",
+    "DurationMs": 247066
   },
   {
     "SongID": null,
@@ -6002,8 +6004,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "UYB282620379",
-    "DurationMs": 113443,
     "ArtistLinks": [
       {
         "Artist": "Callejero Fino",
@@ -6013,7 +6013,9 @@
         "Artist": "Lea in the Mix",
         "SpotifyURL": "https://open.spotify.com/artist/1r9N4yRWfeyTu4VEWU1yoP"
       }
-    ]
+    ],
+    "ISRC": "UYB282620379",
+    "DurationMs": 113443
   },
   {
     "SongID": 1277936,

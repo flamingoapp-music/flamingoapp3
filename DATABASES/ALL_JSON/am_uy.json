@@ -3641,8 +3641,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QMFMG2560651",
-    "DurationMs": 139578,
     "ArtistLinks": [
       {
         "Artist": "Lauta",
@@ -3659,7 +3657,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4JvhKLSrtJy7jAWYaatd64",
         "ArtistID": 87591
       }
-    ]
+    ],
+    "ISRC": "QMFMG2560651",
+    "DurationMs": 139578
   },
   {
     "SongID": 197347,
@@ -6664,17 +6664,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1295733,
     "Position": 199,
     "Title": "La Plena (W Sound 05)",
     "Artist": "W Sound, Beéle & Ovy On the Drums",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0353d023daf5ebda0eb003b",
+    "Album": "La Plena (W Sound 05)",
+    "Duration": "2:30",
+    "Popularity": 82,
+    "ReleaseDate": "2025-02-19",
+    "Genre": "latin afrobeats, reggaeton",
+    "Spotify_URL": "https://open.spotify.com/track/6iOndD4OFo7GkaDypWQIou",
+    "SpotifyTrackID": "6iOndD4OFo7GkaDypWQIou",
     "Platform": "apple_music",
     "CountryName": "Uruguay",
     "CountryCode": "uy",
@@ -6682,8 +6683,8 @@
     "ExtractedAt": "2026-12-25 19:12:20",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"

@@ -1500,17 +1500,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877511,
     "Position": 45,
     "Title": "GOOD ENOUGH",
     "Artist": "KAPEKE",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27312d0fed7c43c561023dcbb5d",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "Album": "GOOD ENOUGH",
+    "Duration": "2:23",
+    "Popularity": 46,
+    "ReleaseDate": "2026-11-11",
+    "Genre": "gengetone",
+    "Spotify_URL": "https://open.spotify.com/track/05MDswEbXcuLNhBR3obFSA",
+    "SpotifyTrackID": "05MDswEbXcuLNhBR3obFSA",
     "Platform": "apple_music",
     "CountryName": "Uganda",
     "CountryCode": "ug",
@@ -1518,8 +1519,8 @@
     "ExtractedAt": "2026-12-25 19:09:24",
     "WeekFolder": "2026-W52",
     "PositionChange": "+10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -2787,14 +2788,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1274800350,
@@ -5085,14 +5086,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 1274810215,
@@ -5262,8 +5263,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBAHS2101360",
-    "DurationMs": 208546,
     "ArtistLinks": [
       {
         "Artist": "Ed Sheeran",
@@ -5275,7 +5274,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
         "ArtistID": 298
       }
-    ]
+    ],
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546
   },
   {
     "SongID": 27237,
@@ -5735,17 +5736,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877694,
     "Position": 172,
     "Title": "Take Me Home for Christmas",
     "Artist": "Dan + Shay",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27361b897df4787ebe3a8fbca46",
+    "Album": "It's Officially Christmas: The Double Album",
+    "Duration": "3:23",
+    "Popularity": 74,
+    "ReleaseDate": "2024-10-18",
+    "Genre": "country",
+    "Spotify_URL": "https://open.spotify.com/track/7jTPldVF7Zt9KBQ94Mgr0M",
+    "SpotifyTrackID": "7jTPldVF7Zt9KBQ94Mgr0M",
     "Platform": "apple_music",
     "CountryName": "Uganda",
     "CountryCode": "ug",
@@ -5753,8 +5755,8 @@
     "ExtractedAt": "2026-12-25 19:09:24",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",

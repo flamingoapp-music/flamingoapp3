@@ -1936,8 +1936,7 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "3QIoEi8Enr9uHffwInGIsC"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": null,
@@ -3545,8 +3544,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBAHS2101360",
-    "DurationMs": 208546,
     "ArtistLinks": [
       {
         "Artist": "Ed Sheeran",
@@ -3558,7 +3555,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
         "ArtistID": 298
       }
-    ]
+    ],
+    "ISRC": "GBAHS2101360",
+    "DurationMs": 208546
   },
   {
     "SongID": null,
@@ -3906,14 +3905,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": null,
@@ -5414,17 +5413,18 @@
     "PlatformCode": "apple_music"
   },
   {
-    "SongID": null,
+    "SongID": 1274877422,
     "Position": 171,
     "Title": "HaruHaru (Japanese Version)",
     "Artist": "BIGBANG",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dff338fae30f0201ffa99834",
+    "Album": "YG FAMILY WORLD TOUR 2014 -POWER- in Japan",
+    "Duration": "4:41",
+    "Popularity": 52,
+    "ReleaseDate": "2015-01-07",
+    "Genre": "k-pop",
+    "Spotify_URL": "https://open.spotify.com/track/5qgNc9f3h5YZz4RnM4KGJY",
+    "SpotifyTrackID": "5qgNc9f3h5YZz4RnM4KGJY",
     "Platform": "apple_music",
     "CountryName": "Japan",
     "CountryCode": "jp",
@@ -5432,8 +5432,8 @@
     "ExtractedAt": "2026-12-25 18:23:32",
     "WeekFolder": "2026-W52",
     "PositionChange": "-10",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5724,15 +5724,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 1274848395,
@@ -6110,14 +6110,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 1289912,

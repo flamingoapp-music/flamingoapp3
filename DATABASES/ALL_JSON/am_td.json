@@ -465,14 +465,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USWB12201878",
-    "DurationMs": 183056,
     "ArtistLinks": [
       {
         "Artist": "OMAH LAY",
         "SpotifyURL": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
       }
-    ]
+    ],
+    "ISRC": "USWB12201878",
+    "DurationMs": 183056
   },
   {
     "SongID": 14096,
@@ -1376,15 +1376,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "CAQ8S1618937",
-    "DurationMs": 235368,
     "ArtistLinks": [
       {
         "Artist": "Fadel Chaker",
         "SpotifyURL": "https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs",
         "ArtistID": 36792
       }
-    ]
+    ],
+    "ISRC": "CAQ8S1618937",
+    "DurationMs": 235368
   },
   {
     "SongID": null,
@@ -2181,8 +2181,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "NGUM72600110",
-    "DurationMs": 229757,
     "ArtistLinks": [
       {
         "Artist": "Rema",
@@ -2194,7 +2192,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp",
         "ArtistID": 96824
       }
-    ]
+    ],
+    "ISRC": "NGUM72600110",
+    "DurationMs": 229757
   },
   {
     "SongID": 501612,

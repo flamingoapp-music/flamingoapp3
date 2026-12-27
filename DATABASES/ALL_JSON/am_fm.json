@@ -183,14 +183,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QTA2Y2678578",
-    "DurationMs": 160000,
     "ArtistLinks": [
       {
         "Artist": "SAINT KID",
         "SpotifyURL": "https://open.spotify.com/artist/6wNRpXdQs13mKyXxyVFvxP"
       }
-    ]
+    ],
+    "ISRC": "QTA2Y2678578",
+    "DurationMs": 160000
   },
   {
     "SongID": 1274816267,
@@ -973,8 +973,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GBUM72503308",
-    "DurationMs": 339893,
     "ArtistLinks": [
       {
         "Artist": "Sam Fender",
@@ -986,7 +984,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
         "ArtistID": 9883
       }
-    ]
+    ],
+    "ISRC": "GBUM72503308",
+    "DurationMs": 339893
   },
   {
     "SongID": 1274799686,
@@ -5158,14 +5158,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "GXLEV2663304",
-    "DurationMs": 153290,
     "ArtistLinks": [
       {
         "Artist": "Finn Askew",
         "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
       }
-    ]
+    ],
+    "ISRC": "GXLEV2663304",
+    "DurationMs": 153290
   },
   {
     "SongID": 1274826047,
@@ -5361,17 +5361,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877711,
     "Position": 172,
     "Title": "The Choice",
     "Artist": "ORDA",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c6e748a6eba207251faf4014",
+    "Album": "The Choice",
+    "Duration": "2:54",
+    "Popularity": 27,
+    "ReleaseDate": "2026-11-29",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2GFZJJfKXmbUTmUQpPmDTc",
+    "SpotifyTrackID": "2GFZJJfKXmbUTmUQpPmDTc",
     "Platform": "apple_music",
     "CountryName": "Micronesia",
     "CountryCode": "fm",
@@ -5379,8 +5380,8 @@
     "ExtractedAt": "2026-12-25 18:35:47",
     "WeekFolder": "2026-W52",
     "PositionChange": "-29",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",

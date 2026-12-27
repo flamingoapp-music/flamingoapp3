@@ -2559,14 +2559,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USMC15848998",
-    "DurationMs": 126266,
     "ArtistLinks": [
       {
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 1274864412,
@@ -2928,15 +2928,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 1274222,
@@ -5372,17 +5372,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1295733,
     "Position": 158,
     "Title": "La Plena (W Sound 05)",
     "Artist": "W Sound, Beéle & Ovy On the Drums",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273c0353d023daf5ebda0eb003b",
+    "Album": "La Plena (W Sound 05)",
+    "Duration": "2:30",
+    "Popularity": 82,
+    "ReleaseDate": "2025-02-19",
+    "Genre": "latin afrobeats, reggaeton",
+    "Spotify_URL": "https://open.spotify.com/track/6iOndD4OFo7GkaDypWQIou",
+    "SpotifyTrackID": "6iOndD4OFo7GkaDypWQIou",
     "Platform": "apple_music",
     "CountryName": "Nicaragua",
     "CountryCode": "ni",
@@ -5390,8 +5391,8 @@
     "ExtractedAt": "2026-12-25 18:41:42",
     "WeekFolder": "2026-W52",
     "PositionChange": "-19",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -5527,17 +5528,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274813863,
     "Position": 163,
     "Title": "Qué Onda Perdida",
     "Artist": "Grupo Firme & Gerardo Coronel",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
-    "Genre": "",
-    "Spotify_URL": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736f30dbd093198b85af727d15",
+    "Album": "Qué Onda Perdida",
+    "Duration": "3:59",
+    "Popularity": 76,
+    "ReleaseDate": "2023-03-30",
+    "Genre": "banda, corrido, norteño, sierreño, ranchera, grupera, música mexicana, sad sierreño",
+    "Spotify_URL": "https://open.spotify.com/track/6IV5Y1eWaQZ1jV5apkUMS4",
+    "SpotifyTrackID": "6IV5Y1eWaQZ1jV5apkUMS4",
     "Platform": "apple_music",
     "CountryName": "Nicaragua",
     "CountryCode": "ni",
@@ -5545,8 +5547,8 @@
     "ExtractedAt": "2026-12-25 18:41:42",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music"
@@ -5659,8 +5661,6 @@
     "VersionText": "remix",
     "IsRemix": 1,
     "PlatformCode": "apple_music",
-    "ISRC": "QT3PG2511150",
-    "DurationMs": 209411,
     "ArtistLinks": [
       {
         "Artist": "Køddy G",
@@ -5677,7 +5677,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/7xCeAo7w31Gmz29052qZ5I",
         "ArtistID": 106025
       }
-    ]
+    ],
+    "ISRC": "QT3PG2511150",
+    "DurationMs": 209411
   },
   {
     "SongID": 198095,
@@ -5989,14 +5991,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 6776,
@@ -6388,7 +6390,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
     "Album": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
     "Duration": "2:43",
-    "Popularity": 72,
+    "Popularity": 73,
     "ReleaseDate": "2026-12-18",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0dYOvGgHgR8ADJXEB6h0mV",
@@ -6746,13 +6748,13 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USA2P2680430",
-    "DurationMs": 121267,
     "ArtistLinks": [
       {
         "Artist": "Clave Especial",
         "SpotifyURL": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
       }
-    ]
+    ],
+    "ISRC": "USA2P2680430",
+    "DurationMs": 121267
   }
 ]

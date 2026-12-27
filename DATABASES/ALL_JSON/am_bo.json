@@ -454,9 +454,9 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731891fb14c50d7b3c265ad15b",
     "Album": "Cuidado",
     "Duration": "2:53",
-    "Popularity": 33,
+    "Popularity": 46,
     "ReleaseDate": "2026-12-17",
-    "Genre": "ranchera, cumbia norteña",
+    "Genre": "ranchera, cumbia norteña, chicha, cumbia",
     "Spotify_URL": "https://open.spotify.com/track/2N0O15twn0uG3AS6NQ3rTj",
     "SpotifyTrackID": "2N0O15twn0uG3AS6NQ3rTj",
     "Platform": "apple_music",
@@ -1217,15 +1217,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 89,
@@ -1432,14 +1432,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USMC15848998",
-    "DurationMs": 126266,
     "ArtistLinks": [
       {
         "Artist": "Brenda Lee",
         "SpotifyURL": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       }
-    ]
+    ],
+    "ISRC": "USMC15848998",
+    "DurationMs": 126266
   },
   {
     "SongID": 501504,
@@ -2411,7 +2411,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
     "Album": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
     "Duration": "2:43",
-    "Popularity": 72,
+    "Popularity": 73,
     "ReleaseDate": "2026-12-18",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/0dYOvGgHgR8ADJXEB6h0mV",
@@ -2991,14 +2991,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71819190",
-    "DurationMs": 182520,
     "ArtistLinks": [
       {
         "Artist": "Katy Perry",
         "SpotifyURL": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
       }
-    ]
+    ],
+    "ISRC": "USUM71819190",
+    "DurationMs": 182520
   },
   {
     "SongID": 109570,
@@ -3593,7 +3593,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273689d43224380e401618adfcb",
     "Album": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
     "Duration": "3:26",
-    "Popularity": 70,
+    "Popularity": 72,
     "ReleaseDate": "2026-12-18",
     "Genre": "reggaeton, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/3FOGV1d0K10jfUOoBgJUQw",
@@ -5879,8 +5879,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QMFMG2560651",
-    "DurationMs": 139578,
     "ArtistLinks": [
       {
         "Artist": "Lauta",
@@ -5897,7 +5895,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/4JvhKLSrtJy7jAWYaatd64",
         "ArtistID": 87591
       }
-    ]
+    ],
+    "ISRC": "QMFMG2560651",
+    "DurationMs": 139578
   },
   {
     "SongID": null,
@@ -6045,8 +6045,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "BK4DA2683757",
-    "DurationMs": 182873,
     "ArtistLinks": [
       {
         "Artist": "Lucho RK",
@@ -6056,7 +6054,9 @@
         "Artist": "Sech",
         "SpotifyURL": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
       }
-    ]
+    ],
+    "ISRC": "BK4DA2683757",
+    "DurationMs": 182873
   },
   {
     "SongID": 1239825,

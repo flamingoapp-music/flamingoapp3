@@ -737,17 +737,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877459,
     "Position": 23,
     "Title": "Ambadiky Amaray",
     "Artist": "Madmax",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382986205dff0248bf6cca49f",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "Ambadiky Amaray",
+    "Duration": "2:48",
+    "Popularity": 26,
+    "ReleaseDate": "2022-12-10",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2ubNe5kMCKluM5OD5IBHc7",
+    "SpotifyTrackID": "2ubNe5kMCKluM5OD5IBHc7",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
@@ -755,8 +756,8 @@
     "ExtractedAt": "2026-12-25 18:31:22",
     "WeekFolder": "2026-W52",
     "PositionChange": "+31",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -856,15 +857,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 1274840778,
@@ -2864,8 +2865,7 @@
       }
     ],
     "CoverSourceURL": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-    "PlatformCode": "apple_music",
-    "SpotifyTrackID": "3QIoEi8Enr9uHffwInGIsC"
+    "PlatformCode": "apple_music"
   },
   {
     "SongID": 1274872549,
@@ -4374,8 +4374,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QZTLA2694864",
-    "DurationMs": 125357,
     "ArtistLinks": [
       {
         "Artist": "DJ Goja",
@@ -4392,7 +4390,9 @@
         "SpotifyURL": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI",
         "ArtistID": 106041
       }
-    ]
+    ],
+    "ISRC": "QZTLA2694864",
+    "DurationMs": 125357
   },
   {
     "SongID": 1274809848,
@@ -4824,14 +4824,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "QT66A2605834",
-    "DurationMs": 142613,
     "ArtistLinks": [
       {
         "Artist": "Season 25",
         "SpotifyURL": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
       }
-    ]
+    ],
+    "ISRC": "QT66A2605834",
+    "DurationMs": 142613
   },
   {
     "SongID": 1274799714,
@@ -5030,17 +5030,18 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274877461,
     "Position": 153,
     "Title": "Azondro",
     "Artist": "Madmax",
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730ec0ad6035ac1b54d807bcf7",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "Album": "PARIAKA",
+    "Duration": "3:07",
+    "Popularity": 26,
+    "ReleaseDate": "2023-06-09",
     "Genre": "",
-    "Spotify_URL": "",
+    "Spotify_URL": "https://open.spotify.com/track/2X4oqPVV9j2wkiZxypUKF5",
+    "SpotifyTrackID": "2X4oqPVV9j2wkiZxypUKF5",
     "Platform": "apple_music",
     "CountryName": "Madagascar",
     "CountryCode": "mg",
@@ -5048,8 +5049,8 @@
     "ExtractedAt": "2026-12-25 18:31:22",
     "WeekFolder": "2026-W52",
     "PositionChange": "+11",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
@@ -5439,14 +5440,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "FR9IX2602040",
-    "DurationMs": 144000,
     "ArtistLinks": [
       {
         "Artist": "Genezio",
         "SpotifyURL": "https://open.spotify.com/artist/0PcU18DNfkn3pmbjy5yMFz"
       }
-    ]
+    ],
+    "ISRC": "FR9IX2602040",
+    "DurationMs": 144000
   },
   {
     "SongID": 118758,

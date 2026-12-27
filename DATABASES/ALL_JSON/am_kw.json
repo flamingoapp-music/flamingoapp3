@@ -3840,14 +3840,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM71804190",
-    "DurationMs": 200185,
     "ArtistLinks": [
       {
         "Artist": "Billie Eilish",
         "SpotifyURL": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
       }
-    ]
+    ],
+    "ISRC": "USUM71804190",
+    "DurationMs": 200185
   },
   {
     "SongID": 300,
@@ -4036,14 +4036,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUG12605876",
-    "DurationMs": 177685,
     "ArtistLinks": [
       {
         "Artist": "Olivia Rodrigo",
         "SpotifyURL": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
       }
-    ]
+    ],
+    "ISRC": "USUG12605876",
+    "DurationMs": 177685
   },
   {
     "SongID": 289,
@@ -4166,15 +4166,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT21704212",
-    "DurationMs": 165900,
     "ArtistLinks": [
       {
         "Artist": "Sia",
         "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
         "ArtistID": 104454
       }
-    ]
+    ],
+    "ISRC": "USAT21704212",
+    "DurationMs": 165900
   },
   {
     "SongID": 605285,
@@ -5185,14 +5185,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USAT22606589",
-    "DurationMs": 223683,
     "ArtistLinks": [
       {
         "Artist": "Lana Del Rey",
         "SpotifyURL": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
       }
-    ]
+    ],
+    "ISRC": "USAT22606589",
+    "DurationMs": 223683
   },
   {
     "SongID": 760,
@@ -5709,14 +5709,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "USUM72317276",
-    "DurationMs": 228639,
     "ArtistLinks": [
       {
         "Artist": "Ariana Grande",
         "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
       }
-    ]
+    ],
+    "ISRC": "USUM72317276",
+    "DurationMs": 228639
   },
   {
     "SongID": 211,
@@ -6560,7 +6560,6 @@
     "ISRC": "INS182604270",
     "CoverSourceURL": "https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3",
     "PlatformCode": "apple_music",
-    "DurationMs": 315000,
     "ArtistLinks": [
       {
         "Artist": "Sachin-Jigar",
@@ -6587,7 +6586,8 @@
         "SpotifyURL": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h",
         "ArtistID": 9269
       }
-    ]
+    ],
+    "DurationMs": 315000
   },
   {
     "SongID": 1274870459,
@@ -6609,18 +6609,18 @@
     "ExtractedAt": "2026-12-25 18:25:48",
     "WeekFolder": "2026-W52",
     "PositionChange": "NEW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 98,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "apple_music",
-    "ISRC": "LBA082000126",
-    "DurationMs": 332204,
     "ArtistLinks": [
       {
         "Artist": "Rashed Al Majid",
         "SpotifyURL": "https://open.spotify.com/artist/4HIntQo1E92O0pfztOa7FD"
       }
-    ]
+    ],
+    "ISRC": "LBA082000126",
+    "DurationMs": 332204
   }
 ]
