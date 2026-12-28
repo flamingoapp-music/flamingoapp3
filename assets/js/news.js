@@ -2,6 +2,38 @@
     const stories = [
 
     {
+        "url": "spain-2026-dec27.html",
+        "image": "images/spain-dec27.jpg",
+        "edition": "Billboard · Spain · 26 Dec 2026",
+        "title": "Quevedo appears five times in Spain’s Top 10, starting with a one-two alongside mvrk"
+    },
+    {
+        "url": "olimpomx-2026-dec27.html",
+        "image": "images/olimpomx-dec27.jpg",
+        "edition": "Billboard · Mexico · 26 Dec 2026",
+        "title": "Fuerza Regida claim four of Mexico’s first five spots"
+    },
+    {
+        "url": "brazil-2026-dec27.html",
+        "image": "images/brazil-dec27.jpg",
+        "edition": "YouTube · Brazil · 27 Dec 2026",
+        "title": "Two Brazilian hits clear six million plays, with just 25,919 between them"
+    },
+    {
+        "url": "atlantic-2026-dec27.html",
+        "image": "images/atlantic-dec27.jpg",
+        "edition": "YouTube · US and UK · 27 Dec 2026",
+        "title": "Ella Langley leads the US while Jamie Miller keeps Wham! at No. 2 in Britain"
+    },
+    {
+        "url": "karol-2026-dec27.html",
+        "image": "images/karol-dec27.jpg",
+        "edition": "YouTube · Mexico and Chile · 27 Dec 2026",
+        "title": "KAROL G, Judeline and rusowsky take two No. 1 spots with “BbY WOW”"
+    }
+,
+
+    {
         "url": "january-2026-dec26.html",
         "image": "images/january-dec26.jpg",
         "edition": "Flamingo · New music · 21–27 Dec 2026 · Provisional",
