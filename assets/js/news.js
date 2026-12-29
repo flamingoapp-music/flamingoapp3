@@ -1,5 +1,6 @@
 (() => {
     const stories = [
+{"url": "news-20261229-1300.html", "title": "“Vuelve” takes No. 1 on Flamingo · New Songs", "edition": "Flamingo · New Songs · 2026-W52", "image": "images/news-20261229-1300.jpg"},
 
     {
         "url": "spain-2026-dec27.html",
