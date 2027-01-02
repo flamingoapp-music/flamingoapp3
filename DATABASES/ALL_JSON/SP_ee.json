@@ -33,14 +33,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBBBM8400019",
-    "DurationMs": 262960,
     "ArtistLinks": [
       {
         "Artist": "Wham!",
         "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
       }
-    ]
+    ],
+    "ISRC": "GBBBM8400019",
+    "DurationMs": 262960
   },
   {
     "SongID": 1281434,
@@ -3389,14 +3389,14 @@
     "VersionText": "remaster",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBARL1501376",
-    "DurationMs": 434733,
     "ArtistLinks": [
       {
         "Artist": "George Michael",
         "SpotifyURL": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
       }
-    ]
+    ],
+    "ISRC": "GBARL1501376",
+    "DurationMs": 434733
   },
   {
     "SongID": 802525,
@@ -3706,14 +3706,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GXLEV2663304",
-    "DurationMs": 153290,
     "ArtistLinks": [
       {
         "Artist": "Finn Askew",
         "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
       }
-    ]
+    ],
+    "ISRC": "GXLEV2663304",
+    "DurationMs": 153290
   },
   {
     "SongID": 1273671,
@@ -4174,7 +4174,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, Electro, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -4529,7 +4529,7 @@
     "Duration": "4:12",
     "Popularity": 90,
     "ReleaseDate": "2011-06-17",
-    "Genre": "dance pop, miami hip hop, pop",
+    "Genre": "dance pop, miami hip hop, pop, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -4696,7 +4696,7 @@
     "Duration": "4:20",
     "Popularity": 80,
     "ReleaseDate": "2026-11-19",
-    "Genre": "rap",
+    "Genre": "rap, Rap/Hip Hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -4728,7 +4728,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730b10e5a94902faf615a66bf4",
     "Album": "I AM 2",
     "Duration": "2:48",
-    "Popularity": 58,
+    "Popularity": 63,
     "ReleaseDate": "2026-12-18",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5TEH5CbkyeHzPYrtsKIS04",
@@ -5682,7 +5682,7 @@
     "Duration": "3:47",
     "Popularity": 89,
     "ReleaseDate": "2014-10-31",
-    "Genre": "edm",
+    "Genre": "edm, Dance, edm hits, progressive house",
     "Spotify_URL": "https://open.spotify.com/track/7MmG8p0F9N3C4AXdK6o6Eb",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -7011,7 +7011,7 @@
     "Duration": "3:53",
     "Popularity": 86,
     "ReleaseDate": "2024-11-08",
-    "Genre": "bassline, bass house, uk garage, drum and bass",
+    "Genre": "bassline, bass house, uk garage, drum and bass, Dance, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/2FAZskT9yRjp2Oow9szJD8",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -7418,8 +7418,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USJZ10900031",
-    "DurationMs": 276920,
     "ArtistLinks": [
       {
         "Artist": "JAŸ-Z",
@@ -7429,7 +7427,9 @@
         "Artist": "Alicia Keys",
         "SpotifyURL": "https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa"
       }
-    ]
+    ],
+    "ISRC": "USJZ10900031",
+    "DurationMs": 276920
   },
   {
     "SongID": 914,
@@ -7835,7 +7835,7 @@
     "Duration": "3:56",
     "Popularity": 85,
     "ReleaseDate": "2013",
-    "Genre": "rap",
+    "Genre": "rap, Rap/Hip Hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/0O3TAouZE4vL9dM5SyxgvH",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -7874,7 +7874,7 @@
     "Duration": "2:53",
     "Popularity": 92,
     "ReleaseDate": "2016-05-06",
-    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club",
+    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club, Rap/Hip Hop, dancehall",
     "Spotify_URL": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
     "Platform": "spotify",
     "CountryName": "Estonia",
@@ -7945,8 +7945,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG11600976",
-    "DurationMs": 230453,
     "ArtistLinks": [
       {
         "Artist": "The Weeknd",
@@ -7956,7 +7954,9 @@
         "Artist": "Daft Punk",
         "SpotifyURL": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
-    ]
+    ],
+    "ISRC": "USUG11600976",
+    "DurationMs": 230453
   },
   {
     "SongID": 1249892,

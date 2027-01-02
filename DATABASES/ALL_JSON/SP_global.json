@@ -33,14 +33,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBBBM8400019",
-    "DurationMs": 262960,
     "ArtistLinks": [
       {
         "Artist": "Wham!",
         "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
       }
-    ]
+    ],
+    "ISRC": "GBBBM8400019",
+    "DurationMs": 262960
   },
   {
     "SongID": 1281434,
@@ -3023,9 +3023,9 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ea73282ed71a49ef734091e5",
     "Album": "Resenha 062",
     "Duration": "13:06",
-    "Popularity": 82,
+    "Popularity": 84,
     "ReleaseDate": "2026-12-10",
-    "Genre": "piseiro, arrocha, brazilian funk, forró, brega funk, funk carioca, sertanejo, sertanejo universitário, funk consciente, trap funk, brega, pagode baiano, funk de bh, funk pop, sertanejo tradicional, agronejo, pagode",
+    "Genre": "piseiro, arrocha, brazilian funk, forró, brega funk, funk carioca, sertanejo, sertanejo universitário, sertanejo tradicional, funk consciente, trap funk, brega, pagode baiano, funk de bh, funk pop, agronejo, pagode",
     "Spotify_URL": "https://open.spotify.com/track/1D3LCb0GE9wFLBLm0jVrTV",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -3475,7 +3475,7 @@
     "Duration": "3:00",
     "Popularity": 76,
     "ReleaseDate": "2026-11-19",
-    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, dembow belico",
+    "Genre": "corrido, corridos tumbados, corridos bélicos, electro corridos, música mexicana, sad sierreño",
     "Spotify_URL": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4178,14 +4178,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GXLEV2663304",
-    "DurationMs": 153290,
     "ArtistLinks": [
       {
         "Artist": "Finn Askew",
         "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
       }
-    ]
+    ],
+    "ISRC": "GXLEV2663304",
+    "DurationMs": 153290
   },
   {
     "SongID": 5518,
@@ -4451,7 +4451,7 @@
     "Duration": "2:53",
     "Popularity": 92,
     "ReleaseDate": "2016-05-06",
-    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club",
+    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club, Rap/Hip Hop, dancehall",
     "Spotify_URL": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -4880,14 +4880,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12506436",
-    "DurationMs": 226073,
     "ArtistLinks": [
       {
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 1256515,
@@ -5010,14 +5010,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "US53Q1200103",
-    "DurationMs": 208211,
     "ArtistLinks": [
       {
         "Artist": "Lord Huron",
         "SpotifyURL": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
       }
-    ]
+    ],
+    "ISRC": "US53Q1200103",
+    "DurationMs": 208211
   },
   {
     "SongID": 1239704,
@@ -5764,8 +5764,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUM71713947",
-    "DurationMs": 232186,
     "ArtistLinks": [
       {
         "Artist": "Kendrick Lamar",
@@ -5775,7 +5773,9 @@
         "Artist": "SZA",
         "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
       }
-    ]
+    ],
+    "ISRC": "USUM71713947",
+    "DurationMs": 232186
   },
   {
     "SongID": 205,
@@ -6708,8 +6708,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUM71814888",
-    "DurationMs": 157560,
     "ArtistLinks": [
       {
         "Artist": "Post Malone",
@@ -6719,7 +6717,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USUM71814888",
+    "DurationMs": 157560
   },
   {
     "SongID": 1274871330,
@@ -6832,8 +6832,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USSM11703478",
-    "DurationMs": 233901,
     "ArtistLinks": [
       {
         "Artist": "French Montana",
@@ -6843,7 +6841,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USSM11703478",
+    "DurationMs": 233901
   },
   {
     "SongID": 216,
@@ -6979,8 +6979,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USJZ10900031",
-    "DurationMs": 276920,
     "ArtistLinks": [
       {
         "Artist": "JAŸ-Z",
@@ -6990,7 +6988,9 @@
         "Artist": "Alicia Keys",
         "SpotifyURL": "https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa"
       }
-    ]
+    ],
+    "ISRC": "USJZ10900031",
+    "DurationMs": 276920
   },
   {
     "SongID": 1291155,
@@ -7042,7 +7042,7 @@
     "Duration": "4:35",
     "Popularity": 88,
     "ReleaseDate": "2008-06-02",
-    "Genre": "Pop",
+    "Genre": "Pop, afrobeats",
     "Spotify_URL": "https://open.spotify.com/track/2yPoXCs7BSIUrucMdK5PzV",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -7097,14 +7097,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "QMBZ92656954",
-    "DurationMs": 159840,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMBZ92656954",
+    "DurationMs": 159840
   },
   {
     "SongID": 1274872368,
@@ -7454,7 +7454,7 @@
     "Duration": "3:25",
     "Popularity": 4,
     "ReleaseDate": "2016-08-05",
-    "Genre": "dance pop, edm, electronic trap, pop, pop dance",
+    "Genre": "dance pop, edm, electronic trap, pop, pop dance, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -7618,7 +7618,7 @@
     "Duration": "3:34",
     "Popularity": 89,
     "ReleaseDate": "2010-01-01",
-    "Genre": "canadian pop, pop",
+    "Genre": "canadian pop, pop, afrobeats",
     "Spotify_URL": "https://open.spotify.com/track/6epn3r7S14KUqlReYr77hA",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -7964,7 +7964,7 @@
     "Duration": "4:04",
     "Popularity": 90,
     "ReleaseDate": "2016-07-29",
-    "Genre": "Alternative",
+    "Genre": "Alternative, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/7BKLCZ1jbUBVqRi2FVlTVw",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -7987,8 +7987,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USQX91601347",
-    "DurationMs": 244960,
     "ArtistLinks": [
       {
         "Artist": "The Chainsmokers",
@@ -7998,7 +7996,9 @@
         "Artist": "Halsey",
         "SpotifyURL": "https://open.spotify.com/artist/26VFTg2z8YR0cCuwLzESi2"
       }
-    ]
+    ],
+    "ISRC": "USQX91601347",
+    "DurationMs": 244960
   },
   {
     "SongID": 20771,
@@ -8032,14 +8032,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBAYE0000267",
-    "DurationMs": 266773,
     "ArtistLinks": [
       {
         "Artist": "Coldplay",
         "SpotifyURL": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
       }
-    ]
+    ],
+    "ISRC": "GBAYE0000267",
+    "DurationMs": 266773
   },
   {
     "SongID": 1274814358,
@@ -8129,7 +8129,7 @@
     "Duration": "3:35",
     "Popularity": 65,
     "ReleaseDate": "2011-01-01",
-    "Genre": "edm",
+    "Genre": "edm, Pop, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/1zv3WFUbZ5vPxFq9I2jAU1",
     "Platform": "spotify",
     "CountryName": "Global",
@@ -8151,8 +8151,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUM71115507",
-    "DurationMs": 215226,
     "ArtistLinks": [
       {
         "Artist": "Rihanna",
@@ -8162,7 +8160,9 @@
         "Artist": "Calvin Harris",
         "SpotifyURL": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
       }
-    ]
+    ],
+    "ISRC": "USUM71115507",
+    "DurationMs": 215226
   },
   {
     "SongID": 209,

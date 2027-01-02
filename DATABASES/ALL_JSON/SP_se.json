@@ -770,8 +770,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "FR6P12602660",
-    "DurationMs": 224877,
     "ArtistLinks": [
       {
         "Artist": "Justice",
@@ -793,7 +791,9 @@
         "Artist": "King Gizzard & The Lizard Wizard",
         "SpotifyURL": "https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn"
       }
-    ]
+    ],
+    "ISRC": "FR6P12602660",
+    "DurationMs": 224877
   },
   {
     "SongID": 13005,
@@ -2171,8 +2171,8 @@
     "TotalStreams": 7142012,
     "KworbLink": "https://kworb.net/spotify/track/1HUiVQFHxfb3ZYoFletQV0.html",
     "SpotifyTrackID": "1HUiVQFHxfb3ZYoFletQV0",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -2547,14 +2547,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12603505",
-    "DurationMs": 173975,
     "ArtistLinks": [
       {
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 34073,
@@ -3980,8 +3980,8 @@
     "TotalStreams": 5401090,
     "KworbLink": "https://kworb.net/spotify/track/5Vz9XUiw2emOIRLobTMEkD.html",
     "SpotifyTrackID": "5Vz9XUiw2emOIRLobTMEkD",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5913,7 +5913,7 @@
     "Duration": "4:07",
     "Popularity": 88,
     "ReleaseDate": "2013-09-16",
-    "Genre": "edm",
+    "Genre": "edm, R&B, edm hits, Dance, progressive house",
     "Spotify_URL": "https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2",
     "Platform": "spotify",
     "CountryName": "Sweden",
@@ -6032,7 +6032,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, Electro, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Sweden",
@@ -6872,8 +6872,8 @@
     "TotalStreams": 5651863,
     "KworbLink": "https://kworb.net/spotify/track/0kxaf26PYA6ZDccRfndlY3.html",
     "SpotifyTrackID": "0kxaf26PYA6ZDccRfndlY3",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
@@ -6962,7 +6962,7 @@
     "Duration": "2:57",
     "Popularity": 53,
     "ReleaseDate": "2026-11-13",
-    "Genre": "2000s, 2010s, contemporary r&b, dance-pop, electropop, music for soccer moms, pop, pop and chart, pop rock, rock, singer-songwriter, sober, united states",
+    "Genre": "epadunk, dansband",
     "Spotify_URL": "https://open.spotify.com/track/14dHktlH2gWbLZWzeCdnDi",
     "Platform": "spotify",
     "CountryName": "Sweden",
@@ -7774,14 +7774,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12506436",
-    "DurationMs": 226073,
     "ArtistLinks": [
       {
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 4225,
@@ -7837,7 +7837,7 @@
     "Duration": "4:18",
     "Popularity": 87,
     "ReleaseDate": "2012-10-09",
-    "Genre": "comedy rap, conscious hip hop, hip hop, pop rap, west coast hip hop",
+    "Genre": "comedy rap, conscious hip hop, hip hop, pop rap, west coast hip hop, Rap/Hip Hop, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/22skzmqfdWrjJylampe0kt",
     "Platform": "spotify",
     "CountryName": "Sweden",
@@ -7953,14 +7953,14 @@
     "VersionText": "remaster",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBARL1501376",
-    "DurationMs": 434733,
     "ArtistLinks": [
       {
         "Artist": "George Michael",
         "SpotifyURL": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
       }
-    ]
+    ],
+    "ISRC": "GBARL1501376",
+    "DurationMs": 434733
   },
   {
     "SongID": 552814,
@@ -7994,14 +7994,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "US53Q1200103",
-    "DurationMs": 208211,
     "ArtistLinks": [
       {
         "Artist": "Lord Huron",
         "SpotifyURL": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
       }
-    ]
+    ],
+    "ISRC": "US53Q1200103",
+    "DurationMs": 208211
   },
   {
     "SongID": 97,

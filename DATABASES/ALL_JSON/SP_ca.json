@@ -6294,7 +6294,7 @@
     "Duration": "2:53",
     "Popularity": 92,
     "ReleaseDate": "2016-05-06",
-    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club",
+    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club, Rap/Hip Hop, dancehall",
     "Spotify_URL": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
     "Platform": "spotify",
     "CountryName": "Canada",
@@ -6342,7 +6342,7 @@
     "Duration": "4:20",
     "Popularity": 80,
     "ReleaseDate": "2026-11-19",
-    "Genre": "rap",
+    "Genre": "rap, Rap/Hip Hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
     "CountryName": "Canada",
@@ -6768,7 +6768,7 @@
     "Duration": "2:43",
     "Popularity": 90,
     "ReleaseDate": "2025-06-06",
-    "Genre": "stutter house",
+    "Genre": "stutter house, Dance, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj",
     "Platform": "spotify",
     "CountryName": "Canada",
@@ -7328,14 +7328,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12607376",
-    "DurationMs": 213805,
     "ArtistLinks": [
       {
         "Artist": "Morgan Wallen",
         "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
       }
-    ]
+    ],
+    "ISRC": "USUG12607376",
+    "DurationMs": 213805
   },
   {
     "SongID": 1566,
@@ -7497,8 +7497,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USSM11703478",
-    "DurationMs": 233901,
     "ArtistLinks": [
       {
         "Artist": "French Montana",
@@ -7508,7 +7506,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USSM11703478",
+    "DurationMs": 233901
   },
   {
     "SongID": 1228578,

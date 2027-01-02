@@ -255,14 +255,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBBBM8400019",
-    "DurationMs": 262960,
     "ArtistLinks": [
       {
         "Artist": "Wham!",
         "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
       }
-    ]
+    ],
+    "ISRC": "GBBBM8400019",
+    "DurationMs": 262960
   },
   {
     "SongID": 722604,
@@ -317,7 +317,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730e30144c399e5ffd107ebde0",
     "Album": "Move It",
     "Duration": "2:05",
-    "Popularity": 49,
+    "Popularity": 52,
     "ReleaseDate": "2026-12-03",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/32E0jqQtzwZLeihNOyq473",
@@ -337,8 +337,8 @@
     "TotalStreams": 240798,
     "KworbLink": "https://kworb.net/spotify/track/32E0jqQtzwZLeihNOyq473.html",
     "SpotifyTrackID": "32E0jqQtzwZLeihNOyq473",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -828,7 +828,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b27365c0993320eabf7e5ebc53c9",
     "Album": "B.R.A.T.V.A",
     "Duration": "2:24",
-    "Popularity": 40,
+    "Popularity": 50,
     "ReleaseDate": "2026-12-11",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/1CbbAfHvW6WgDLIHZJ3fFS",
@@ -848,8 +848,8 @@
     "TotalStreams": 99957,
     "KworbLink": "https://kworb.net/spotify/track/1CbbAfHvW6WgDLIHZJ3fFS.html",
     "SpotifyTrackID": "1CbbAfHvW6WgDLIHZJ3fFS",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -2681,8 +2681,8 @@
     "TotalStreams": 2016396,
     "KworbLink": "https://kworb.net/spotify/track/0lZV2GBqqCK5LcL8JS2slW.html",
     "SpotifyTrackID": "0lZV2GBqqCK5LcL8JS2slW",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -3305,14 +3305,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "CZA232601862",
-    "DurationMs": 165172,
     "ArtistLinks": [
       {
         "Artist": "Sima",
         "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
       }
-    ]
+    ],
+    "ISRC": "CZA232601862",
+    "DurationMs": 165172
   },
   {
     "SongID": 1249956,
@@ -3834,14 +3834,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "CZUM72601378",
-    "DurationMs": 203934,
     "ArtistLinks": [
       {
         "Artist": "Shimmi",
         "SpotifyURL": "https://open.spotify.com/artist/5QLfxY8Phcamadzx1r79ck"
       }
-    ]
+    ],
+    "ISRC": "CZUM72601378",
+    "DurationMs": 203934
   },
   {
     "SongID": 501680,
@@ -4275,8 +4275,8 @@
     "TotalStreams": 280214,
     "KworbLink": "https://kworb.net/spotify/track/4Cvax6gBelNMXAMS4zkKLF.html",
     "SpotifyTrackID": "4Cvax6gBelNMXAMS4zkKLF",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -4301,7 +4301,7 @@
     "Duration": "4:20",
     "Popularity": 80,
     "ReleaseDate": "2026-11-19",
-    "Genre": "rap",
+    "Genre": "rap, Rap/Hip Hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
     "CountryName": "Slovakia",
@@ -4411,15 +4411,15 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "CZUM72400286",
-    "DurationMs": 142417,
     "ArtistLinks": [
       {
         "Artist": "Raphael",
         "SpotifyURL": "https://open.spotify.com/artist/3RryZO1NCx4BNG6TWyieTe",
         "ArtistID": 102894
       }
-    ]
+    ],
+    "ISRC": "CZUM72400286",
+    "DurationMs": 142417
   },
   {
     "SongID": 1507,
@@ -4529,8 +4529,8 @@
     "TotalStreams": 206669,
     "KworbLink": "https://kworb.net/spotify/track/0L90WI1SoWfPGsf7xjdvH8.html",
     "SpotifyTrackID": "0L90WI1SoWfPGsf7xjdvH8",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -4694,14 +4694,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "CZA232601863",
-    "DurationMs": 158797,
     "ArtistLinks": [
       {
         "Artist": "Sima",
         "SpotifyURL": "https://open.spotify.com/artist/7gQ6tkspAoOOoDaCuVcSwH"
       }
-    ]
+    ],
+    "ISRC": "CZA232601863",
+    "DurationMs": 158797
   },
   {
     "SongID": 1162003,
@@ -5021,8 +5021,8 @@
     "TotalStreams": 1734919,
     "KworbLink": "https://kworb.net/spotify/track/6hvuuliWPr9lRxbdo1i1m0.html",
     "SpotifyTrackID": "6hvuuliWPr9lRxbdo1i1m0",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5365,14 +5365,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "CZP682600005",
-    "DurationMs": 172000,
     "ArtistLinks": [
       {
         "Artist": "Ewa Farna",
         "SpotifyURL": "https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC"
       }
-    ]
+    ],
+    "ISRC": "CZP682600005",
+    "DurationMs": 172000
   },
   {
     "SongID": 208530,
@@ -5459,15 +5459,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274883788,
     "Position": 127,
     "Title": "Marlbolo",
     "Artist": "Danior, Tunisino",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27368980d7dab982e659682bba8",
+    "Album": "Kamikaze",
+    "Duration": "2:18",
+    "Popularity": 46,
+    "ReleaseDate": "2025-12-16",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/3APv4JfcQn1hdOG4Y8F3ic",
     "Platform": "spotify",
@@ -5486,8 +5486,8 @@
     "TotalStreams": 8150,
     "KworbLink": "https://kworb.net/spotify/track/3APv4JfcQn1hdOG4Y8F3ic.html",
     "SpotifyTrackID": "3APv4JfcQn1hdOG4Y8F3ic",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -5936,14 +5936,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "QZZ662631035",
-    "DurationMs": 149302,
     "ArtistLinks": [
       {
         "Artist": "Luca Brassi10x",
         "SpotifyURL": "https://open.spotify.com/artist/33ngpBQcfq53FgLhpBDt8i"
       }
-    ]
+    ],
+    "ISRC": "QZZ662631035",
+    "DurationMs": 149302
   },
   {
     "SongID": 1274849787,
@@ -5973,8 +5973,8 @@
     "TotalStreams": 1368130,
     "KworbLink": "https://kworb.net/spotify/track/4MpTLCblBzOtZswwPBpWJu.html",
     "SpotifyTrackID": "4MpTLCblBzOtZswwPBpWJu",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6149,14 +6149,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "DGA052649994",
-    "DurationMs": 150612,
     "ArtistLinks": [
       {
         "Artist": "P T K",
         "SpotifyURL": "https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz"
       }
-    ]
+    ],
+    "ISRC": "DGA052649994",
+    "DurationMs": 150612
   },
   {
     "SongID": 34073,
@@ -6252,7 +6252,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, Electro, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Slovakia",
@@ -6514,8 +6514,8 @@
     "TotalStreams": 662900,
     "KworbLink": "https://kworb.net/spotify/track/4noT1dguJHRFE5lhPXVN4r.html",
     "SpotifyTrackID": "4noT1dguJHRFE5lhPXVN4r",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -6984,14 +6984,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GXLEV2663304",
-    "DurationMs": 153290,
     "ArtistLinks": [
       {
         "Artist": "Finn Askew",
         "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
       }
-    ]
+    ],
+    "ISRC": "GXLEV2663304",
+    "DurationMs": 153290
   },
   {
     "SongID": 801573,
@@ -7558,15 +7558,15 @@
     ]
   },
   {
-    "SongID": null,
+    "SongID": 1274883790,
     "Position": 179,
     "Title": "Mamacita",
     "Artist": "Danior, Tunisino, Pokracuj",
-    "CoverImage": "",
-    "Album": "",
-    "Duration": "",
-    "Popularity": "",
-    "ReleaseDate": "",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b273f8c9011bbaef77a45c6a429d",
+    "Album": "New Kids On The Block",
+    "Duration": "2:25",
+    "Popularity": 46,
+    "ReleaseDate": "2026-07-24",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/0WpcmrksQjO7fVpOABhzQ5",
     "Platform": "spotify",
@@ -7584,8 +7584,8 @@
     "TotalStreams": 3593,
     "KworbLink": "https://kworb.net/spotify/track/0WpcmrksQjO7fVpOABhzQ5.html",
     "SpotifyTrackID": "0WpcmrksQjO7fVpOABhzQ5",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -8065,8 +8065,8 @@
     "TotalStreams": 601751,
     "KworbLink": "https://kworb.net/spotify/track/3Y3y84O4XWC6LsMTp0q5Sp.html",
     "SpotifyTrackID": "3Y3y84O4XWC6LsMTp0q5Sp",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"

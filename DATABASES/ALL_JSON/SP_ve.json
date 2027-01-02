@@ -1014,8 +1014,8 @@
     "TotalStreams": 3718421,
     "KworbLink": "https://kworb.net/spotify/track/6s5fdTesXo77NneP3tn3Km.html",
     "SpotifyTrackID": "6s5fdTesXo77NneP3tn3Km",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -4053,14 +4053,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USA2P2634929",
-    "DurationMs": 178603,
     "ArtistLinks": [
       {
         "Artist": "BTS",
         "SpotifyURL": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
       }
-    ]
+    ],
+    "ISRC": "USA2P2634929",
+    "DurationMs": 178603
   },
   {
     "SongID": 1274854899,
@@ -5289,8 +5289,8 @@
     "TotalStreams": 1381068,
     "KworbLink": "https://kworb.net/spotify/track/5stPVcRqb4qixbafP9e8lt.html",
     "SpotifyTrackID": "5stPVcRqb4qixbafP9e8lt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
@@ -5832,8 +5832,8 @@
     "TotalStreams": 416744,
     "KworbLink": "https://kworb.net/spotify/track/1kmUdeuzeYQkXm5JG3sBvK.html",
     "SpotifyTrackID": "1kmUdeuzeYQkXm5JG3sBvK",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6076,8 +6076,8 @@
     "TotalStreams": 5746642,
     "KworbLink": "https://kworb.net/spotify/track/6TT5rB0Rwneb6ZaopHQir4.html",
     "SpotifyTrackID": "6TT5rB0Rwneb6ZaopHQir4",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6145,7 +6145,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736dbcd18ee367f7a4603cb9ba",
     "Album": "Malas Ideas",
     "Duration": "3:37",
-    "Popularity": 78,
+    "Popularity": 79,
     "ReleaseDate": "2026-11-25",
     "Genre": "reggaeton, trap latino, latin, urbano latino",
     "Spotify_URL": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv",
@@ -6164,8 +6164,8 @@
     "TotalStreams": 52248,
     "KworbLink": "https://kworb.net/spotify/track/5CeDoSrPFGkXnShucHydZv.html",
     "SpotifyTrackID": "5CeDoSrPFGkXnShucHydZv",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6577,14 +6577,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "QMFMG2676862",
-    "DurationMs": 149647,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
         "SpotifyURL": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66"
       }
-    ]
+    ],
+    "ISRC": "QMFMG2676862",
+    "DurationMs": 149647
   },
   {
     "SongID": 197665,
@@ -6790,10 +6790,10 @@
     "Position": 163,
     "Title": "tranqui, te puedes enamorar",
     "Artist": "Alleh, Yorghaki",
-    "CoverImage": "https://i.scdn.co/image/ab67616d0000b27353596a050e8369c51da11029",
+    "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736abd0fcf50a20ac09a028c92",
     "Album": "LA CIUDAD",
-    "Duration": "02:46",
-    "Popularity": 71,
+    "Duration": "2:46",
+    "Popularity": 8,
     "ReleaseDate": "2024-12-24",
     "Genre": "",
     "Spotify_URL": "https://open.spotify.com/track/5L7Cj7HFf7YcCb9GU1ySDt",
@@ -6812,8 +6812,8 @@
     "TotalStreams": 2651601,
     "KworbLink": "https://kworb.net/spotify/track/5L7Cj7HFf7YcCb9GU1ySDt.html",
     "SpotifyTrackID": "5L7Cj7HFf7YcCb9GU1ySDt",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -7750,8 +7750,8 @@
     "TotalStreams": 6288491,
     "KworbLink": "https://kworb.net/spotify/track/5FLzweTtgQurkLPs0E7uEO.html",
     "SpotifyTrackID": "5FLzweTtgQurkLPs0E7uEO",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -8132,14 +8132,12 @@
     "TotalStreams": 6620098,
     "KworbLink": "https://kworb.net/spotify/track/5q2JbCNi4FcnglgPfxcV65.html",
     "SpotifyTrackID": "5q2JbCNi4FcnglgPfxcV65",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
     "PlatformCode": "spotify",
-    "ISRC": "USDXS1600316",
-    "DurationMs": 307910,
     "ArtistLinks": [
       {
         "Artist": "Anuel AA",
@@ -8161,7 +8159,9 @@
         "Artist": "Wisin",
         "SpotifyURL": "https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz"
       }
-    ]
+    ],
+    "ISRC": "USDXS1600316",
+    "DurationMs": 307910
   },
   {
     "SongID": 358,
@@ -8234,8 +8234,8 @@
     "TotalStreams": 6583469,
     "KworbLink": "https://kworb.net/spotify/track/5PCOOngROV9jWsUViSy4Ed.html",
     "SpotifyTrackID": "5PCOOngROV9jWsUViSy4Ed",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",

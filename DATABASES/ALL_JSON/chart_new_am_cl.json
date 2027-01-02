@@ -1,225 +1,772 @@
 {
   "Platform": "am",
   "Market": "CL",
-  "Week": "2026-W52",
-  "ChartDate": "2026-12-27",
-  "PreviousWeek": "2026-W51",
-  "PreviousChartDate": "2026-12-20",
+  "Week": "2026-W53",
+  "ChartDate": "2027-01-01",
+  "PreviousWeek": "2026-W52",
+  "PreviousChartDate": "2026-12-27",
   "Status": "AVAILABLE",
   "GeneralFile": "am_cl.json",
   "NewFile": "chart_new_am_cl.json",
   "Tracks": [
     {
+      "Position": 4,
+      "SongID": 122507,
+      "Title": "Un Año Más",
+      "Artist": "La Sonora de Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a90136b6ab4128504d1d36b8",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 5,
+      "SongID": 47412,
+      "Title": "La Parabólica",
+      "Artist": "La Sonora de Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730afec9bd33842d9aab6634df",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 21,
+      "SongID": 123266,
+      "Title": "Pícara",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 24,
+      "SongID": 1274853723,
+      "Title": "Medley: Cumbias #1",
+      "Artist": "Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730afec9bd33842d9aab6634df",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 27,
+      "SongID": 16576,
+      "Title": "Yo Tomo",
+      "Artist": "Amar Azul",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a6f120ddea02d285b0fbc331",
+      "ArtistLinks": [
+        {
+          "Artist": "Amar Azul",
+          "SpotifyURL": "https://open.spotify.com/artist/04TVfWdJWbfH0FOT2zA1Tg"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 32,
+      "SongID": 1274853761,
+      "Title": "El Galeón Español",
+      "Artist": "Sonora Palacios",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb095bfcc68a6bbc4cb0ca96",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 34,
+      "SongID": 1274853720,
+      "Title": "El Galeón Español",
+      "Artist": "La Sonora de Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27362469ac894efc26e99db220c",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 37,
+      "SongID": 122530,
+      "Title": "Un Año Más",
+      "Artist": "Sonora Palacios",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357fd6cf0f5efd8d5f9fe7677",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 38,
+      "SongID": 26488,
+      "Title": "Que Nadie Se Entere",
+      "Artist": "La Noche",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736107c7c9044635ebcd672551",
+      "ArtistLinks": [
+        {
+          "Artist": "La Noche",
+          "SpotifyURL": "https://open.spotify.com/artist/74RYbbIHke18VFvcsP2iD9"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 42,
+      "SongID": 13703,
+      "Title": "Que Te Vaya Bien",
+      "Artist": "SantaFeria & Grupo Zúmbale Primo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731012ee9e2e819755f80e8a4f",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
       "Position": 52,
-      "SongID": 118967,
-      "Title": "Santa Claus Llegó a La Ciudad",
-      "Artist": "Luis Miguel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315a3198274f6ddbebc681670",
-      "ArtistLinks": [
-        {
-          "Artist": "Luis Miguel",
-          "SpotifyURL": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
-        }
-      ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "SongID": 1274853814,
+      "Title": "Impostora",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 87,
-      "SongID": 1285218,
-      "Title": "Feliz Navidad",
-      "Artist": "José Feliciano",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357db4e3ca6a227ed612ad0b8",
-      "ArtistLinks": [
-        {
-          "Artist": "José Feliciano",
-          "SpotifyURL": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
-        }
-      ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "Position": 57,
+      "SongID": 1274853807,
+      "Title": "Prisionero de la Soledad",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 109,
-      "SongID": 268117,
-      "Title": "UNA NOTi",
-      "Artist": "Omar Courtz",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273996764071dbd5240eefb2422",
-      "ArtistLinks": [
-        {
-          "Artist": "Omar Courtz",
-          "SpotifyURL": "https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc"
-        }
-      ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "Position": 59,
+      "SongID": 1274853818,
+      "Title": "¿Dónde Estás?",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 132,
-      "SongID": 1277459,
-      "Title": "It's the Most Wonderful Time of the Year",
-      "Artist": "Andy Williams",
-      "CoverImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
+      "Position": 67,
+      "SongID": 1274852931,
+      "Title": "Tomo para Olvidarte",
+      "Artist": "Amar Azul",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273387b7088236062cd0b1a1527",
       "ArtistLinks": [
         {
-          "Artist": "Andy Williams",
-          "SpotifyURL": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+          "Artist": "Amar Azul",
+          "SpotifyURL": "https://open.spotify.com/artist/04TVfWdJWbfH0FOT2zA1Tg"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 74,
+      "SongID": 1274883707,
+      "Title": "Entrégame",
+      "Artist": "Noche de Brujas",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27382b988b175e384fd5a397c38",
+      "ArtistLinks": [
+        {
+          "Artist": "Noche de Brujas",
+          "SpotifyURL": "https://open.spotify.com/artist/1bwsprbGyKx2vBbPAwVebl"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 78,
+      "SongID": 1274883709,
+      "Title": "Agua Que No Has de Beber / Olé Olé / la Pena del Campesino / SauSau (Medley)",
+      "Artist": "Sonora Palacios",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731d0d408ce45428a9665bf8ca",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 80,
+      "SongID": 249,
+      "Title": "La Bachata",
+      "Artist": "Manuel Turizo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732a2cea2167b62a7822a48e6a",
+      "ArtistLinks": [
+        {
+          "Artist": "Manuel Turizo",
+          "SpotifyURL": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 90,
+      "SongID": 36599,
+      "Title": "Boquita De Caramelo",
+      "Artist": "Los Vikings 5",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732fae06a760793a69182416ec",
+      "ArtistLinks": [
+        {
+          "Artist": "Los Vikings 5",
+          "SpotifyURL": "https://open.spotify.com/artist/2Z7XpwcKmrsYyXZw1SqyZ7"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 91,
+      "SongID": 28139,
+      "Title": "Loca",
+      "Artist": "Chico Trujillo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d1ee5b2c2b9bf2bcfaacf6bb",
+      "ArtistLinks": [
+        {
+          "Artist": "Chico Trujillo",
+          "SpotifyURL": "https://open.spotify.com/artist/6Hs8U0JO2nacXFG4kp15Co"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 94,
+      "SongID": 1274853760,
+      "Title": "Cumpleaños Feliz",
+      "Artist": "Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730afec9bd33842d9aab6634df",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 98,
+      "SongID": 1274853712,
+      "Title": "Pedacito de Mi Vida",
+      "Artist": "La Sonora de Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27362469ac894efc26e99db220c",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 100,
+      "SongID": 1274853715,
+      "Title": "El Pipiripau",
+      "Artist": "Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730afec9bd33842d9aab6634df",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 110,
+      "SongID": 1274853826,
+      "Title": "María María",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 114,
+      "SongID": 1287580,
+      "Title": "Dardos",
+      "Artist": "Romeo Santos & Prince Royce",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27391750ed467a5ecc14beaa03f",
+      "ArtistLinks": [
+        {
+          "Artist": "Romeo Santos",
+          "SpotifyURL": "https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP"
+        },
+        {
+          "Artist": "Prince Royce",
+          "SpotifyURL": "https://open.spotify.com/artist/3MHaV05u0io8fQbZ2XPtlC"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 116,
+      "SongID": 1274853713,
+      "Title": "Se Murió Tite",
+      "Artist": "La Sonora de Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a9c49e8c3f65f9e4b86d76cc",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 117,
+      "SongID": 1274853959,
+      "Title": "Algún Día Volverás",
+      "Artist": "SantaFeria",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734d3c4f3dcf1b24cb83d55375",
+      "ArtistLinks": [
+        {
+          "Artist": "SantaFeria",
+          "SpotifyURL": "https://open.spotify.com/artist/22QaKKmBIH3QiotuG30W3o"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 118,
+      "SongID": 6158,
+      "Title": "Una Cerveza",
+      "Artist": "Ráfaga",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273efb3ab9c0bbc31da0be962a4",
+      "ArtistLinks": [
+        {
+          "Artist": "Ráfaga",
+          "SpotifyURL": "https://open.spotify.com/artist/0CBKUzrf6yGdTgxAQbUUHS"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 122,
+      "SongID": 556,
+      "Title": "NO ME QUIERO CASAR",
+      "Artist": "Bad Bunny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d",
+      "ArtistLinks": [
+        {
+          "Artist": "Bad Bunny",
+          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 127,
+      "SongID": 23926,
+      "Title": "No Quiero Dormir",
+      "Artist": "Amar Azul",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27357e822f65442f980c018813a",
+      "ArtistLinks": [
+        {
+          "Artist": "Amar Azul",
+          "SpotifyURL": "https://open.spotify.com/artist/04TVfWdJWbfH0FOT2zA1Tg"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 130,
+      "SongID": 1274883713,
+      "Title": "Si Tú No Estás",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 131,
+      "SongID": 1274821787,
+      "Title": "Medallita",
+      "Artist": "Chico Trujillo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2734fda4076ffdb1786adc9ccb0",
+      "ArtistLinks": [
+        {
+          "Artist": "Chico Trujillo",
+          "SpotifyURL": "https://open.spotify.com/artist/6Hs8U0JO2nacXFG4kp15Co"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 137,
+      "SongID": 1274853822,
+      "Title": "Mi Error",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 140,
+      "SongID": 1274853787,
+      "Title": "Cómo Se Siente",
+      "Artist": "Sonora Palacios",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb095bfcc68a6bbc4cb0ca96",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 142,
-      "SongID": 26086,
-      "Title": "Blanca Navidad",
-      "Artist": "Luis Miguel",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27315a3198274f6ddbebc681670",
-      "ArtistLinks": [
-        {
-          "Artist": "Luis Miguel",
-          "SpotifyURL": "https://open.spotify.com/artist/2nszmSgqreHSdJA3zWPyrW"
-        }
-      ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "SongID": 1274853718,
+      "Title": "Se Aleja el Tren",
+      "Artist": "Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273d634f82977091dd904a6fc1b",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 169,
-      "SongID": 118690,
-      "Title": "Holly Jolly Christmas",
-      "Artist": "Michael Bublé",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273811d5066c4493519176fb687",
-      "ArtistLinks": [
-        {
-          "Artist": "Michael Bublé",
-          "SpotifyURL": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
-        }
-      ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "Position": 143,
+      "SongID": 1274883716,
+      "Title": "No Puedo Olvidarte",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 172,
-      "SongID": 9713,
-      "Title": "Santa Tell Me",
-      "Artist": "Ariana Grande",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+      "Position": 145,
+      "SongID": 1274853295,
+      "Title": "Cumbia Tropical Nº 1: el Embrujo / Traicionera / Ten Pena por Ti / Que Calor / los Infieles (Megamix)",
+      "Artist": "Américo & Proyecto Power",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273302f75e9eeab70310f8c0747",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 149,
+      "SongID": 1274853746,
+      "Title": "La Hierba Se Movia",
+      "Artist": "Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730afec9bd33842d9aab6634df",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 151,
+      "SongID": 1274853933,
+      "Title": "El Gil De Tu Ex",
+      "Artist": "SantaFeria",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27303c0e4de31edd3727587c2b4",
       "ArtistLinks": [
         {
-          "Artist": "Ariana Grande",
-          "SpotifyURL": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+          "Artist": "SantaFeria",
+          "SpotifyURL": "https://open.spotify.com/artist/22QaKKmBIH3QiotuG30W3o"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 153,
+      "SongID": 1274883717,
+      "Title": "5 Minutos y Nada Más",
+      "Artist": "Grupo Zúmbale Primo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2731621ba4d21363f3665763ba4",
+      "ArtistLinks": [
+        {
+          "Artist": "Grupo Zúmbale Primo",
+          "SpotifyURL": "https://open.spotify.com/artist/7hwlbJCUBQksiqlloB6x9K"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 157,
+      "SongID": 122529,
+      "Title": "Cómo Dejar de Amarte y Otros",
+      "Artist": "Los Charros De Lumaco",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273533597fbc3eb05c0ddd24de1",
+      "ArtistLinks": [
+        {
+          "Artist": "Los Charros De Lumaco",
+          "SpotifyURL": "https://open.spotify.com/artist/6diRAnbJMBmn4MXIS4IHYk"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 159,
+      "SongID": 115213,
+      "Title": "Limbo",
+      "Artist": "Daddy Yankee",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27329866617908a958f41917d76",
+      "ArtistLinks": [
+        {
+          "Artist": "Daddy Yankee",
+          "SpotifyURL": "https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 170,
+      "SongID": 1228432,
+      "Title": "no tiene sentido",
+      "Artist": "Beéle",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2732feb67a486bcf117e7fb15b0",
+      "ArtistLinks": [
+        {
+          "Artist": "Beéle",
+          "SpotifyURL": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 174,
+      "SongID": 5894,
+      "Title": "Mentirosa",
+      "Artist": "Ráfaga",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273191411b60f6b164e7a1c13dd",
+      "ArtistLinks": [
+        {
+          "Artist": "Ráfaga",
+          "SpotifyURL": "https://open.spotify.com/artist/0CBKUzrf6yGdTgxAQbUUHS"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 177,
-      "SongID": 1274804551,
-      "Title": "Snowman",
-      "Artist": "Sia",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+      "SongID": 1274878035,
+      "Title": "SIETE",
+      "Artist": "Clave Especial",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cbe19f9d5c441627d7501cee",
       "ArtistLinks": [
         {
-          "Artist": "Sia",
-          "SpotifyURL": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
-          "ArtistID": 104454
+          "Artist": "Clave Especial",
+          "SpotifyURL": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 179,
+      "SongID": 118677,
+      "Title": "Tití Me Preguntó",
+      "Artist": "Bad Bunny",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
+      "ArtistLinks": [
+        {
+          "Artist": "Bad Bunny",
+          "SpotifyURL": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 180,
-      "SongID": 1269536,
-      "Title": "Mi Gente",
-      "Artist": "J Balvin & Willy William",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dda2b86297d3bfb519f8b785",
+      "SongID": 1274853257,
+      "Title": "Traicionera",
+      "Artist": "Américo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fbadcb2680ecd047b6e10abb",
       "ArtistLinks": [
         {
-          "Artist": "J Balvin",
-          "SpotifyURL": "https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5"
-        },
-        {
-          "Artist": "Willy William",
-          "SpotifyURL": "https://open.spotify.com/artist/4RSyJzf7ef6Iu2rnLdabNq"
+          "Artist": "Américo",
+          "SpotifyURL": "https://open.spotify.com/artist/6eUAVH8tSq8WSJGPLeDN9c"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 183,
+      "SongID": 558513,
+      "Title": "Gasolina",
+      "Artist": "Daddy Yankee",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2736bdcdf82ecce36bff808a40c",
+      "ArtistLinks": [
+        {
+          "Artist": "Daddy Yankee",
+          "SpotifyURL": "https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 184,
+      "SongID": 1274822244,
+      "Title": "Gran Pecador",
+      "Artist": "Chico Trujillo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273469004a917df9b5220135c97",
+      "ArtistLinks": [
+        {
+          "Artist": "Chico Trujillo",
+          "SpotifyURL": "https://open.spotify.com/artist/6Hs8U0JO2nacXFG4kp15Co"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 187,
+      "SongID": 1274853769,
+      "Title": "Como Yo La Quiero",
+      "Artist": "Sonora Palacios",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273eb095bfcc68a6bbc4cb0ca96",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
       "Position": 189,
-      "SongID": 1274845681,
-      "Title": "Te Siento Aki",
-      "Artist": "Jairo Vera",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2737795a1fbcb9cefe7fb457331",
+      "SongID": 3858,
+      "Title": "Adiós Amor / Oye Mujer",
+      "Artist": "Ke personajes",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273dfe4f77555a11624bb393a18",
       "ArtistLinks": [
         {
-          "Artist": "Jairo Vera",
-          "SpotifyURL": "https://open.spotify.com/artist/5CAruGjgds3QlF5ICtEnnc"
+          "Artist": "Ke personajes",
+          "SpotifyURL": "https://open.spotify.com/artist/06Q5VlSAku57lFzyME3HrM"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 191,
-      "SongID": 1271,
-      "Title": "Underneath the Tree",
-      "Artist": "Kelly Clarkson",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2733874c40df418f85816d5bcdf",
-      "ArtistLinks": [
-        {
-          "Artist": "Kelly Clarkson",
-          "SpotifyURL": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        }
-      ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "Position": 192,
+      "SongID": 1274853753,
+      "Title": "Medley: Cumbias #2",
+      "Artist": "Tommy Rey",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730afec9bd33842d9aab6634df",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 193,
-      "SongID": 502408,
-      "Title": "PERO NO TE ENAMORES",
-      "Artist": "Fuerza Regida",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b27358f920f157b29869020a0f0d",
+      "Position": 194,
+      "SongID": 1274853386,
+      "Title": "Furia Loca",
+      "Artist": "La Gran Magia Tropical",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2738c6cbdf6888fb3b8be38da7d",
       "ArtistLinks": [
         {
-          "Artist": "Fuerza Regida",
-          "SpotifyURL": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+          "Artist": "La Gran Magia Tropical",
+          "SpotifyURL": "https://open.spotify.com/artist/25n4vLuiRlvNe67pJ8WvdP"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     },
     {
-      "Position": 197,
-      "SongID": 1274803671,
-      "Title": "gervonta",
-      "Artist": "Peso Pluma",
-      "CoverImage": "https://i.scdn.co/image/ab67616d0000b2730892be1577c5cdb7eee47fa7",
+      "Position": 195,
+      "SongID": 1227895,
+      "Title": "Tattoo",
+      "Artist": "Grupo Zúmbale Primo",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273db1ebedddab9cbec71ec52e9",
       "ArtistLinks": [
         {
-          "Artist": "Peso Pluma",
-          "SpotifyURL": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
+          "Artist": "Grupo Zúmbale Primo",
+          "SpotifyURL": "https://open.spotify.com/artist/7hwlbJCUBQksiqlloB6x9K"
         }
       ],
-      "WeekFolder": "2026-W52",
-      "ChartDate": "2026-12-27",
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 196,
+      "SongID": 1274821858,
+      "Title": "El Polvito del Amor",
+      "Artist": "Amar Azul",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273cb85fa5c1df3e84797fdef49",
+      "ArtistLinks": [
+        {
+          "Artist": "Amar Azul",
+          "SpotifyURL": "https://open.spotify.com/artist/04TVfWdJWbfH0FOT2zA1Tg"
+        }
+      ],
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 198,
+      "SongID": 357,
+      "Title": "Un Finde CROSSOVER #2",
+      "Artist": "Big One, FMK & Ke personajes",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273fc9ce77ab8fcd9eadda3acd3",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
+      "EntryType": "NEW_THIS_EDITION"
+    },
+    {
+      "Position": 199,
+      "SongID": 1274883720,
+      "Title": "Obsesión",
+      "Artist": "La Sonora Malecon & Lucho Lambis",
+      "CoverImage": "https://i.scdn.co/image/ab67616d0000b273a3c7e177a288f7641f51698d",
+      "ArtistLinks": null,
+      "WeekFolder": "2026-W53",
+      "ChartDate": "2027-01-01",
       "EntryType": "NEW_THIS_EDITION"
     }
   ]

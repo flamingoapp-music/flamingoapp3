@@ -33,14 +33,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GBBBM8400019",
-    "DurationMs": 262960,
     "ArtistLinks": [
       {
         "Artist": "Wham!",
         "SpotifyURL": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
       }
-    ]
+    ],
+    "ISRC": "GBBBM8400019",
+    "DurationMs": 262960
   },
   {
     "SongID": 1281434,
@@ -2296,7 +2296,7 @@
     "Duration": "2:22",
     "Popularity": 85,
     "ReleaseDate": "2026-06-26",
-    "Genre": "latin house, afro house, techengue, house",
+    "Genre": "latin house, afro house, techengue, house, Electro, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -2870,7 +2870,7 @@
     "Duration": "4:18",
     "Popularity": 87,
     "ReleaseDate": "2012-10-09",
-    "Genre": "comedy rap, conscious hip hop, hip hop, pop rap, west coast hip hop",
+    "Genre": "comedy rap, conscious hip hop, hip hop, pop rap, west coast hip hop, Rap/Hip Hop, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/22skzmqfdWrjJylampe0kt",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -4481,7 +4481,7 @@
     "Duration": "4:05",
     "Popularity": 76,
     "ReleaseDate": "2011-08-24",
-    "Genre": "edm",
+    "Genre": "edm, Dance, edm hits, progressive house",
     "Spotify_URL": "https://open.spotify.com/track/0lHAMNU8RGiIObScrsRgmP",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -4770,14 +4770,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "BE7OR2600003",
-    "DurationMs": 219480,
     "ArtistLinks": [
       {
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600003",
+    "DurationMs": 219480
   },
   {
     "SongID": 151,
@@ -4828,7 +4828,7 @@
     "Duration": "2:43",
     "Popularity": 90,
     "ReleaseDate": "2025-06-06",
-    "Genre": "stutter house",
+    "Genre": "stutter house, Dance, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -5640,14 +5640,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "QZFYY2132759",
-    "DurationMs": 193072,
     "ArtistLinks": [
       {
         "Artist": "Theodora",
         "SpotifyURL": "https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2"
       }
-    ]
+    ],
+    "ISRC": "QZFYY2132759",
+    "DurationMs": 193072
   },
   {
     "SongID": 1272662,
@@ -5799,8 +5799,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "FR9Z12600956",
-    "DurationMs": 164307,
     "ArtistLinks": [
       {
         "Artist": "La Rvfleuze",
@@ -5810,7 +5808,9 @@
         "Artist": "COLORS",
         "SpotifyURL": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
       }
-    ]
+    ],
+    "ISRC": "FR9Z12600956",
+    "DurationMs": 164307
   },
   {
     "SongID": 1274848094,
@@ -5844,14 +5844,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUM72602757",
-    "DurationMs": 158494,
     "ArtistLinks": [
       {
         "Artist": "KATSEYE",
         "SpotifyURL": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
       }
-    ]
+    ],
+    "ISRC": "USUM72602757",
+    "DurationMs": 158494
   },
   {
     "SongID": 1238334,
@@ -6426,14 +6426,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "BE7OR2600001",
-    "DurationMs": 171493,
     "ArtistLinks": [
       {
         "Artist": "Pommelien Thijs",
         "SpotifyURL": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
       }
-    ]
+    ],
+    "ISRC": "BE7OR2600001",
+    "DurationMs": 171493
   },
   {
     "SongID": 340,
@@ -6488,7 +6488,7 @@
     "Duration": "4:12",
     "Popularity": 90,
     "ReleaseDate": "2011-06-17",
-    "Genre": "dance pop, miami hip hop, pop",
+    "Genre": "dance pop, miami hip hop, pop, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -6815,7 +6815,7 @@
     "Duration": "3:55",
     "Popularity": 84,
     "ReleaseDate": "2003-03-10",
-    "Genre": "pop, r&b",
+    "Genre": "pop, r&b, afrobeats",
     "Spotify_URL": "https://open.spotify.com/track/0TwBtDAWpkpM3srywFVOV5",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -6987,14 +6987,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "FRX452678282",
-    "DurationMs": 187880,
     "ArtistLinks": [
       {
         "Artist": "SDM",
         "SpotifyURL": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
       }
-    ]
+    ],
+    "ISRC": "FRX452678282",
+    "DurationMs": 187880
   },
   {
     "SongID": 1291145,
@@ -7123,7 +7123,7 @@
     "Duration": "4:20",
     "Popularity": 80,
     "ReleaseDate": "2026-11-19",
-    "Genre": "rap",
+    "Genre": "rap, Rap/Hip Hop, trap",
     "Spotify_URL": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
     "Platform": "spotify",
     "CountryName": "Belgium",
@@ -7414,14 +7414,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12506436",
-    "DurationMs": 226073,
     "ArtistLinks": [
       {
         "Artist": "Taylor Swift",
         "SpotifyURL": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
       }
-    ]
+    ],
+    "ISRC": "USUG12506436",
+    "DurationMs": 226073
   },
   {
     "SongID": 31293,
@@ -7741,7 +7741,7 @@
     "Duration": "4:49",
     "Popularity": 87,
     "ReleaseDate": "2009-01-01",
-    "Genre": "dance pop, pop, pop rap",
+    "Genre": "dance pop, pop, pop rap, afrobeats, progressive house",
     "Spotify_URL": "https://open.spotify.com/track/4kLLWz7srcuLKA7Et40PQR",
     "Platform": "spotify",
     "CountryName": "Belgium",

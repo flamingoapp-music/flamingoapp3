@@ -4256,14 +4256,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USRC12601059",
-    "DurationMs": 170584,
     "ArtistLinks": [
       {
         "Artist": "Steve Lacy",
         "SpotifyURL": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp"
       }
-    ]
+    ],
+    "ISRC": "USRC12601059",
+    "DurationMs": 170584
   },
   {
     "SongID": 1274819855,
@@ -4750,7 +4750,7 @@
     "Duration": "4:06",
     "Popularity": 84,
     "ReleaseDate": "2016-09-16",
-    "Genre": "melodic rap, rap, trap",
+    "Genre": "melodic rap, rap, trap, Rap/Hip Hop",
     "Spotify_URL": "https://open.spotify.com/track/2FTeQQ5Rg9tBpgpTF5mnhE",
     "Platform": "spotify",
     "CountryName": "United States",
@@ -6216,8 +6216,8 @@
     "TotalStreams": 68504662,
     "KworbLink": "https://kworb.net/spotify/track/6jdOi5U5LBzQrc4c1VT983.html",
     "SpotifyTrackID": "6jdOi5U5LBzQrc4c1VT983",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -6255,14 +6255,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12607376",
-    "DurationMs": 213805,
     "ArtistLinks": [
       {
         "Artist": "Morgan Wallen",
         "SpotifyURL": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
       }
-    ]
+    ],
+    "ISRC": "USUG12607376",
+    "DurationMs": 213805
   },
   {
     "SongID": 1274873840,
@@ -6315,7 +6315,7 @@
     "Duration": "4:58",
     "Popularity": 89,
     "ReleaseDate": "2017-03-18",
-    "Genre": "rap",
+    "Genre": "rap, Rap/Hip Hop, trap, dancehall",
     "Spotify_URL": "https://open.spotify.com/track/7hDc8b7IXETo14hHIHdnhd",
     "Platform": "spotify",
     "CountryName": "United States",
@@ -6509,7 +6509,7 @@
     "CoverImage": "https://i.scdn.co/image/ab67616d0000b273ad0dbb36cb180aab1a3e17ae",
     "Album": "NITROUS",
     "Duration": "2:40",
-    "Popularity": 74,
+    "Popularity": 66,
     "ReleaseDate": "2026-12-03",
     "Genre": "r&b",
     "Spotify_URL": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
@@ -6528,8 +6528,8 @@
     "TotalStreams": 11049159,
     "KworbLink": "https://kworb.net/spotify/track/11f2eYD4HbhibztNRczhEH.html",
     "SpotifyTrackID": "11f2eYD4HbhibztNRczhEH",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -6544,7 +6544,7 @@
     "Duration": "2:53",
     "Popularity": 92,
     "ReleaseDate": "2016-05-06",
-    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club",
+    "Genre": "rap, afrobeats, afrobeat, afropop, azonto, afroswing, afro r&b, afropiano, jersey club, Rap/Hip Hop, dancehall",
     "Spotify_URL": "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0",
     "Platform": "spotify",
     "CountryName": "United States",
@@ -6730,14 +6730,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUG12603505",
-    "DurationMs": 173975,
     "ArtistLinks": [
       {
         "Artist": "SIENNA SPIRO",
         "SpotifyURL": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
       }
-    ]
+    ],
+    "ISRC": "USUG12603505",
+    "DurationMs": 173975
   },
   {
     "SongID": 1228578,
@@ -6783,7 +6783,7 @@
     "Duration": "4:15",
     "Popularity": 88,
     "ReleaseDate": "2013-01-01",
-    "Genre": "rap, hip hop, trap",
+    "Genre": "rap, hip hop",
     "Spotify_URL": "https://open.spotify.com/track/2XHzzp1j4IfTNp1FTn7YFg",
     "Platform": "spotify",
     "CountryName": "United States",
@@ -6800,13 +6800,11 @@
     "TotalStreams": 305410731,
     "KworbLink": "https://kworb.net/spotify/track/2XHzzp1j4IfTNp1FTn7YFg.html",
     "SpotifyTrackID": "2XHzzp1j4IfTNp1FTn7YFg",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USCM51300001",
-    "DurationMs": 255053,
     "ArtistLinks": [
       {
         "Artist": "Lil Wayne",
@@ -6820,7 +6818,9 @@
         "Artist": "Future",
         "SpotifyURL": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
       }
-    ]
+    ],
+    "ISRC": "USCM51300001",
+    "DurationMs": 255053
   },
   {
     "SongID": 1274839364,
@@ -6973,8 +6973,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUM71713947",
-    "DurationMs": 232186,
     "ArtistLinks": [
       {
         "Artist": "Kendrick Lamar",
@@ -6984,7 +6982,9 @@
         "Artist": "SZA",
         "SpotifyURL": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
       }
-    ]
+    ],
+    "ISRC": "USUM71713947",
+    "DurationMs": 232186
   },
   {
     "SongID": 14457,
@@ -7329,14 +7329,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GXLEV2663304",
-    "DurationMs": 153290,
     "ArtistLinks": [
       {
         "Artist": "Finn Askew",
         "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
       }
-    ]
+    ],
+    "ISRC": "GXLEV2663304",
+    "DurationMs": 153290
   },
   {
     "SongID": 25705,
@@ -7771,7 +7771,7 @@
     "Duration": "3:40",
     "Popularity": 86,
     "ReleaseDate": "2017-08-25",
-    "Genre": "2010s, 2020s, cloud rap, east coast hip hop, emo rap, hip hop, melodic rap, pop rap, rage, trap",
+    "Genre": "2010s, 2020s, cloud rap, east coast hip hop, emo rap, hip hop, melodic rap, pop rap, rage, trap, Rap/Hip Hop",
     "Spotify_URL": "https://open.spotify.com/track/0uxSUdBrJy9Un0EYoBowng",
     "Platform": "spotify",
     "CountryName": "United States",

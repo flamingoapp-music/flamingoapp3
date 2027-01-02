@@ -1824,8 +1824,8 @@
     "TotalStreams": 26305616,
     "KworbLink": "https://kworb.net/spotify/track/1XZE0InCx3SdCnLpVsPpZl.html",
     "SpotifyTrackID": "1XZE0InCx3SdCnLpVsPpZl",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -5139,7 +5139,7 @@
     "Duration": "4:04",
     "Popularity": 90,
     "ReleaseDate": "2016-07-29",
-    "Genre": "Alternative",
+    "Genre": "Alternative, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/7BKLCZ1jbUBVqRi2FVlTVw",
     "Platform": "spotify",
     "CountryName": "Singapore",
@@ -6438,8 +6438,6 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "USUM71814888",
-    "DurationMs": 157560,
     "ArtistLinks": [
       {
         "Artist": "Post Malone",
@@ -6449,7 +6447,9 @@
         "Artist": "Swae Lee",
         "SpotifyURL": "https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX"
       }
-    ]
+    ],
+    "ISRC": "USUM71814888",
+    "DurationMs": 157560
   },
   {
     "SongID": 113593,
@@ -6631,8 +6631,8 @@
     "TotalStreams": 43643931,
     "KworbLink": "https://kworb.net/spotify/track/6RUKPb4LETWmmr3iAEQktW.html",
     "SpotifyTrackID": "6RUKPb4LETWmmr3iAEQktW",
-    "SongIDSource": "needs_review",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
@@ -6721,14 +6721,14 @@
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify",
-    "ISRC": "GXLEV2663304",
-    "DurationMs": 153290,
     "ArtistLinks": [
       {
         "Artist": "Finn Askew",
         "SpotifyURL": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
       }
-    ]
+    ],
+    "ISRC": "GXLEV2663304",
+    "DurationMs": 153290
   },
   {
     "SongID": 1136827,
@@ -7032,8 +7032,8 @@
     "TotalStreams": 9566789,
     "KworbLink": "https://kworb.net/spotify/track/1oFAF1hdPOickyHgbuRjyX.html",
     "SpotifyTrackID": "1oFAF1hdPOickyHgbuRjyX",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "remix",
     "VersionText": "remix",
     "IsRemix": 1,
@@ -7770,7 +7770,7 @@
     "Duration": "4:31",
     "Popularity": 86,
     "ReleaseDate": "2012-01-01",
-    "Genre": "complextro, edm, german techno, pop, pop dance",
+    "Genre": "complextro, edm, german techno, pop, pop dance, Dance, edm hits, progressive house",
     "Spotify_URL": "https://open.spotify.com/track/60wwxj6Dd9NJlirf84wr2c",
     "Platform": "spotify",
     "CountryName": "Singapore",
@@ -7813,7 +7813,7 @@
     "Duration": "3:25",
     "Popularity": 4,
     "ReleaseDate": "2016-08-05",
-    "Genre": "dance pop, edm, electronic trap, pop, pop dance",
+    "Genre": "dance pop, edm, electronic trap, pop, pop dance, edm hits",
     "Spotify_URL": "https://open.spotify.com/track/4pdPtRcBmOSQDlJ3Fk945m",
     "Platform": "spotify",
     "CountryName": "Singapore",
@@ -7874,8 +7874,8 @@
     "TotalStreams": 6950906,
     "KworbLink": "https://kworb.net/spotify/track/7G7mSV4BebkoHWwKTDvXu9.html",
     "SpotifyTrackID": "7G7mSV4BebkoHWwKTDvXu9",
-    "SongIDSource": "not_found",
-    "MatchConfidence": 0,
+    "SongIDSource": "spotify_api_title_artist",
+    "MatchConfidence": 100,
     "VersionType": "original",
     "IsRemix": 0,
     "PlatformCode": "spotify"
@@ -7890,7 +7890,7 @@
     "Duration": "3:34",
     "Popularity": 89,
     "ReleaseDate": "2010-01-01",
-    "Genre": "canadian pop, pop",
+    "Genre": "canadian pop, pop, afrobeats",
     "Spotify_URL": "https://open.spotify.com/track/6epn3r7S14KUqlReYr77hA",
     "Platform": "spotify",
     "CountryName": "Singapore",
