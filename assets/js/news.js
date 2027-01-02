@@ -1,5 +1,6 @@
 (() => {
     const stories = [
+{"url": "news-20270101-1930.html", "title": "Ella Langley leaves a gap of 469,269 plays at the top of YouTube US", "edition": "YouTube · United States · 2026-12-27", "image": "images/news-20270101-1930.jpg"},
 {"url": "news-20261229-2300.html", "title": "The Weeknd edges Ella Langley by 2,369 plays in Canada", "edition": "YouTube Canada · 2026-12-27", "image": "images/news-20261229-2300.jpg"},
 {"url": "news-20261229-1600.html", "title": "L2B lead France twice as Tiakola finds three ways onto the charts", "edition": "Spotify France · 2026-12-27", "image": "images/news-20261229-1600.jpg"},
 {"url": "news-20261229-1300.html", "title": "“Vuelve” takes No. 1 on Flamingo · New Songs", "edition": "Flamingo · New Songs · 2026-W52", "image": "images/news-20261229-1300.jpg"},
